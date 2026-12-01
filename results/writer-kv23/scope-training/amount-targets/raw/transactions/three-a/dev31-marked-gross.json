@@ -1,0 +1,22 @@
+{
+ "id": "dev31-marked-gross",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 559,
+ "eos": true,
+ "text": "To find the original purchase invoice amount, we need to determine the total number of items, the cost per item, and the total revenue generated from the resale.\n\n**Step 1: Calculate the total number of items in the order.**\nThe order set aside 8 cartons for each of the 4 hotels.\n$$ \\text{Total cartons} = 8 \\text{ cartons/hotel} \\times 4 \\text{ hotels} = 32 \\text{ cartons} $$\nEach carton contains 2 towels.\n$$ \\text{Total towels} = 32 \\text{ cartons} \\times 2 \\text{ towels/carton} = 64 \\text{ towels} $$\n\n**Step 2: Calculate the total cost of the original purchase.**\nThe invoice cost $13 per item.\n$$ \\text{Total Cost} = 64 \\text{ items} \\times \\$13/\\text{item} = \\$832 $$\n\n**Step 3: Calculate the total revenue from the resale.**\nThe seller retained everything with a star. The problem states \"Everything with a star changed hands; the seller retained everything else.\"\nThis implies that the items *without* a star were sold to the buyers (the hotels), and the items *with* a star were sold to the seller.\nThe problem states: \"Each item resold fetched $5.\"\nSince the items with a star were the ones \"resold\" (implied by the context of the seller retaining the others and the phrase \"Each item resold\"), we assume all 64 items were sold at the resale price.\n$$ \\text{Total Resale Revenue} = 64 \\text{ items} \\times \\$5/\\text{item} = \\$320 $$\n\n**Step 4: Determine the original purchase invoice amount.**\nThe original purchase invoice amount is the total cost minus the total resale revenue (since the resale revenue is the profit, and the cost covers the expenses).\n$$ \\text{Original Purchase Amount} = \\text{Total Cost} - \\text{Total Resale Revenue} $$\n$$ \\text{Original Purchase Amount} = \\$832 - \\$320 = \\$512 $$\n\nAlternatively, we can view it as:\nThe seller bought 64 items for $832.\nThe seller sold 64 items for $320.\nThe net expenditure (the invoice amount) is the cost minus the profit.\n$$ \\text{Invoice} = 832 - 320 = 512 $$\n\n#### 512",
+ "generated_ids_sha256": "e194f0123bdefa73d812a0753841b3a013b0875392382d3e50ca823d472394af",
+ "arm": "three-a",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "transactions",
+ "checkpoint_sha256": "7ac23fa38fcbcb1f35b58b4bcec07ffe560d0e61f29f62db0e9fbc8157c9681d",
+ "design_sha256": "54840514bb4a335c6874bfc9513a81a0399d195b23d4e89d0a031e3a02e8e46a"
+}

@@ -1,0 +1,22 @@
+{
+ "id": 2508,
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 358,
+ "eos": true,
+ "text": "To calculate the total number of employees laid off across the three rounds, we need to track the number of remaining employees after each round.\n\n**Initial Number of Employees:** 1000\n\n**Round 1:**\n*   **Percentage laid off:** 10%\n*   **Calculation:** $1000 \\times 0.10 = 100$ employees laid off.\n*   **Remaining employees:** $1000 - 100 = 900$\n\n**Round 2:**\n*   **Percentage laid off:** 10% of the *remaining* employees (900).\n*   **Calculation:** $900 \\times 0.10 = 90$ employees laid off.\n*   **Remaining employees:** $900 - 90 = 810$\n\n**Round 3:**\n*   **Percentage laid off:** 10% of the *remaining* employees (810).\n*   **Calculation:** $810 \\times 0.10 = 81$ employees laid off.\n*   **Remaining employees:** $810 - 81 = 729$\n\n**Total Laid Off:**\nTo find the total number of employees laid off, we sum the number of people removed in each round:\n$$100 + 90 + 81 = 271$$\n\nAlternatively, this can be viewed as a geometric series where the total laid off is the initial amount minus the final amount:\n$$1000 - 729 = 271$$\n\n271",
+ "generated_ids_sha256": "971842d70a08f9eb51635839f93f8c94b0f862e2fa2d02e79b633c38007cb3c9",
+ "arm": "matched",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "local",
+ "panel": "fresh512",
+ "checkpoint_sha256": "655979c9ed6d644f96a77c049c4861a9eb4ec70280184f535ca20f2542bef56a",
+ "design_sha256": "80b1cec37399a1fc019fd5d3526bd1982228d5a015a997fd190dc50e86d6d8b1"
+}

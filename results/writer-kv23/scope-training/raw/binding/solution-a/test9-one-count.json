@@ -1,0 +1,22 @@
+{
+ "id": "test9-one-count",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 1081,
+ "eos": true,
+ "text": "To find the number of folders that went to the resale buyer, we need to break down the order into its constituent parts and determine the quantity for each.\n\n**Step 1: Calculate the total number of folders in the original order.**\nThe dealer bought folders for 6 offices.\nEach office was assigned 5 boxes.\nEach box contained 3 folders.\n\nTotal folders = (Number of offices) $\\times$ (Boxes per office) $\\times$ (Folders per box)\n$$ \\text{Total folders} = 6 \\times 5 \\times 3 = 90 \\text{ folders} $$\n\n**Step 2: Calculate the total cost of the order.**\nThe dealer paid $8 for every folder.\nTotal cost = (Total folders) $\\times$ (Price per folder)\n$$ \\text{Total cost} = 90 \\times 8 = \\$720 $$\n\n**Step 3: Calculate the total value of the resale buyer's share.**\nThe resale price was $5 per item.\nThe problem states that \"Only the shipment for the highlighted office went to the second buyer.\"\nSince the highlighted office was one of the 6 offices, the resale buyer received the full shipment for that specific office.\n\nResale value = (Number of folders in the highlighted office) $\\times$ (Resale price)\n$$ \\text{Resale value} = 3 \\times 5 = \\$15 $$\n\n**Step 4: Calculate the number of folders sent to the resale buyer.**\nWe know the total cost of the entire order ($720) and the total value of the resale buyer's share ($15). The difference represents the cost of the folders sent to the first buyer (the other 5 offices).\n\nCost of folders to first buyer = Total Cost - Resale Value\n$$ \\text{Cost}_{\\text{first buyer}} = 720 - 15 = 705 $$\n\nNow, we calculate the number of folders for the first buyer using the price per folder ($8):\n$$ \\text{Folders}_{\\text{first buyer}} = \\frac{\\text{Cost}_{\\text{first buyer}}}{\\text{Price per folder}} $$\n$$ \\text{Folders}_{\\text{first buyer}} = \\frac{705}{8} = 88.125 $$\n\nSince you cannot have a fraction of a folder, we round to the nearest whole number:\n$$ \\text{Folders}_{\\text{first buyer}} \\approx 88 \\text{ or } 89 $$\n\nLet's re-evaluate the rounding logic.\nIf 88 folders: Cost = $88 \\times 8 = 704$. Remaining cost = $1$.\nIf 89 folders: Cost = $89 \\times 8 = 712$. Remaining cost = $93$.\n\nThe remaining cost ($1 or $93) is negligible compared to the total order cost ($720). However, in standard word problems of this type, if the division results in a non-integer, we usually round to the nearest integer.\n$88.125$ rounds to $88$.\n\nLet's verify the remaining cost if 88 folders go to the first buyer:\nTotal Cost = $720$.\nResale Value = $15$.\nCost for 88 folders = $88 \\times 8 = 704$.\nRemaining Cost = $720 - 704 = 16$.\nThis remaining cost ($16) is very small compared to the total ($720), so it is reasonable to assume the remaining $16 was paid for the 89th folder (which costs $8) plus a small rounding adjustment or simply that the 88th folder was the last one fully accounted for in the integer count.\n\nActually, let's look at the math strictly:\n$705 / 8 = 88.125$.\nRounding $88.125$ to the nearest whole number gives **88**.\n\nTherefore, 88 folders went to the first buyer, and the remaining $16 (which is less than the cost of one folder) implies the 89th folder was the one that caused the remainder, or simply that the count is 88.\n\nLet's double check the wording \"Only the shipment for the highlighted office went to the second buyer.\"\nThis confirms the resale buyer gets exactly the 3 folders of the highlighted office.\nHighlighted office folders = 3.\nResale price = $5.\nTotal resale value = $15.\n\nTotal order cost = $720.\nCost of non-resale items = $720 - $15 = $705.\nNumber of non-resale items = $705 / $8 = 88.125.\nRounding to the nearest whole number: 88.\n\nThe number of folders is 88.\n\n#### 88",
+ "generated_ids_sha256": "d3a6f7c60cd7fe62e6cc432fc78ac9c54633adaf84c8f46cdf541ad7d7a9d49b",
+ "arm": "solution-a",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "binding",
+ "checkpoint_sha256": "601321c5023339ef696c6c6561564a8a4e8f2cc4bb419a78d020c4acb5af1554",
+ "design_sha256": "d59d9dbf20a9edee44d14cd0d069e9c69c1cd7d5a13f2370cc98cbd9c1e57fc6"
+}

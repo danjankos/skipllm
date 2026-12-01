@@ -1,0 +1,16 @@
+{
+ "id": 311,
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 393,
+ "eos": true,
+ "text": "To find the number of empty seats after the second stop, we need to track the total number of seats, the number of people on the bus, and the number of people getting off at each stop.\n\n**Step 1: Calculate the total number of seats.**\nThe bus has 23 rows with 4 seats in each row.\n$$ \\text{Total Seats} = 23 \\times 4 = 92 \\text{ seats} $$\n\n**Step 2: Calculate the number of people on the bus after the first stop.**\n*   **Initial state:** 16 people are on the bus.\n*   **First stop:** 15 people board, and 3 get off.\n    *   People getting on: $+15$\n    *   People getting off: $-3$\n    *   Net change: $+12$\n*   **Total people after Stop 1:** $16 + 12 = 28$ people.\n\n**Step 3: Calculate the number of people on the bus after the second stop.**\n*   **Second stop:** 17 people get on, and 10 get off.\n    *   People getting on: $+17$\n    *   People getting off: $-10$\n    *   Net change: $+7$\n*   **Total people after Stop 2:** $28 + 7 = 35$ people.\n\n**Step 4: Calculate the number of empty seats.**\nSubtract the number of people on the bus from the total number of seats.\n$$ \\text{Empty Seats} = \\text{Total Seats} - \\text{Total People} $$\n$$ \\text{Empty Seats} = 92 - 35 = 57 $$\n\n#### 57",
+ "generated_ids_sha256": "21942ec0270a9b8c6a61d3809c6f04cf8372d19f433c26ed912b129b3bab55cb",
+ "arm": "W0",
+ "depth": 24,
+ "mode": "own",
+ "sources": [],
+ "site": "diamond",
+ "panel": "fresh512",
+ "checkpoint_sha256": null,
+ "design_sha256": "80b1cec37399a1fc019fd5d3526bd1982228d5a015a997fd190dc50e86d6d8b1"
+}

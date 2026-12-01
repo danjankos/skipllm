@@ -1,0 +1,22 @@
+{
+ "id": "test43-rest-count",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 563,
+ "eos": true,
+ "text": "To find the number of melons that went to the resale buyer, we need to determine the total number of melons in the order and then subtract the amount that went to the highlighted kiosk.\n\n**Step 1: Calculate the total number of melons in the order.**\nThe problem states that each kiosk was assigned 4 crates of 5 melons each.\n*   Melons per kiosk = $4 \\text{ crates/kiosk} \\times 5 \\text{ melons/crate} = 20 \\text{ melons/kiosk}$.\n*   Number of kiosks = 3.\n*   Total melons = $3 \\text{ kiosks} \\times 20 \\text{ melons/kiosk} = 60 \\text{ melons}$.\n\n**Step 2: Determine the number of melons sent to the highlighted kiosk.**\nThe problem states that \"One kiosk was highlighted on the dispatch sheet.\" This implies that the shipment for this specific kiosk was sent to the highlighted buyer.\n*   Melons for highlighted kiosk = 20 melons.\n\n**Step 3: Calculate the number of melons sent to the resale buyer.**\nThe problem states that \"Every shipment except the one for the highlighted kiosk went to the second buyer.\"\n*   Total melons = 60.\n*   Melons for highlighted kiosk = 20.\n*   Melons for resale buyer = Total melons - Melons for highlighted kiosk.\n*   Melons for resale buyer = $60 - 20 = 40$.\n\n**Alternative Calculation Method:**\n1.  Melons per kiosk = 20.\n2.  Melons for highlighted kiosk = 20.\n3.  Remaining melons per kiosk = $20 - 20 = 0$.\n4.  Since there are 3 kiosks, the total remaining melons = $3 \\times 0 = 0$.\n5.  Wait, let's re-read carefully. \"Every shipment except the one for the highlighted kiosk went to the second buyer.\"\n    *   This means the highlighted kiosk received its full shipment (20 melons).\n    *   The other 2 kiosks received their full shipments (20 melons each).\n    *   Total melons for resale buyer = (Melons for Kiosk 2) + (Melons for Kiosk 3).\n    *   Total melons for resale buyer = $20 + 20 = 40$.\n\nThe calculation holds.\n\n#### 40",
+ "generated_ids_sha256": "98f5c048d45cb7d2f73b921d80ebbcff362195961c0129430c9726082726fd1c",
+ "arm": "solution-a",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "local",
+ "panel": "binding",
+ "checkpoint_sha256": "601321c5023339ef696c6c6561564a8a4e8f2cc4bb419a78d020c4acb5af1554",
+ "design_sha256": "d59d9dbf20a9edee44d14cd0d069e9c69c1cd7d5a13f2370cc98cbd9c1e57fc6"
+}

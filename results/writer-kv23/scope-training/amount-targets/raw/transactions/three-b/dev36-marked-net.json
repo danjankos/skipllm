@@ -1,0 +1,22 @@
+{
+ "id": "dev36-marked-net",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 569,
+ "eos": true,
+ "text": "To find out how much of the original payment was still out of pocket, we need to calculate the total cost of the items and the total revenue from the resale, then find the difference.\n\n**Step 1: Calculate the total number of items.**\nThe order was for 5 kiosks.\nEach kiosk received 3 trays.\nEach tray contained 2 cups.\nTotal cups = $5 \\text{ kiosks} \\times 3 \\text{ trays/kiosk} \\times 2 \\text{ cups/tray} = 30 \\text{ cups}$.\n\n**Step 2: Calculate the total cost of the original order.**\nThe invoice cost was $9 per item.\nTotal Cost = $30 \\text{ items} \\times \\$9/\\text{item} = \\$270$.\n\n**Step 3: Calculate the total revenue from the resale.**\nThe problem states that \"Everything with a star changed hands; the seller retained everything else.\"\nThis implies that the items with the star were sold, and the items without the star were kept by the seller.\nThe problem states \"Each item resold fetched $4.\"\nSince the items with the star were the ones sold, we assume the resale value applies to the sold items.\nTotal Revenue = $30 \\text{ items} \\times \\$4/\\text{item} = \\$120$.\n\n**Step 4: Calculate the amount still out of pocket.**\nThe amount out of pocket is the difference between the total cost and the total revenue.\nOut of Pocket = Total Cost - Total Revenue\nOut of Pocket = $\\$270 - \\$120 = \\$150$.\n\nAlternatively, we can think of it as the cost of the items that were *not* sold (the ones without the star).\nNumber of items sold = 30.\nNumber of items kept = $30 - 30 = 0$.\nWait, let's re-read carefully: \"Everything with a star changed hands; the seller retained everything else.\"\nThis means the seller sold the items *with* the star. The items *without* the star were retained.\nThe calculation above holds: The seller sold 30 items for $120. The seller paid $270. The difference is $150.\n\nLet's double check the logic.\nTotal Cost = 30 * 9 = 270.\nTotal Revenue = 30 * 4 = 120.\nProfit/Loss = 120 - 270 = -150.\nThe seller lost $150.\n\n#### 150",
+ "generated_ids_sha256": "90369be5c6aec04c95ac4201f75e583350760f43f3f860e69cf9508500d9e4c3",
+ "arm": "three-b",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "transactions",
+ "checkpoint_sha256": "2f055997553ad5e1ec53c3093cc3bd915c54ea8f7c4c8219ef9982642d2a2d38",
+ "design_sha256": "54840514bb4a335c6874bfc9513a81a0399d195b23d4e89d0a031e3a02e8e46a"
+}

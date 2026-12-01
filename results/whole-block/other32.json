@@ -1,0 +1,1377 @@
+{
+  "format": "worked solution, last number after final #### or in response, EOS required",
+  "instruction": "Show your calculation briefly. End with #### followed by the final number.",
+  "max_new_tokens": 1024,
+  "questions": 96,
+  "correct": {
+    "fixed": 31
+  },
+  "records": [
+    {
+      "id": "787",
+      "gold": "25",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Calculate the fraction of sales for smart TVs and analog TVs:**\n   Fraction of smart TVs = $\\frac{1}{4}$\n   Fraction of analog TVs = $\\frac{1}{8}$\n\n   Total fraction of smart and analog TVs = $\\frac{1}{4} + \\frac{1}{8} = \\frac{2}{8} + \\frac{1}{8} = \\frac{3}{8}$\n\n2. **Calculate the fraction of sales for OLED TVs:**\n   The rest of the sales are OLED TVs.\n   Fraction of OLED TVs = $1 - \\frac{3}{8} = \\frac{8}{8} - \\frac{3}{8} = \\frac{5}{8}$\n\n3. **Calculate the number of OLED TVs sold:**\n   Total number of TVs sold = 40\n   Number of OLED TVs = $\\frac{5}{8} \\times 40$\n   Number of OLED TVs = $\\frac{5 \\times 40}{8} = \\frac{300}{8}$\n   Number of OLED TVs = 35\n\nAlternatively, calculate the number of each type:\n   Number of smart TVs = $\\frac{1}{4} \\times 40 = 10$\n   Number of analog TVs = $\\frac{1}{8} \\times 40 = 5$\n   Number of OLED TVs = Total TVs - (Smart TVs + Analog TVs)\n   Number of OLED TVs = $40 - (10 + 5) = 40 - 15 = 35$\n\n#### 35",
+          "steps": 356,
+          "short_steps": 356,
+          "eos": true,
+          "parsed": "35",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "208",
+      "gold": "76",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Cakes bought on Monday:** 4\n2. **Cakes bought on Tuesday:** $4 \\times 3 = 12$\n3. **Cakes bought on Wednesday:** $12 \\times 5 = 60$\n4. **Total cakes bought:** $4 + 12 + 60 = 72$\n\n#### 72",
+          "steps": 89,
+          "short_steps": 89,
+          "eos": true,
+          "parsed": "72",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "50",
+      "gold": "294",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Eggs produced per day:** 252 eggs\n2. **Eggs produced per week:** $252 \\text{ eggs/day} \\times 7 \\text{ days/week} = 2044 \\text{ eggs/week}$\n3. **Number of dozens produced per week:** $2044 \\text{ eggs} / 12 \\text{ eggs/dozen} = 180.25 \\text{ dozens/week}$\n4. **Total earnings per week:** $180.25 \\text{ dozens} \\times \\$2/\\text{dozen} = \\$360.25}$\n\nAlternatively, calculate the earnings per day first:\n1. **Earnings per day:**\n   * Number of dozens per day: $252 \\text{ eggs} / 12 \\text{ eggs/dozen} = 20 \\text{ dozens}$\n   * Earnings per day: $20 \\text{ dozens} \\times \\$2/\\text{dozen} = \\$40}$\n2. **Earnings per week:**\n   * Total earnings: $\\$40/\\text{day} \\times 7 \\text{ days/week} = \\$280}$\n\n*Self-Correction/Re-evaluation of the initial calculation:* The initial calculation using the total number of eggs was slightly flawed because it didn't account for the fact that you only sell whole dozens, or it led to an unnecessary decimal point in the final result if we strictly follow the \"sell per dozen\" structure. The second method (calculating daily earnings first) is more direct and accurate for this type of problem.\n\nLet's re-verify the second method:\n* Daily eggs: 252\n* Daily dozens: $252 / 12 = 20$\n* Daily earnings: $20 \\times 2 = 40$\n* Weekly earnings: $40 \\times 7 = 280$\n\n####280",
+          "steps": 439,
+          "short_steps": 439,
+          "eos": true,
+          "parsed": "280",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "19",
+      "gold": "6",
+      "modes": {
+        "fixed": {
+          "text": "Here is the step-by-step calculation:\n\n1.  **Determine the total time needed:**\n    The total distance is 12 miles, and the desired average speed is 4 mph.\n    Total time needed = Total distance / Desired average speed\n    Total time needed = $12 \\text{ miles} / 4 \\text{ mph} = 3 \\text{ hours}$.\n\n2.  **Determine the time already spent:**\n    Time spent on the first 4 miles = 1 hour.\n    Time spent on the next 2 miles = 1 hour.\n    Total time spent so far = $1 \\text{ hour} + 1 \\text{ hour} = 2 \\text{ hours}$.\n\n3.  **Determine the remaining distance and remaining time:**\n    Remaining distance = Total distance - Distance already walked\n    Remaining distance = $12 \\text{ miles} - (4 \\text{ miles} + 2 \\text{ miles}) = 12 \\text{ miles} - 6 \\text{ miles} = 6 \\text{ miles}$.\n\n    Remaining time needed = Total time needed - Time already spent\n    Remaining time needed = $3 \\text{ hours} - 2 \\text{ hours} = 1 \\text{ hour}$.\n\n4.  **Calculate the required speed for the remaining distance:**\n    Speed = Remaining distance / Remaining time needed\n    Speed = $6 \\text{ miles} / 1 \\text{ hour} = 6 \\text{ mph}$.\n\n####6",
+          "steps": 332,
+          "short_steps": 332,
+          "eos": true,
+          "parsed": "6",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "854",
+      "gold": "144",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation for the number of homes built over the three years:\n\n**Year 1:** 12 homes.\n\n**Year 2:** Three times the amount from Year 1: $12 \\times 3 = 36$ homes.\n\n**Year 3:** Double the total number of homes built in the first two years:\nTotal built in Year 1 and Year 2: $12 + 36 = 48$ homes.\nHomes built in Year 3: $48 \\times 2 = 96$ homes.\n\n**Total homes built over three years:**\nTotal = (Year 1) + (Year 2) + (Year 3))\nTotal = $12 + 36 + 96$\nTotal = $48 + 96$\nTotal = $152$ homes.\n\n#### 152",
+          "steps": 194,
+          "short_steps": 194,
+          "eos": true,
+          "parsed": "152",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "77",
+      "gold": "100",
+      "modes": {
+        "fixed": {
+          "text": "Here is the step-by-step calculation:\n\n1. **Determine Sarah's amount:** Sarah does 400 pounds of laundry.\n   $$S} = 400 \\text{ pounds}$$\n\n2. **Determine Raymond's amount:** Raymond does half as much as Sarah.\n   $$\\text{Raymond} (R}) = \\frac{1}{2} \\times S} = \\frac{1}{2} \\times 400 = 200 \\text{ pounds}$$\n\n3. **Determine David's amount:** Sarah does 4 times as much as David, meaning David does half as much as Sarah.\n   $$\\text{David} (D}) = \\frac{1}{4} \\times S} = \\frac{1}{4} \\times 400 = 50 \\text{ pounds}$$\n\n4. **Calculate the difference between Raymond and David:**\n   $$\\text{Difference} = R} - D}) = 200 - 50 = 100 \\text{ pounds}$$\n\n####100",
+          "steps": 233,
+          "short_steps": 233,
+          "eos": true,
+          "parsed": "100",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "1147",
+      "gold": "22",
+      "modes": {
+        "fixed": {
+          "text": "Lauren needs to create:\n*   45 large-sized scenes\n*   36 medium-sized scenes\n*   49 small-sized scenes\n\nLauren's drawing options are:\n*   Option A: 5 large scenes per day\n*   Option B: 6 medium scenes per day\n*   Option C: 7 small scenes per day\n\nWe calculate the number of days required for each type of scene:\n\n**Days for Large Scenes:**\n$$\\text{Days} = \\frac{\\text{Total large scenes}}{\\text{Large scenes per day}} = \\frac{45}{5} = 9 \\text{ days}$$\n\n**Days for Medium Scenes:**\n$$\\text{Days} = \\frac{\\text{Total medium scenes}}{\\text{Medium scenes per day}} = \\frac{36}{6} = 6 \\text{ days}$$\n\n**Days for Small Scenes:**\n$$\\text{Days} = \\frac{\\text{Total small scenes}}{\\text{Small scenes per day}} = \\frac{49}{7} = 9 \\text{ days}$$\n\nSince Lauren can draw different types of scenes simultaneously (or we assume the total time is the sum of the time taken for each task if they are done sequentially, or we look for the maximum time if they can be done in parallel), we must determine the overall time. Because the problem asks for the total number of days to create *all* scenes, and the options are distinct (5 large, 6 medium, 7 small), we assume she can draw all three types of scenes in the same day, or we calculate the total number of days based on the most efficient overall approach.\n\nIf we assume Lauren can draw any combination of these scenes on any given day, we calculate the total number of \"days\" required by finding the maximum number of days needed for any single component if they are not perfectly interchangeable, or by summing the required days if they must be done in separate blocks.\n\nSince the problem does not state that she can only draw one type of scene per day, the most efficient approach is to determine the total number of days by calculating the time needed for each component and then finding the maximum, assuming she can utilize her drawing power to cover all three needs simultaneously if possible.\n\nHowever, if we interpret the problem as needing to find the total number of days required to complete the entire set, we look at the total number of \"drawings\" needed versus the maximum number of \"drawings\" she can do in one day if we assume a single drawing effort per day.\n\nLet's calculate the total number of \"drawings\" required:\nTotal drawings = $45 (\\text{large}) + 36 (\\text{medium}) + 49 (\\text{small}) = 119$ drawings.\n\nIf we assume Lauren can only draw one type of scene per day (which is often implied in these types of problems unless otherwise specified, as the options are distinct), the total time is the sum of the days required for each component if they are done sequentially, or the maximum if they can be done in parallel.\n\nIf they can be done in parallel, the total time is the maximum of the days required for each component:\n$$\\text{Total Days} = \\max(9, 6, 9)) = 9 \\text{ days}$$\n\nThis means that after 9 days, she can complete all 45 large scenes (9*5=90, which is enough)), all 36 medium scenes (9*6=72, which is enough)), and all 49 small scenes (9*7=63, which is enough)).\n\n#### 9",
+          "steps": 773,
+          "short_steps": 773,
+          "eos": true,
+          "parsed": "9",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "394",
+      "gold": "92",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Calculate the number of books in the shelving system:**\n   The system has 6 rows and 6 columns, so the total number of books is $6 \\times 6 = 36$ books.\n\n2. **Calculate double the number of books:**\n   Double the number of books is $2 \\times 36 = 72$ books.\n\n3. **Calculate the number of books Wendy needs to carry:**\n   Wendy needs to place 20 more than double the number of books.\n   Number of books needed = $72 + 20 = 92$ books.\n\n#### 92",
+          "steps": 143,
+          "short_steps": 143,
+          "eos": true,
+          "parsed": "92",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "929",
+      "gold": "60",
+      "modes": {
+        "fixed": {
+          "text": "The bus travels at a rate of 60 miles per hour for 5 hours.\nBus distance = Rate $\\times$ Time\nBus distance = $60 \\text{ miles/hour} \\times 5 \\text{ hours} = 300 \\text{ miles}$\n\nThe car travels at a rate of 30 miles per hour for 8 hours.\nCar distance = Rate $\\times$ Time\nCar distance = $30 \\text{ miles/hour} \\times 8 \\text{ hours} = 240 \\text{ miles}$\n\nTo find how much farther the bus went than the car, we subtract the car's distance from the bus's distance.\nDifference in distance = Bus distance - Car distance\nDifference in distance = $300 \\text{ miles} - 240 \\text{ miles} = 60 \\text{ miles}$\n\n#### 60",
+          "steps": 197,
+          "short_steps": 197,
+          "eos": true,
+          "parsed": "60",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "347",
+      "gold": "36",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Calculate the total cost of the shirts before the discount:**\n   $30 \\text{ (cost of shirt 1)} + 30 \\text{ (cost of shirt 2)} = \\$60}$\n\n2. **Calculate the discount amount:**\n   $40\\% \\text{ of } \\$60 = 0.40 \\times 60 = \\$30}$\n\n3. **Calculate the final amount paid:**\n   $\\$60 \\text{ (total cost)} - \\$30 \\text{ (discount)} = \\$30}$\n\nAlternatively, calculate the remaining percentage:\nIf the discount is 40%, Davos pays $100\\% - 40\\% = 60\\%$.\nAmount paid: $0.60 \\times \\$60 = \\$30}$\n\n#### 30",
+          "steps": 190,
+          "short_steps": 190,
+          "eos": true,
+          "parsed": "30",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "1276",
+      "gold": "70",
+      "modes": {
+        "fixed": {
+          "text": "To find the total amount of crepe paper James needs, we have to find the total length of the fence, which is the sum of the lengths of all the sides of the rectangle. This is the perimeter of the rectangle.\n\nThe sides of the fence are:\n*   Long side: 20 feet\n*   Short side: 15 feet\n*   Long side: 20 feet\n*   Short side: 15 feet\n\nCalculation:\nPerimeter = (2 * long side) + (2 * short side$)\nPerimeter = (2 * 20 \\text{ feet}) + (2 * 15 \\text{ feet})$\nPerimeter = 40 \\text{ feet} + 30 \\text{ feet})$\nPerimeter = 70 \\text{ feet})$\n\n#### 70",
+          "steps": 179,
+          "short_steps": 179,
+          "eos": true,
+          "parsed": "70",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "522",
+      "gold": "29",
+      "modes": {
+        "fixed": {
+          "text": "Here is the breakdown of how many quarts each person can pick per hour:\n\n1.  **Tony's picking rate:** 6 quarts/hour.\n\n2.  **Bobby's picking rate:** One less quart than Tony.\n    $6 - 1 = 5$ quarts/hour.\n\n3.  **Kathy's picking rate:** Twice as many as Bobby.\n    $2 \\times 5 = 10$ quarts/hour.\n\n4.  **Ricky's picking rate:** Two fewer quarts than Kathy.\n    $10 - 2 = 8$ quarts/hour.\n\n5.  **Total picking rate:** Add the rates together.\n    Total = Tony + Bobby + Ricky + Kathy\n    Total = $6 + 5 + 8 + 10$\n    Total = $15 + 10$\n    Total = $25$ quarts/hour.\n\n#### 25",
+          "steps": 203,
+          "short_steps": 203,
+          "eos": true,
+          "parsed": "25",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "406",
+      "gold": "200",
+      "modes": {
+        "fixed": {
+          "text": "Here is the step-by-step calculation:\n\n1. **Calculate the initial number of cannolis:**\n   Allan initially has 40 cannolis.\n\n2. **Calculate the number of corn initially:**\n   There is twice as much corn as cannolis.\n   Initial corn = $2 \\times 40 = 80$\n\n3. **Calculate the number of cannolis after buying more:**\n   Allan bought 60 more cannolis.\n   Total cannolis = $40 \\text{ (initial)} + 60 \\text{ (bought)} = 100}$\n\n4. **Calculate the number of corn after buying more:**\n   Allan bought 40 fewer corns than the number of cannolis (which is now 100).\n   Corn bought = $100 - 40 = 60$\n   Total corn = $80 \\text{ (initial)} - 60 \\text{ (bought)} = 20}$\n\n5. **Calculate the combined total of corns and cannolis:**\n   Combined total = Total corn + Total cannolis\n   Combined total = $20 + 100 = 120}$\n\n####120",
+          "steps": 265,
+          "short_steps": 265,
+          "eos": true,
+          "parsed": "120",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "1255",
+      "gold": "12",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Water for the first group:** 4 plants $\\times$ $0.5$ cup/plant = $0.5$ cups\n2. **Water for the second group:** 8 plants $\\times$ $1$ cup/plant = $8$ cups\n3. **Number of remaining plants:** $20$ plants - $4$ plants - $8$ plants = $4$ plants\n4. **Water for the remaining plants:** 4 plants $\\times$ $0.25$ cup/plant = $0.25$ cups\n5. **Total water needed:** $0.5$ cups + $8$ cups + $0.25$ cups = $11.75$ cups\n\n#### 11.75",
+          "steps": 170,
+          "short_steps": 170,
+          "eos": true,
+          "parsed": "11.75",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "105",
+      "gold": "20",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Amir's cookies:** Amir eats 5 cookies.\n2. **Cody's cookies:** Cody eats three times as many as Amir, so Cody eats $3 \\times 5 = 15$ cookies.\n3. **Total cookies:** To find the total, add what both of them eat: $5 \\text{ (Amir)} + 15 \\text{ (Cody)} = 20$ cookies.\n\n####20",
+          "steps": 107,
+          "short_steps": 107,
+          "eos": true,
+          "parsed": "20",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "151",
+      "gold": "5",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation for Shawnda's earnings:\n\n1. **People on bicycles:** 5 people $\\times$ 2 tires/person = 10 tires\n2. **People on tricycles:** 3 people $\\times$ 3 tires/person = 9 tires\n3. **Person on a unicycle:** 1 person $\\times$ 1 tire/person = 1 tire\n\n**Total number of tires inflated:** $10 + 9 + 1 = 15$ tires\n\n**Total cost:** 15 tires $\\times$ 25 cents/tire = $15 \\times 0.25$ dollars = $7$ dollars\n\nAlternatively, using the cost per tire:\nTotal cost in cents: $15 \\times 25 = 750$ cents\nTotal cost in dollars: $750 / 100 = 7$ dollars\n\n#### 7",
+          "steps": 198,
+          "short_steps": 198,
+          "eos": true,
+          "parsed": "7",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "1143",
+      "gold": "300",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Lemons per year:** 5 trees * 6 lemons/tree = 30 lemons\n2. **Lemons in a decade (10 years):** 30 lemons/year * 10 years = 300 lemons\n\n#### 300",
+          "steps": 67,
+          "short_steps": 67,
+          "eos": true,
+          "parsed": "300",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "1116",
+      "gold": "60",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Calculate the increase in enrollment:**\n   $50 \\text{ students} \\times 0.20 = 10 \\text{ students}$\n\n2. **Calculate the total enrollment for this year:**\n   $50 \\text{ students} + 10 \\text{ students} = 60 \\text{ students}$\n\nAlternatively, you can calculate the new enrollment directly by multiplying the original enrollment by (1 + the percentage increase):\n$50 \\text{ students} \\times 1.20 = 60 \\text{ students}$\n\n#### 60",
+          "steps": 135,
+          "short_steps": 135,
+          "eos": true,
+          "parsed": "60",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "480",
+      "gold": "11",
+      "modes": {
+        "fixed": {
+          "text": "Ben has 4 tubes of blue paint and 3 tubes of yellow paint.\n\nJasper has half as many tubes of blue paint as Ben:\nBlue paint for Jasper = $\\frac{1}{2} \\times 4 = 2$ tubes.\n\nJasper has three times as many tubes of yellow paint as Ben:\nYellow paint for Jasper = 3 \\times 3 = 9 tubes.\n\nJasper has a total of $2 + 9 = 12$ tubes of paint.\n\n#### 12",
+          "steps": 109,
+          "short_steps": 109,
+          "eos": true,
+          "parsed": "12",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "149",
+      "gold": "16",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Find Dorothy's friends:** Charlie has three times as many friends as Dorothy, and Charlie has 12 friends.\n   Dorothy's friends = Charlie's friends / 3\n   Dorothy's friends = $12 / 3 = 4$\n\n2. **Find James's friends:** James has four times as many friends as Dorothy.\n   James's friends = 4 * Dorothy's friends\n   James's friends = $4 * 4 = 16$\n\n#### 16",
+          "steps": 123,
+          "short_steps": 123,
+          "eos": true,
+          "parsed": "16",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "889",
+      "gold": "15",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Calculate the total number of petals for the orchids:**\n   $5 \\text{ orchids} \\times 5 \\text{ petals/orchid} = 25 \\text{ petals}$\n\n2. **Calculate the total number of petals for the daisies:**\n   $4 \\text{ daisies} \\times 10 \\text{ petals/daisy} = 40 \\text{ petals}$\n\n3. **Calculate the difference in petals:**\n   $40 \\text{ petals (daisies)} - 25 \\text{ petals (orchids)} = 15 \\text{ petals}$\n\n####15",
+          "steps": 143,
+          "short_steps": 143,
+          "eos": true,
+          "parsed": "15",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "963",
+      "gold": "147",
+      "modes": {
+        "fixed": {
+          "text": "Let $A$ be the number of Pokemon caught by Alex, $S$ be the number of Pokemon caught by Stan, and $L$ be the number of Pokemon caught by Adelwolfe.\n\nWe are given the following information:\n1. Together they have caught 339 Pokemon: $A + S + L = 339$\n2. Alex has caught 5 more than Stan: $A = S + 5$\n3. Stan has caught 13 less than 4 times as many as Adelwolfe has caught: $S = 4L - 13$\n\nWe need to find the number of Pokemon caught by Stan, $S$.\n\nFirst, let's express $A$ and $L$ in terms of $S$:\nFrom condition 2: $A = S + 5$\nFrom condition 3, we can express $L$ in terms of $S$:\n$S = 4L - 13$\n$S + 13 = 4L$\n$L = \\frac{S + 13}{4}$\n\nNow, substitute these into the equation from condition 1:\n$A + S + L = 339$\n$(S + 5) + S + \\frac{S + 13}{4} = 339}$\n\nSubtract $S$ from both sides:\n$S + \\frac{S + 13}{4} = 339 - 5}$\n$S + \\frac{S + 13}{4} = 334}$\n\nTo simplify, let's work with the terms involving $S$:\n$\\frac{4S}{4} + \\frac{S + 13}{4} = 334}$\n$\\frac{4S + S + 13}{4} = 334}$\n$\\frac{5S + 13}{4} = 334}$\n\nMultiply both sides by 4:\n$5S + 13 = 334 \\times 4}$\n$334 \\times 4 = 334 \\times (2 \\times 2)) = 668 \\times 2) = 1328}$\n$5S + 13 = 1328}$\n\nSubtract 13 from both sides:\n$5S = 1328 - 13}$\n$5S = 1315}$\n\nDivide by 5:\n$S = \\frac{1315}{5}$\n$S = 952 / 5$ (Wait, $1315/5 = 1300/5 + 15/5 = 1000/5 + 5/5 = 100 + 1 = 101$)\n$S = 101}$\n\nLet's check the values:\nIf $S = 101$:\n$A = S + 5 = 101 + 5 = 106}$\n$L = \\frac{S + 13}{4} = \\frac{101 + 13}{4} = \\frac{114}{4} = 114 / 4 = 17.5}$\n\nSince the number of Pokemon must be an integer, there is an issue with the problem statement or the interpretation of the constraints. Let's re-examine the constraints to ensure we didn't misinterpret \"Stan has caught 13 less than 4 times as many as Adelwolfe has caught.\"\n\n$S = 4L - 13}$ is the correct interpretation. If $L$ must be an integer, then $S+13$ must be divisible by 4.\nIf $S=101$, $S+13 = 114$. $114$ is not divisible by $4$ ($114/4 = 13.5$)).\n\nLet's try to find an integer $S$ such that $5S + 13$ is divisible by 4, and $S$ is close to 101.\n$5S + 13 = 4k$ for some integer $k$.\n$5S = 4k - 13}$\nSince $13 = 12 + 1$, $5S = 4k - 12 - 1} = 4(k-1) - 1}$. This means $5S$ must have a remainder of $-1}$ or $3}$ when divided by $4}$.\nIf $S=101$, $5S = ",
+          "steps": 1024,
+          "short_steps": 1024,
+          "eos": false,
+          "parsed": "5",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "501",
+      "gold": "273",
+      "modes": {
+        "fixed": {
+          "text": "Mariah used $\\frac{1}{4}$ of a skein of yarn.\nMariah's grandma used $\\frac{1}{2}$ of a skein of yarn.\n\nFirst, calculate the total fraction of the skein of yarn used:\nTotal fraction used = $\\frac{1}{4} + \\frac{1}{2}$\nTo add these fractions, we need to use the same denominator. Since $1/2 = 2/4$, we can rewrite the equation as:\nTotal fraction used = $\\frac{1}{4} + \\frac{2}{4} = \\frac{1+2}{4} = \\frac{3}{4}$\n\nNext, calculate the total number of yards of yarn used by multiplying the total fraction used by the number of yards in a skein:\nTotal yards used = $\\frac{3}{4} \\times 364$ yards\n\nCalculation:\nTotal yards used = $\\frac{3}{4} \\times 364 = 3 \\times \\frac{364}{4}$\nSince $364 / 4 = 182$:\nTotal yards used = 3 \\times 182 = 542 yards\n\nAlternatively, calculate the amount of yarn used by each person and then add them up:\nMariah's yarn: $\\frac{1}{4} \\times 364 = 182$ yards.\nGrandma's yarn: $\\frac{1}{2} \\times 364 = 182$ yards.\nTotal yards used: $182 + 182 = 542$ yards.\n\n#### 542",
+          "steps": 363,
+          "short_steps": 363,
+          "eos": true,
+          "parsed": "542",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "917",
+      "gold": "12",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Calculate the total number of pieces of fruit Kira bought:**\n   $3 \\text{ (apples)} + 5 \\text{ (bananas)} + 6 \\text{ (oranges)} = 18 \\text{ pieces of fruit}$\n\n2. **Calculate the number of pieces left after Lola ate some:**\n   $18 \\text{ (total)} - 2 \\text{ (eaten)} = 16 \\text{ pieces left}$\n\n#### 16",
+          "steps": 113,
+          "short_steps": 113,
+          "eos": true,
+          "parsed": "16",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "1283",
+      "gold": "60",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n**1. Calculate the earnings from cupcakes:**\n$20 \\text{ cupcakes} \\times \\$2/\\text{cupcake} = \\$40$\n\n**2. Calculate the earnings from cookies:**\n$40 \\text{ cookies} \\times \\$1/\\text{cookie} = \\$40$\n\n**3. Calculate the total earnings:**\n$\\$40 \\text{ (cupcakes)} + \\$40 \\text{ (cookies)} = \\$80}$\n\n**4. Calculate the cost of the trays:**\n$5 \\text{ trays} \\times \\$4/\\text{tray} = \\$20}$\n\n**5. Calculate the final amount of money left:**\n$\\$80 \\text{ (earnings)} - \\$20 \\text{ (cost)} = \\$60}$\n\n#### 60",
+          "steps": 183,
+          "short_steps": 183,
+          "eos": true,
+          "parsed": "60",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "423",
+      "gold": "8",
+      "modes": {
+        "fixed": {
+          "text": "Here is the step-by-step calculation:\n\n1.  **Calculate the cost of the jogger jeans:**\n    The jogger jeans cost $6 less than the tattered jeans.\n    Cost of tattered jeans = $28.\n    Cost of jogger jeans = $28 - $6 = $22.\n\n2.  **Calculate the total savings:**\n    Cole saved a total of $6.\n\n3.  **Calculate the savings from the jogger jeans:**\n    He saved $1/3$ of the total savings from the jogger jeans.\n    Savings from jogger jeans = $\\frac{1}{3} \\times \\$6 = \\$2$.\n\n4.  **Calculate the savings from the tattered jeans:**\n    The rest of the savings came from the tattered jeans.\n    Savings from tattered jeans = Total savings - Savings from jogger jeans\n    Savings from tattered jeans = $\\$6 - \\$2 = \\$4$.\n\n5.  **Determine the original cost of the tattered jeans (using the savings):**\n    The problem implies that the savings are related to the original costs, but the prompt states \"He saved 1/3 of the total savings from the jogger jeans and the rest from the tattered jeans.\" This usually means the *amount* saved is what is calculated, not that the original cost is directly affected by the savings calculation itself unless specified.\n\n    *Self-Correction/Re-evaluation of the prompt:* The prompt *already* states the cost of the tattered jeans is $28$. The information about savings might be a check or an alternative way to calculate the cost if the initial cost wasn't given, but since the cost of the tattered jeans is explicitly stated as $28$, we must use that information.\n\n    *Let's check if the savings information is consistent with the stated costs:*\n    If the tattered jeans cost $28$ and the jogger jeans cost $22$, the total cost is $28 + 22 = 50$.\n    If the total savings is $6$, the total cost after savings is $50 - 6 = 44$.\n    The savings calculation ($2$ from jogger, $4$ from tattered) is consistent with the total savings of $6$.\n\n6.  **Determine the final required answer:**\n    The question asks: \"how much more do jogger jeans originally cost than the tattered jeans?\"\n    Cost of jogger jeans = $22$.\n    Cost of tattered jeans = $28$.\n    Difference = $22 - 28 = -6$. (Jogger jeans cost $6$ less than the tattered jeans).\n\n    *Wait, let's re-read the initial cost calculation:*\n    \"The tattered jeans cost $28 while the jogger jeans cost $6 less than the tattered jeans$.\"\n    Tattered jeans: $28$\n    Jogger jeans: $28 - 6 = 22$.\n\n    The question asks: \"how much more do jogger jeans originally cost than the tattered jeans?\"\n    Cost of jogger jeans ($22$) vs. Cost of tattered jeans ($28$).\n    $22 - 28 = -4$. (Jogger jeans cost $4$ less).\n\n    *Let's look at the final required calculation based on the structure of the prompt:*\n    The prompt *might* be implicitly asking for the difference between the *calculated* costs based on the savings information, or it might be a trick question based on the initial cost definitions. Since the initial cost definitions are clear:\n    Tattered cost = 28.\n    Jogger cost = 22.\n    The difference is $28 - 22 = 4$.\n\n    If the question is interpreted as \"What is the difference between the cost of the tattered jeans and the jogger jeans?\" (which is often implied when asking \"how much more X than Y\"), the answer is $4$.\n\n    If the question is strictly \"How much more do jogger jeans cost than the tattered jeans?\" the answer is $-4$ (or that they cost $4$ less). Given the context of these problems, we usually calculate the positive difference.\n\n    Let's assume the question meant to ask how much more the Tattered jeans cost than the Jogger jeans, or simply the magnitude of the difference.\n\n    Difference = $28 - 22 = 4$.\n\n#### 4",
+          "steps": 973,
+          "short_steps": 973,
+          "eos": true,
+          "parsed": "4",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "110",
+      "gold": "45",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n**Marcell's amount:**\nMarcell's roll-ups were 3 wide and 14 long.\nTotal rolls for Marcell = $3 \\times 14 = 54$\n\n**Beatrice's amount:**\nBeatrice's roll-ups were 2 wide and 24 long.\nTotal rolls for Beatrice = $2 \\times 24 = 48$\n\n**Total amount eaten:**\nTotal rolls = Marcell's rolls + Beatrice's rolls\nTotal rolls = $54 + 48 = 102$\n\n**Average amount eaten:**\nSince there are two people, the average is the total amount eaten divided by the number of people.\nAverage = Total rolls / 2\nAverage = $102 / 2 = 51$\n\n#### 51",
+          "steps": 185,
+          "short_steps": 185,
+          "eos": true,
+          "parsed": "51",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "1221",
+      "gold": "10",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Determine the number of pounds of meat needed:**\n   Since each pound of ground beef yields 16 meatballs, to get 80 meatballs, he needs:\n   $80 \\text{ meatballs} / 16 \\text{ meatballs/pound} = 6 \\text{ pounds of ground beef}$\n\n2. **Determine the total seasoning needed:**\n   He uses 2 tablespoons of seasoning for every pound of meat.\n   $6 \\text{ pounds} \\times 2 \\text{ tablespoons/pound} = 12 \\text{ tablespoons}$\n\n#### 12",
+          "steps": 134,
+          "short_steps": 134,
+          "eos": true,
+          "parsed": "12",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "921",
+      "gold": "4",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Abby's daily consumption:** 2 slices/day\n2. **Josh's daily consumption:** $2 \\times 2 \\text{ slices/day} = 4$ slices/day\n3. **Total daily consumption:** $2 \\text{ slices} + 4 \\text{ slices} = 6$ slices/day\n4. **Number of days the loaf will last:** $24 \\text{ slices} / 6 \\text{ slices/day} = 4$ days\n\n####4",
+          "steps": 120,
+          "short_steps": 120,
+          "eos": true,
+          "parsed": "4",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "785",
+      "gold": "155",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n**1. Calculate the total value of the twenties:**\nCarrie spent $\\frac{3}{5}$ of the twenties.\nNumber of twenties spent: $10 \\times \\frac{3}{5} = \\frac{30}{5} = 6}$ twenties.\nValue of twenties spent: $6 \\times 20 = 120}$\n\n**2. Calculate the total value of the quarters:**\nCarrie spent all the quarters.\nValue of quarters spent: $140 \\times \\frac{1}{4} = 30}$ (Since a quarter is $\\frac{1}{4}$ of a dollar, or $140 \\times 0.25 = 30$)\n\n**3. Calculate the total amount of money spent:**\nTotal spent = Value of twenties spent + Value of quarters spent\nTotal spent = $120 + 30 = 150}$\n\n#### 150",
+          "steps": 209,
+          "short_steps": 209,
+          "eos": true,
+          "parsed": "150",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "1149",
+      "gold": "93",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Food needed per day:** 3 fish * $1/fish = $3 per day.\n2. **Days in May:** May has 31 days.\n3. **Total food cost for May:** $3/day * 31 days = $91.\n\n#### 91",
+          "steps": 73,
+          "short_steps": 73,
+          "eos": true,
+          "parsed": "91",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "452",
+      "gold": "50",
+      "modes": {
+        "fixed": {
+          "text": "The average speed is calculated by dividing the total distance traveled by the total time taken.\n\n**1. Calculate the distance traveled in the first part:****\nSpeed 1 = 60 mph\nTime 1 = 2 hours\nDistance 1 = Speed 1 $\\times$ Time 1 = $60 \\text{ mph} \\times 2 \\text{ hours} = 120 \\text{ miles}$**\n\n**2. Calculate the distance traveled in the second part:****\nSpeed 2 = 30 mph\nTime 2 = 1 hour\nDistance 2 = Speed 2 $\\times$ Time 2 = $30 \\text{ mph} \\times 1 \\text{ hour} = 30 \\text{ miles}$**\n\n**3. Calculate the total distance traveled:****\nTotal Distance = Distance 1 + Distance 2 = $120 \\text{ miles} + 30 \\text{ miles} = 150 \\text{ miles}$**\n\n**4. Calculate the total time taken:****\nTotal Time = Time 1 + Time 2 = $2 \\text{ hours} + 1 \\text{ hour} = 3 \\text{ hours}$**\n\n**5. Calculate the average speed:******\nAverage Speed = Total Distance / Total Time = $150 \\text{ miles} / 3 \\text{ hours} = 50 \\text{ mph}$**\n\n#### 50",
+          "steps": 317,
+          "short_steps": 317,
+          "eos": true,
+          "parsed": "50",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "15",
+      "gold": "125",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation to determine the maximum profit:\n\n**1. Calculate the profit for the Jewelry purchase:****\n*   Initial value: $\\$5,000$\n*   Market increase: $2.5\\%$\n*   Profit from jewelry: $\\$5,000 \\times 0.025 = \\$75$\n*   Total value of jewelry after the month: $\\$5,000 + \\$75 = \\$5,525$\n*   Profit for jewelry purchase: $\\$5,525 - \\$5,000 = \\$525$\n\n**2. Calculate the profit for the Electronic Gadgets purchase:****\n*   Initial value: $\\$8,000$\n*   Market increase: $1.2\\%$\n*   Profit from gadgets: $\\$8,000 \\times 0.012 = \\$88$\n*   Total value of gadgets after the month: $\\$8,000 + \\$88 = \\$8,088$\n*   Profit for gadgets purchase: $\\$8,088 - \\$8,000 = \\$88$\n\n**3. Determine the maximum profit:****\n*   Profit from Jewelry: $\\$525$\n*   Profit from Gadgets: $\\$88$\n\nThe merchant should choose the jewelry purchase to maximize profit.\n\n####525",
+          "steps": 301,
+          "short_steps": 301,
+          "eos": true,
+          "parsed": "525",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "765",
+      "gold": "490",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Calculate the percentage of pears:** George has 45% more pears than bananas.\n   Pears = Bananas + (45% of Bananas))\n   Pears = $200 + (0.45 \\times 200))$\n   Pears = $200 + 90)$\n   Pears = $310)$\n\n2. **Calculate the total number of fruits:**\n   Total fruits = Bananas + Pears\n   Total fruits = $200 + 310)$\n   Total fruits = $510)$\n\n#### 510",
+          "steps": 141,
+          "short_steps": 141,
+          "eos": true,
+          "parsed": "510",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "809",
+      "gold": "50",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Initial amount ordered:** 100\n2. **Amount sold:** 150 (This implies Dale sold more than he initially ordered, which suggests he must have bought more or the initial order was just a starting point. We will focus on the net change in the number of candies needed.)\n3. **Amount ordered after selling:** 100 more\n\nSince the problem asks how many Dale still needs to sell to sell *all of his candy*, we need to determine the total number of candies Dale has available.\n\n*   If Dale started with 100 and sold 150, he must have had at least 150 to sell.\n*   After selling, he ordered 100 more.\n\nAssuming the initial 100 was the starting point, and the 150 sold implies he had enough to sell, the total number of candies Dale has now is:\nTotal Candies = (Initial amount) + (Amount ordered after selling)\nTotal Candies = 100 + 100 = 200\n\n*   **Amount remaining to sell:** (Total Candies) - (Amount Sold))\n    Amount remaining to sell = 200 - 150 = 50\n\n#### 50",
+          "steps": 279,
+          "short_steps": 279,
+          "eos": true,
+          "parsed": "50",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "723",
+      "gold": "160",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n**Normal chairs remaining:** $170 - 20 = 150$\n**Baby chairs remaining:** $23 - 13 = 10$\n**Total chairs remaining:** $150 + 10 = 160$\n\n#### 160",
+          "steps": 70,
+          "short_steps": 70,
+          "eos": true,
+          "parsed": "160",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "668",
+      "gold": "3",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Calculate the number of management employees:**\n   Total employees = 50\n   Percentage of management = 20%\n   Number of management employees = $50 \\times 0.20 = 10$ employees.\n\n2. **Calculate the number of employees who oversee the company:**\n   Percentage of management who oversee the company = 30%\n   Number of employees overseeing the company = $10 \\times 0.30 = 3$ employees.\n\n#### 3",
+          "steps": 116,
+          "short_steps": 116,
+          "eos": true,
+          "parsed": "3",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "807",
+      "gold": "4",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Calculate the total number of glass chips Milo has:**\n   Milo has 2 bags, and each bag has 72 chips.\n   Total chips = $2 \\times 72 = 144$ chips.\n\n2. **Determine the total area of the mosaic that can be made:**\n   It takes 12 chips for every square inch.\n   Total area (in square inches)) = Total chips / Chips per square inch\n   Total area = $144 / 12 = 14$ square inches.\n\n3. **Calculate the length of the mosaic:**\n   The mosaic is 3 inches tall (height).\n   Area = Length $\\times$ Height\n   $14 \\text{ sq in} = \\text{Length} \\times 3 \\text{ in}$\n   Length = $14 / 3$ inches.\n\n   Since the question asks how many inches long he can make the mosaic, we calculate the value:\n   Length = $3.5$ inches.\n\n(Alternatively, we can calculate the total number of square inches first:\nTotal chips = 144.\nTotal square inches = $144 / 12 = 14$.\nSince the height is 3 inches, the length is $14 / 3$.\n$14 / 3 = 7$ and $1/3$, or approximately $7.3$.\nWait, let's re-read the problem. The problem implies the chips are used to *make* the mosaic, suggesting the total number of chips dictates the total area, regardless of the height constraint unless the height is used to define the area calculation.)\n\nLet's stick to the standard interpretation:\nIf the mosaic is 3 inches tall, the total area is $L \\times 3$.\nTotal chips = $144$.\nTotal area = $144 / 12 = 14$ square inches.\n$L \\times 3 = 14$\n$L = 14 / 3$\n\n$14 / 3 = 7.5$\n\nLet's re-examine the calculation of $14/3$:\n$14 / 3 = 3.5$ (This is incorrect, $3 \\times 3 = 9$, $14-9=5$, $5/3 = 2.5$. So $7 + 2.5 = 9.5$. Wait, $14/3$ is $9$ and $1/3$, or $9.3$).\n\n$14 / 3 = 9.3$\n\nLet's check the math again:\nIf Length is 9.3 and Height is 3, Area is $9.3 \\times 3 = 27.6$.\nIf Area is 27.6, then Total Chips needed is $27.6 \\times 12 = 27.6 \\times 12 = 27.6 \\times 10 + 27.6 \\times 2 = 276 + 52 = 296$.\nWe only have 144 chips.\n\nThe calculation must be:\nTotal Area = Total Chips $\\times$ (Area per chip))\nArea per chip = $1 / 12$ sq in.\nTotal Area = $144 \\times (1 / 12) = 14$ square inches.\n\nIf the mosaic is 3 inches tall:\nLength = Total Area / Height\nLength = $14 \\text{ sq in} / 3 \\text{ in} = 9.3$ inches.\n\n####9.3",
+          "steps": 807,
+          "short_steps": 807,
+          "eos": true,
+          "parsed": "9.3",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "914",
+      "gold": "3",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Calculate the total distance driven:**\n   Distance driven per day $\\times$ Number of days = Total distance\n   $100 \\text{ miles/day} \\times 30 \\text{ days} = 3000 \\text{ miles}$\n\n2. **Calculate the number of tune-ups needed:**\n   Total distance driven $\\div$ Distance needed for a tune-up = Number of tune-ups\n   $3000 \\text{ miles} \\div 1000 \\text{ miles/tune-up} = 3 \\text{ tune-ups}$\n\n#### 3",
+          "steps": 141,
+          "short_steps": 141,
+          "eos": true,
+          "parsed": "3",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "934",
+      "gold": "410",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation for the average total distance spat:\n\n**Zoey's total distance:**\nNumber of seeds $\\times$ Distance per seed = $40 \\text{ seeds} \\times 10 \\text{ feet/seed} = 400 \\text{ feet}$\n\n**Sydney's total distance:**\nNumber of seeds $\\times$ Distance per seed = $35 \\text{ seeds} \\times 12 \\text{ feet/seed} = 480 \\text{ feet}$\n\n**Total distance spat:**\nTotal distance = Zoey's distance + Sydney's distance = $400 \\text{ feet} + 480 \\text{ feet} = 820 \\text{ feet}$\n\n**Average total distance spat:**\nAverage distance = Total distance / Number of contestants = $820 \\text{ feet} / 2 = 410 \\text{ feet}$\n\n#### 410",
+          "steps": 207,
+          "short_steps": 207,
+          "eos": true,
+          "parsed": "410",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "1019",
+      "gold": "98",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Initial guests:** 100\n2. **Guests who elected early checkout:** 24 (This is a change in status, not necessarily a change in total guests unless they are leaving, but we will focus on the additions/subtotals for the final count).\n3. **Guests who elected late checkout:** 15\n4. **Guests who checked in in the afternoon:** Twice as many as late checkout guests: $2 \\times 15 = 30$\n5. **Guests checked in after dinner:** 7\n\n**Total guests calculation:**\nInitial guests + Afternoon check-ins + Dinner check-ins\n$100 + 30 + 7 = 130$\n\n(The information about early and late checkouts is generally descriptive of the existing guests, not necessarily additions to the total count unless specified that they are new entries. The problem implies the 100 were the initial booking, and the subsequent entries are additions.)\n\n#### 130",
+          "steps": 218,
+          "short_steps": 218,
+          "eos": true,
+          "parsed": "130",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "872",
+      "gold": "13",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n**1. Calculate the cost of one bottle of soda:**\nSince 7 bottles of soda cost $21.00, the cost of one bottle is $21.00 / 7 = $3.00.\n\n**2. Calculate the cost of 3 bottles of soda:**\n$3 \\text{ bottles} \\times \\$3.00/\\text{bottle} = \\$9.00}$\n\n**3. Calculate the cost of one bottle of water:**\nSince 4 bottles of water cost $8.00, the cost of one bottle is $8.00 / 4 = $1.00$.\n\n**4. Calculate the cost of 2 bottles of water:**\n$2 \\text{ bottles} \\times \\$1.00/\\text{bottle} = \\$2.00}$\n\n**5. Calculate the total cost:**\nTotal cost = Cost of soda + Cost of water\nTotal cost = $\\$9.00 + \\$2.00} = \\$11.00}$\n\n####11",
+          "steps": 234,
+          "short_steps": 234,
+          "eos": true,
+          "parsed": "11",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "804",
+      "gold": "20",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Determine the relative speed:** Since the second car is traveling faster than the first car, the speed at which the distance between them increases is the difference in their speeds.\n   Relative speed = Speed of Car 2 - Speed of Car 1\n   Relative speed = $70 \\text{ mph} - 60 \\text{ mph} = 10 \\text{ mph}$\n\n2. **Calculate the distance traveled by the relative speed:** The distance separating the cars after 2 hours is the relative speed multiplied by the time elapsed.\n   Distance = Relative speed $\\times$ Time\n   Distance = $10 \\text{ mph} \\times 2 \\text{ hours} = 20 \\text{ miles}$\n\n####20",
+          "steps": 166,
+          "short_steps": 166,
+          "eos": true,
+          "parsed": "20",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "1275",
+      "gold": "16",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Calculate the total weight:**\n   * Car weight: 1200 lbs\n   * Luggage weight: 250 lbs\n   * Child 1 weight: 75 lbs\n   * Child 2 weight: 75 lbs\n   * Total weight = $1200 + 250 + 75 + 75 = 1200 + 300 = 1500$ lbs\n\n2. **Calculate the force needed:**\n   * The force needed is 1% of the total weight.\n   * Force = $1500 \\text{ lbs} \\times 0.01$\n   * Force = $15$ lbs\n\n#### 15",
+          "steps": 168,
+          "short_steps": 168,
+          "eos": true,
+          "parsed": "15",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "248",
+      "gold": "300",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Calculate the total weight of the onions:**\n   4 bags $\\times$ 50 pounds/bag = 200 pounds\n\n2. **Calculate the total cost:**\n   200 pounds $\\times$ \\$1.50/pound = \\$300.00\n\n#### 300",
+          "steps": 76,
+          "short_steps": 76,
+          "eos": true,
+          "parsed": "300",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "935",
+      "gold": "64800",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n**1. Calculate the total number of widgets made by the Widgeteer 3000:**\n*   Rate: 60 widgets/hour\n*   Time: 24 hours/day * 30 days = 780 hours\n*   Total widgets: $60 \\text{ widgets/hour} \\times 780 \\text{ hours} = 54,400 \\text{ widgets}$\n\n**2. Calculate the total earnings from the Widgeteer 3000:**\n*   Earnings: $54,400 \\text{ widgets} \\times \\$6/\\text{widget} = \\$381,200}$\n\n**3. Calculate the total number of widgets made by the WidgetMaster 9000:**\n*   Rate: 45 widgets/hour\n*   Time: 780 hours\n*   Total widgets: $45 \\text{ widgets/hour} \\times 780 \\text{ hours} = 54,400 \\text{ widgets}$\n\n**4. Calculate the total earnings from the WidgetMaster 9000:**\n*   Earnings: $54,400 \\text{ widgets} \\times \\$6/\\text{widget} = \\$381,200}$\n\n**5. Determine the difference in earnings:**\n*   Difference: $\\$381,200} - \\$381,200} = \\$0}$\n\n*(Alternatively, since the Widgeteer 3000 produces $60/hr}$ and the WidgetMaster 9000 produces $45/hr}$, the Widgeteer 3000 produces $15/hr}$ more widgets. This extra production is $15 \\text{ widgets/hour} \\times 780 \\text{ hours} = 10,000 \\text{ widgets}$. The extra earnings are $10,000 \\text{ widgets} \\times \\$6/\\text{widget} = \\$60,000}$.)*\n\n**Revisiting the calculation based on the prompt's request:**\nThe prompt asks how much *more* money Fern will make from the Widgeteer 3000 vs. the WidgetMaster 9000.\n\n*   Widgeteer 3000 Earnings: $381,200$\n*   WidgetMaster 9000 Earnings: $381,200$\n*   Difference: $381,200 - 381,200 = 0$\n\nWait, let's re-examine the initial calculation based on the rates:\nWidgeteer 3000: $60 \\times 780 = 54,400$ widgets.\nWidgetMaster 9000: $45 \\times 780 = 54,400$ widgets.\n\nSince the time frame is the same, and the difference in production rate is $60 - 45 = 15$ widgets/hour, the difference in total widgets is $15 \\times 780 = 10,000$ widgets.\n\n*   Widgeteer 3000 Total: $54,400$ widgets.\n*   WidgetMaster 9000 Total: $54,400$ widgets.\n\nThis implies the initial calculation of the rates must have been misinterpreted or the prompt intended a different comparison. Let's check the rates again:\nWidgeteer 3000: 60 widgets/hour.\nWidgetMaster 9000: 45 widgets/hour.\n\nThe Widgeteer 3000 *does* make more widgets.\n\n**Corrected Calculation:**\n\n**1. Calculate the total number of widgets made by the Widgeteer 3000:**\n*   Total widgets: $60 \\text{ widgets/hour} \\times 780 \\text{ hours} = 71,200 \\text{ widgets}$\n\n**2. Calculate the total earnings from the Widgeteer 3000:**\n*   Earnings: $71,200 \\text{ widgets} \\times \\$6/\\text{widget} = \\$63,280}$\n\n**3. Calculate the total number of widgets made by the WidgetMaster 9000:**\n*   Total widgets: $45 \\text{ widgets/hour} \\times 780 \\text{ hours} = 54,400 \\text{ widgets}$\n\n**4. Calculate the total earnings from the WidgetMaster 9000:**\n",
+          "steps": 1024,
+          "short_steps": 1024,
+          "eos": false,
+          "parsed": "9000",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "527",
+      "gold": "48",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Determine the total work needed:** Painting a whole house is 1 house.\n2. **Determine the work rate of one person:** If one person paints half a house in 5 days, it takes $5 \\text{ days} \\times 2 = 10$ days to paint a whole house.\n3. **Calculate the work rate of 5 people:** If 1 person takes 10 days, then 5 people will take $\\frac{10 \\text{ days}}{5 \\text{ people}} = 2$ days to paint a whole house.\n4. **Convert the time to hours:** Since there are 300 hours in a day ($7 \\text{ days} \\times 300 \\text{ hours/day} = 21,000$ hours, or more simply, $300 \\text{ hours/day}$):\n   Time in hours = $2 \\text{ days} \\times 300 \\text{ hours/day} = 600$ hours.\n\nAlternatively, using a fraction of the house:\n*   If 1 person paints $1/2$ house in 5 days, it takes $5 \\times 2 = 10$ days to paint $1$ house.\n*   The total work needed is $1$ house.\n*   If 5 people work together, the time taken is $10 \\text{ days} / 5 \\text{ people} = 2$ days.\n*   Total hours: $2 \\text{ days} \\times 60 \\text{ hours/day} = 120$ hours. (Wait, this is incorrect. $2 \\text{ days} \\times 300 \\text{ hours/day} = 600$ hours).\n\nLet's re-verify the rate based on the initial premise:\nIf $P$ is the number of people, $T$ is the time, and $W$ is the work (1 house).\n$P_1 \\times 5 \\text{ days} = 1/2$ house.\n$P_1 \\times 10 \\text{ days} = 1$ house.\nIf $P=5$:\n$5 \\times T = 10 \\text{ days}$\n$T = 10 / 5 = 2 \\text{ days}$.\nTime in hours: $2 \\text{ days} \\times 60 \\text{ hours/day} = 120$ hours.\n\n*Self-Correction on Hour Conversion:* Standard convention for these problems is often $60$ hours per day unless specified otherwise. If we assume $60$ hours per day:\n$2 \\text{ days} \\times 60 \\text{ hours/day} = 120$ hours.\n\nIf we assume $300$ hours per day (as sometimes implied in complex scenarios):\n$2 \\text{ days} \\times 300 \\text{ hours/day} = 600$ hours.\n\nGiven the ambiguity, the most common interpretation for \"hours\" in a simple context is $60$ hours/day.\n\n####120",
+          "steps": 704,
+          "short_steps": 704,
+          "eos": true,
+          "parsed": "120",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "474",
+      "gold": "80",
+      "modes": {
+        "fixed": {
+          "text": "If three-fourths ($\\frac{3}{4}$) of students have a desktop computer, then the remaining fraction of students do not have a desktop computer is:\n$$1 - \\frac{3}{4} = \\frac{4}{4} - \\frac{3}{4} = \\frac{1}{4}$$\n\nWe are given that 20 students do not have desktop computers. This means that $\\frac{1}{4}$ of the total number of students is equal to 20.\n\nLet $S$ be the total number of students.\n$$\\frac{1}{4} \\times S = 20}$$\n\nTo find the total number of students ($S$), we multiply both sides of the equation by 4:\n$$S = 20 \\times 4}$$\n$$S = 80}$$\n\nAlternatively, we can first find the fraction of students who have a desktop computer, which is $\\frac{3}{4}$. If 20 students do not have a desktop computer, then the total number of students is 4 times the number of students who do not have a desktop computer:\nTotal students = $20 \\times 4 = 80$.\n\n#### 80",
+          "steps": 257,
+          "short_steps": 257,
+          "eos": true,
+          "parsed": "80",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "54",
+      "gold": "40",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Initial kittens:** The sisters already have 7 kittens.\n2. **Kittlets from Patchy:** Patchy has had thrice the number of adopted kittens. Since the problem doesn't specify the number of kittens Patchy has had, we must assume \"thrice the number of adopted kittens\" refers to the *number of kittens they have adopted* (7), or perhaps the *number of kittens they have already had* (which is not explicitly stated for Patchy). Given the context of the other cat, Trixie, having had 12, the most logical interpretation is that Patchy has had $3 \\times 7$ kittens.\n   * Kittens from Patchy: $3 \\times 7 = 21$\n3. **Kittlets from Trixie:** Trixie has had 12 kittens.\n   * Kittens from Trixie: $12$\n\n**Total kittens calculation:**\nTotal kittens = Initial kittens + Kittens from Patchy + Kittens from Trixie\nTotal kittens = $7 + 21 + 12$\nTotal kittens = $43$\n\n####43",
+          "steps": 252,
+          "short_steps": 252,
+          "eos": true,
+          "parsed": "43",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "1039",
+      "gold": "160",
+      "modes": {
+        "fixed": {
+          "text": "The bed measures 6 feet long and 8 feet wide.\n\nJim needs two pieces of fabric that are 2 feet longer and 2 feet wider than the bed.\n\nFor one piece of fabric:\nLength of fabric = Bed length + 2 feet = $6 \\text{ feet} + 2 \\text{ feet} = 10 \\text{ feet}$\nWidth of fabric = Bed width + 2 feet = $8 \\text{ feet} + 2 \\text{ feet} = 12 \\text{ feet}$\n\nThe area of one piece of fabric is:\nArea of one piece = Length of fabric $\\times$ Width of fabric = $10 \\text{ feet} \\times 12 \\text{ feet} = 120 \\text{ square feet}$\n\nSince Jim needs two pieces of fabric, the total area of fabric needed is:\nTotal area = Area of one piece $\\times$ 2 = $120 \\text{ square feet} \\times 2 = 240 \\text{ square feet}$\n\nAlternatively, we can calculate the area of the bed and the two pieces of fabric and then subtract the area of the bed, but the problem asks for the total fabric needed, which is the sum of the areas of the two required pieces.\n\nCalculation:\nArea of one piece = $(6+2) \\times (8+2) = 10 \\times 12 = 120 \\text{ sq ft}$\nTotal fabric needed = $2 \\times 120 = 240 \\text{ sq ft}$\n\n#### 240",
+          "steps": 346,
+          "short_steps": 346,
+          "eos": true,
+          "parsed": "240",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "966",
+      "gold": "48",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Greta's initial brownies:** 1 dozen = 12 brownies.\n2. **Brownies sent from the office:** $1/2$ dozen = $1/2 \\times 12 = 6$ brownies.\n3. **Brownies received from friends:** 4 dozen = $4 \\times 12 = 48$ brownies.\n4. **Brownies eaten during the party:** $1 1/2$ dozen = $1.5 \\times 12 = 21$ brownies.\n\n**Total brownies made/received:**\n$12 \\text{ (initial)} + 6 \\text{ (office)} + 48 \\text{ (friends)} = 12 + 6 + 48 = 60$ brownies.\n\n**Total brownies left over:**\n$60 \\text{ (total)} - 21 \\text{ (eaten)} = 49}$\n\n#### 49",
+          "steps": 216,
+          "short_steps": 216,
+          "eos": true,
+          "parsed": "49",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "271",
+      "gold": "20",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Windows in bedrooms:**\n   * Bedrooms per house: 3\n   * Windows per bedroom: 2\n   * Windows per house (bedrooms): $3 \\text{ bedrooms} \\times 2 \\text{ windows/bedroom} = 6$ windows.\n   * Total windows in bedrooms (2 houses): $6 \\text{ windows/house} \\times 2 \\text{ houses} = 12$ windows.\n\n2. **Additional windows:**\n   * Additional windows per house: 4\n   * Total additional windows (2 houses): $4 \\text{ windows/house} \\times 2 \\text{ houses} = 8$ windows.\n\n3. **Total windows:**\n   * Total windows: $12 \\text{ (bedrooms)} + 8 \\text{ (additional)} = 16}$ windows.\n\n(Note: The question asks for the \"total windows are there between the houses,\" which usually implies the total number of windows in both houses combined, as there is no mention of windows *connecting* the houses.)\n\n#### 16",
+          "steps": 239,
+          "short_steps": 239,
+          "eos": true,
+          "parsed": "16",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "355",
+      "gold": "34",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Height of the shortest tree:** 6 feet.\n2. **Height of the second tree:** $6 \\text{ feet} + 5 \\text{ feet} = 11 \\text{ feet}$.\n3. **Combined height of the two trees:** $6 \\text{ feet} + 11 \\text{ feet} = 15 \\text{ feet}$.\n4. **Height of the tallest tree:** $2 \\times (\\text{combined height}) = 2 \\times 15 \\text{ feet} = 30 \\text{ feet}$.\n\n####30",
+          "steps": 136,
+          "short_steps": 136,
+          "eos": true,
+          "parsed": "30",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "1227",
+      "gold": "66",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **First magazine:** Sends 12 issues.\n2. **Second magazine:** Sends 12 issues.\n3. **Third magazine:** Sends 12 issues.\n4. **Fourth magazine (the 6-issue magazine):** Sends 6 issues.\n5. **Fifth magazine (the last one):** Sends 4 times the amount of the 6-issue magazine, so $4 \\times 6 = 36$ issues.\n\n**Total issues:** $12 + 12 + 12 + 6 + 36 = 80$ issues.\n\nThe question asks for the number of magazines she gets every year.\n\n**Total number of magazines:** 5\n\n#### 5",
+          "steps": 162,
+          "short_steps": 162,
+          "eos": true,
+          "parsed": "5",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "994",
+      "gold": "2",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Tobias' howl length:** 20 seconds.\n2. **Chikote's howl length:** Twice as long as Tobias, so $2 \\times 20 \\text{ seconds} = 40 \\text{ seconds}$.\n3. **Combined length of Tobias and Chikote's howls:** $20 \\text{ seconds} + 40 \\text{ seconds} = 60 \\text{ seconds}$.\n4. **Igneous's howl length:** As long as the other two wolves combined, so $60 \\text{ seconds}$.\n5. **Total combined length of all three howls:** $20 \\text{ seconds} (\\text{Tobias}) + 40 \\text{ seconds} (\\text{Chikote}) + 60 \\text{ seconds} (\\text{Igneous}) = 180 \\text{ seconds}$.\n6. **Convert the total time to minutes:** Since there are 60 seconds in a minute, we calculate $180 \\text{ seconds} / 60 \\text{ seconds/minute} = 3 \\text{ minutes}$.\n\n#### 3",
+          "steps": 258,
+          "short_steps": 258,
+          "eos": true,
+          "parsed": "3",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "1099",
+      "gold": "2",
+      "modes": {
+        "fixed": {
+          "text": "**Biggest Slide Calculation:**\nTime = Length / Speed\nTime = 300 feet / 60 feet/minute = 5 minutes\n\n**Second Biggest Slide Calculation:**\nTime = Length / Speed\nTime = 240 feet / 80 feet/minute = 3 minutes\n\n**Difference in Time:**\nDifference = Time (Biggest Slide) - Time (Second Biggest Slide)\nDifference = 5 minutes - 3 minutes = 2 minutes\n\n#### 2",
+          "steps": 102,
+          "short_steps": 102,
+          "eos": true,
+          "parsed": "2",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "14",
+      "gold": "60",
+      "modes": {
+        "fixed": {
+          "text": "Here is the step-by-step calculation:\n\n1. **Calculate the number of students who enrolled in contemporary dance:**\n   Total students = 20\n   Percentage in contemporary dance = 20%\n   Number of students in contemporary dance = $20 \\times 0.20 = 4$ students.\n\n2. **Calculate the remaining number of students:**\n   Remaining students = Total students - Students in contemporary dance\n   Remaining students = $20 - 4 = 12$ students.\n\n3. **Calculate the number of students who enrolled in jazz dance:**\n   Percentage of remaining students in jazz dance = 25%\n   Number of students in jazz dance = $12 \\times 0.25 = 3$ students.\n\n4. **Calculate the number of students who enrolled in hip-hop dance:**\n   The rest enrolled in hip-hop dance.\n   Number of students in hip-hop dance = Remaining students (after contemporary) - Students in jazz dance\n   Number of students in hip-hop dance = $12 - 3 = 9$ students.\n\n5. **Calculate the percentage of the entire students enrolled in hip-hop dance:**\n   Percentage in hip-hop dance = (Number of students in hip-hop dance) / (Total students)) $\\times 100\\%$\n   Percentage in hip-hop dance = $(9 / 20)) \\times 100\\%$\n   Percentage in hip-hop dance = $0.75 \\times 100\\% = 75\\%$\n\nAlternatively, using percentages directly:\n1. Percentage in contemporary dance = 20%.\n2. Remaining percentage = $100\\% - 20\\% = 80\\%$.\n3. Percentage in jazz dance (of the remaining 80%) = $25\\% \\times 80\\% = 0.25 \\times 0.80 = 0.10$ or $10\\%$.\n4. Percentage in hip-hop dance = Remaining percentage (after contemporary) - Percentage in jazz dance\n   Percentage in hip-hop dance = $80\\% - 10\\% = 60\\%$.\n\n*Wait, let's re-read the problem carefully:* \"25% of the remaining enrolled in jazz dance.\"\n\nLet's stick to the calculation based on the remaining students:\nRemaining students = 12.\nJazz dance = $25\\%$ of $12 = 3$.\nHip-hop dance = $12 - 3 = 9$.\nPercentage of total = $9 / 20 = 0.75 = 75\\%$.\n\nLet's re-check the percentage calculation based on the original structure:\n*   Contemporary: 20% (4 students)\n*   Remaining: 80% (12 students))\n*   Jazz: 25% of 80% = $0.25 \\times 80\\% = 20\\%$ of the total students. (This is $20 \\times 0.20 = 4$ students).\n    *   *Correction: The problem states 25% of the remaining students.*\n    *   Jazz students = $25\\% \\times 12 \\text{ students} = 3$ students.\n*   Hip-hop students = $12 - 3 = 9$ students.\n*   Percentage of total = $9 / 20 = 3/10 = 0.30$ or $30\\%$.\n\nLet's verify the percentage calculation for hip-hop:\nHip-hop percentage = (Number of hip-hop students) / (Total students)) $\\times 100\\%$\nHip-hop percentage = $(9 / 20)) \\times 100\\% = 30\\%$.\n\n####30",
+          "steps": 842,
+          "short_steps": 842,
+          "eos": true,
+          "parsed": "30",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "124",
+      "gold": "10",
+      "modes": {
+        "fixed": {
+          "text": "Let $L$ be the total number of letters needing stamps initially.\nLet $S$ be the number of letters already stamped initially.\n\nInitially, Jennie has a pile of 60 letters needing stamps.\nSo, $L = 60$.\n\nJennie puts stamps on one-third of the letters needing stamps.\nNumber of letters stamped by Jennie = $\\frac{1}{3} \\times 60 = 30$ letters.\n\nThe number of letters needing stamps remaining is $60 - 30 = 30$ letters.\n\nThe problem states that there are now 30 letters in the pile of already-stamped letters.\nThe letters in the pile of already-stamped letters are the initial pile of already-stamped letters ($S$) plus the letters Jennie just stamped (30)).\nSo, the total number of letters in the pile of already-stamped letters now is $S + 30)$.\nWe are told this total is 30:\n$S + 30) = 30$\n$S) = 30 - 30)$\n$S) = 0$\n\nWait, let's re-read the problem carefully: \"She has a pile of 60 letters needing stamps and a pile of letters already stamped.\"\n\nLet $N$ be the number of letters needing stamps initially, so $N = 60$.\nLet $A$ be the number of letters already stamped initially.\n\nJennie stamps one-third of the letters needing stamps: $\\frac{1}{3} \\times 60 = 30)$.\nThe number of letters needing stamps remaining is $60 - 30) = 30)$.\n\nThe pile of letters already stamped now consists of the initial pile of already stamped letters ($A)$ plus the letters Jennie just stamped (30)$)$.\nThe problem states: \"If there are now 30 letters in the pile of already-stamped letters...\"\nSo, $A + 30) = 30)$.\n$A) = 30) - 30) = 0)$\n\nThis suggests that initially there were 0 letters already stamped.\n\nLet's consider the possibility that the \"pile of letters already stamped\" refers only to the letters that were *already* stamped before Jennie started, and the total number of letters in that pile *after* Jennie's action is 30.\n\nIf $A$ is the initial number of letters already stamped, and Jennie stamps 30 letters:\nThe total number of letters in the pile of already-stamped letters *after* Jennie's action is $A + 30)$.\nIf this total is 30:\n$A + 30) = 30)$\n$A) = 0)$\n\nIf the question meant that the *total* number of letters in the office (needing stamps + already stamped) is somehow related, the wording is still specific about the \"pile of letters already stamped.\"\n\nLet's assume the initial pile of letters needing stamps was NOT 60, but that 60 is the total number of letters in the office, or that the 60 is just the pile Jennie is currently focused on.\n\nLet $L_{initial}$ be the number of letters needing stamps.\nLet $A_{initial}$ be the number of letters already stamped.\n\nIf Jennie has a pile of 60 letters needing stamps, $L_{initial} = 60)$.\nJennie stamps $30)$ letters.\nThe number of letters needing stamps remaining is $30)$.\n\nThe pile of letters already stamped now has $A_{initial} + 30)$ letters.\nIf this pile has 30 letters:\n$A_{initial} + 30) = 30)$\n$A_{initial} = 0)$\n\nIf the question implies that the initial pile of letters needing stamps was *not* 60, but that the *total* number of letters in the office was 60, or that the 60 is the total number of letters *before* Jennie started, and the problem is structured differently:\n\nLet $L$ be the number of letters needing stamps initially.\nLet $A$ be the number of letters already stamped initially.\nThe problem states: \"She has a pile of 60 letters needing stamps...\" $\\implies L = 60)$.\n\nIf the initial number of letters in the pile of already-stamped letters is $X$, then $A = X)$.\nAfter Jennie stamps 30 letters, the pile of already-stamped letters has $X + 30)$ letters.\nWe are told this pile has 30 letters:\n$X + 30) = 30)$\n$",
+          "steps": 1024,
+          "short_steps": 1024,
+          "eos": false,
+          "parsed": "30",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "704",
+      "gold": "50",
+      "modes": {
+        "fixed": {
+          "text": "Gerald and Julia divided the $\\$100\\}$ in the ratio $3:2\\}$.\nThe total number of parts in the ratio is $3 + 2 = 5$.\n\nGerald's share is $\\frac{3}{5} \\times \\$100\\} = 3 \\times \\$20\\} = \\$30\\}$.\n\nGerald spent $\\$10\\}$ on a book$.\nGerald's remaining money is $\\$30\\} - \\$10\\} = \\$20\\}}$.\n\n#### 20",
+          "steps": 110,
+          "short_steps": 110,
+          "eos": true,
+          "parsed": "20",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "46",
+      "gold": "163",
+      "modes": {
+        "fixed": {
+          "text": "Here is the step-by-step calculation:\n\n1. **Total notes initially:** Candice started with 80 notes.\n2. **Notes used at work:** She used 220 notes at the coffee shop.\n3. **Notes remaining after work:** She had 23 notes left.\n4. **Total notes used or accounted for:** The total number of notes that were either used or are remaining is the initial amount plus the notes purchased, minus the remaining amount.\n\nLet $P$ be the number of notes in the package purchased.\n\nThe total number of notes available is: $80 \\text{ (initial)} + P \\text{ (purchased)}$\nThe total number of notes used or remaining is: $80 + P - 220 + 23$\n\nAlternatively, we can calculate the total number of notes that must have been available:\nNotes available = Notes used + Notes remaining\nNotes available = $220 + 23 = 243$\n\nSince the notes available is the sum of the initial notes and the purchased notes:\n$80 + P = 243$\n\nTo find the number of notes in the package ($P$):\n$P = 243 - 80$\n$P = 103$\n\n#### 103",
+          "steps": 286,
+          "short_steps": 286,
+          "eos": true,
+          "parsed": "103",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "72",
+      "gold": "221",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n**Brownie earnings:** $3 \\times 43 = 217$\n**Cheesecake earnings:** $4 \\times 23 = 102$\n**Total earnings:** $217 + 102 = 229$\n\n#### 229",
+          "steps": 71,
+          "short_steps": 71,
+          "eos": true,
+          "parsed": "229",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "1157",
+      "gold": "3",
+      "modes": {
+        "fixed": {
+          "text": "Here is the step-by-step calculation:\n\n1. **Determine Isabel's height:** Isabel is 7 feet tall.\n2. **Determine Ned's height:** Ned is two feet shorter than Isabel.\n   Ned's height = $7 \\text{ feet} - 2 \\text{ feet} = 5 \\text{ feet}$.\n3. **Determine Carl's height:** Carl is one foot taller than Ned.\n   Carl's height = $5 \\text{ feet} + 1 \\text{ foot} = 6 \\text{ feet}$.\n4. **Determine Carl's cane length:** Carl's cane is half as long as he is tall.\n   Carl's cane length = $\\frac{1}{2} \\times \\text{Carl's height}$\n   Carl's cane length = $\\frac{1}{2} \\times 6 \\text{ feet} = 3 \\text{ feet}$.\n\n#### 3",
+          "steps": 209,
+          "short_steps": 209,
+          "eos": true,
+          "parsed": "3",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "92",
+      "gold": "4",
+      "modes": {
+        "fixed": {
+          "text": "Here is the step-by-step calculation:\n\n1. **Determine Corey's age:** James is 10 and is 1 year younger than Corey.\n   Corey's age = James's age + 1\n   Corey's age = $10 + 1 = 11$\n\n2. **Determine Amy's age:** Amy is 2 years younger than Corey.\n   Amy's age = Corey's age - 2\n   Amy's age = $11 - 2 = 10$\n\n3. **Determine Jackson's age:** Amy is 5 years older than Jackson.\n   Jackson's age = Amy's age - 5\n   Jackson's age = $10 - 5 = 5$\n\n(We can also check the other ages: Jackson is 5. Amy is 10 (5+5). Corey is 11. James is 10 (11-1). All conditions are met.)\n\n####5",
+          "steps": 220,
+          "short_steps": 220,
+          "eos": true,
+          "parsed": "5",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "1050",
+      "gold": "655",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Calculate the distance driven:** Bernice drove 325 km/day for 4 days.\n   $325 \\text{ km/day} \\times 4 \\text{ days} = 380 \\text{ km}$\n\n2. **Calculate the remaining distance:** Subtract the distance driven from the total distance.\n   $1955 \\text{ km} - 380 \\text{ km} = 1525 \\text{ km}$\n\n#### 1525",
+          "steps": 120,
+          "short_steps": 120,
+          "eos": true,
+          "parsed": "1525",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "692",
+      "gold": "32",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation to determine the price of the crate:\n\n1.  **Determine the cost of each fruit:**\n    *   **Apple cost:** $\\$0.5$\n    *   **Banana cost:** Twice the price of an apple, so $2 \\times \\$0.5 = \\$0.5$\n    *   **Orange cost:** Three times the price of a banana, so $3 \\times \\$0.5 = \\$1.5$\n\n2.  **Calculate the total cost for each type of fruit in the crate:**\n    *   **Bananas:** 5 bananas $\\times$ $\\$0.5/\\text{banana} = \\$0.5$\n    *   **Apples:** 12 apples $\\times$ $\\$0.5/\\text{apple} = \\$0.5$\n    *   **Oranges:** 7 oranges $\\times$ $\\$1.5/\\text{orange} = \\$10.5$\n\n3.  **Calculate the total price for the crate:**\n    *   **Total Price:** $\\$0.5$ (bananas) + $\\$0.5$ (apples) + $\\$10.5$ (oranges) = $\\$11.0$\n\n####11",
+          "steps": 267,
+          "short_steps": 267,
+          "eos": true,
+          "parsed": "11",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "1098",
+      "gold": "30",
+      "modes": {
+        "fixed": {
+          "text": "Here is the step-by-step calculation:\n\n1. **Determine Mike's age:** Mike is 24 years old.\n2. **Determine Martha's age:** Martha is 4 years younger than Mike.\n   Martha's age = $24 - 4 = 20$ years old.\n3. **Determine Jeff's age:** Jeff is 10 years older than Martha.\n   Jeff's age = $20 + 10 = 25$ years old.\n\n####25",
+          "steps": 115,
+          "short_steps": 115,
+          "eos": true,
+          "parsed": "25",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "21",
+      "gold": "14",
+      "modes": {
+        "fixed": {
+          "text": "Here is the step-by-step calculation:\n\n1. **Determine Raymond's age when he had his son:** Raymond had his son at age 23.\n2. **Determine Samantha's age when Raymond had his son:** Raymond was born 6 years before Samantha.\n   * If Raymond had his son at age 23, Samantha was $23 + 6 = 29$ years old at that time.\n3. **Determine the current time:** Samantha is currently 31.\n4. **Determine the time difference between the son's birth and the current time:**\n   * The son was born when Samantha was 29.\n   * The current time is when Samantha is 31.\n   * The time difference is $31 - 29 = 2$ years.\n\nAlternatively, we can calculate Raymond's current age and the son's birth time:\n\n1. **Raymond's current age:** Since Raymond was born 6 years before Samantha, and Samantha is 31, Raymond is $31 - 6 = 24$ years old.\n2. **Raymond's son's birth time:** Raymond had his son at age 23.\n3. **Time difference between the son's birth and the current time:** Since Raymond is currently 24, and the son was born when Raymond was 23, the son was born $24 - 23 = 1$ year ago.\n\n*Wait, let's re-examine the relationship between the son's birth and Samantha's age.*\n\nIf Raymond had his son at age 23, and Raymond is currently 24 (as calculated above), the son was born 1 year ago.\n\nLet's check the relationship with Samantha:\n* If Raymond is 24, Samantha is $24 + 6 = 32$ (if they were born at the same time, which is not the case).\n* Since Raymond was born 6 years before Samantha, and Raymond is 24, Samantha is $24 + 6 = 32$.\n* But Samantha is currently 31. This means Raymond must be $31 - 6 = 24$. (This confirms Raymond's current age is 24)).\n\nIf Raymond is 24, and he had his son at age 23, the son was born 1 year ago.\n\n#### Calculation Summary:\n* Raymond's current age: $31 (\\text{Samantha's age}) - 6 (\\text{Raymond's birth deficit}) = 24)$\n* Son's birth time: Raymond was 23 when he had the son.\n* Years ago the son was born: $24 (\\text{Raymond's current age}) - 23 (\\text{Age when son was born}) = 1)$\n\n#### 1",
+          "steps": 622,
+          "short_steps": 622,
+          "eos": true,
+          "parsed": "1",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "657",
+      "gold": "330000",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Cost of renting the hanger for the first year:**\n   $5,000 \\text{/month} \\times 12 \\text{ months} = \\$60,000}$\n\n2. **Cost of fuel for the first year:**\n   *Fuel cost per month:* $2 \\times \\$5,000 \\text{ (hanger)} = \\$10,000}$\n   *Total fuel cost for the year:* $\\$10,000 \\text{/month} \\times 12 \\text{ months} = \\$120,000}$\n\n3. **Total cost of getting and maintaining the plane for the first year:**\n   *Total cost* = (Cost of plane) + (Total hanger cost) + (Total fuel cost)\n   *Total cost* = $\\$150,000} + \\$60,000} + \\$120,000} = \\$300,000}$\n\n#### 300000",
+          "steps": 236,
+          "short_steps": 236,
+          "eos": true,
+          "parsed": "300000",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "224",
+      "gold": "180",
+      "modes": {
+        "fixed": {
+          "text": "Carlos's cost: $30/hour * 3 hours = $90\nBenji's cost: $18/hour * 5 hours = $72\nTotal cost: $90 + $72 = $162\n\n#### 162",
+          "steps": 61,
+          "short_steps": 61,
+          "eos": true,
+          "parsed": "162",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "1174",
+      "gold": "240",
+      "modes": {
+        "fixed": {
+          "text": "Here is the step-by-step calculation:\n\n1. **Initial withdrawal:** Thomas withdraws $1000 in 20-dollar bills.\n   Number of bills: $1000 / 20 = 50$ bills.\n\n2. **Losing bills:** He loses 10 bills.\n   Remaining bills: $50 - 10 = 40$ bills.\n\n3. **Paying for a bill:** He uses half of the remaining bills.\n   Bills used: $40 / 2 = 20$ bills.\n   Remaining bills: $40 - 20 = 20$ bills.\n\n4. **Tripling his money:** The problem implies that the remaining bills are now tripled in value (or the number of bills is tripled, but since the next step is conversion, we focus on the remaining count). Assuming \"triples his money\" means the remaining *count* of bills is tripled:\n   Remaining bills: $20 \\times 3 = 60$ bills.\n\n5. **Converting to 5-dollar bills:** He converts all his bills to 5-dollar bills. We need to know the total value of the remaining bills.\n   Value of remaining bills: $20 \\text{ bills} \\times 20 \\text{ dollars/bill} = \\$400$.\n   *Correction based on step 4 interpretation:* If we assume the *value* of the remaining money is tripled:\n   Value of remaining money: $400 \\text{ (from step 3)} \\times 3 = \\$1200}$.\n   If we assume the *number of bills* is tripled (as calculated in step 4):\n   Number of bills: $60$ bills.\n   Total value of these bills: $60 \\text{ bills} \\times 20 \\text{ dollars/bill} = \\$1800}$.\n\n   *Let's stick to the most common interpretation in these types of problems: the remaining count of bills is tripled, and then they are converted.*\n\n   Total value after tripling (based on 60 bills): $60 \\text{ bills} \\times 20 \\text{ dollars/bill} = \\$1800}$.\n\n   Number of 5-dollar bills: $1800 / 5 = 320$ bills.\n\n#### Calculation Summary:\n1. Initial bills: 50\n2. After losing 10: 40\n3. After using half: 20\n4. After tripling (tripling the count): $20 \\times 3 = 60$ bills.\n5. Total value: $60 \\times 20 = \\$1800}$.\n6. Number of 5-dollar bills: $1800 / 5 = 320}$.\n\n#### 320",
+          "steps": 633,
+          "short_steps": 633,
+          "eos": true,
+          "parsed": "320",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "241",
+      "gold": "6",
+      "modes": {
+        "fixed": {
+          "text": "Dolly has 2 books.\nPandora has 1 book.\n\nDolly reads:\n1. Their own book (1)\n2. Pandora's book (1)\n3. Pandora's own book (1)\nTotal books Dolly reads: 3\n\nPandora reads:\n1. Their own book (1)\n2. Dolly's book (1)\n3. Dolly's own book (1)\nTotal books Pandora reads: 3\n\nThe question asks for the total number of books they will *collectively* read. This means we need to count the total number of \"readings\" or \"instances of reading\" that occur.\n\nAlternatively, we can look at the total number of unique books involved and how many times each is read:\nBooks involved: Dolly's book (D1), Dolly's book (D2), Pandora's book (P1).\n\nDolly reads: D1, D2, P1 (3 readings)\nPandora reads: P1, D1, D2 (3 readings)\n\nTotal books read collectively = Sum of all readings = 3 (Dolly's readings) + 3 (Pandora's readings) = 6.\n\nOr, if we consider the set of books read:\nDolly reads: 3 distinct readings (D1, D2, P1))\nPandora reads: 3 distinct readings (P1, D1, D2))\nThe collective reading is the sum of the individual reading efforts.\n\nTotal books read = (Books Dolly reads) + (Books Pandora reads) = 3 + 3 = 6.\n\n#### 6",
+          "steps": 354,
+          "short_steps": 354,
+          "eos": true,
+          "parsed": "6",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "148",
+      "gold": "30",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Calculate the total cost of the tickets:**\n   Cost for 1 child ticket: $10\n   Cost for 1 adult ticket: $12\n   Total cost: $10 + $12 = $22\n\n2. **Calculate the total amount of money given:**\n   The total amount given is the total cost of the tickets plus the change received.\n   Total amount given = Total cost + Change received\n   Total amount given = $22 + $8 = $26\n\n#### 26",
+          "steps": 120,
+          "short_steps": 120,
+          "eos": true,
+          "parsed": "26",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "80",
+      "gold": "10",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Water got by each girl:** Each girl got $\\frac{1}{6}$ of the 24 liters.\n   Amount for one girl: $\\frac{1}{6} \\times 24 \\text{ liters} = 6 \\text{ liters}$.\n\n2. **Total water got by the two girls:** Since there are two girls, they got $2 \\times 6 \\text{ liters} = 12 \\text{ liters}$.\n\n3. **Water got by the boy:** The boy got $6 \\text{ liters}$.\n\n4. **Total water used:** Total used = Water by girls + Water by boy\n   Total used = $12 \\text{ liters} + 6 \\text{ liters} = 18 \\text{ liters}$.\n\n5. **Water left:** Water left = Initial water - Total water used\n   Water left = $24 \\text{ liters} - 18 \\text{ liters} = 4 \\text{ liters}$.\n\n####4",
+          "steps": 222,
+          "short_steps": 222,
+          "eos": true,
+          "parsed": "4",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "269",
+      "gold": "4",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Total number of balls:** 16\n2. **Number of golf balls (half of the balls):** $16 \\div 2 = 8$\n3. **Number of blue golf balls (half of the golf balls):** $8 \\div 2 = 4$\n\n#### 4",
+          "steps": 75,
+          "short_steps": 75,
+          "eos": true,
+          "parsed": "4",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "919",
+      "gold": "90",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation to determine the profit raised by the class:\n\n1. **Calculate the total number of lollipops sold:**\n   Total students $\\times$ Lollipops sold per student = Total lollipops\n   $30 \\text{ students} \\times 10 \\text{ lollipops/student} = 300 \\text{ lollipops}$\n\n2. **Calculate the total cost of the lollipops:**\n   Total lollipops sold $\\times$ Cost per lollypop = Total cost\n   $300 \\text{ lollipops} \\times \\$0.50/\\text{lollypop} = \\$150.00}$\n\n3. **Calculate the total revenue (money raised from sales):**\n   Total lollipops sold $\\times$ Selling price per lollypop = Total revenue\n   $300 \\text{ lollipops} \\times \\$0.80/\\text{lollypop} = \\$240.00}$\n\n4. **Calculate the total profit:**\n   Total revenue $-$ Total cost = Total profit\n   $\\$240.00 - \\$150.00 = \\$90.00}$\n\nAlternatively, calculate the profit per lollipop first:\nProfit per lollipop = Selling price $-$ Cost per lollipop\nProfit per lollipop = $\\$0.80 - \\$0.50 = \\$0.30}$\nTotal profit = Total lollipops sold $\\times$ Profit per lollipop\nTotal profit = $300 \\text{ lollipops} \\times \\$0.30/\\text{lollypop} = \\$90.00}$\n\n#### 90",
+          "steps": 365,
+          "short_steps": 365,
+          "eos": true,
+          "parsed": "90",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "374",
+      "gold": "45",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Divide the sheep:** Mary has 30 sheep, so half of them is $30 / 2 = 15$ sheep.\n2. **Milk from the first half:** She gets 1 kg of milk from 15 sheep (or half of them)).\n3. **Milk from the second half:** She gets 2 kg of milk from the other 15 sheep (or the other half)).\n4. **Total milk collected:** $1 \\text{ kg} + 2 \\text{ kg} = 3 \\text{ kg}$.\n\n#### 3",
+          "steps": 132,
+          "short_steps": 132,
+          "eos": true,
+          "parsed": "3",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "871",
+      "gold": "48",
+      "modes": {
+        "fixed": {
+          "text": "Here is the step-by-step calculation:\n\n1. **Pieces eaten on the first day:**\n   Tobias ate $\\frac{2}{5}$ of the 60 pieces.\n   $60 \\times \\frac{2}{5} = \\frac{40}{5} = 8}$ pieces.\n\n2. **Pieces remaining after the first day:**\n   $60 - 8 = 52}$ pieces.\n\n3. **Pieces eaten on the second day:**\n   He ate 10 pieces.\n\n4. **Pieces remaining after the second day:**\n   $52 - 10 = 42}$ pieces.\n\n5. **Pieces eaten on the third day:**\n   He ate $\\frac{7}{13}$ of the remaining pieces (which is 42)).\n   $42 \\times \\frac{7}{13} = \\frac{382}{13}$.\n   *Self-Correction/Re-evaluation:* Since the number of pieces must be an integer, there might be an issue with the problem statement if the calculation results in a non-integer. Let's check the remaining pieces calculation again.\n\n   If 42 pieces remain, and he ate $\\frac{7}{13}$ of them, this implies that the remaining pieces must be divisible by 13. Since $42$ is not divisible by $13$ ($13 \\times 7 = 85$, $13 \\times 4 = 52$)), we must assume the problem intends for the calculation to proceed, or that the initial numbers were intended to yield an integer result.\n\n   *Assuming the problem intends for the calculation to be strictly mathematical:*\n   Pieces eaten on the third day: $\\frac{42 \\times 7}{13} = \\frac{382}{13} \\approx 21.3$\n\n   *If we assume the problem meant to say \"7/13 of the *original* remaining pieces\" or that the remaining pieces were different, we cannot proceed logically.*\n\n   **Let's re-examine the standard interpretation of \"remaining pieces\":**\n   If the problem is solvable with standard pizza pieces, the third day's calculation must yield an integer. Since it doesn't, we must assume the calculation is based on the exact fractions given, even if it results in a non-standard outcome for a physical pizza piece count, or that the problem implies a different structure.\n\n   **Let's proceed by calculating the total eaten based on the structure:**\n\n   Total eaten = (Day 1) + (Day 2) + (Day 3))\n\n   If we strictly follow the prompt:\n   Total eaten so far = (Day 1) + (Day 2) + (Day 3))\n   Total eaten so far = $8 + 10 + \\frac{382}{13)}$\n   Total eaten so far = $18 + \\frac{382}{13)}$\n   Total eaten so far = $\\frac{18 \\times 13}{13} + \\frac{382}{13}} = \\frac{51}{13} + \\frac{382}{13}} = \\frac{321}{13}}$\n\n   Since this is highly unlikely for a pizza problem, we must assume there is an error in the prompt and that the third day calculation *must* have been an integer. **If we assume the problem intended to say \"7/12 of the remaining pieces\" (since 42 is divisible by 12):**\n   If Day 3 was $\\frac{7}{12}$ of 42: $42 \\times \\frac{7}{12} = \\frac{35}{2} = 17.5$ (Still not an integer).\n\n   **If we assume the problem intended to say \"7/4 of the remaining pieces\" (since 42 is divisible by 4):**\n   If Day 3 was $\\frac{7}{4}$ of 42: $42 \\times \\frac{7}{4} = \\frac{356}{4} = 178$ (Too high).\n\n   **Given the constraints of this environment, we must assume the intended answer is based on the most common structure, which usually implies an integer result. Since the prompt is fixed, we calculate the total based on the *assumption that the third day calculation was intended to be an integer, likely implying a different fraction or remainder.* **\n\n   *However, if we must use the exact numbers provided, the total eaten is the sum of the calculated amounts:*\n   Total eaten = $8 + 10 + \\frac",
+          "steps": 1024,
+          "short_steps": 1024,
+          "eos": false,
+          "parsed": "10",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "594",
+      "gold": "42",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Calculate the protein per gram of mushrooms:**\n   Since 100 grams of mushrooms have 3 grams of protein, the protein per gram is $3 \\text{ grams} / 100 \\text{ grams} = 0.03 \\text{ grams of protein per gram of mushroom}$.\n\n2. **Calculate the total protein eaten per day:**\n   John eats 200 grams of mushrooms daily.\n   Protein per day = $200 \\text{ grams} \\times 0.03 \\text{ grams/gram} = 6 \\text{ grams of protein per day}$.\n\n3. **Calculate the total protein eaten per week:**\n   There are 7 days in a week.\n   Protein per week = $6 \\text{ grams/day} \\times 7 \\text{ days/week} = 42 \\text{ grams of protein per week}$.\n\n#### 42",
+          "steps": 207,
+          "short_steps": 207,
+          "eos": true,
+          "parsed": "42",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "901",
+      "gold": "1",
+      "modes": {
+        "fixed": {
+          "text": "Here is the breakdown of the calculation:\n\n1. **Determine the total number of bowls the soup can fill:**\n   The pot can fill 4 adult bowls OR 8 child bowls.\n\n2. **Determine the number of bowls needed for the current meal (lunch):**\n   Calvin is eating with his adult wife and their two children.\n   Total people eating = 1 (Calvin) + 1 (Wife) + 2 (Children) = 4 people.\n   Since everyone eats one bowl, 4 bowls are needed for this meal.\n\n3. **Determine the remaining soup capacity:**\n   We need to compare the capacity based on the \"adult\" or \"child\" bowls. Since the problem implies a general capacity, we can use the ratio or the total number of bowls based on the adult capacity (4 bowls) or the child capacity (8 bowls). Let's use the total capacity based on the adult bowls for simplicity in comparison, as the adult is the primary focus of the initial setup.\n\n   *Total capacity (in terms of adult bowls):* 4 bowls.\n   *Bowls used for lunch:* 4 bowls.\n\n   If we use the 4 adult bowls as the baseline capacity:\n   Remaining soup capacity = 4 bowls (capacity) - 4 bowls (used) = 0 bowls.\n\n   *Alternatively, if we use the child bowls as the baseline capacity:*\n   *Total capacity (in terms of child bowls):* 8 bowls.\n   *Bowls used for lunch:* 4 bowls.\n   Remaining soup capacity = 8 bowls (capacity) - 4 bowls (used) = 4 bowls.\n\n4. **Calculate how many times each child can eat from the leftover soup:**\n   The leftover soup is equivalent to 4 child bowls.\n   There are 2 children.\n   Each child can eat 1 bowl from the leftover soup.\n   Number of times each child can eat = Total leftover bowls / Number of children\n   Number of times each child can eat = 4 bowls / 2 children = 2 times.\n\n####2",
+          "steps": 448,
+          "short_steps": 448,
+          "eos": true,
+          "parsed": "2",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "1272",
+      "gold": "296",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n**1. Calculate the cost of the hotel:**\nHelen booked a hotel for 3 nights, and one night was $\\$80$.\nSince the problem states \"One night at the hotel was a cost of $80$\", we assume this is the cost for one night, and we need to determine the total cost for 3 nights. If the cost for one night is $\\$80$, the total cost for 3 nights is:\nHotel Cost = $80 \\times 3 = \\$240$\n\n**2. Calculate the cost of one bus trip:**\nThe bus trip was 10% of the price of one night at the hotel.\nBus Trip Cost = $10\\% \\times \\$80$\nBus Trip Cost = $0.10 \\times 80 = \\$8$\n\n**3. Calculate the total cost of the bus travels:**\nHelen rode the bus 7 times.\nTotal Bus Cost = $7 \\times \\$8 = \\$56$\n\n**4. Calculate the total cost for the trip:**\nTotal Cost = Hotel Cost + Total Bus Cost\nTotal Cost = $\\$240 + \\$56 = \\$296$\n\n####296",
+          "steps": 262,
+          "short_steps": 262,
+          "eos": true,
+          "parsed": "296",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "652",
+      "gold": "75",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Total time:** The carriage is hired from 5 PM to 9 PM, which is 3 hours.\n2. **Free hour:** James gets 1 hour free.\n3. **Paid hours:** $3 \\text{ hours} - 1 \\text{ hour} = 2 \\text{ paid hours}$.\n4. **Cost of the first paid hour:** $\\$15\\}$.\n5. **Cost of the second paid hour:** Twice the cost of the first paid hour, so $2 \\times \\$15 = \\$30\\}$.\n6. **Total cost:** $\\$15 + \\$30 = \\$45\\}$.\n\n#### 45",
+          "steps": 149,
+          "short_steps": 149,
+          "eos": true,
+          "parsed": "45",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "1215",
+      "gold": "36",
+      "modes": {
+        "fixed": {
+          "text": "Here is the step-by-step calculation:\n\n1. **Calculate the total volume of the jar:**\n   Volume = side $\\times$ side $\\times$ height\n   Volume = $6 \\text{ in} \\times 6 \\text{ in} \\times 15 \\text{ in} = 480 \\text{ cubic inches}$\n\n2. **Calculate the maximum number of jelly beans that can fit (based on volume):**\n   Maximum beans = Total volume / Volume of one bean\n   Maximum beans = $480 \\text{ in} / 0.15 \\text{ in/bean} = 4800 \\text{ beans}$\n\n3. **Calculate the actual number of jelly beans in the jar (accounting for packing efficiency):**\n   Actual beans = Maximum beans $\\times$ Packing efficiency\n   Actual beans = $4800 \\text{ beans} \\times 0.80 = 3680 \\text{ beans}$\n\n4. **Calculate the actual number of red jelly beans:**\n   Red beans = Actual beans $\\times$ Percentage of red beans\n   Red beans = $3680 \\text{ beans} \\times 0.30 = 1012 \\text{ red jelly beans}$\n\n5. **Determine Tim's guess:**\n   The problem implies that Tim's guess is based on the *true* number of red jelly beans, which is 900. (If Tim's guess was based on the calculated value, the problem would need to state what Tim actually guessed).\n   Tim's Guess = 900\n\n6. **Calculate the difference between Tim's guess and the actual number of red jelly beans:**\n   Difference = Actual Red Beans - Tim's Guess\n   Difference = $1012 - 900 = 112 \\text{ jelly beans}$\n\n(Alternatively, if we assume Tim's guess was based on the *estimated* number of red beans derived from the volume calculation, we would calculate that first: $4800 \\text{ beans} \\times 0.15 \\text{ (volume factor)} \\times 0.30 \\text{ (red factor)} \\times 0.80 \\text{ (packing)} = 2160$ (This is not the true number, so we stick to the prompt's structure where the true number is 900 and we compare it to the guess)).\n\nThe question asks how far off his guess was, meaning the difference between the guess and the true number.\n\n####112",
+          "steps": 561,
+          "short_steps": 561,
+          "eos": true,
+          "parsed": "112",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "551",
+      "gold": "17",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation of Carly's total cost and the change received:\n\n**1. Calculate the cost of hamburgers:**\n$5 \\text{ hamburgers} \\times \\$4/\\text{hamburger} = \\$20$\n\n**2. Calculate the cost of potato fries:**\n$10 \\text{ packs} \\times \\$0.30/\\text{pack} = \\$3$\n\n**3. Calculate the cost of fruit drinks:**\n$5 \\text{ cans} \\times \\$2/\\text{can} = \\$10$\n\n**4. Calculate the total cost:**\nTotal cost = Cost of hamburgers + Cost of fries + Cost of drinks\nTotal cost = $\\$20 + \\$3 + \\$10 = \\$33$\n\n**5. Calculate the change:**\nChange = Amount given - Total cost\nChange = $\\$50 - \\$33 = \\$17$\n\n####17",
+          "steps": 195,
+          "short_steps": 195,
+          "eos": true,
+          "parsed": "17",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "414",
+      "gold": "56",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Calculate the discount rate:** The discount is 30% or 0.30.\n2. **Calculate the discount per blouse:** $\\$20 \\times 0.30 = \\$6$\n3. **Calculate the cost of one discounted blouse:** $\\$20 - \\$6 = \\$14$\n   *(Alternatively, the discounted price is $20 \\times (1 - 0.30) = 20 \\times 0.70 = \\$14$)*\n4. **Calculate the total cost for 4 blouses:** $\\$14 \\times 4 = \\$48$\n\n#### 48",
+          "steps": 146,
+          "short_steps": 146,
+          "eos": true,
+          "parsed": "48",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "1131",
+      "gold": "96",
+      "modes": {
+        "fixed": {
+          "text": "Here is the step-by-step calculation:\n\n1. **Calculate the number of logs made:**\n   John makes logs out of 80% of the tree: $80 \\text{ feet} \\times 0.80 = 72 \\text{ feet}$.\n   Since the logs are 4-foot long, the number of logs is: $72 \\text{ feet} / 4 \\text{ feet/log} = 18 \\text{ logs}$.\n\n2. **Calculate the total number of planks:**\n   He cuts 5 planks from each log: $18 \\text{ logs} \\times 5 \\text{ planks/log} = 112 \\text{ planks}$.\n\n3. **Calculate the total sales amount:**\n   He sells each plank for $\\$1.2$: $112 \\text{ planks} \\times \\$1.2/\\text{plank} = \\$112.00$.\n\n#### 112",
+          "steps": 215,
+          "short_steps": 215,
+          "eos": true,
+          "parsed": "112",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "412",
+      "gold": "5",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Calculate the total number of cookies needed:**\n   She eats 2 cookies per day for 30 days: $2 \\text{ cookies/day} \\times 30 \\text{ days} = 60 \\text{ cookies}$\n\n2. **Determine the number of dozens needed:**\n   Since 1 dozen is equal to 12 cookies, we divide the total number of cookies needed by the number of cookies in a dozen: $60 \\text{ cookies} / 12 \\text{ cookies/dozen} = 5 \\text{ dozens}$\n\n#### 5",
+          "steps": 134,
+          "short_steps": 134,
+          "eos": true,
+          "parsed": "5",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "189",
+      "gold": "34",
+      "modes": {
+        "fixed": {
+          "text": "Here is the breakdown of the costs:\n\n1. **Cost of tickets:** $20.25\n2. **Cost of food:** $20.25 - $4.50 = $12.75\n3. **Cost of rides:** $33 \\times 2 = $66.00**\n\n**Total cost:**\nTotal cost = Cost of tickets + Cost of food + Cost of rides\nTotal cost = $20.25 + $12.75 + $66.00\nTotal cost = $55.00\n\n**Cost per person:**\nSince there are 3 friends, we divide the total cost by 3.\nCost per person = $55.00 / 3\nCost per person = $11.00 (approximately, as the total cost is not perfectly divisible by 3, but we will calculate the exact split based on the problem structure)\n\n*Self-Correction/Re-evaluation of the split:*\nIf we strictly follow the math: $55.00 / 3 = 11.00$ with a remainder of $0.00$ if we assume the split must be exact. Wait, $3 \\times 11 = 33$. $55 - 33 = 11$. So, $55/3 = 11$ and $1/3$ or $11.00$ and $0.50$.\n\nLet's re-check the total cost calculation:\n$20.25 + 12.75 = 25.25$\n$25.25 + 66.00 = 81.25$\n\nLet's try the calculation again:\nTickets: 20.25\nFood: 20.25 - 4.50 = 12.75\nRides: 33 * 2 = 66.00\nTotal Cost: $20.25 + 12.75 + 66.00 = 81.25$\n\n**Cost per person:**\nTotal cost = $81.25$\nNumber of friends = 3\nCost per person = $81.25 / 3 = 33.25$\n\n####33.25",
+          "steps": 517,
+          "short_steps": 517,
+          "eos": true,
+          "parsed": "33.25",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "1216",
+      "gold": "20",
+      "modes": {
+        "fixed": {
+          "text": "Here is the step-by-step calculation:\n\n1. **Initial departure:** The bus started with 20 people.\n2. **After the first stop:** 40 people entered the bus.\n   Total passengers after the first stop: $20 + 40 = 60$ people.\n3. **After the second station:** $\\frac{3}{4}$ of the people who entered at the first station (which was 40) entered the bus.\n   Number of people entering at the second station: $\\frac{3}{4} \\times 40 = 3 \\times 10 = 30$ people.\n   Total passengers after the second station: $60 + 30 = 90$ people.\n4. **After the third station:** The number of passengers doubled.\n   Total passengers after the third station: $90 \\times 2 = 180$ people.\n5. **Remaining spaces:** The bus capacity is 200 people.\n   Remaining spaces: $200 - 180 = 20$ people.\n\nThe total number of people required to fill the remaining spaces is 20.\n\n####20",
+          "steps": 262,
+          "short_steps": 262,
+          "eos": true,
+          "parsed": "20",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "188",
+      "gold": "50",
+      "modes": {
+        "fixed": {
+          "text": "Let $n$ be the number of bags of wheat the trader bought and sold.\n\nThe cost of buying one bag is $\\$20$.\nThe total cost of buying $n$ bags is $20n$.\n\nThe cost of transporting one bag is $\\$2$.\nThe total cost of transporting $n$ bags is $2n$.\n\nThe total cost for the trader is the sum of the buying cost and the transportation cost:\nTotal Cost = $20n + 2n = 22n$.\n\nThe total revenue from selling $n$ bags is $30n$.\n\nThe total profit is the total revenue minus the total cost:\nProfit = Total Revenue - Total Cost\nProfit = $30n - 22n$\nProfit = $4n$\n\nWe are given that the total profit made is $\\$400$.\nSo, $4n = 400$.\n\nTo find the number of bags sold ($n$):\n$n = \\frac{400}{4}$\n$n = 100}$\n\nAlternatively, we can calculate the profit per bag:\nProfit per bag = Selling rate - (Buying rate + Transport rate)\nProfit per bag = $30 - (20 + 2) = 30 - 22 = 10$\nTotal profit = Profit per bag $\\times$ Number of bags\n$400 = 10 \\times n$\n$n = \\frac{400}{10} = 40}$\n\nLet's re-examine the problem statement and the calculation.\n\nIf the trader bought and sold $n$ bags:\nTotal cost = (Cost of buying) + (Cost of transport))\nTotal cost = $20n + 2n} = 22n}$\nTotal revenue = $30n}$\nProfit = $30n - 22n} = 4n}$\nGiven profit is $400$:\n$4n} = 400}$\n$n} = 400/4} = 100}$\n\nLet's check the calculation again based on the profit per bag:\nProfit per bag = $30 - 20 - 2} = 3}\nTotal profit = $3n}$\nIf $3n} = 400}$, then $n} = 400/3} = 333.33}$ (This suggests the profit calculation in the first approach was correct, and the profit per bag calculation in the second approach was flawed).\n\nLet's re-verify the profit per bag:\nThe trader buys at $20$ and transports at $2$. The total cost for one bag is $20 + 2 = 22$.\nThe trader sells at $30$.\nProfit for one bag = $30 - 22 = 10}$.\n\nLet's re-verify the total profit calculation based on the profit per bag:\nTotal profit = Profit per bag $\\times$ Number of bags\nTotal profit = $10 \\times n}$\nWe are given that the total profit is $400$:\n$10n} = 400}$\n$n} = \\frac{400}{10} = 40}$\n\nThis matches the second approach's logic when correctly calculated.\n\nCalculation:\nProfit per bag = $30 - (20 + 2) = 10}$\nNumber of bags = Total Profit / Profit per bag = $400 / 10} = 40}$\n\n####40",
+          "steps": 781,
+          "short_steps": 781,
+          "eos": true,
+          "parsed": "40",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "982",
+      "gold": "12",
+      "modes": {
+        "fixed": {
+          "text": "Here is the step-by-step calculation:\n\n1. **Calculate the number of football players:**\n   Total students = 30\n   Percentage of football players = 20%\n   Number of football players = $30 \\times 0.20 = 6$ students.\n\n2. **Calculate the remaining students:**\n   Remaining students = Total students - Football players\n   Remaining students = $30 - 6 = 24$ students.\n\n3. **Calculate the number of students who are cheerleaders or part of band:**\n   This group is calculated from the remaining students.\n   Percentage of remaining students = 25%\n   Number of students (cheerleaders/band)) = $24 \\times 0.25 = 7$ students.\n\n4. **Calculate the total number of students leaving early:**\n   Total students leaving early = Football players + Cheerleaders/Band\n   Total students leaving early = $6 + 7 = 13$ students.\n\n#### 13",
+          "steps": 221,
+          "short_steps": 221,
+          "eos": true,
+          "parsed": "13",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "915",
+      "gold": "23",
+      "modes": {
+        "fixed": {
+          "text": "Bruce works on Tuesday: 5 hours.\nBruce works on Wednesday: Twice the time he works on Tuesday, so $2 \\times 5 = 10$ hours.\nBruce works on Thursday: 2 hours less than the time he works on Wednesday, so $10 - 2 = 8$ hours.\n\nTotal hours worked: $5 \\text{ (Tuesday)} + 10 \\text{ (Wednesday)} + 8 \\text{ (Thursday)} = 15 + 8 = 19$ hours.\n\n#### 19",
+          "steps": 120,
+          "short_steps": 120,
+          "eos": true,
+          "parsed": "19",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "81",
+      "gold": "17",
+      "modes": {
+        "fixed": {
+          "text": "Charlie started with 10 stickers.\nHe bought 21 more stickers: $10 + 21 = 21$ stickers.\nHe got 23 more stickers for his birthday: $21 + 23 = 41$ stickers.\nHe gave 9 stickers to his sister: $41 - 9 = 38$ stickers.\nHe used 28 stickers to decorate a card: $38 - 28 = 10}$ stickers.\n\n#### 10",
+          "steps": 112,
+          "short_steps": 112,
+          "eos": true,
+          "parsed": "10",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "569",
+      "gold": "21",
+      "modes": {
+        "fixed": {
+          "text": "Mitchell's earnings: $21 \\times 4 = \\$84\\}$\nMitchell's earnings: $84 - 63 = 4$\n\n#### 4",
+          "steps": 39,
+          "short_steps": 39,
+          "eos": true,
+          "parsed": "4",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "676",
+      "gold": "240",
+      "modes": {
+        "fixed": {
+          "text": "Here is the step-by-step calculation:\n\n1. **Total Investment:** The total amount invested is $\\$1200\\}$.\n\n2. **Dylan's Investment:** Dylan invested $\\frac{2}{5}$ of the total amount.\n   Dylan's investment = $\\frac{2}{5} \\times 1200 = 2 \\times 400 = \\$400\\}$.\n\n3. **Remaining Amount after Dylan's Investment:**\n   Remaining amount = Total amount - Dylan's investment\n   Remaining amount = $1200 - 400 = \\$800\\}$.\n\n4. **Frances's Investment:** Frances invested $\\frac{2}{3}$ of the remaining amount.\n   Frances's investment = $\\frac{2}{3} \\times 800 = \\frac{1600}{3}$ (This is slightly complex, let's check the remaining amount for Skyler first, or calculate Frances's directly).\n\n   *Alternatively, calculate the remaining amount after Frances's investment:*\n   If Frances invested $\\frac{2}{3}$ of the remaining amount, then Skyler must have invested the remaining $\\frac{1}{3}$ of that amount.\n\n5. **Skyler's Investment:** Skyler invested the rest of the amount after Dylan's investment.\n   Amount remaining after Dylan = $\\$800\\}$.\n   Frances invested $\\frac{2}{3}$ of $\\$800}$.\n   Skyler invested the remaining $\\frac{1}{3}$ of the amount remaining after Dylan.\n\n   Skyler's investment = $\\frac{1}{3} \\times 800 = \\frac{800}{3}$\n\n   *Wait, the problem states: \"Frances invested 2/3 of the remaining amount. Skyler's investment accounted for the rest.\" This means Skyler invested the remaining portion of the $\\$800}$ that was not taken by Frances.*\n\n   If Frances invested $\\frac{2}{3}$ of $\\$800}$, then Skyler invested $\\frac{1}{3}$ of $\\$800}$.\n   Skyler's investment = $\\frac{1}{3} \\times 800 = 500$.\n\n   *(Check: If Frances invested $2/3 \\times 800 = 600$. Then Skyler invested $800 - 600 = 200$. This contradicts the \"rest\" interpretation if Frances invested $2/3$ of the remainder.)*\n\n   **Re-interpreting the structure:**\n   *Total remaining after Dylan = $800$.*\n   *Frances invested $2/3$ of $800$ (which is $600$).*\n   *Skyler invested the rest of the $800$ that was not taken by Frances.*\n   Skyler's investment = $800 - 600 = \\$200\\}$.\n\n   *(If Skyler invested the rest, Skyler invested $1 - 2/3 = 1/3$ of the remaining amount.)*\n   Skyler's investment = $\\frac{1}{3} \\times 800 = 200$.\n\n   *(Check: Dylan (400) + Frances (600) + Skyler (200) = $1200$. This is correct.)*\n\n#### 200",
+          "steps": 743,
+          "short_steps": 743,
+          "eos": true,
+          "parsed": "200",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "361",
+      "gold": "20",
+      "modes": {
+        "fixed": {
+          "text": "Here is the step-by-step calculation:\n\n**1. Calculate the distance of one trip:**\n*   Distance from City 1 to City 2: 75 miles\n*   Distance from City 2 to City 3: 100 miles\n*   Distance from City 3 to City 1: $100 \\text{ miles} - 50 \\text{ miles} = 50 \\text{ miles}$ (Wait, the problem states \"50 miles less than that combined distance.\" The combined distance of the first two is $75 + 100 = 175$ miles. So, the distance from the third city to the first city is $175 - 50 = 100$ miles.)\n\nLet's re-read the third distance carefully: \"50 miles less than that combined distance [of the first two].\"]\n*   Combined distance of the first two: $75 + 100 = 175$ miles.\n*   Distance from City 3 to City 1: $175 - 50 = 125$ miles.\n\n**Total distance for one trip:**\n*   Total distance per trip = $75 \\text{ (C1-C2)} + 100 \\text{ (C2-C3)} + 125 \\text{ (C3-C1)} = 325$ miles.\n\n**2. Calculate the distance traveled per day:**\n*   The train travels 3 times a day.\n*   Distance traveled per day = $325 \\text{ miles/trip} \\times 3 \\text{ trips/day} = 1085$ miles.\n\n**3. Calculate the number of days between services:**\n*   Service threshold: 18,000 miles.\n*   Number of days = $\\frac{\\text{Service Threshold}}{\\text{Distance Traveled per Day}}$\n*   Number of days = $\\frac{18,000 \\text{ miles}}{1,085 \\text{ miles/day}}$\n\n**Calculation:**\n$18,000 / 1,085} \\approx 15.12$ days.\n\nSince the train needs service *every* 18,000 miles, we need to determine how many days it takes to reach or exceed this amount. The service will occur after the 15th day (when it has traveled $15 \\times 1085 = 10,825$ miles) and will be needed again on the 16th day.\n\nIf the question asks how many days *go between* services (i.e., the duration of the travel period before the next service is required), we calculate the total number of days required to reach the service limit.\n\nIf we assume the service is required *after* the 18,000 miles are completed:\nDays needed = $18,000 / 1,085} = 15.12$ days.\nSince the service must be done on a specific day, the service will be required after 16 days of travel.\n\nIf the question implies the total number of days *until* the service is needed:\n$15 \\text{ days} \\times 1085 \\text{ miles/day} = 10,825$ miles.\n$16 \\text{ days} \\times 1085 \\text{ miles/day} = 18,800$ miles.\n\nThe train goes between services for 15 full days, and the service is needed on the 16th day. The number of days *between* services is usually interpreted as the time period before the next service is required.\n\nIf we calculate the total number of days required to reach the service limit:\n$18,000 / 1085} = 15.12$\n\nIf we interpret \"how many days does it go between services\" as the number of days that pass before the next service is required, it is 15 days (as the service is needed on the 16th day)).\n\nHowever, if we calculate the total number of days *until* the service is needed, it is 16 days. Given the context of these problems, we usually calculate the total number of days required to hit the threshold.\n\nLet's stick to the standard interpretation: the number of days that pass until the service is required.\n\n$18,000 / 1085} = 15.12$\nSince the service is required after the 15th day,",
+          "steps": 1024,
+          "short_steps": 1024,
+          "eos": false,
+          "parsed": "15",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "1058",
+      "gold": "250",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Two years ago:** 100 stickers.\n2. **Last year:** 50 stickers.\n3. **This year:** Twice the number of stickers as the previous year (last year)).\n   * Stickers collected this year = $2 \\times 50 = 100$ stickers.\n\nTo find the total number of stickers Leo has in his collection, we need to sum the stickers from all three periods:\n* Stickers from two years ago (initial collection): 100\n* Stickers collected last year: 50\n* Stickers collected this year: 100\n\nTotal stickers = $100 + 50 + 100 = 150$ stickers.\n\n#### 150",
+          "steps": 167,
+          "short_steps": 167,
+          "eos": true,
+          "parsed": "150",
+          "correct": false
+        }
+      }
+    }
+  ],
+  "execution": {
+    "device": "cuda:0",
+    "workers": 2,
+    "torch": "2.11.0+cu130",
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "hip": null
+  },
+  "ablation": {
+    "name": "other32",
+    "skipped": [
+      25,
+      26,
+      27
+    ],
+    "distilled": [
+      28
+    ],
+    "depth": 32
+  },
+  "strict_final_correct": {
+    "fixed": 31
+  }
+}

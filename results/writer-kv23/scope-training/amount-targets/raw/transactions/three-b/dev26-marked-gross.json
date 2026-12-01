@@ -1,0 +1,22 @@
+{
+ "id": "dev26-marked-gross",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 972,
+ "eos": true,
+ "text": "To find the original purchase invoice amount, we need to determine the total number of items and the cost per item based on the information provided.\n\n**Step 1: Calculate the total number of items ordered.**\nThe problem states that Amir ordered 5 crates for each of the 5 stations.\n$$ \\text{Total Crates} = 5 \\text{ stations} \\times 5 \\text{ crates/station} = 25 \\text{ crates} $$\nSince there are 5 radios in each crate:\n$$ \\text{Total Items} = 25 \\text{ crates} \\times 5 \\text{ radios/crate} = 125 \\text{ radios} $$\n\n**Step 2: Determine the number of items sold to the second customer.**\nThe problem states that 3 of the allocations had a star.\n$$ \\text{Starred Items} = 3 \\text{ allocations} \\times 5 \\text{ radios/allocation} = 15 \\text{ radios} $$\nThe second customer bought *only* the starred stock. Therefore, the second customer bought 15 items.\n\n**Step 3: Calculate the revenue from the second customer.**\nEach item resold fetched $2.\n$$ \\text{Revenue}_{\\text{customer 2}} = 15 \\text{ items} \\times \\$2/\\text{item} = \\$30 $$\n\n**Step 4: Determine the total revenue from the original purchase.**\nThe problem states that \"Every item on the invoice cost $4.\" This implies the original purchase price was $4 per item.\nLet $P$ be the total purchase price.\nThe total revenue from the original purchase is the total number of items multiplied by the original price per item.\n$$ \\text{Total Revenue} = 125 \\text{ items} \\times \\$4/\\text{item} = \\$500 $$\n\n**Step 5: Calculate the original purchase invoice amount.**\nThe total revenue from the original purchase ($500) is the sum of the revenue from the second customer ($30) and the remaining revenue from the first customer.\n$$ \\text{Total Revenue} = \\text{Revenue}_{\\text{customer 2}} + \\text{Revenue}_{\\text{customer 1}} $$\n$$ 500 = 30 + \\text{Revenue}_{\\text{customer 1}} $$\n$$ \\text{Revenue}_{\\text{customer 1}} = 500 - 30 = 470 $$\n\nSince the original purchase price was $4 per item, we can verify the number of items sold to the first customer:\n$$ \\text{Items}_{\\text{customer 1}} = \\frac{470}{4} = 117.5 $$\n*Wait, let's re-read the problem carefully.* \"Amir paid for an order of radios for 5 stations... The order set aside 5 crates for each of them, with 5 radios in a crate.\"\nThis phrasing usually implies the *entire* order was for 5 stations.\nIf the order was for 5 stations, and there are 5 crates per station, the total items are 125.\nThe second customer bought 15 items.\nThe remaining items (125 - 15 = 110) were sold to the first customer.\nLet's check the math: $110 \\times 4 = 440$.\n$440 + 30 = 470$.\nThis works perfectly. The invoice amount is the total money Amir paid for the 125 items.\n\n**Calculation Summary:**\n1.  **Total Items**: $5 \\text{ stations} \\times 5 \\text{ crates} \\times 5 \\text{ radios/crate} = 125 \\text{ radios}$.\n2.  **Original Price per Item**: $4.\n3.  **Total Original Revenue**: $125 \\times 4 = 500$.\n4.  **Second Customer Revenue**: $3 \\text{ allocations} \\times 5 \\text{ radios} \\times 2 = 30$.\n5.  **First Customer Revenue**: $500 - 30 = 470$.\n6.  **Original Invoice Amount**: This is the total revenue Amir paid for the full order.\n\nThe original purchase invoice amount is $500.\n\n#### 500",
+ "generated_ids_sha256": "da4a43002af0427ece2e3db05ed106d151e4bf88401eeda00db2a27e1a530542",
+ "arm": "three-b",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "transactions",
+ "checkpoint_sha256": "2f055997553ad5e1ec53c3093cc3bd915c54ea8f7c4c8219ef9982642d2a2d38",
+ "design_sha256": "54840514bb4a335c6874bfc9513a81a0399d195b23d4e89d0a031e3a02e8e46a"
+}

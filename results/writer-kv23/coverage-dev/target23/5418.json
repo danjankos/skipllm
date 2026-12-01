@@ -1,0 +1,20 @@
+{
+ "id": 5418,
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 677,
+ "eos": true,
+ "text": "To solve this problem, we need to work backwards from the current number of zombies to find the specific day when the number was less than 50.\n\n**1. Define the variables and the growth rule:**\n*   Let $N$ be the number of zombies on a given day.\n*   Let $D$ be the number of days ago.\n*   The rule is: $N_{current} = N_{previous} \\times 2$.\n*   This means the number of zombies doubles every day. Conversely, to find the number of zombies $D$ days ago, we divide the current number by 2, $D$ times.\n*   Formula: $N_{D} = \\frac{N_{current}}{2^D}$\n\n**2. Set up the inequality:**\nWe are looking for the number of days ago ($D$) such that the number of zombies was less than 50.\n$$ \\frac{480}{2^D} < 50 $$\n\n**3. Solve for $D$:**\nFirst, let's find the number of zombies that would have been exactly 50 days ago to see where the threshold lies.\n$$ 480 = 50 \\times 2^D $$\n$$ 2^D = \\frac{480}{50} $$\n$$ 2^D = 9.6 $$\n\nNow, we need to find the smallest integer $D$ such that the number of zombies is *less* than 50.\n*   If $D = 0$ (today): $480 / 1 = 480$ (Too high)\n*   If $D = 1$ (yesterday): $480 / 2 = 240$ (Too high)\n*   If $D = 2$ (two days ago): $480 / 4 = 120$ (Too high)\n*   If $D = 3$ (three days ago): $480 / 8 = 60$ (Still too high, 60 > 50)\n*   If $D = 4$ (four days ago): $480 / 16 = 30$ (30 < 50, this works)\n\nLet's verify the calculation step-by-step:\n*   **Today:** 480 zombies.\n*   **1 day ago:** $480 / 2 = 240$ zombies.\n*   **2 days ago:** $240 / 2 = 120$ zombies.\n*   **3 days ago:** $120 / 2 = 60$ zombies. (Note: 60 is greater than 50, so this is not the answer).\n*   **4 days ago:** $60 / 2 = 30$ zombies. (Note: 30 is less than 50, so this is the answer).\n\nThe condition \"less than 50 zombies\" is first met when we go back 4 days.\n\n#### 4\n\n4",
+ "generated_ids_sha256": "afb1c7f7a1401fdc679fd8010f44691245d2cdffaaf9772365ae998acc063fa1",
+ "arm": "target23",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "writer_sha256": "ded91a11f7eeed70434510dd527d19aa4c4a494bcec5e938cf282d652a889d40",
+ "site": "diamond"
+}

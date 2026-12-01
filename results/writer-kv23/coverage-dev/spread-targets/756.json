@@ -1,0 +1,20 @@
+{
+ "id": 756,
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 913,
+ "eos": true,
+ "text": "To find the final number of stamps Anna has, let's break down the transactions step-by-step.\n\n**Initial Stamps:**\n*   Anna: 37\n*   Alison: 28\n*   Jeff: 31\n\n**Step 1: Alison gives Anna half of her collection.**\nAlison starts with 28 stamps.\nHalf of 28 is $28 / 2 = 14$.\nAlison gives Anna 14 stamps.\n*   Anna's new total: $37 + 14 = 51$\n*   Alison's remaining stamps: $28 - 14 = 14$\n*   Jeff's stamps remain unchanged: 31\n\n**Step 2: Anna trades Jeff's stamps.**\nAnna trades Jeff's stamps for a novel. The problem states she trades \"Jeff two bluebird stamps for one mountain stamp.\"\n*   Anna gives Jeff 2 stamps.\n*   Anna receives 1 stamp.\n*   Net change for Anna: $-2 + 1 = -1$ stamp.\n\nLet's calculate Anna's specific change:\n*   Anna starts with 51 stamps.\n*   She loses 2 stamps to Jeff.\n*   She gains 1 stamp from Jeff.\n*   Final calculation: $51 - 2 + 1 = 50$.\n\n**Verification of the total number of stamps (Optional but good for checking logic):**\n*   Anna: 50\n*   Alison: 14\n*   Jeff: $31 - 2 = 29$\n*   Total: $50 + 14 + 29 = 93$\n\nLet's check the total stamps before and after the trades to ensure no stamps were lost or created.\n*   Total before trades: $37 + 28 + 31 = 96$.\n*   Total after trades: $50 + 14 + 29 = 93$.\n*   Wait, there is a discrepancy. Let's re-read carefully.\n    *   \"Alison gave Anna half of her collection\" -> 14 stamps move from Alison to Anna. Total count stays 96.\n    *   \"Anna traded Jeff two bluebird stamps for one mountain stamp.\" -> 2 stamps move from Anna to Jeff, 1 stamp moves from Jeff to Anna. Net movement is 1 stamp from Anna to the system.\n    *   Total count should be $96 - 1 = 95$.\n    *   My previous sum was $50 + 14 + 29 = 93$. Where is the error?\n    *   Let's re-calculate Anna's count:\n        *   Start: 37\n        *   Receive 14: $37 + 14 = 51$.\n        *   Give 2, Receive 1: $51 - 2 + 1 = 50$.\n    *   Let's re-calculate Alison's count:\n        *   Start: 28\n        *   Give 14: $28 - 14 = 14$.\n    *   Let's re-calculate Jeff's count:\n        *   Start: 31\n        *   Receive 2: $31 + 2 = 33$.\n        *   Give 1: $33 - 1 = 32$.\n    *   Let's re-sum the totals: $50 (Anna) + 14 (Alison) + 32 (Jeff) = 96$.\n    *   Okay, the math works out to 96. My manual sum of 29 for Jeff was wrong ($31+2-1 = 32$). The total is conserved.\n\n**Final Calculation for Anna:**\n1.  Start: 37\n2.  Receive half of Alison's (14): $37 + 14 = 51$\n3.  Trade Jeff's 2 stamps for 1 stamp: $51 - 2 + 1 = 50$\n\nAnna has 50 stamps in the end.\n\n50",
+ "generated_ids_sha256": "9602439d848dea758d22e8a1a1f7fefa934aaca3186627619bb5f8c3e52191ec",
+ "arm": "spread-targets",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "writer_sha256": "f428dd83288c3894f56299f7e952ab2b6ae231750e8ed4ae6dc771784a4dac5b",
+ "site": "diamond"
+}

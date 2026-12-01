@@ -1,0 +1,29 @@
+{
+ "id": 1140,
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 906,
+ "eos": true,
+ "text": "To find the number of games the team can lose, we need to determine the total number of games remaining and the minimum number of games they must win to reach the 60% target.\n\n**Step 1: Calculate the total number of games played so far.**\nThe team played 40 games and won 70% of them.\n$$ \\text{Games Won} = 40 \\times 0.70 = 28 \\text{ games} $$\n\n**Step 2: Determine the total number of games remaining.**\nThe team has 10 games left to play.\n$$ \\text{Total Games} = 40 + 10 = 50 \\text{ games} $$\n\n**Step 3: Calculate the minimum number of games required to win 60% of the total games.**\nTo win 60% of the total games (50 games), we calculate:\n$$ \\text{Target Wins} = 50 \\times 0.60 = 30 \\text{ games} $$\n\n**Step 4: Calculate the maximum number of games they can lose.**\nThe number of games they can lose is the total number of remaining games minus the minimum number of games they must win.\n$$ \\text{Games to Lose} = \\text{Total Remaining Games} - \\text{Target Wins} $$\n$$ \\text{Games to Lose} = 10 - (30 - 28) $$\nAlternatively, simply:\n$$ \\text{Games to Lose} = 10 - 30 = -20 $$\n\nWait, let's re-evaluate the logic. The question asks \"How many games can they lose to win 60% of their games?\" This implies finding the maximum number of losses such that the final win percentage is at least 60%.\n\nLet $L$ be the number of games lost.\nLet $W$ be the number of games won.\nLet $L$ be the number of games lost.\nLet $W$ be the number of games won.\nLet $L$ be the number of games lost.\nLet $W$ be the number of games won.\n\nTotal games = 50.\nCurrent Wins = 28.\nCurrent Losses = 10 (since they played 40 and won 28, they lost $40-28=12$ games).\nRemaining games = 10.\n\nLet $x$ be the number of games they win in the remaining 10 games.\nLet $y$ be the number of games they lose in the remaining 10 games.\nWe know $x + y = 10$.\n\nThe total wins will be $28 + x$.\nThe total losses will be $12 + y$.\nThe total games played will be $50$.\n\nWe want the final win percentage to be at least 60%:\n$$ \\frac{28 + x}{50} \\ge 0.60 $$\n$$ 28 + x \\ge 30 $$\n$$ x \\ge 2 $$\n\nSo, they must win at least 2 games in the remaining 10 games.\nThe maximum number of games they can lose ($y$) is the remaining games minus the minimum required wins:\n$$ y = 10 - x $$\nTo maximize $y$, we minimize $x$.\nMinimum $x = 2$.\n$$ y = 10 - 2 = 8 $$\n\nLet's verify:\nIf they win 2 more games (Total wins = 30) and lose 8 more games (Total losses = 12):\nTotal games = 50.\nTotal wins = 30.\nWin percentage = $30/50 = 60\\%$.\nThis works.\n\nIf they lost 9 games in the remaining games:\nTotal wins = 28.\nTotal losses = 12 + 9 = 21.\nWin percentage = $28/50 = 56\\%$. This is less than 60%.\n\nTherefore, the maximum number of games they can lose is 8.\n\n#### 8",
+ "generated_ids_sha256": "c11e63d9041e0df1446035824d890bd168d1df96d0b50ca2e1d205444e254402",
+ "bank_sources": {
+  "16": 16,
+  "17": 17,
+  "18": 18,
+  "19": 19,
+  "20": 20,
+  "21": 20,
+  "22": 20,
+  "23": 23
+ },
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20,
+  23
+ ],
+ "arm": "own-kv",
+ "depth": 24,
+ "site": "diamond"
+}

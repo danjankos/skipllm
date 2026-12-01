@@ -1,0 +1,22 @@
+{
+ "id": 1087,
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 747,
+ "eos": true,
+ "text": "To find the number of books borrowed by lunchtime, let's break down the events step-by-step using an algebraic approach.\n\n**1. Define Variables and Initial State**\n*   Let $B_{lunch}$ be the number of books borrowed by lunchtime.\n*   Let $B_{evening}$ be the number of books borrowed by evening.\n*   Let $R_{evening}$ be the number of books remaining by the evening.\n*   We are given that the total number of books initially arranged is 100.\n\n**2. Formulate Equations Based on Events**\n\n*   **Initial State:**\n    $$100 = \\text{Books Remaining by Evening} + \\text{Books Borrowed by Evening} + \\text{Books Borrowed by Lunchtime}$$\n    Wait, the order of borrowing matters for the \"remaining\" count. Let's track the total books available at the start and subtract the ones taken.\n\n    Let $x$ be the number of books borrowed by lunchtime.\n    Let $y$ be the number of books borrowed by evening.\n\n    The problem states:\n    1.  Start with 100 books.\n    2.  By lunchtime, $x$ books are borrowed.\n    3.  She adds 40 books.\n    4.  By evening, $y$ books are borrowed.\n    5.  Remaining books = 60.\n\n    So, the equation for the final state is:\n    $$100 - x + 40 - y = 60$$\n\n    Simplifying this equation:\n    $$140 - x - y = 60$$\n    $$x + y = 140 - 60$$\n    $$x + y = 80$$\n\n    This tells us that the total number of books borrowed over the entire period (lunchtime and evening) is 80.\n\n**3. Determine the Value of $y$ (Books Borrowed by Evening)**\nThe problem states: \"By evening, 30 more books had been borrowed.\"\nThis phrasing implies that the number of books borrowed by evening is exactly 30.\nSo, $y = 30$.\n\n**4. Solve for $x$ (Books Borrowed by Lunchtime)**\nNow we substitute $y = 30$ into our sum equation:\n$$x + 30 = 80$$\n$$x = 80 - 30$$\n$$x = 50$$\n\n**Alternative Verification Method (Step-by-Step Counting):**\n1.  **Start:** 100 books.\n2.  **Lunchtime:** $x$ books are taken. Remaining: $100 - x$.\n3.  **Add 40:** Total books now = $(100 - x) + 40 = 140 - x$.\n4.  **Evening:** 30 books are taken. Remaining: $((140 - x) - 30) = 110 - x$.\n5.  **Final Count:** The problem states there are 60 books remaining.\n    $$110 - x = 60$$\n    $$x = 110 - 60$$\n    $$x = 50$$\n\nBoth methods yield the same result.\n\n#### 50\n\n#### 50",
+ "generated_ids_sha256": "553ea855d8522c13b07646ba7b97e39621913cf5161c5e3d1b50ec6022a93bc2",
+ "arm": "W8",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "math",
+ "checkpoint_sha256": null,
+ "design_sha256": "31cdfe4f7d39821c60408e806a1f36c723e9e19920bf2cb5ec5d2d5dce35216e"
+}

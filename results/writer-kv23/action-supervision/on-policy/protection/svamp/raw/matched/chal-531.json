@@ -1,0 +1,21 @@
+{
+ "id": "chal-531",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 438,
+ "eos": true,
+ "text": "To find the number of students going on the trip, we need to determine the total number of students in the school and subtract the number of students who do not want to go.\n\n**Step 1: Calculate the total number of students in the school.**\nThe problem states there are 11 students in the school.\nTotal students = 11\n\n**Step 2: Calculate the total number of seats on the school buses.**\nThere are 99 seats on each of the 102 classrooms (which implies 102 buses).\nTotal seats = 99 students/bus × 102 buses\nCalculation:\n$99 \\times 102 = 99 \\times (100 + 2) = 9900 + 198 = 10098$\nTotal seats = 10,098\n\n**Step 3: Calculate the number of students going on the trip.**\nThe number of students going is the total number of students minus the number of students who do not want to go.\nNumber of students not wanting to go = 8\nNumber of students going = Total students - Students not wanting to go\nNumber of students going = $11 - 8 = 3$\n\nAlternatively, we can calculate the number of students who *can* go based on the seats:\nNumber of students who can go = Total seats - Students not wanting to go\nNumber of students who can go = $10098 - 8 = 10090$\nHowever, the question asks \"How many students are going\", which implies the actual number of students who participate. Since there are only 11 students in total, and 8 are staying home, the maximum number of students who can physically go is 3. The number of seats (10,098) is far more than the number of students (11), so the constraint is the number of students, not the number of seats.\n\nTherefore, the number of students going is 3.\n\n3",
+ "generated_ids_sha256": "3b1a62ca715d18831d56f56bf537940ae18b6d6b6c2b61fd40df1e00c2d9535e",
+ "arm": "matched",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "checkpoint_sha256": "655979c9ed6d644f96a77c049c4861a9eb4ec70280184f535ca20f2542bef56a",
+ "design_sha256": "28ea4f3d7ab0461d7dba0281d81e018838e4dbd3d38f705446176a56f89a1442"
+}

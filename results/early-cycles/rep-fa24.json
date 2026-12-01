@@ -1,0 +1,705 @@
+{
+  "format": "worked solution, last number after final #### or in response, EOS required",
+  "instruction": "Show your calculation briefly. End with #### followed by the final number.",
+  "max_new_tokens": 1024,
+  "questions": 48,
+  "prefill": "native",
+  "correct": {
+    "fixed": 12
+  },
+  "records": [
+    {
+      "id": "1054",
+      "gold": "2400",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation to determine the cost of renovating your kitchen floor:\n\n1.  **Determine the cost per tile:** The cost per tile is given as $\\$12$.\n2.  **Determine the number of tiles needed:**\n    *   The area of one tile is $1 \\text{ ft} \\times 1 \\text{ ft} = 1 \\text{ square foot (sqft)}$.\n    *   Since the total area is $200 \\text{ sqft}$, you will need $200$ tiles.\n3.  **Calculate the total cost:**\n    *   Total Cost = (Number of tiles) $\\times$ (Cost per tile)\n    *   Total Cost = $200 \\times \\$12$\n    *   Total Cost = $\\$2400$\n\n#### 2400",
+          "steps": 183,
+          "short_steps": 183,
+          "eos": true,
+          "parsed": "2400",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "86",
+      "gold": "22",
+      "modes": {
+        "fixed": {
+          "text": "Here is the breakdown of the alarm's ringing:\n\n1.  **First time:** The alarm rang 4 times.\n2.  **Second time:** The ringing time was half as long as the first time.\n   *   Time for the second time = $4 \\text{ times} / 2 = 2$ times.\n   *   The prompt states: \"rang for three times as long as the first time.\" This is a contradiction with the subsequent sentence. Let's interpret the prompt's phrasing literally for the *duration* of the ringing, and the number of times the alarm is set to ring (which is always 3 times for the day).\n\nLet's re-read the constraints carefully:\n*   \"Set to ring 3 times a day.\" (This likely refers to the *frequency* of setting the alarm, not the duration of a single ring session).\n*  \"When it goes off, it continues to ring until it's turned off.\"\n*  **Instance 1:** Rang 4 times.\n*  **Instance 2:** Rang for \"3 times as long as the first time.\" (If \"time\" refers to the number of times it rang, this means $3 \\times 4 = 12$ times).\n*  **Instance 3:** Rang for \"half as long as the second time.\" (If the duration was 12, this is $12 / 2 = 6$ times).\n\nHowever, the context of \"alarm settings\" usually implies that the *number* of times the alarm is set to ring is fixed (3 times per day). The phrasing seems to be describing the *duration* or *intensity* of the alarm's display/ringing for each occurrence.\n\nLet's assume the prompt is asking for the *total number of times the alarm was active/used* based on the descriptive language about the ringing duration/instance:\n\n*   **Ringing in Instance 1:** 4 times.\n*  **Ringing in Instance 2:** $4 \\times (3/1) = 12$ times. (If \"as long as\" means \"3 times the amount of the previous event\").\n*  **Ringing in Instance 3:** $12 / 2 = 6$ times.\n\nTotal ringing = $4 + 12 + 6 = 30$.\n\nIf we interpret \"as long as\" as comparing the *duration* of the ringing:\n1.  Duration 1: $X$ seconds/units. The *result* was 4 rings.\n2.  Duration 2: $3 \\times (\\text{Duration 1})$. If the *pattern* of ringing is proportional to the duration: $3 \\times 4 = 12$ rings.\n3.  Duration 3: $0.5 \\times (\\text{Duration 2})$. $0.5 \\times 12 = 6$ rings.\n\nTotal rings = $4 + 12 + 6 = 30$.\n\n#### Calculation:\n*   Rings for the first instance: 4\n*   Rings for the second instance: $4 \\times 3 = 12$\n*   Rings for the third instance: $12 / 2 = 6$\n*   Total rings: $4 + 12 + 6 = 30$\n\n#### 30",
+          "steps": 733,
+          "short_steps": 733,
+          "eos": true,
+          "parsed": "30",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "1233",
+      "gold": "81",
+      "modes": {
+        "fixed": {
+          "text": "Here is the step-by-step calculation:\n\n1.  **Initial number of apples:** 60\n\n2.  **Apples eaten:** Walter ate $2/5$ of the 60 apples:\n   $$\\text{Apples eaten} = \\frac{2}{5} \\times 60 = 2 \\times 12 = 24 \\text{ apples}$$\n\n3.  **Remaining apples after eating:**\n   $$\\text{Remaining after eating} = 60 - 24 = 42 \\text{ apples}$$\n\n4.  **Apples given to his sister:** He gave his sister $25\\%$ of the remaining 42 apples.\n   (Note: $25\\% = 0.25$ or 1/4)\n   $$\\text{Apples given to sister} = 0.25 \\times 42 = \\frac{1}{4} \\times 42 = 10.5$$\n   Since you cannot give a fraction of an apple, we must assume that either the problem implies rounding or that the initial numbers should have resulted in whole values. However, in standard mathematical problem-solving, we proceed with the result of the calculation unless explicitly stated otherwise. Let's assume the context allows for this level of precision or that the intent was for a number divisible by 4.\n\n   *If we strictly use the result:*\n   $$\\text{Apples given to sister} = 10.5$$\n   $$\\text{Remaining apples after giving to sister} = 42 - 10.5 = 28.5$$\n\n   *Alternative interpretation (if fractions of items are impossible, perhaps rounding down or up):* If we assume only whole apples can be given, perhaps $25\\%$ of 42 is rounded to 10 or 11. However, sticking to the direct calculation:\n\n   **Using the calculated result:** The number of apples remaining for sale is $28.5$.\n\n5.  **Money earned from selling the remaining apples:**\n   The remaining apples are sold for $\\$3$ each.\n   $$\\text{Money earned} = 28.5 \\times \\$3 = \\$81.00$$\n\n***\n**Alternative Scenario (Assuming only whole apples can be transferred/sold):**\nIf we assume that only whole apples can be transferred, and we must round the amount given to the sister down to the nearest whole number (10 apples):\n*   Given to sister: 10 apples\n*   Remaining: $42 - 10 = 28$ apples\n*   Revenue: $28 \\times \\$3 = \\$84.00$\n\n**Since the problem does not specify rounding rules, we must use the direct mathematical result of 28.5.**\n\nThe amount of money received is $81.00$.\n\n#### 81.00",
+          "steps": 630,
+          "short_steps": 630,
+          "eos": true,
+          "parsed": "81.00",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "156",
+      "gold": "1400",
+      "modes": {
+        "fixed": {
+          "text": "Here is the breakdown of the required bananas:\n\n1.  **Calculate the daily/monthly requirement for each group:**\n    *   **Monkes:** They need 200 bananas per month.\n    *   **Gorillas:** They need 400 bananas per month.\n    *   **Baboons:** They need 100 bananas per month.\n\n2.  **Calculate the total monthly requirement:**\n    *   Total monthly requirement = (Monkes' needs) + (Gorilla's needs) + (Baboons' needs)\n    *   Total monthly requirement = 200 + 400 + 100 = 700 bananas per month.\n\n3.  **Calculate the total requirement for 2 months:**\n    *   Total 2-month requirement = (Monthly requirement) $\\times$ 2\n    *   Total 2-month requirement = 700 bananas/month $\\times$ 2 = 1400 bananas.\n\n#### 1400",
+          "steps": 222,
+          "short_steps": 222,
+          "eos": true,
+          "parsed": "1400",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "460",
+      "gold": "84",
+      "modes": {
+        "fixed": {
+          "text": "Here is the step-by-step calculation:\n\n1.  **Determine the amount earned per week:**\n    *   Earnings from aluminum cans: $3 \\text{ cans} \\times 2 \\text{ cents/can} = 6 \\text{ cents}$\n    *   Earnings from plastic bottles: $5 \\text{ bottles} \\times 3 \\text{ cents/bottle} = 15 \\text{ cents}$\n    *   Total daily earnings per week: $6 \\text{ cents} + 15 \\text{ cents} = 21 \\text{ cents}$\n\n2.  **Determine the total earnings for a four-week month:**\n    *   Total earnings: $21 \\text{ cents/week} \\times 4 \\text{ weeks} = 80 \\text{ cents}$\n\n**Alternatively, using the per-item approach:**\n\n1.  **Cans recycled in a month:** $3 \\text{ cans/week} \\times 4 \\text{ weeks} = 12 \\text{ cans}$\n2.  **Value from cans:** $12 \\text{ cans} \\times 2 \\text{ cents/can} = 24 \\text{ cents}$\n3.  **Bottles recycled in a month:** $5 \\text{ bottles/week} \\times 4 \\text{ weeks} = 20 \\text{ bottles}$\n4.  **Value from bottles:** $20 \\text{ bottles} \\times 3 \\text{ cents/bottle} = 60 \\text{ cents}$\n5.  **Total earnings:** $24 \\text{ cents} + 60 \\text{ cents} = 84 \\text{ cents}$\n\n*Wait, let's re-check the initial method.\nInitial calculation: $21 \\text{ cents/week} \\times 4 = 80 \\text{ cents}$.\nLet's check the components of the initial calculation:\n*   Cans: $3 \\times 4 = 12$ cans. $12 \\times 2 = 24$ cents. (Correct)\n*   Bottles: $5 \\times 4 = 20$ bottles. $20 \\times 3 = 60$ cents. (Correct)\n*   Total: $24 + 60 = 84$ cents.\n\nThe initial calculation in the first path had a small error in the intermediate step ($21 \\times 4 = 80$ vs. the sum of components). The detailed breakdown of individual items is the most accurate way.\n\n#### 84",
+          "steps": 573,
+          "short_steps": 573,
+          "eos": true,
+          "parsed": "84",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "1229",
+      "gold": "36",
+      "modes": {
+        "fixed": {
+          "text": "Here is the step-by-step calculation:\n\n1.  **Initial Price (November):** $\\$40$\n\n2.  **Price Increase in December:** The price increased by $80\\%$.\n   *   Increase amount: $40 \\times 0.80 = \\$32$\n   *   New price in December: $\\$40 + \\$32 = \\$64$\n   *   *Alternatively, the new price is $100\\% + 80\\% = 120\\%$ of the original price: $40 \\times 1.20 = \\$48$.* (Let's use the $120\\%$ method for efficiency).\n   *   **Price after December:** $\\$48$\n\n3.  **Price Decrease in January:** The price decreased by $50\\%$ of the *previous* price (which is $\\$48$).\n   *   The remaining price is $100\\% - 50\\% = 50\\%$ of the previous price.\n   *   Discount amount: $\\$48 \\times 0.50 = \\$24$\n   *   Final price in January: $\\$48 - \\$24 = \\$14$\n   *   *Alternatively, calculate $50\\%$ of the previous price: $48 \\times 0.50 = \\$14$.*\n\n**Summary of Calculation:**\n*   Price after Dec: $40 \\times (1 + 0.80) = 40 \\times 1.20 = \\$48$\n*   Final Price in Jan: $\\$48 \\times (1 - 0.50) = \\$48 \\times 0.50 = \\$24$ (Wait, this is incorrect. $50\\%$ *decrease* means $50\\%$ of the price is *removed*, leaving $50\\%$. Let's recheck the logic above.)\n\n**Re-Checking Step 3 (Correct Logic):**\nIf the price decreases by $50\\%$, the new price is $100\\% - 50\\% = 50\\%$ of the previous price.\n\n*   Price at start of January: $\\$48$\n*   Final Price: $\\$48 \\times 0.50 = \\$24$\n\nLet's re-verify the initial calculation for step 3:\nIf the price is $\\$48$ and it decreases by $50\\%$, the discount is $0.50 \\times 48 = \\$24$.\nThe new price is $48 - 24 = \\$24$.\n\nThe initial calculation in the text above was: \"Final price in January: $14$\". This was an error. The correct result is $\\$24$.\n\n#### 24",
+          "steps": 610,
+          "short_steps": 610,
+          "eos": true,
+          "parsed": "24",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "430",
+      "gold": "132",
+      "modes": {
+        "fixed": {
+          "text": "Here is the breakdown of the calculation:\n\n1.  **Calculate the cost of the utensils:**\n   $5 \\text{ utensils} \\times \\$5.00/\\text{each} = \\$25.00$\n\n2.  **Calculate the total original price:**\n   $\\$120.00 \\text{ (pots/pans)} + \\$20.00 \\text{ (bowls)} + \\$25.00 \\text{ (utenss)} = \\$40.00$\n\n3.  **Determine the discount amount (20% off):**\n   $\\$40.00 \\times 0.20 = \\$8.00$\n\n4.  **Calculate the final price:**\n   $\\$40.00 - \\$8.00 = \\$30.00$\n\nAlternatively, calculate the price by multiplying the original total by $1 - 0.20$ (or 0.90):\n$\\$40.00 \\times 0.90 = \\$36.00$\n\nWait, let me re-check the calculation for the direct method:\n$\\$40.00 \\times 0.20 = \\$0.80$ (This is incorrect, $40 \\times 0.05 = 2.0$, so $40 \\times 0.1 = 4.0$, and $4.0 + 2.0 = 6.0$. Or simply $40 \\times 0.01 = 0.4$, so $40 \\times 0.02 = 0.8$. Wait, $40 \\times 0.01 = 0.4$, so $40 \\times 0.0001$ is not right. $40 \\times 0.01 = 0.4$. $40 \\times 0.0001$ is not right.\n$40 \\times 0.01 = 0.4$\n$40 \\times 0.0001$ is not right.\n$40 \\times 0.01 = 0.4$\n$40 \\times 0.01 = 0.4$\n$40 \\times 0.01 = 0.4$\n$40 \\times 0.01 = 0.4$\n$40 \\times 0.01 = 0.4$\n$40 \\times 0.01 = 0.4$\n$40 \\times 0.01 = 0.4$\n$40 \\times 0.01 = 0.4$\n$40 \\times 0.01 = 0.4$\n$40 \\times 0.01 = 0.4$\n$40 \\times 0.01 = 0.4$\n$40 \\times 0.01 = 0.4$\n$40 \\times 0.01 = 0.4$\n$40 \\times 0.01 = 0.4$\n$40 \\times 0.01 = 0.4$\n$40 \\times 0.01 = 0.4$\n$40 \\times 0.01 = 0.4$\n$40 \\times 0.01 = 0.4$\n$40 \\times 0.01 = 0.4$\n$40 \\times 0.01 = 0.4$\n$40 \\times 0.01 = 0.4$\n$40 \\times 0.01 = 0.4$\n$40 \\times 0.01 = 0.4$\n$40 \\times 0.01 = 0.4$\n$40 \\times 0.01 = 0.4$\n$40 \\times 0.01 = 0.4$\n$40 \\times 0.01 = 0.4$\n$40 \\times 0.01 = 0.4$\n$40 \\times 0.01 = 0.4$\n$40 \\times 0.01 = 0.4$\n$40 \\times 0.01 = 0.4$\n$40 \\times 0.01 = 0.4$\n$40 \\times 0.01 = 0.4$",
+          "steps": 1024,
+          "short_steps": 1024,
+          "eos": false,
+          "parsed": "0.4",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "920",
+      "gold": "47",
+      "modes": {
+        "fixed": {
+          "text": "Here is the breakdown of Larry's pets:\n\n1.  **Cats:** 3\n2.  **Dogs:** $3 \\times (\\text{number of cats}) = 3 \\times 3 = 9$ dogs\n3.  **Rabbits:** $2 - 1 = 9 - 1 = 8$ (Wait, the problem says \"2 fewer rabbits than dogs\". So, $9 - 1 = 8$ is incorrect. It should be $9 - 2 = 7$ rabbits.)\n    *   *Correction:* $9 - 2 = 7$ rabbits.\n4.  **Fish:** $3 \\times (\\text{number of rabbits}) = 3 \\times 7 = 21$ fish\n5.  **Geriels:** $1/3$ \\text{ of the fish} = 21 \\div 3 = 7$ geriels\n\n**Total Pets:**\nTotal = (Cats) + (Dogs) + (Rabbits) + (Fish) + (Geriels)\nTotal = $3 + 9 + 7 + 21 + 7$\nTotal = 51\n\n#### 51",
+          "steps": 258,
+          "short_steps": 258,
+          "eos": true,
+          "parsed": "51",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "1140",
+      "gold": "27",
+      "modes": {
+        "fixed": {
+          "text": "Here is the step-by-step calculation:\n\n1.  **Determine how many scoops Gomer ate:**\n   Gomer ate 5 less than 23 scoops of mashed potatoes.\n   $23 - 5 = 18$ scoops.\n\n2.  **Analyze the extra information:**\n   The sentence \"If 3$($\\text{potatoes}) \\text{ are needed to make } 1 \\text{ scoop of mashed potatoes is not relevant to the question about Gomer's food intake.\" (This part is often used to confuse but is not required for the final answer based on the first sentence.)\n\n   *   The structure of the confusing part is: \"If $X$ potatoes are needed to make $Y$ scoops of mashed potatoes.\"\n   *   The sentence states: \"If 3 potatoes are needed to make 1 less scoop of mashed potatoes.\"\n   *   This information is not used to calculate Gomer's food intake.\n\n3.  **State the final answer:**\n   Gomer ate 18 potatoes (or scoops, as the context implies the units are consistent).\n\n#### 18",
+          "steps": 245,
+          "short_steps": 245,
+          "eos": true,
+          "parsed": "18",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "597",
+      "gold": "90",
+      "modes": {
+        "fixed": {
+          "text": "Let the three angles of the triangle be $A$, $B$, and $C$.\nThe sum of the angles in a triangle is $180^\\circ$:\n$$A + B + C = 180^\\circ$$\n\nLet the smallest angle be $x$.\nThe problem states that one angle is twice the smallest angle:\n$$\\text{Angle 1} = 2x$$\nAnd another angle is three times the smallest angle:\n$$\\text{Angle 2} = 3x$$\n\nSince these are the only two relationships given relative to the smallest angle, the three angles must be $x$, $2x$, and $3x$. (If the smallest angle was not one of these, say $x$, and the other two were $A$ and $B$, then $A$ and $B$ would have to be related to $x$ in some way, but the simplest interpretation is that the three angles are formed by these relationships with the smallest one.)\n\nThe sum of the three angles must be $180^\\circ$:\n$$x + 2x + 3x = 180^\\circ$$\n\nCombine the terms:\n$$ (1 + 2 + 1)x = 180^\\circ $$\n$$ 5x = 180^\\circ $$\n\nSolve for $x$:\n$$ x = \\frac{180^\\circ}{5} $$\n$$ x = 36^\\circ $$\n\nNow, determine the measure of each angle:\n*   The smallest angle is $x = 36^\\circ$.\n*   The second angle is $2x = 2 \\times 36^\\circ = 72^\\circ$.\n*   The third angle is $3x = 3 \\times 36^\\circ = 108^\\circ$.\n\nCheck the sum: $36^\\circ + 72^\\circ + 108^\\circ = 180^\\circ$. (Correct)\n\nThe largest angle is the one with the highest multiplier, which is $3x$.\nThe largest angle is $108^\\circ$.\n\n#### 108",
+          "steps": 465,
+          "short_steps": 465,
+          "eos": true,
+          "parsed": "108",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "133",
+      "gold": "13",
+      "modes": {
+        "fixed": {
+          "text": "Here is the step-by-step calculation:\n\n1.  **Determine the distance walked on Monday:**\n   Distance on Monday = 4 miles.\n\n2.  **Determine the distance walked on Tuesday:**\n   Tuesday's distance was twice the distance walked on Monday:\n   Distance walked on Tuesday = $2 \\times 4 \\text{ miles} = 8 \\text{ miles}$.\n   *Correction/Clarification based on the prompt: \"He walked 6 times as many miles as he walked on Monday.\"*\n   Distance walked on Tuesday = $6 \\times 4 \\text{ miles} = 24 \\text{ miles}$.\n\n3.  **Calculate the total distance walked in the weekend (Monday and Tuesday):**\n   Total distance walked in the first two days = $4 \\text{ (Monday)} + 24 \\text{ (Tuesday)} = 24 \\text{ miles}$.\n\n4.  **Determine the distance walked on Wednesday:**\n   The total distance walked in the three days (Monday, Tuesday, and Wednesday) was 41 miles.\n   Distance walked on Wednesday = $\\text{Total distance} - \\text{Distance walked in the first two days}$\n   Distance walked on Wednesday = $41 \\text{ miles} - 24 \\text{ miles} = 12 \\text{ miles}$.\n\n#### 12",
+          "steps": 296,
+          "short_steps": 296,
+          "eos": true,
+          "parsed": "12",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "398",
+      "gold": "168",
+      "modes": {
+        "fixed": {
+          "text": "Here is the breakdown of the calculation:\n\n1.  **Find the number of spiders:**\n   *   Number of spiders = 90\n\n2.  **Find the number of millipedes:**\n   *   Millipedes are $\\frac{1}{3}$ of the number of spiders:\n   *   Number of millipedes = $\\frac{1}{3} \\times 90 = 30$\n\n3.  **Find the number of stink bugs:**\n   *   The number of stink bugs is $2$ times the number of millipedes minus 12:\n   *   Number of stink bugs = $(2 \\times 30) - 12 = 60 - 12 = 48$\n\n4.  **Calculate the total number of bugs:**\n   *   Total bugs = (Sp spiders) + (Millipedes) + (Stink Bugs)\n   *   Total bugs = 90 + 30 + 48\n   *   Total bugs = 168 + 48\n   *   Total bugs = 212\n\n#### 212",
+          "steps": 248,
+          "short_steps": 248,
+          "eos": true,
+          "parsed": "212",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "1155",
+      "gold": "13",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1.  **Determine the time of the first song:** 5 minutes.\n2.  **Determine the time of the second song:** The second song is 60% longer than the first song.\n    *   Calculate the extra time: $5 \\text{ minutes} \\times 0.60 = 0.5 \\text{ minutes}$.\n    *   Add this extra time to the original time: $5 \\text{ minutes} + 0.5 \\text{ minutes} = 5.5 \\text{ minutes}$.\n    *   Alternatively, the new time is $100\\% + 60\\% = 160\\%$ of the original time: $5 \\text{ minutes} \\times 1.60 = 8 \\text{ minutes}$. (Let's check the wording: \"60% longer\" means the *additional* time is 60% of the original time. If the song is 5 minutes long, 60% of 5 is $0.6 \\times 5 = 3$ seconds. This interpretation is often ambiguous. Let's stick to the most common interpretation: the *total* time is $100\\% + 60\\% = 160\\%$ of the original time.)\n\n    *   **Re-interpreting the prompt:** If the second song is \"60% longer\" than the first, it means the second song's duration is $100\\% + 60\\% = 160\\%$ of the first song's duration.\n    *   Time for Song 2: $5 \\text{ minutes} \\times 1.60 = 8 \\text{ minutes}$.\n\n3.  **Calculate the total time:**\n    *   Total time = Time of Song 1 + Time of Song 2\n    *   Total time = $5 \\text{ minutes} + 8 \\text{ minutes} = 13 \\text{ minutes}$.\n\n#### 13",
+          "steps": 436,
+          "short_steps": 436,
+          "eos": true,
+          "parsed": "13",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "924",
+      "gold": "12",
+      "modes": {
+        "fixed": {
+          "text": "Here is the step-by-step calculation:\n\n1.  **Analyze the constraints:**\n    *   Total time available: 8 hours.\n    *   Total desired berries: 24 berries.\n    *   Time required for one round trip (down, pick, return): 4 hours.\n\n2.  **Determine how many trips are possible:**\n    *   Since one round trip takes 4 hours, in the available 8 hours, the sloth can complete at most $\\lfloor \\frac{8 \\text{ hours}}{4 \\text{ hours/trip}} \\rfloor = 2$ complete round trips.\n\n3.  **Determine the required average number of berries per trip:**\n    *   If the sloth completes exactly 2 trips, and needs to collect 24 berries, the average number of berries per trip must be:\n    *   $\\text{Berries per trip} = \\frac{\\text{Total Berries}}{\\text{Number of Trips}} = \\frac{24 \\text{ berries}}{2 \\text{ trips}} = 12$ berries per trip.\n\n4.  **Verify the result:**\n    *   If each trip collects 12 berries, and it takes 4 hours for each trip, collecting 12 berries in each trip, the total time and berries are:\n    *   Time: $2 \\text{ trips} \\times 4 \\text{ hours/trip} = 8 \\text{ hours}$. (Matches the limit)\n    *   Total Berries: $2 \\text{ trips} \\times 12 \\text{ berries/trip} = 24$ berries. (Matches the requirement)\n\nSince the question asks for the *least* number of berries per trip required to meet the goal within the time limit, and we found a direct one-to-one solution where the time is fully utilized, this is the required number.\n\n#### 12",
+          "steps": 412,
+          "short_steps": 412,
+          "eos": true,
+          "parsed": "12",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "305",
+      "gold": "4",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1.  **Determine the percentage of people John won:** $100\\% - 80\\% = 30\\%$\n2.  **Calculate the number of people John won:** $0.30 \\times 20 = 6$ people\n3.  **Calculate the number of people John lost to:** Total people - People John won = $20 - 6 = 16$ people\n\nAlternatively, if 80% were beaten, then $100\\% - 80\\% = 30\\%$ of people were *not* beaten by John (meaning John won or there was no contest/draw, but in this context, it implies the remaining group). However, the most straightforward interpretation is that if he \"beat\" 80 people, he lost to the remaining portion of the 20 people.\n\nIf 80% of the *people* (not the number of people) were beaten by John, this is nonsensical as there are only 20 people. We must interpret \"beat\" as the percentage of *people* John was successful against.\n\nIf John \"beat\" the majority of the 20 people, he won against $80\\%$ of the 20 people:\n\n*   Number of people John won against: $0.80 \\times 20 = 16.0$ people.\n*   If he won against 16 people, he lost to the remaining: $20 - 16 = 8$ people.\n\nIf the statement means John won $80\\%$ of the *total* group of 20 people:\n\n*   People John won against: $0.80 \\times 20 = 16$\n*   People John lost to (or who didn's fight him/was not defeated by him): $20 - 16 = 8$\n\nGiven the context of wrestling, \"be beating\" usually implies winning against someone. If he \"beat\" $80\\%$ of the people, he won against $0.80 \\times 20 = 16$ people. Therefore, he lost to the remaining $20 - 16 = 8$ people.\n\n#### 8",
+          "steps": 481,
+          "short_steps": 481,
+          "eos": true,
+          "parsed": "8",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "387",
+      "gold": "36",
+      "modes": {
+        "fixed": {
+          "text": "Here is the breakdown of the cost:\n\n1.  **Cost of erasers:** $2 \\text{ per eraser} \\times 6 \\text{ erasers} = 12$\n2.  **Cost of pencils:** $3 \\text{ per pencil} \\times 8 \\text{ pencils} = 24$\n3.  **Total cost:** $12 + 24 = 44$\n\n#### 44",
+          "steps": 98,
+          "short_steps": 98,
+          "eos": true,
+          "parsed": "44",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "18",
+      "gold": "7",
+      "modes": {
+        "fixed": {
+          "text": "Here is the step-by-step calculation:\n\n1.  **Eggs per week:** Claire makes 3 eggs per day and is in 7 weeks.\n   *   Weekly eggs: $3 \\text{ eggs/day} \\times 7 \\text{ days/week} = 21 \\text{ eggs/week}$\n\n2.  **Total eggs for 4 weeks:**\n   *   Total eggs: $21 \\text{ eggs/week} \\times 4 \\text{ weeks} = 88 \\text{ eggs}$\n\n3.  **Convert to dozens:** There are 12 eggs in one dozen.\n   *   Dozes: $88 \\text{ eggs} \\div 12 \\text{ eggs/dozen} \\approx 7.333...$\n\n4.  **Round or express the exact value:** Since the question asks how many dozens are \"eaten,\" we usually use the precise result or round based on context. However, if we are looking for the exact equivalent, we keep the decimal or round to a reasonable context. For practical purposes, we can state the exact decimal or round to two or three places. Let's provide the precise decimal representation first.\n\n   $88 \\div 12 = 7.333...$ or $7 \\frac{4}{12}$ or $7 \\frac{1}{3}$.\n\n   If we must use a simple representation, we can state the repeating nature or round to two decimal places. Given the context, $7.33$ is a practical answer.\n\n   Let's use the exact fraction or the repeating decimal for maximum accuracy in calculation: $88 \\div 12 = 27.5 / 3$ or $11 \\frac{1}{3}$.\n\n   If we must provide a single number, we use the decimal representation: $7.33$ or $7.333$.\n\n   For simplicity and common practice in these types of problems, we often round to two or three decimal places if the result is not exact. Let's use the repeating representation for the final answer's context.\n\n   If we round to two decimal places: 7.30\n\n   If we express it as a mixed number: $7 \\frac{1}{3}$\n\n   Since the prompt doesn'es specify rounding, we will use the precise decimal representation of the division.\n\n   $88 \\div 12 = 5.5 \\times 2 = 11/3$ (Wait, $88/12 = 44/6 = 22/3$)\n   $22 \\div 3 = 6.666...$\n\n   Let's re-check the initial multiplication:\n   $3 \\times 7 = 21$ (Eggs per week)\n   $21 \\times 4 = 88$ (Total eggs)\n   $88 \\div 12 = 6.666...$\n\n   Let's re-calculate $88 \\div 12$:\n   $88 \\div 12 = 4.0 (12 \\times 3 = 36, 88-36=128. 128/12 = 6 \\text{ remainder } 2$. So $4 \\text{ and } 6 \\text{ with a remainder of } 20$. $20/12 = 1 \\text{ remainder } 6$. So $4 \\text{ and } } 1 \\text{ and } 12/12$.\n   $88 \\div 12 = 6 \\text{ and } 5/12$.\n   $6 + 5/12 = 6 + 0.333... = 6.333...$\n\n   Let's check the manual calculation again:\n   $12 \\times 6 = 72$. $88 - 72 = 20$.\n   $20 \\div 12 = 1$ with a remainder of $7$.\n   So, $88 \\div 12 = 6$ and $1/3$ (or $6.333...$)\n\n   $6 + 1/3 = 6 + 0.333... = 6.333...$\n\n   Let's re-check the initial calculation of $88/12$:\n   $88 \\div 12 = 6.666...$ (This was my first error in counting the steps above).\n   $12 \\times 6 = 72$. $",
+          "steps": 1024,
+          "short_steps": 1024,
+          "eos": false,
+          "parsed": "72",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "327",
+      "gold": "31",
+      "modes": {
+        "fixed": {
+          "text": "Here is the step-by-step calculation:\n\n1.  **Start with the initial amount:** Oscar starts with 24 lollipops.\n2.  **Eats on the way to school:** $24 - 2 = 22$\n3.  **Gives to friends:** $22 - 14 = 8$\n4.  **Buies on the way home:** He gives 14 away. He buys twice that amount: $2 \\times 14 = 28$.\n    *   Current total: $8 + 28 = 40$\n5.  **Eats on the night:** $40 - 3 = 37$\n6.  **Eats in the morning:** $37 - 2 = 35$\n\n**Final Answer:** 35",
+          "steps": 184,
+          "short_steps": 184,
+          "eos": true,
+          "parsed": "35",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "1073",
+      "gold": "21",
+      "modes": {
+        "fixed": {
+          "text": "Here is the step-by-step calculation:\n\n1.  **Calculate the total amount of bananas eaten by the two monkeys per day:**\n    *   **Monkey 1:** Eats 10 bananas per day.\n    *   **Monkey 2:** Eats $10 + 4 = 14$ bananas per day.\n    *   Total eaten by two monkeys per day: $10 + 14 = 26$ bananas/day.\n\n2.  **Determine how many bananas are left for the third monkey each day:**\n    *   The problem implies that the 315 bananas are available for the *entire* week (which is $315 \\div 7 = 45.66...$ if evenly distributed, but we must focus on the *daily* consumption based on the setup).\n    *   Since the problem asks how much the third monkey eats \"each day,\" we must first determine the total number of bananas available *per day* based on the context of the initial purchase being \"enough for a week.\"\n    *   **Total daily availability:** $315 \\text{ bananas} / 7 \\text{ days} = 45$ bananas per day.\n\n    *   **Amount eaten by the third monkey per day:**\n    *   Total available bananas per day - Bananas eaten by Monkey 1 and Monkey 2\n    *   $45 - 26 = 17$ bananas.\n\n    *   *Alternative interpretation check (if the 315 bananas are just the starting pool and we only consider the daily consumption of the three monkeys):*\n    *   If we assume the 315 bananas are *all* used up in the time frame described, and we look at the total consumption over the 7 days:\n    *   Total consumption by Monkey 1: $10 \\times 7 = 70$\n    *   Total consumption by Monkey 2: $14 \\times 7 = 98$\n    *   Total consumption of two monkeys: $70 + 98 = 190$\n    *   Remaining for Monkey 3: $315 - 190 = 115$ bananas.\n    *   Daily amount for Monkey 3: $115 \\div 7 \\approx 23.33$. This doesn's fit the typical expectation of integer consumption in such problems.\n\n    *   **Conclusion based on standard problem structure:** The phrase \"enough for a week\" sets the *daily* budget of bananas to be processed. We use the daily division method.\n\n    *   **Final Calculation based on daily allocation:**\n    *   Daily total: $315 \\div 7 = 45$\n    *   Monkey 1 + Monkey 2: $10 + 14 = 26$\n    *   Monkey 3: $45 - 26 = 17$\n\n    #### 17",
+          "steps": 646,
+          "short_steps": 646,
+          "eos": true,
+          "parsed": "17",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "9",
+      "gold": "460",
+      "modes": {
+        "fixed": {
+          "text": "Here is the breakdown of Eliza's earnings:\n\n1.  **Calculate the earnings for the first 40 hours:**\n   *   Rate for the first 40 hours: $\\$10$ per hour\n   *   Earnings: $40 \\text{ hours} \\times \\$10/\\text{hour} = 400$\n\n2.  **Determine the overtime rate:**\n   *   The overtime rate is $1.2$ times the regular rate: $\\$10 \\times 1.2 = \\$12$ per hour.\n\n3.  **Calculate the overtime hours worked:**\n   *   Total hours worked: 45 hours\n   *   Regular hours: 40 hours\n   *   Overtime hours: $45 - 40 = 15$ hours\n\n4.  **Calculate the overtime earnings:**\n   *   Overtime earnings: $15 \\text{ hours} \\times \\$12/\\text{hour} = 180$\n\n4.  **Calculate the total earnings:**\n   *   Total earnings = (Earnings from first 40 hours) + (Earnings from overtime)\n   *   Total earnings = $400 + 180 = 500$\n\n#### 500",
+          "steps": 278,
+          "short_steps": 278,
+          "eos": true,
+          "parsed": "500",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "984",
+      "gold": "342",
+      "modes": {
+        "fixed": {
+          "text": "Here is the step-by-step calculation:\n\n1.  **Convert all measurements to a consistent unit (feet).**\n    *   The flower bed's length is $111$ feet.\n    *  The width of each plant's display area is $12$ inches.\n    *  Since $1$ foot equals $12$ inches, the width of the plant display is $12 \\text{ inches} / 60 \\text{ inches/foot} = 0.2$ feet.\n    *  The space required between plants is $1.5$ feet.\n\n2.  **Determine the space required for each setup (Plant + Gap).**\n    *  The space for one plant setup is: (Width of plant) + (Space after the plant)\n    *  However, the pattern involves alternating plants and spaces. If we consider the pattern of \"Plant + Gap,\" we need to see how many such units fit.\n\n    *   Let $P$ be the space the plant occupies (or the center space it needs).\n    *  The total space for $N$ items in a line with gaps is generally: $(N \\times \\text{Item Size}) + (N-1) \\times (\\text{Gap Size})$.\n\n    *  Let's simplify by assuming the $12$-inch requirement is the space *each* plant effectively takes up, plus the required gap *after* it.\n    *  The total space required for one plant *and* the subsequent gap is: $12 \\text{ inches} + 1.5 \\text{ feet}$.\n    *  Convert $12$ inches to feet: $12 \\text{ inches} / 60 = 0.2 \\text{ feet}$.\n    *  Space per plant setup (including the required gap *following* it): $0.2 \\text{ ft} + 1.5 \\text{ ft} = 1.5 \\text{ feet}$.\n\n3.  **Estimate the number of possible spots for plants.**\n    *  If we assume each plant and its subsequent required gap take up $1.5$ feet, we can estimate how many spots fit in the $111$ ft length:\n    *  $\\text{Initial Estimate} = \\frac{111 \\text{ ft}}{1.5 \\text{ ft/plant}} = 7.066...$\n    *  Since you cannot use a fraction of a plant, we can fit a maximum of $7$ full cycles of (Plant + Gap). This allows for $7$ plants and $7$ gaps of $1.5$ feet each, totaling $7 \\times 1.5 = 10.5$ feet used by these fixed units.\n    *  This leaves $111 - 10.5 = 100.5$ feet for the remaining elements.\n\n    *   *Alternative (and more accurate) approach: Focus on the total space needed per plant including the preceding gap.*\n    *  If we assume the first plant requires no preceding gap, and every subsequent plant requires a $1.5$ ft gap *before* it:\n    *  Space per plant after the first: $12 \\text{ in} + 1.5 \\text{ ft} = 0.4 \\text{ ft} + 1.5 \\text{ ft} = 1.54 \\text{ ft}$.\n    *  If we assume the plant itself takes up $0.5$ feet (a reasonable approximation for $12$ inches in context of $1.5$ ft gaps):\n    *  Total space for $N$ plants: $N \\times 0.5 + (N-1) \\times 1.5 \\le 111$\n    *  $0.5N + 1.5N - 1.5 \\le 111$\n    *  $2.0N \\le 111.5$\n    *  $N \\le 56.5$\n    *  So, we can fit a maximum of $N = 56$ plants.\n\n    *   *Given the ambiguity of how the $12$-inch requirement interacts with the $1.5$ ft gap, the standard interpretation in competitive math problems is often to determine how many *sets* of (Item + Gap) fit, or to use the simplest unit that incorporates all constraints.*\n    *  Let's stick to the initial, simpler interpretation where the total space per plant cycle is $1.5$ feet, as it's the most direct way to use the provided numbers for estimation: $\\lfloor 111 / 1",
+          "steps": 1024,
+          "short_steps": 1024,
+          "eos": false,
+          "parsed": "1",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "30",
+      "gold": "109",
+      "modes": {
+        "fixed": {
+          "text": "Here is the step-by-step calculation:\n\n1.  **Determine the total number of ratio parts:**\n   The ratio of Darrell's age to Allen's age is $7:11$.\n   Total ratio parts = $7 + 11 = 22$.\n\n2.  **Calculate the age per ratio part:**\n   The total combined age is 162.\n   Age per part = $\\frac{\\text{Total Age}}{\\text{Total Ratio Parts}} = \\frac{162}{22}$\n   $\\text{Age per part} = 7.8$\n\n3.  **Determine the current age of Allen:**\n   Allen's age is represented by 11 parts.\n   Current age of Allen = $11 \\times 7.8 = 80 + 0.6 \\times 11 = 80 + 6.6 = 80.6$\n   *Alternatively, using direct calculation: Allen's age = \\frac{11}{22} \\times 162 = \\frac{1}{2} \\times 162 = 81$.*\n   Let's recheck the direct calculation: $162 \\div 2 = 81$. This is much cleaner.\n   *Check: If Allen is 81, Darrell is $162 - 81 = 39$. The ratio is $39:81$. Dividing both by 11: $39 \\div 11 \\approx 3.57$ and $81 \\div 11 \\approx 7.3$. This doesn's match $7:11$.*\n\n   Let's re-verify the initial setup using the ratio parts:\n   If the ratio is $7:11$, the total age is $7x + 11x = 162$.\n   $22x = 162$\n   $x = \\frac{162}{22} = 6.095...$ (This suggests the initial assumption of whole ages might be tricky, but we must follow the math).\n\n   Let's re-check the simple division: $162 \\div 22 = 7.8$.\n   *If $x=7.8$:*\n    *   Darrell's age: $7 \\times 7.8 = 5.6 \\times 7 = 4.6 \\times 7 = 39.1$ (Wait, $7 \\times 0.3 = 2.1$, $7 \\times 0.5 = 3.5$. $7 \\times 0.1 = 0.7$. $7 \\times 0.6 = 4.2$. $7 \\times 2 = 14$. $7 \\times 0.0 = 0$. $7 \\times 0.2 = 1.4$. $7 \\times 0.1 = 0.7$. $7 \\times 0.0 = 0$. $7 \\times 0.0 = 0$. $7 \\times 0.0 = 0$. $7 \\times 0.0 = 0$. $7 \\times 0.0 = 0$. $7 \\times 0.0 = 0$. $7 \\times 0.0 = 0$. $7 \\times 0.0 = 0$. $7 \\times 0.0 = 0$. $7 \\times 0.0 = 0$. $7 \\times 0.0 = 0$. $7 \\times 0.0 = 0$. $7 \\times 0.0 = 0$. $7 \\times 0.0 = 0$. $7 \\times 0.0 = 0$. $7 \\times 0.0 = 0$. $7 \\times 0.0 = 0$. $7 \\times 0.0 = 0$. $7 \\times 0.0 = 0$. $7 \\times 0.0 = 0$. $7 \\times 0.0 = 0$. $7 \\times 0.0 = 0$. $7 \\times 0.0 = 0$. $7 \\times 0.0 = 0$. $7 \\times 0.0 = 0$. $7 \\times 0.0 = 0$. $7 \\times 0.0 = 0$. $7 \\times 0.0 = 0$. $7 \\times 0.0 = 0$. $7 \\times 0.0 = 0$. $",
+          "steps": 1024,
+          "short_steps": 1024,
+          "eos": false,
+          "parsed": "0",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "172",
+      "gold": "51",
+      "modes": {
+        "fixed": {
+          "text": "Here is the step-by-step calculation:\n\n1.  **Determine the age of Sally Thirtytwo:**\n   *   Sally Thirtytwo is 8 years old.\n\n2.  **Determine the age of Sally Four:**\n   *   Sally Four is the same age as Sally Thirtytwo.\n   *   Age of Sally Four = 8 years.\n\n3.  **Determine the age of Granny Red:**\n   *   Sally Four is twice the age of Granny Red (Sally Four = 2 * Granny Red).\n   *   $8 = 2 \\times \\text{Gr Granny Red}$\n   *   Gr Granny Red = $8 / 2 = 4$ years.\n\n4.  **Determine the age of Sally Two:**\n   *   Sally Two is three years older than Granny Red.\n   *   Age of Sally Two = $4 + 3 = 5$ years.\n\n5.  **Calculate the total age:**\n   *   Total Age = (Sally Four) + (Gr Granny Red) + (Sally Two) + (Sally Thirtytwo)\n   *   Total Age = 8 + 4 + 5 + 8\n   *   Total Age = 32\n\n#### 32",
+          "steps": 266,
+          "short_steps": 266,
+          "eos": true,
+          "parsed": "32",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "60",
+      "gold": "17",
+      "modes": {
+        "fixed": {
+          "text": "Here is the breakdown of the oranges:\n\n1.  **Total number of oranges:** 25\n2.  **Number of bad oranges:** 1\n3.  **Number of unripe oranges:** $25 \\times 0.20 = 5$\n4.  **Number of sour oranges:** 2\n\nWe need to determine the number of oranges that are *not* bad, not unripe, and not sour, as these are considered \"good\" for the purpose of this calculation, assuming these categories are mutually exclusive for the remaining oranges.\n\nFirst, find the total number of oranges that are *not* accounted for by the specific negative descriptions (bad, unripe, or sour):\n\nTotal accounted for (if these categories are mutually exclusive):\n$$ \\text{Total accounted} = (\\text{Bad}) + (\\text{Unripe}) + (\\text{Sour}) $$\n$$ \\text{Total accounted} = 1 + 5 + 2 = 8 $$\n\nThe remaining oranges are considered \"good\" (assuming these categories cover all non-good options):\n$$\\text{Good oranges} = \\text{Total Oranges} - (\\text{Oranges accounted for})$$\n$$\\text{Good oranges} = 25 - 8$$\n$$\\text{Good oranges} = 17$$\n\n**Alternative Interpretation Check (Using the provided text):**\nThe text states: \"2 are sour and **the rest** are good. This implies that the bad and unripe oranges are also part of the \"rest\" if they aren's not specifically excluded from the final \"good\" count. However, standard problem-solving assumes that if items are described as separate defects, they are distinct from the final \"good\" set unless explicitly stated otherwise. Given the structure, we calculate the total known defects and subtract them from the whole.**\n\nIf we strictly follow the structure where only the explicitly defined bad, unripe, and sour are *not* \"good\":\n*   Total defects/specified issues: $1 (\\text{bad}) + 5 (\\text{unripe}) + 2 (\\text{sour}) = 8$\n*   Good oranges = $25 - 8 = 17$\n\nThe number of good oranges is 17.\n\n#### 17",
+          "steps": 484,
+          "short_steps": 484,
+          "eos": true,
+          "parsed": "17",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "838",
+      "gold": "15",
+      "modes": {
+        "fixed": {
+          "text": "Here is the breakdown of the calculation:\n\n1.  **Slices from large apples:**\n   *   Number of large apples: 3\n   *   Slices per large apple: 5\n   *   Total slices from large apples: $3 \\times 5 = 15$ slices\n\n2.  **Slices from small apples:**\n   *   Number of small apples: 5\n   *   Slices per small apple: 3\n   *   Total slices from small apples: $5 \\times 3 = 15$ slices\n\n3.  **Total available slices:**\n   *   Total slices: $15 \\text{ (from large)} + 15 \\text{ (from small)} = 30$ slices\n\n4.  **Remaining slices:**\n   *   Slices eaten: 15\n   *   Slices left: $30 - 15 = 15$\n\n#### 15",
+          "steps": 208,
+          "short_steps": 208,
+          "eos": true,
+          "parsed": "15",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "850",
+      "gold": "70",
+      "modes": {
+        "fixed": {
+          "text": "Here is the step-by-step calculation:\n\n1.  **Initial state:**\n    *   Farm X: 55 goats\n    *   Farm Y: 45 goats\n\n2.  **Go goats sold from Farm X:**\n    *   Sold: 10 goats\n    *   Remaining in Farm X: $55 - 10 = 45$ goats\n\n3.  **Go goats sold from Farm Y:**\n    *   Sold: Twice the number sold from Farm X, which is $2 \\times 10 = 20$ goats.\n    *   Remaining in Farm Y: $45 - 20 = 10$ goats\n\n4.  **Total goats remaining:**\n    *   Total: (Go goats in Farm X) + (Go goats in Farm Y)\n    *   Total: $45 + 10 = 55$\n\n#### 55",
+          "steps": 202,
+          "short_steps": 202,
+          "eos": true,
+          "parsed": "55",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "448",
+      "gold": "539",
+      "modes": {
+        "fixed": {
+          "text": "Here is the step-by-step calculation:\n\n1.  **Calculate the cost per sneaker:**\n   The total cost for 48 sneakers was $\\$576$.\n   Cost per sneaker = Total cost / Total number of sneakers\n   Cost per sneaker = $576 / 48 = \\$14$ per sneaker.\n\n2.  **Calculate the revenue from the first sale (Monday):**\n   The salesman sold 17 pairs for $\\$20$ each.\n   Revenue from Monday = $17 \\times \\$20 = \\$340$.\n\n3.  **Determine the remaining number of sneakers:**\n   Total sneakers - Sneakers sold on Monday = Remaining sneakers\n   $48 - 17 = 30$ sneakers.\n\n4.  **Calculate the revenue from the remaining sales:**\n   The remaining 30 sneakers were sold for $\\$25$ each.\n   Revenue from other sales = $30 \\times \\$25 = \\$750$.\n\n5.  **Calculate the total revenue:**\n   Total Revenue = Revenue from Monday + Revenue from other sales\n   Total Revenue = $\\$340 + \\$750 = \\$1040$.\n\n6.  **Calculate the total profit:**\n   Profit = Total Revenue - Initial Cost\n   Profit = $\\$1040 - \\$576$\n   Profit = \\$416.\n\n***Alternative Method (Using Unit Profit):***\n\n*   **Profit from the first 17 pairs:**\n    *   Cost of 17 pairs: $17 \\times \\$14 = \\$290$\n    *  Revenue from these 17: $\\$340$\n    *  Profit from these: $340 - 290 = \\$150$\n*   **Profit from the remaining 30 pairs:**\n    *  Cost of 30 pairs: $30 \\times \\$14 = \\$420$\n    *  Revenue from these: $\\$750$\n    *  Profit from these: $750 - 420 = \\$550$\n*  **Total Profit:** $150 + 550 = \\$750$ (Wait, this is incorrect because the initial cost was for *all* 48 items. Let's stick to the first method or adjust the second method to reflect the overall cost structure).\n\n**Revisiting the direct method (which is always the most reliable for overall profit):**\n\n*   Total Revenue: $\\$1040$\n*  Initial Cost: $\\$576$\n*  Profit: $1040 - 576 = 416$.\n\n#### 416",
+          "steps": 596,
+          "short_steps": 596,
+          "eos": true,
+          "parsed": "416",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "908",
+      "gold": "14",
+      "modes": {
+        "fixed": {
+          "text": "Here is the step-by-brief calculation:\n\n1.  **Find how many marbles Dean gives to Jamie:**\n   $\\frac{1}{5} \\times 30 = 6$ marbles.\n\n2.  **Determine the total number of marbles given away:**\n   $6 \\text{ (to Jamie)} + 10 \\text{ (to Donald)} = 16$ marbles.\n\n3.  **Calculate the remaining marbles for Dean:**\n   $30 \\text{ (initial)} - 16 \\text{ (given away)} = 16$ marbles.\n\nAlternatively, using subtraction sequentially:\n*   After giving to Jamie: $30 - 6 = 21$ marbles.\n*   After giving to Donald: $21 - 10 = 11$ marbles.\n\nWait, let me recheck the calculation for the first method:\n$30 - (6 + 10) = 30 - 16 = 11$.\n\nLet's re-check the first method's result:\n$30 - 16 = 11$.\n(My initial calculation in step 4 of the first method was incorrect. The correct result is 11).\n\n#### 11",
+          "steps": 274,
+          "short_steps": 274,
+          "eos": true,
+          "parsed": "11",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "516",
+      "gold": "375",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1.  **Calculate the total time in minutes:**\n   *   The fight has 5 rounds of 3 minutes each: $5 \\text{ rounds} \\times 3 \\text{ minutes/round} = 15 \\text{ minutes}$\n\n2.  **Calculate the total number of punches:**\n   *   Multiply the rate of punches per minute by the total time in minutes: $25 \\text{ punches/minute} \\times 15 \\text{ minutes} = 375$ punches\n\n#### 375",
+          "steps": 124,
+          "short_steps": 124,
+          "eos": true,
+          "parsed": "375",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "801",
+      "gold": "1240",
+      "modes": {
+        "fixed": {
+          "text": "Here is the breakdown of the calculation:\n\n1.  **Calculate the total number of students:**\n   *   Number of classes: 40\n   *   Average students per class: 25\n   *   Total students = $40 \\times 25 = 1000$ students\n\n2.  **Calculate the trees planted by students:**\n   *   Each student plants one tree.\n   *  Trees planted by students = $1000 \\times 1 = 1000$ trees\n\n3.  **Calculate the total number of teachers:**\n   *  Number of classes: 40\n*   Number of teachers per class: 3\n   *   Total teachers = $40 \\times 3 = 120$ teachers\n\n4.  **Calculate the trees planted by teachers:**\n   *  Each teacher plants 2 trees.\n   *  Trees planted by teachers = $120 \\times 2 = 240$ trees\n\n5.  **Calculate the total number of trees planted:**\n   *  Total trees = (Trees planted by students) + (Trees planted by teachers)\n   *  Total trees = 1000 + 240 = 1200\n\n#### 1200",
+          "steps": 280,
+          "short_steps": 280,
+          "eos": true,
+          "parsed": "1200",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "1225",
+      "gold": "3",
+      "modes": {
+        "fixed": {
+          "text": "Here is the step-by-step solution:\n\n**1. Determine the total number of treats:**\nThere are 5 people and each person gets 2 treats.\nTotal treats = $5 \\times 2 = 10$ treats.\n\n**2. Identify the total number of items made:**\nThe total number of treats is made by the sum of the cupcakes and the brownies.\nLet $C$ be the number of cupcakes and $B$ be the number of brownies.\n$$C + B = 10$$\n\n**3. Express the relationship between brownies and cupcakes:**\nCarly makes \"2 less than three times as many brownies as cupcakes.\"\n$$B = 3C - 2$$\n\n**4. Substitute the expression for $B$ into the total equation:**\nSubstitute $(3C - 2)$ for $B$ in the equation $C + B = 10$:\n$$C + (3C - 2) = 10$$\n\n**5. Solve for $C$ (the number of cupcakes):**\nSimplify the equation:\n$$3C - 2 + C = 10$$\n$$4C - 2 = 10$$\nAdd 2 to both sides:\n$$4C = 10 + 2$$\n$$4C = 12$$\nDivide by 4:\n$$C = \\frac{12}{4}$$\n$$C = 3$$\n\n**6. (Optional: Verification):**\nIf there are 3 cupcakes ($C=3$), the number of brownies is:\n$$B = 3(3) - 2 = 12 - 2 = 9$$\nTotal treats: $3 \\text{ (cupcakes)} + 9 \\text{ (browns)} = 12$. Wait, this does not match the required total of 10. Let's re-read the problem to ensure the interpretation of \"treats\" is correct.\n\n*The problem states: \"She makes 2 less than three times as many brownies as cupcakes. **Then** \"each person gets two treats.\"*\n\nThis implies that the total number of items Carly makes (cupcakes + brownies) must equal the total number of treats distributed (10). Let's re-check the algebra for $C+B=10$ and $B=3C-2$.\n\n$$C + (3C - 2) = 10$$\n$$4C - 2 = 10$$\n$$4C = 12$$\n$$C = 3$$\n\nIf $C=3$, then $B = 3(3) - 2 = 9 - 2 = 5$.\nCheck the total: $C + B = 3 + 5 = 5$.\nThis does not equal the required 10 treats.\n\nLet's re-read the setup: \"She makes $X$ cupcakes and $Y$ brownies. The total number of items is $X+Y$. This total must be 10.\"\n\nIf $C=3$ and $B=5$, the total is 5. This means the initial assumption that the total number of items made equals the number of treats distributed is likely incorrect, or the problem is structured differently.\n\n**Alternative Interpretation: The total number of items made is not directly related to the distribution of treats.**\n\nIf the problem implies that the *total* number of items (cupcakes + brownies) is the subject of the distribution:\nTotal items = $C + B$.\nIf $C=3$ and $B=5$, the total is 5. If 5 people get 2 treats each, that's 10 treats. This still doesn's work.\n\n**Let's assume the total number of items made ($C+B$) is equal to the total number of treats distributed (10).**\nIf $C=3$ and $B=5$, $C+B=5$. This doesn's work.\n\nLet's re-examine the equation $4C = 12$. This mathematical derivation is sound based on the setup:\n1. $C + B = 10$ (Total items = total treats)\n2. $B = 3C - 2$\n3. $C + (3C - 2) = 10 \\implies 4C = 12 \\implies C=3$.\n\nIf $C=3$, then $B=5$. Total items are $3+5=5$.\nIf the problem states that 10 treats are distributed, and only 5 items are made, this implies that some items are not counted as \"treats\" or that some treats are extra. However, in standard contest problems, the items",
+          "steps": 1024,
+          "short_steps": 1024,
+          "eos": false,
+          "parsed": "5",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "242",
+      "gold": "3",
+      "modes": {
+        "fixed": {
+          "text": "Here is the step-by-step calculation:\n\n1.  **Determine the number of pen pals remaining:**\n   Mike started with 5 and stopped corresponding with 2.\n   $5 - 2 = 3$ people he continues to write with.\n\n2.  **Determine the total number of letters Mike needs to write per person:**\n   Each person sends 2 letters per week. Since Mike responds in kind, he needs to write 2 responses for each of the 3 remaining people.\n   $3 \\text{ (people)} \\times 2 \\text{ (responses per person)} = 6 \\text{ letters per week}$.\n\n3.  **Determine the total number of pages to write:**\n   Each letter is 5 pages long.\n   $6 \\text{ letters} \\times 5 \\text{ pages/letter} = 30 \\text{ pages}$.\n\n4.  **Calculate the time required to write all pages in seconds:**\n   Mike writes 1 page in 6 minutes.\n   Total time in minutes: $30 \\text{ pages} \\times 6 \\text{ minutes/page} = 180 \\text{ minutes}$.\n\n   Alternatively, using the rate:\n   Time in seconds per page: $6 \\text{ minutes} \\times 60 \\text{ seconds/minute} = 360 \\text{ seconds/page}$.\n   Total time in seconds: $30 \\text{ pages} \\times 360 \\text{ seconds/page} = 10,800 \\text{ seconds}$.\n\n5.  **Convert the total time to hours:**\n   We use the minute calculation for simplicity:\n   Time in hours = $\\text{Total minutes} / 60$\n   Time in hours = $180 \\text{ minutes} / 60 \\text{ minutes/hour} = 3 \\text{ hours}$.\n\n    *Note on the ambiguity of the prompt: The prompt states that *each* of the 2 people who stopped being pen pals \"sends 2 letters a week.\" This usually implies that the remaining 4 people still send 2 letters each. However, the phrasing \"He stopped being penals with 2 people\" often implies that those two specific relationships ceased. If we strictly interpret \"a pen pal with 5 people\" and \"stopped being penals with 2,\" it leaves $5 - 2 = 3$ active relationships. If we assume the 2 former relationships were the *only* ones that stopped, we use 3. If we assume the total number of interactions is based on the original 5, and only 2 lines were dropped, we use 3. If we assume the 2 former partners were *the only* ones who stopped, we use 3. Let's re-read: \"He stopped being penals with 2 people.\" This means he is now penning with $5 - 2 = 3$ people. My initial calculation used 3. Let's check the alternative interpretation: If the 2 people who stopped were *the only* ones who stopped, then 3 people remain. If the prompt meant that only 2 specific relationships ended, we use 3. If it meant that the total number of *interactions* dropped by 2, it's still 3. The calculation based on 3 active relationships is the most logical interpretation.*\n\n    *Let's re-examine the phrasing: \"He stopped being penals with 2 people.\" This strongly suggests the current number of pen pals is $5 - 2 = 3$.*\n\n    *If the prompt intended for the 2 former partners to still send letters, it would have needed to specify that only the *quality* of the relationship changed, not the frequency of correspondence. Since it doesn's, we stick with 3 active relationships.*\n\n    *However, let's consider an alternative, common interpretation in competitive problem-setting: Perhaps the 2 people who stopped are now sending *zero* letters, and only the remaining 3 are active. This leads to 3 hours.*\n\n    *Let's try an alternative interpretation: Perhaps the 2 people who stopped were *part* of the 5, and now only 3 are left, but maybe the *old* 2 partners are still sending letters. This is too complex. Sticking to the most literal: 5 total options, 2 are gone, 3 remain.*\n\n    *Let's assume the intended scenario was that the 2 people who stopped are now silent, leaving 3 active relationships.*\n\n    *If the prompt intended to say: \"He is now penning with 2 people,\" the answer would be $2 \\times 2 \\times 5 \\text{ pages} =",
+          "steps": 1024,
+          "short_steps": 1024,
+          "eos": false,
+          "parsed": "5",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "1307",
+      "gold": "8",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1.  **Total number of tables:** 4\n2.  **Legs per table:** 4\n3.  **Total number of legs:** $4 \\text{ (tables)} \\times 4 \\text{ (legs/table)} = 16 \\text{ legs}$\n4.  **Screws needed per leg:** 2\n5.  **Total screws required:** $16 \\text{ legs} \\times 2 \\text{ screws/leg} = 32 \\text{ screws}$\n6.  **Screws remaining:** $40 \\text{ (available)} - 32 \\text{ (used)} = 16$\n\n#### 16",
+          "steps": 159,
+          "short_steps": 159,
+          "eos": true,
+          "parsed": "16",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "1057",
+      "gold": "24",
+      "modes": {
+        "fixed": {
+          "text": "Here is the step-by-step calculation:\n\n1.  **Determine the number of movies watched on Saturday:**\n   The number of movies watched on Saturday is 4.\n\n2.  **Determine the number of movies watched on Sunday:**\n   The number of movies watched on Sunday is half the number watched on Saturday:\n   Sunday movies = 4 \\div 2 = 2 movies.\n\n3.  **Determine the total movies watched in one month (one weekend):**\n   Total weekly movies = (Movies on Saturday) + (Movies on Sunday)\n   Total weekly movies = 4 + 2 = 6 movies.\n\n4.  **Determine the total number of movies watched in 4 weeks:**\n   Total movies over 4 weeks = (Movies per week) $\\times$ 4\n   Total movies = 6 $\\times$ 4 = 24 movies.\n\n**Answer:**\n24",
+          "steps": 197,
+          "short_steps": 197,
+          "eos": true,
+          "parsed": "24",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "293",
+      "gold": "83",
+      "modes": {
+        "fixed": {
+          "text": "Here is the step-by-step calculation:\n\n**1. Determine the initial scores after 3 rounds:**\n\n*   **Mike's score:** 21 points.\n*   **Jim's score:** 3 points less than Mike: $21 - 3 = 18$ points.\n*   **Tony's score:** 2 times the amount of Mike's score: $2 \\times 21 = 42$ points.\n\n**2. Determine the points awarded in the fourth round (based on the rule: 1 extra point if the current score is over 20):**\n\n*   **Mike:** Current score is 21. Since $21 > 20$, Mike gets an extra point.\n    *   New score for Mike: $21 + 1 = 22$ points.\n*   **Jim:** Current score is 18. Since $18$ is not greater than 20, Jim gets no extra point.\n    *   Final score for Jim: 18 points.\n*   **Tony:** Current score is 42. Since $42 > 20$, Tony gets an extra point.\n    *   New score for Tony: $42 + 1 = 43$ points.\n\n**3. Calculate the total points:**\n\nTotal points = (Mike's final score) + (Jim's final score) + (Tony's final score)\nTotal points = $22 + 18 + 43$\nTotal points = 60 + 3 = 63\n\n#### 63",
+          "steps": 351,
+          "short_steps": 351,
+          "eos": true,
+          "parsed": "63",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "1152",
+      "gold": "12",
+      "modes": {
+        "fixed": {
+          "text": "Here is the step-by-step calculation:\n\n1.  **Determine the probability for the first ticket ($P_1$):**\n    The chance for the first ticket to win is given as 20% or 0.20.\n    $$P(\\text{Ticket 1 wins}) = 0.20$$\n\n2.  **Determine the probability for the second ticket ($P_2$):**\n    The second ticket is \"three times more likely\" to win than the first ticket.\n    $$P(\\text{Ticket 2 wins}) = 3 \\times P(\\text{Ticket 1 wins})}$$\n    $$P_2 = 3 \\times 0.20 = 0.60$$\n\n3.  **Calculate the probability of both events happening:**\n    Since the purchase and outcome of the two tickets are independent events, the probability that both events occur is the product of their individual probabilities:\n    $$P(\\text{Both win}) = P(\\text{Ticket 1 wins}) \\times P(\\text{Ticket 2 wins})$}$$\n    $$P(\\text{Both win}) = 0.20 \\times 0.60}$$\n    $$P(\\text{Both win}) = 0.12$$\n\n4.  **Convert the result to a percentage:**\n    To convert the decimal to a percentage, multiply by 100:\n    $$0.12 \\times 100 = 12\\%$$\n\n#### 12.0",
+          "steps": 331,
+          "short_steps": 331,
+          "eos": true,
+          "parsed": "12.0",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "357",
+      "gold": "2",
+      "modes": {
+        "fixed": {
+          "text": "Here is the breakdown of the costs:\n\n1.  **Cost per person/item:**\n    *   Mini-golf: $\\$5$ per person\n    *   Arcade tokens: $\\$0.50$ per person (assuming each person gets one set of tokens to try something or just for a small allowance, as the requirement is \"for each person\" to have tokens, but since the goal is to see how many friends can be included, we'll calculate the per-person cost based on the activities required *per person*).\n    *   Go-karts: $\\$10$ per ride. Since each person needs to ride twice, the cost for one person is $2 \\times \\$10 = \\$20$.\n\n2.  **Total cost per invited person:**\n    *   Cost for mini-golf: $\\$5$\n    *   Cost for go-karts (two rides): $\\$20$\n    *   Cost for arcade tokens (let's assume a small, consistent cost for tokens for each person, say $\\$0.25$ for a small amount of tokens): $\\$0.25$\n    *   Total cost per invited person: $\\$5 + \\$20 + \\$0.25 = \\$2.50$\n\n    *Note: The prompt states \"each person gets to use the mini-golf course,\" and \"each person rides the go-karts twice.\" It also requires \"5 arcade tokens\" for the *entire group* or perhaps one set of tokens for each person. Given the ambiguity, the most straightforward interpretation is that each person must be afforded the cost of their share of the activities.*\n\n    Let's re-evaluate the constraints based on the wording:\n    *   **Mini-golf:** Each person plays one round: $\\$5$ per person.\n    *   **Go-karts:** Each person rides twice: $2 \\times \\$10 = \\$20$ per person.\n    *  **Arcade Tokens:** \"They need to have $5$ tokens.\" This is likely a fixed cost for the *entire group* or perhaps just one set of tokens for the group. If it's just one set of tokens for the group, it's a fixed cost of $\\$5$.\n\n    **Revised Calculation (Assuming the $\\$5$ for tokens is a one-time cost for the group):**\n\n    *   Cost per person (Mini-golf + Rides): $\\$5 \\text{ (golf)} + \\$20 \\text{ (rides)} = \\$20$\n    *  Remaining budget after initial fixed costs: $\\$90 - \\$5 \\text{ (tokens)} = \\$85$\n    *  How many people can be accommodated by the remaining budget?\n    *  Number of people = $\\text{Remaining Budget} / \\text{Cost per person}$\n    *  Number of people = $\\$85 / \\$20$\n    *  Number of people = 4.25\n\n    Since you cannot invite a fraction of a person, we must round down.\n\n    #### 4\n\n    \n    *If we assume the $\\$5$ for tokens is required *per person* (which is less common but possible):*\n    *   Cost per person: $\\$5 \\text{ (golf)} + \\$10 \\text{ (ride 1)} + \\$10 \\text{ (ride 2)} + \\$5 \\text{ (tokens)} = \\$5 + 10 + 10 + 5 = \\$50$\n    *   Number of people: $\\$90 / \\$50 = 1.8$ (Round down to 1 person). This seems unlikely given the phrasing.\n\n    Using the first interpretation ( the $\\$5$ for tokens is a single, one-time item for the group):\n\n    The number of friends (in addition to Morgan, who is already included) is 4.\n\n    **Final Answer based on the most logical interpretation:**\n    The total number of people invited (including Morgan) is $1 \\text{ ( Morgan)} + 4 \\text{ (friends)} = 5$.\n    Let's re-check the calculation based on the prompt asking \"how many friends can she invite\" (implying friends *in addition* to herself).\n\n    If $N$ is the number of friends:\n    Total people = $1 + N$.\n    Total budget: $(1 + N) \\times (\\$5 + \\$20) + \\$5 \\text{ (tokens)} \\le \\$90$\n    $(1 + N) \\times \\$20 + \\$5 \\le \\$90$\n    $(1 + N) \\times 20 \\le 85$\n    $1 + N \\le 4.",
+          "steps": 1024,
+          "short_steps": 1024,
+          "eos": false,
+          "parsed": "4",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "297",
+      "gold": "55",
+      "modes": {
+        "fixed": {
+          "text": "Here is the breakdown of Sam's sales:\n\n1.  **Total Target:** 120 crates\n2.  **Sales from the weekend (Sunday and Saturday):** 20 crates\n3.  **Sales from the week of work:**\n    *   Tuesday: 15 crates\n    *   Wednesday: 12 crates\n    *   Thursday: 18 crates\n    *   Total of these sales: $15 + 12 + 18 = 46$ crates\n\n4.  **Total Sales for the week:**\n    *   Total Sales = ( Sales from the weekend) + (Sales from the week)\n    *   Total Sales = $20 + 46 = 66$ crates\n\n5.  **Difference from the target:**\n    *   Difference = Target - Actual Sales\n    *   Difference = $120 - 66 = 50$\n\nThe difference is 50 crates.\n\n#### 50",
+          "steps": 215,
+          "short_steps": 215,
+          "eos": true,
+          "parsed": "50",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "312",
+      "gold": "32",
+      "modes": {
+        "fixed": {
+          "text": "Here is the step-by-step calculation:\n\n1.  **Determine the age of Quinn:**\n   Quinn's age is given as 30.\n\n2.  **Determine the age of Jane:**\n   Jane is 3 years younger than Quinn.\n   Age of Jane = Age of Quinn - 3 years = 30 - 3 = 26 years.\n\n3.  **Determine the age of Trent:**\n   Trent is 5 years older than Jane.\n   Age of Trent = Age of Jane + 5 years = 26 + 5 = 31 years.\n\n#### 31",
+          "steps": 137,
+          "short_steps": 137,
+          "eos": true,
+          "parsed": "31",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "339",
+      "gold": "160",
+      "modes": {
+        "fixed": {
+          "text": "Here is the step-by-step calculation:\n\n1.  **Determine the number of animals of each type:**\n    Let $C$ be the number of chickens and $F$ be the number of cows.\n    We know that the total number of animals is 60:\n    $$C + F = 60$$\n    We are also told that there are twice as many chickens as cows:\n    $$C = 2F$$\n    Substitute the second equation into the first one:\n    $$2F + F = 60$$\n    $$3F = 60$$\n    $$F = 60 \\div 3 = 20$$\n    So, there are 20 cows.\n    Now, find the number of chickens:\n    $$C = 2 \\times 20 = 40$$\n    There are 40 chickens. (Check: $40 + 20 = 60$ animals total. Correct.)\n\n2.  **Determine the legs for each type of animal:**\n    *   Cows have 2 legs each.\n    *   Chickens have 2 legs each.\n\n3.  **Calculate the total number of legs:**\n    *   Legs from cows: $20 \\text{ cows} \\times 2 \\text{ legs/cow} = 40$ legs\n    *   Legs from chickens: $40 \\text{ chickens} \\times 2 \\text{ legs/chicken} = 80$ legs\n    *   Total legs: $40 + 80 = 140$\n\n#### 140",
+          "steps": 358,
+          "short_steps": 358,
+          "eos": true,
+          "parsed": "140",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "183",
+      "gold": "2",
+      "modes": {
+        "fixed": {
+          "text": "Here is the breakdown of the time taken by each team:\n\n**Team 1 (Well-rounded Team):**\nEach member takes exactly 55 seconds.\nTotal time for Team 1 = $4 \\times 55 \\text{ seconds} = 220 \\text{ seconds}$.\n\n**Team 2 (Less well-rounded Team):**\nThe first runner takes 60 seconds.\nThe subsequent runners run 3 seconds faster each time.\n*   Runner 1: 60 seconds\n*   Runner 2: $60 - 3 = 57$ seconds\n*   Runner 3: $57 - 3 = 54$ seconds\n*   Runner 4: $54 - 3 = 51$ seconds\n\nThe total time for Team 2 is the sum of these times:\nTotal time for Team 2 = $60 + 57 + 54 + 51$\nTotal time for Team 2 = 220 seconds.\n\n**Re-Checking the Problem Statement and Calculation:**\n\nLet's re-examine the premise of the problem. If the calculation above is correct, the teams are tied. Let's ensure the calculation of the Team 2 times is correct:\n$60 + 57 = 137$\n$137 + 54 = 267$\n$267 + 51 = 318$ seconds.\n\nLet's re-calculate the sum:\n$60 + 57 = 137$\n$137 + 54 = 197$\n$197 + 51 = 248$ seconds.\n\nLet's re-check the manual addition:\n$60 + 57 = 137$\n$137 + 54 = 197$\n$197 + 51 = 248$ seconds.\n\nLet's check the previous calculation:\n$60 + 57 = 137$ (Correct)\n$137 + 54 = 197$ (Error in initial calculation: $137 + 54 = 197$, not 197)\n$197 + 51 = 248$\n\nLet's re-check the initial calculation of 220 seconds for Team 1:\n$4 \\times 55 = 220$. (Correct)\n\nLet's re-check the initial calculation for Team 2:\nIf the total time is 248 seconds, the difference is:\n$248 - 220 = 5$ seconds.\n\nIf the problem intended for the teams to have a clear winner, perhaps the description of Team 2's times was intended to lead to a different result. However, based strictly on the provided text:\n\n*   Team 1 Time: 220 seconds\n*   Team 2 Time: 248 seconds\n\nTeam 1 is faster. The question asks \"how many seconds will the **faster** team win by\".\n\nDifference = Team 2 Time - Team 1 Time = $248 - 220 = 5$ seconds.\n\nSince Team 1 is faster, Team 1 wins by 5 seconds.\n\n---\n*Self-Correction/Re-reading the prompt: \"How many seconds will the **faster** team win by?\"*\n\nThe faster team is Team 1.\n\nThe amount of time the faster team wins is:\nTime taken by Team 2 - Time taken by Team 1 = $248 - 220 = 5$ seconds.\n\nIf the question is asking \"how much more time does the *other* team (Team 2) take than the *other* team (Team 1)?\", it's asking for the magnitude of the difference.\n\nThe faster team (Team 1) wins by 5 seconds.\n\n5",
+          "steps": 875,
+          "short_steps": 875,
+          "eos": true,
+          "parsed": "5",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "1110",
+      "gold": "60",
+      "modes": {
+        "fixed": {
+          "text": "Here is the step-by-step calculation:\n\n1.  **Total distance to be covered:** 9,300 miles\n2.  **Current plan for daily hiking:** $2 \\text{ days/week} \\times 125 \\text{ miles/day} = 250 \\text{ miles per week}$ (This interpretation is likely incorrect based on the context of \"twice a day\" for the month).\n3.  **Calculate the current daily distance under the proposed plan:**\n    *   If she hikes 125 miles twice a day, the current daily distance is: $2 \\times 125 \\text{ miles} = 250 \\text{ miles per day}$.\n4.  **Determine the number of days in June:** June has 30 days.\n5.  **Calculate the total distance covered with the current plan:**\n    *   $30 \\text{ days} \\times 250 \\text{ miles/day} = 7,500 \\text{ miles}$\n6.  **Determine the remaining distance to be hiked:**\n    *   $9,300 \\text{ miles (total)} - 7,500 \\text{ miles (current plan)} = 1,800 \\text{ miles}$\n7.  **Calculate the required increase in daily hiking distance:**\n    *   Divide the remaining distance by the number of days in the month: $\\frac{1,800 \\text{ miles}}{30 \\text{ days}} = 60 \\text{ miles per day}$\n    *   This represents the *extra* distance needed *in addition* to the current daily routine.\n    *   The new required daily hike is: $250 \\text{ miles (current)} + 60 \\text{ miles} = 350 \\text{ miles per day}$.\n    *   The question asks \"how much *more* in addition to the current plan\" is needed.\n\n    *   *Alternative (and simpler) approach focusing only on the deficit:*\n    *   The total distance needed per day is: $\\frac{9,300 \\text{ miles}}{30 \\text{ days}} = 310 \\text{ miles per day}$.\n    *   The current planned daily distance is: $2 \\times 125 = 250 \\text{ miles per day}$.\n    *   The difference (the amount needed *more* per day) is: $310 - 250 = 110 \\text{ miles}$.\n\n    *   *Verification using the first method:* If the new daily hike is $310$ miles, the total is $310 \\times 30 = 9,300$. The amount of the *additional* portion is $9,300 - (250 \\times 30) = 9,300 - 7,500 = 1,800$. Divided by 30 days is $60$ miles/day. This is the amount of the *extra* hike needed on top of the existing $250$ miles.\n\n    *   Let's re-read the prompt: \"How much more must they hike *in addition* to the current plan?\"\n    *   The required hike is 310 miles/day. The current plan is 250 miles/day.\n    *   The difference is $310 - 250 = 110$ miles.\n\n    *   *Let's check the wording of the initial calculation of the required hike:*\n    *   If the required hike is 310 miles/day, and the current plan is 250 miles/day, the amount of the *additional* hike is $310 - 250 = 110$.\n\n    *   *Re-checking the initial calculation of the \"extra\" needed:*\n    *   The total distance gap is $9,300 - 7,500 = 1,800$ miles.\n    *   The amount of this gap that needs to be distributed evenly over 30 days is $1,800 / 30 = 60$ miles/day.\n    *   This means the *total* hike on the 31st day (and all other days) must be $250 + 60 = 350$ miles.\n    *   If the required daily hike is 310 miles, and the current is 250, the difference is $310 - 250 = 110$.\n\n",
+          "steps": 1024,
+          "short_steps": 1024,
+          "eos": false,
+          "parsed": "110",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "1100",
+      "gold": "5",
+      "modes": {
+        "fixed": {
+          "text": "Here is the breakdown of the calculation:\n\n1.  **Calculate the total time per day in minutes:**\n    *   Lunch: 30 minutes\n    *   Breaks: $2 \\times 15 \\text{ minutes} = 30$ minutes\n    *   Total time per day: $30 + 30 = 60$ minutes (or 1 hour)\n\n2.  **Calculate the total time for 5 days in minutes:**\n    *   Total time: $60 \\text{ minutes/day} \\times 5 \\text{ days} = 300$ minutes\n\n3.  **Convert the total time to hours:**\n    *   Since there are 60 minutes in an hour: $\\frac{300 \\text{ minutes}}{60 \\text{ minutes/hour}} = 5$ hours\n\nAlternatively, using hours from the start:\n*   Lunch: $30 \\text{ min} = 0.5$ hours\n*   Breaks per day: $2 \\times 15 \\text{ min} = 30 \\text{ min} = 0.5$ hours\n*   Total time per day: $0.5 + 0.5 = 1$ hour\n*   Total time for 5 days: $1 \\text{ hour/day} \\times 5 \\text{ days} = 5$ hours\n\n#### 5",
+          "steps": 311,
+          "short_steps": 311,
+          "eos": true,
+          "parsed": "5",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "254",
+      "gold": "84",
+      "modes": {
+        "fixed": {
+          "text": "Here is the step-by-the-step calculation:\n\n1.  **Determine how many times Mitchel went down the slide:**\n   Mitchel went down the slide 30 times.\n\n2.  **Determine how many times Anne went down the slide:**\n   Anne went down 20% less than Mitchel.\n   *   Calculate the reduction: $0.20 \\times 30 = 6$ times.\n   *   Subtract this amount from Mitchel's total: $30 - 6 = 24$ times.\n   *   Alternatively, if Anne is 20% less, she goes down $100\\% - 20\\% = 90\\%$ of Mitchel's trips: $0.90 \\times 30 = 24$ times.\n   *   So, Anne went down 24 times.\n\n3.  **Determine how many times Robert went down the slide:**\n   Robert went down 4 times as many times as Anne.\n   *   Multiply Anne's trips by 4: $24 \\times 4 = 96$.\n\n**Answer:**\n96",
+          "steps": 254,
+          "short_steps": 254,
+          "eos": true,
+          "parsed": "96",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "78",
+      "gold": "6",
+      "modes": {
+        "fixed": {
+          "text": "Here is the breakdown of the costs for buying 18 flowers in different ways:\n\n**Option 1: Buying using the package of 3**\n*   To get 18 flowers, Vincent needs to buy $18 \\div 3 = 6$ packages.\n*   Cost per package: $\\$2.50$\n*   Total cost: $6 \\times \\$2.50 = \\$15.00$\n\n**Option 2: Buying using the package of 2**\n*   To get 18 flowers, he needs to buy $18 \\div 2 = 9$ packages.\n*   Cost per package: $\\$1.00$\n*   Total cost: $9 \\times \\$1.00 = \\$9.00$\n\n**Comparison and Savings:**\n*   The cheaper option is Option 2, costing $\\$9.00$.\n*   The more expensive option is Option 1, costing $\\$15.00$.\n*   Savings = ( Cost of Option 1) - (Cost of Option 2)\n*   Savings = $15.00 - 9.00 = 5.00$\n\nThe amount of money Vincent saves is 5.00.\n\n#### 5.00",
+          "steps": 280,
+          "short_steps": 280,
+          "eos": true,
+          "parsed": "5.00",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "878",
+      "gold": "5",
+      "modes": {
+        "fixed": {
+          "text": "Here is the step-by-step solution:\n\n1.  **Determine the number of glasses Micah and Mitchell sold together:**\n   Total glasses sold by Julie and the two boys is 32.\n   Glasses sold by Julie = 14.\n   Glasses sold by the two boys combined = $32 - 14 = 12$ glasses.\n\n2.  **Determine how many glasses each boy sold:**\n   Since Micah and Mitchell sold an equal number of glasses, each boy sold:\n   $12 \\div 2 = 6$ glasses.\n   So, Micah sold 6 glasses.\n\n3.  **Calculate the difference between Julie's sales and Micah's sales:**\n   Julie sold 14 glasses.\n   Mic (sold 6) - Julie (sold 14) = $14 - 6 = 10$ glasses.\n\n    *Wait, the question asks: \"How many more did Julie sell than Micah?\"*\n   Difference = (Julie's sales) - (Mic's sales)\n   Difference = $14 - 6 = 10$.\n\n    *Let's re-check the calculation based on the prompt's request:*\n    Julie sold 14.\n    Mic sold 6.\n    $14 - 6 = 10$.\n\n    *Alternative check: If the question meant \"how many more did Micah sell than Julie,\" it would be $6 - 14 = -4$ (or 4 less). Since it asks how much more Julie sold, we use Julie's value as the starting point.*\n\n    *Let's re-read the prompt to ensure I didn'm misinterpreting who is who:*\n    *Julie sold 14. The two boys (Mic and Mitchell) sold an equal amount.*\n    *Total sold: 32.*\n    *Boys combined: $32 - 14 = 12$.*\n    *Each boy (Mic and Mitchell) sold: $12 \\div 2 = 6$.*\n    *Question: How many more did Julie (14) sell than Micah (6)?*\n    $14 - 6 = 10$.\n\n    *Self-Correction/Double Check: If the question intended to ask about the *total* of the two boys, it would be $14 - 6 = 8$. But it specifically asks about Micah.*\n\n    *Let's assume the initial interpretation of the sales distribution is correct.*\n\n    *Julie sold 14. Micah sold 6. Difference is 10.*\n\n    *Wait, let's re-read the prompt one final time to ensure I didn'm misinterpreting the sales distribution. Did the prompt imply that Micah and Mitchell sold *only* the remaining glasses? Yes, \"Julie sold 14 and the two boys sold an equal number of glasses.\"*\n\n    *If the total of 32 is correct, and Julie is 14, the remaining 12 must be split by two boys. Micah sells 6.*\n\n    *If the question meant to ask \"How many more did Micah sell than Julie?\", the answer would be -10 or 10 less.*\n    *If the question is strictly \"How many more did Julie sell than Micah?\", the answer is 10.*\n\n    *Let's check the possibility that the initial calculation of the difference was wrong in my head:*\n    Julie (14) - Micah (6) = 10.\n\n    *This seems correct based on the setup.*\n\n    *However, often in these types of problems, the phrasing might imply that the *entire* remaining amount was for just one boy or that the initial numbers might lead to a different interpretation. Let's assume the standard interpretation is correct.*\n\n    *Let's try an alternative interpretation: Perhaps the 32 glasses were sold by Julie, Micah, and Mitchell, and the remaining amount was just for Micah and Mitchell, but not necessarily equal to each other, but that contradicts the prompt. Sticking to the prompt: Julie (14), Boys (equal).*\n\n    *If the total of 32 is correct, and the sales are as calculated, the answer is 10.*\n\n    *Let's re-read the prompt one final time to see if I missed a common trap. \"Julie sold 14 and the two boys sold an equal number of glasses.\"*\n\n    *If the total of 32 is correct, and the sales are 14, 6, and 6, the difference is 10.*\n\n    *If the problem intended for the boys to have sold the *same amount as Julie*, then $32 - 14 = 1",
+          "steps": 1024,
+          "short_steps": 1024,
+          "eos": false,
+          "parsed": "1",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "829",
+      "gold": "14000",
+      "modes": {
+        "fixed": {
+          "text": "Here is the breakdown of the production:\n\n1.  **Total Monthly Production Goal:** 50,000 bars\n2.  **Production in Week 1:** 8,000 bars\n3.  **Production in Week 2:** Half of Week 1 production: $8,000 / 2 = 4,000$ bars\n4.  **Production in Week 3:** Three times the production of Week 1: $3 \\times 8,000 = 24,000$ bars\n\n**Current Total Production (Weeks 1-3):**\n$8,000 + 4,000 + 24,000 = 36,000$ bars\n\n**Remaining Production Needed for the Month:**\n$50,000 \\text{ (Total Goal)} - 36,000 \\text{ (Produced)} = 11,000$ bars\n\nSince the problem asks \"how much does he produce the fourth week\" without providing any further relationship or pattern for the subsequent weeks, we must assume that the remaining amount of the month's production is allocated to the fourth week to meet the overall goal of 50,000 bars.\n\nTherefore, the production for the fourth week is the difference needed to reach the monthly target.\n\n**Production for Week 4:** $11,000$\n\n#### 11000",
+          "steps": 318,
+          "short_steps": 318,
+          "eos": true,
+          "parsed": "11000",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "441",
+      "gold": "80",
+      "modes": {
+        "fixed": {
+          "text": "Here is the breakdown of the beads each sister has:\n\n**1. Calculate the number of beads for each sister:**\n\n*   **Beads per pack:** 20\n\n*   **Elizabeth's beads:**\n    *   Red: $1 \\text{ pack} \\times 20 \\text{ beads/pack} = 20$ beads\n    *   Clear: $2 \\text{ packs} \\times 20 \\text{ beads/pack} = 40$ beads\n    *   Total for Elizabeth: $20 + 40 = 60$ beads\n\n*   **Margareth's beads:**\n    *   Blue: $3 \\text{ packs} \\times 20 \\text{ beads/pack} = 60$ beads\n    *   Red: $4 \\text{ packs} \\times 20 \\text{ beads/pack} = 80$ beads\n    *   Total for Margareth: $60 + 80 = 160$ beads\n\n**2. Determine the difference in beads:**\n\n*   Difference = (Margareth's beads) - (Elizabeth's beads)\n    *   Difference = $160 - 60 = 100$\n\n**Answer:** Margareth has more beads than Elizabeth. The difference is 100.\n\n####100",
+          "steps": 298,
+          "short_steps": 298,
+          "eos": true,
+          "parsed": "100",
+          "correct": false
+        }
+      }
+    }
+  ],
+  "execution": {
+    "device": "cuda:0",
+    "workers": 1,
+    "torch": "2.12.0a0+git78258b9",
+    "gpu": "AMD Instinct MI250X / MI250",
+    "hip": "7.14.60850",
+    "shards": 8
+  },
+  "ablation": {
+    "name": "fa24",
+    "skipped": [
+      24
+    ],
+    "distilled": [],
+    "muted_residual": null,
+    "depth": 34
+  },
+  "strict_final_correct": {
+    "fixed": 11
+  },
+  "study_arm": "fa24"
+}

@@ -1,0 +1,4162 @@
+{
+ "stats": {
+  "W0": {
+   "n": 96,
+   "correct": 48,
+   "unresolved": 4,
+   "truncated": 7,
+   "mean_tokens": 536.8020833333334,
+   "median_tokens": 365.0
+  },
+  "W8": {
+   "n": 96,
+   "correct": 48,
+   "unresolved": 6,
+   "truncated": 7,
+   "mean_tokens": 577.8125,
+   "median_tokens": 362.5
+  },
+  "own-gdn": {
+   "n": 96,
+   "correct": 58,
+   "unresolved": 3,
+   "truncated": 4,
+   "mean_tokens": 531.8541666666666,
+   "median_tokens": 374.5
+  },
+  "own-kv": {
+   "n": 96,
+   "correct": 50,
+   "unresolved": 5,
+   "truncated": 6,
+   "mean_tokens": 509.96875,
+   "median_tokens": 371.0
+  }
+ },
+ "pairs": {
+  "own-gdn vs W8": {
+   "n": 96,
+   "left_correct": 58,
+   "right_correct": 48,
+   "wins": 21,
+   "losses": 11,
+   "delta": 0.10416666666666667,
+   "paired_bootstrap95": [
+    -0.010416666666666666,
+    0.21875
+   ],
+   "mcnemar_exact_p": 0.11018416518345475,
+   "gained_ids": [
+    4454,
+    5212,
+    6628,
+    2640,
+    719,
+    3526,
+    1850,
+    3438,
+    3627,
+    2570,
+    5272,
+    5025,
+    481,
+    3044,
+    2717,
+    4118,
+    7067,
+    5975,
+    5978,
+    78,
+    4393
+   ],
+   "lost_ids": [
+    3344,
+    6282,
+    4083,
+    7377,
+    7437,
+    4495,
+    6632,
+    1708,
+    6842,
+    1140,
+    799
+   ],
+   "new_truncations": 3,
+   "resolved_truncations": 6
+  },
+  "own-kv vs W8": {
+   "n": 96,
+   "left_correct": 50,
+   "right_correct": 48,
+   "wins": 17,
+   "losses": 15,
+   "delta": 0.020833333333333332,
+   "paired_bootstrap95": [
+    -0.09375,
+    0.13541666666666666
+   ],
+   "mcnemar_exact_p": 0.860050065908581,
+   "gained_ids": [
+    5212,
+    6628,
+    3673,
+    2640,
+    719,
+    953,
+    3526,
+    1850,
+    2570,
+    481,
+    3044,
+    3956,
+    2717,
+    1431,
+    5654,
+    78,
+    4393
+   ],
+   "lost_ids": [
+    3344,
+    6282,
+    7356,
+    4083,
+    7377,
+    5977,
+    1893,
+    2630,
+    7437,
+    2607,
+    2405,
+    4495,
+    1708,
+    6842,
+    122
+   ],
+   "new_truncations": 5,
+   "resolved_truncations": 6
+  },
+  "own-gdn vs own-kv": {
+   "n": 96,
+   "left_correct": 58,
+   "right_correct": 50,
+   "wins": 16,
+   "losses": 8,
+   "delta": 0.08333333333333333,
+   "paired_bootstrap95": [
+    -0.010416666666666666,
+    0.1875
+   ],
+   "mcnemar_exact_p": 0.15158963203430176,
+   "gained_ids": [
+    4454,
+    7356,
+    5977,
+    1893,
+    2630,
+    3438,
+    2607,
+    3627,
+    2405,
+    5272,
+    5025,
+    4118,
+    122,
+    7067,
+    5975,
+    5978
+   ],
+   "lost_ids": [
+    3673,
+    953,
+    6632,
+    3956,
+    1431,
+    5654,
+    1140,
+    799
+   ],
+   "new_truncations": 4,
+   "resolved_truncations": 6
+  }
+ },
+ "rows": {
+  "W0": {
+   "861": {
+    "answer": "160",
+    "gold": "160",
+    "correct": true,
+    "key": "e97a008e5abe20cc",
+    "evidence": "#### 160",
+    "tokens": 282,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "2071": {
+    "answer": "22",
+    "gold": "22",
+    "correct": true,
+    "key": "dce99d5f7030e7d1",
+    "evidence": "Push-ups = $(44 / 10) \\times 5 = 22$.",
+    "tokens": 2048,
+    "eos": false,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "4454": {
+    "answer": "600",
+    "gold": "960",
+    "correct": false,
+    "key": "b0bac96f43dcca2a",
+    "evidence": "#### 600",
+    "tokens": 278,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "6660": {
+    "answer": "50",
+    "gold": "50",
+    "correct": true,
+    "key": "41dba96e760310a5",
+    "evidence": "#### 50",
+    "tokens": 536,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "874": {
+    "answer": "6",
+    "gold": "300",
+    "correct": false,
+    "key": "2641f2fcb14dbdd8",
+    "evidence": "#### 6",
+    "tokens": 183,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "333": {
+    "answer": "94",
+    "gold": "22",
+    "correct": false,
+    "key": "4a72736cf62f599a",
+    "evidence": "#### 94",
+    "tokens": 392,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "4419": {
+    "answer": "4",
+    "gold": "4",
+    "correct": true,
+    "key": "aed9c80890b92b20",
+    "evidence": "#### 4",
+    "tokens": 451,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "191": {
+    "answer": "96",
+    "gold": "96",
+    "correct": true,
+    "key": "cfad6978e3c825c3",
+    "evidence": "After 3 weeks, there will be 64 weasels and 32 rabbits left.",
+    "tokens": 394,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "103": {
+    "answer": "278",
+    "gold": "258",
+    "correct": false,
+    "key": "429d30f3a2de8229",
+    "evidence": "#### 278",
+    "tokens": 291,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "3344": {
+    "answer": null,
+    "gold": "26",
+    "correct": false,
+    "key": "251885d67f2e0863",
+    "evidence": "Number of Quarters = $6.48 / $0.25 = 25.92.",
+    "tokens": 2048,
+    "eos": false,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "6282": {
+    "answer": "12",
+    "gold": "21",
+    "correct": false,
+    "key": "76d0e81dac41a4e2",
+    "evidence": "#### 12",
+    "tokens": 541,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "3445": {
+    "answer": "7",
+    "gold": "10",
+    "correct": false,
+    "key": "85bca56e4ec79c14",
+    "evidence": "#### 7",
+    "tokens": 450,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "5246": {
+    "answer": "86",
+    "gold": "171",
+    "correct": false,
+    "key": "344f60a011bff1d6",
+    "evidence": "#### 86",
+    "tokens": 372,
+    "eos": true,
+    "gpu": "AMD Radeon AI PRO R9700"
+   },
+   "903": {
+    "answer": "145",
+    "gold": "119",
+    "correct": false,
+    "key": "b104561101a2e2d2",
+    "evidence": "####145",
+    "tokens": 267,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "5212": {
+    "answer": "32",
+    "gold": "32",
+    "correct": true,
+    "key": "aab786503d588c9d",
+    "evidence": "#### 32",
+    "tokens": 236,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "6017": {
+    "answer": "400000",
+    "gold": "600000",
+    "correct": false,
+    "key": "5c027eb683b7d9d0",
+    "evidence": "#### 400,000",
+    "tokens": 380,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "7356": {
+    "answer": "108",
+    "gold": "57",
+    "correct": false,
+    "key": "af6c4ade01d50c18",
+    "evidence": "#### 108",
+    "tokens": 562,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "4083": {
+    "answer": "2.3",
+    "gold": "3",
+    "correct": false,
+    "key": "5de579a49e197076",
+    "evidence": "Difference = $4.3 - 2 = 2.3$ inches/day.",
+    "tokens": 2048,
+    "eos": false,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "6628": {
+    "answer": "36",
+    "gold": "36",
+    "correct": true,
+    "key": "efe61833a397be32",
+    "evidence": "#### 36",
+    "tokens": 245,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "6124": {
+    "answer": "1",
+    "gold": "59",
+    "correct": false,
+    "key": "7bd3955112ac3ad4",
+    "evidence": "Amare still needs 1 yard of fabric.",
+    "tokens": 296,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "6732": {
+    "answer": "70200",
+    "gold": "69000",
+    "correct": false,
+    "key": "57fd6c45aa5050c5",
+    "evidence": "#### 70200",
+    "tokens": 511,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "7377": {
+    "answer": "28.35",
+    "gold": "27",
+    "correct": false,
+    "key": "db727cd11a3546e6",
+    "evidence": "#### 28.35",
+    "tokens": 526,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "5977": {
+    "answer": "54000",
+    "gold": "6000",
+    "correct": false,
+    "key": "86730921af0b7c44",
+    "evidence": "#### 54,000",
+    "tokens": 594,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "3673": {
+    "answer": "3",
+    "gold": "3",
+    "correct": true,
+    "key": "c6fa131199c259d4",
+    "evidence": "#### 3",
+    "tokens": 302,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "4793": {
+    "answer": "26",
+    "gold": "32",
+    "correct": false,
+    "key": "47e167ddcf8ec34b",
+    "evidence": "#### 26",
+    "tokens": 476,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "2640": {
+    "answer": "10",
+    "gold": "10",
+    "correct": true,
+    "key": "5cfa8cc4fab7f2ed",
+    "evidence": "#### 10",
+    "tokens": 358,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "4234": {
+    "answer": "-10",
+    "gold": "10",
+    "correct": false,
+    "key": "069c573b691682c1",
+    "evidence": "#### -10",
+    "tokens": 278,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "2494": {
+    "answer": "-21",
+    "gold": "27",
+    "correct": false,
+    "key": "7222c1fbe269a40e",
+    "evidence": "#### -21",
+    "tokens": 681,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "4247": {
+    "answer": "2",
+    "gold": "2",
+    "correct": true,
+    "key": "2ab6e13e238ed078",
+    "evidence": "#### 2",
+    "tokens": 407,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "1893": {
+    "answer": "180",
+    "gold": "180",
+    "correct": true,
+    "key": "c41149f2deaabb49",
+    "evidence": "#### 180",
+    "tokens": 292,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "719": {
+    "answer": "250",
+    "gold": "250",
+    "correct": true,
+    "key": "1fb6fa95531ebd8c",
+    "evidence": "#### 250",
+    "tokens": 309,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "2630": {
+    "answer": "16.33",
+    "gold": "18",
+    "correct": false,
+    "key": "d6352f82762120f4",
+    "evidence": "#### 16.33",
+    "tokens": 488,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "953": {
+    "answer": "13",
+    "gold": "13",
+    "correct": true,
+    "key": "fc77a5bae01af4fb",
+    "evidence": "#### 13",
+    "tokens": 252,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "3526": {
+    "answer": "240",
+    "gold": "240",
+    "correct": true,
+    "key": "0d19167dc4acbf3a",
+    "evidence": "#### 240",
+    "tokens": 354,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "1850": {
+    "answer": "208",
+    "gold": "208",
+    "correct": true,
+    "key": "d709f8addc2c6299",
+    "evidence": "#### 208",
+    "tokens": 457,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "2246": {
+    "answer": "10",
+    "gold": "10",
+    "correct": true,
+    "key": "702e95347596b8fb",
+    "evidence": "#### 10",
+    "tokens": 530,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "3438": {
+    "answer": "90",
+    "gold": "90",
+    "correct": true,
+    "key": "220d8dc4b569c3d7",
+    "evidence": "#### 90",
+    "tokens": 494,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "7437": {
+    "answer": "40",
+    "gold": "165",
+    "correct": false,
+    "key": "b190f02b4ddb938f",
+    "evidence": "#### 40",
+    "tokens": 681,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "5703": {
+    "answer": "4",
+    "gold": "4",
+    "correct": true,
+    "key": "499a5a3b9773ead5",
+    "evidence": "#### 4",
+    "tokens": 274,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "4003": {
+    "answer": "36",
+    "gold": "36",
+    "correct": true,
+    "key": "644989b5051b7195",
+    "evidence": "#### 36",
+    "tokens": 232,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "5905": {
+    "answer": null,
+    "gold": "4",
+    "correct": false,
+    "key": "345d224dfebea042",
+    "evidence": null,
+    "tokens": 2048,
+    "eos": false,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "2607": {
+    "answer": "2100",
+    "gold": "1500",
+    "correct": false,
+    "key": "c8d605d7d30fb600",
+    "evidence": "#### 2100",
+    "tokens": 237,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "3588": {
+    "answer": "10",
+    "gold": "30",
+    "correct": false,
+    "key": "9732fa9808568359",
+    "evidence": "#### 10",
+    "tokens": 549,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "3627": {
+    "answer": "330",
+    "gold": "330",
+    "correct": true,
+    "key": "ff76670325fe9b27",
+    "evidence": "#### 330",
+    "tokens": 520,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "5659": {
+    "answer": "345",
+    "gold": "345",
+    "correct": true,
+    "key": "1196515c1e06bddf",
+    "evidence": "#### 345",
+    "tokens": 296,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "3155": {
+    "answer": "5",
+    "gold": "110",
+    "correct": false,
+    "key": "216dfae6fbbe5497",
+    "evidence": "#### Final Answer\n5",
+    "tokens": 423,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "4657": {
+    "answer": "100",
+    "gold": "75",
+    "correct": false,
+    "key": "7d35b0e75caa8a7a",
+    "evidence": "#### 100",
+    "tokens": 289,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "2405": {
+    "answer": "204",
+    "gold": "19",
+    "correct": false,
+    "key": "8c37c581790c8a69",
+    "evidence": "Total time = 204 minutes.",
+    "tokens": 2048,
+    "eos": false,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "1634": {
+    "answer": null,
+    "gold": "50",
+    "correct": false,
+    "key": "db32fcb6f6035a1d",
+    "evidence": "This scenario is mathematically impossible to make a profit of $80 because the variable cost exactly equals the revenue.",
+    "tokens": 2048,
+    "eos": false,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "947": {
+    "answer": "2.5",
+    "gold": "80",
+    "correct": false,
+    "key": "3259ef4e02dc4c75",
+    "evidence": "#### 2.5",
+    "tokens": 438,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "4495": {
+    "answer": "10995116",
+    "gold": "165000",
+    "correct": false,
+    "key": "51af833843772d4e",
+    "evidence": "#### 10,995,116",
+    "tokens": 1704,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "2570": {
+    "answer": "450",
+    "gold": "450",
+    "correct": true,
+    "key": "aa17858d4463c96e",
+    "evidence": "####450",
+    "tokens": 208,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "5272": {
+    "answer": "220",
+    "gold": "220",
+    "correct": true,
+    "key": "8987502a3d244a63",
+    "evidence": "#### 220",
+    "tokens": 281,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "1420": {
+    "answer": "13.5",
+    "gold": "15",
+    "correct": false,
+    "key": "524155b97e43b875",
+    "evidence": "#### 13.5",
+    "tokens": 184,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "4526": {
+    "answer": "1700",
+    "gold": "1340",
+    "correct": false,
+    "key": "b246bf896daef8a4",
+    "evidence": "#### ####1700",
+    "tokens": 322,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "567": {
+    "answer": "0",
+    "gold": "9",
+    "correct": false,
+    "key": "a95116961de23515",
+    "evidence": "#### 0",
+    "tokens": 692,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "5180": {
+    "answer": "750",
+    "gold": "750",
+    "correct": true,
+    "key": "98ea50b207fd487f",
+    "evidence": "#### 750",
+    "tokens": 316,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "6632": {
+    "answer": "6",
+    "gold": "3",
+    "correct": false,
+    "key": "536456438fcc81b6",
+    "evidence": "#### 6",
+    "tokens": 277,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "323": {
+    "answer": "12.00",
+    "gold": "12",
+    "correct": true,
+    "key": "be426ceec149c8c6",
+    "evidence": "#### 12.00",
+    "tokens": 859,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "1285": {
+    "answer": "60",
+    "gold": "60",
+    "correct": true,
+    "key": "71d937d1df993d9c",
+    "evidence": "#### 60",
+    "tokens": 227,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "5025": {
+    "answer": "850",
+    "gold": "850",
+    "correct": true,
+    "key": "2dad54a2b232e98a",
+    "evidence": "#### 850",
+    "tokens": 683,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "6111": {
+    "answer": "180",
+    "gold": "180",
+    "correct": true,
+    "key": "629b4148aea8a068",
+    "evidence": "#### 180",
+    "tokens": 663,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "481": {
+    "answer": "66",
+    "gold": "66",
+    "correct": true,
+    "key": "1139afdbbe947f23",
+    "evidence": "#### 66",
+    "tokens": 211,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "2022": {
+    "answer": "4",
+    "gold": "4",
+    "correct": true,
+    "key": "8d14cc3a6a57c68e",
+    "evidence": "#### 4",
+    "tokens": 270,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "3044": {
+    "answer": "8",
+    "gold": "8",
+    "correct": true,
+    "key": "f910290efd3cb714",
+    "evidence": "#### 8",
+    "tokens": 329,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "3956": {
+    "answer": "4",
+    "gold": "4",
+    "correct": true,
+    "key": "ec1ebaa9ebf018ed",
+    "evidence": "#### 4",
+    "tokens": 1731,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "1590": {
+    "answer": "0",
+    "gold": "2",
+    "correct": false,
+    "key": "9ba1f837a5461a4a",
+    "evidence": "#### 0",
+    "tokens": 297,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "4161": {
+    "answer": "8000",
+    "gold": "8000",
+    "correct": true,
+    "key": "6136bf5ebe491980",
+    "evidence": "#### 8000",
+    "tokens": 383,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "5799": {
+    "answer": "15",
+    "gold": "22",
+    "correct": false,
+    "key": "0a5a70bb23733453",
+    "evidence": "####15",
+    "tokens": 131,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "2717": {
+    "answer": "1591",
+    "gold": "1591",
+    "correct": true,
+    "key": "db00d94c4d7d3cfb",
+    "evidence": "#### 1591",
+    "tokens": 709,
+    "eos": true,
+    "gpu": "AMD Radeon AI PRO R9700"
+   },
+   "1708": {
+    "answer": "107",
+    "gold": "201",
+    "correct": false,
+    "key": "4b4447fca2e15b11",
+    "evidence": "#### 107",
+    "tokens": 264,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "193": {
+    "answer": "160",
+    "gold": "160",
+    "correct": true,
+    "key": "aa883d14a0519de1",
+    "evidence": "#### 160",
+    "tokens": 327,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "1449": {
+    "answer": "20",
+    "gold": "20",
+    "correct": true,
+    "key": "48b45cee35fd5984",
+    "evidence": "#### 20",
+    "tokens": 214,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "4824": {
+    "answer": "10",
+    "gold": "10",
+    "correct": true,
+    "key": "a8a50ea3159125a7",
+    "evidence": "#### 10",
+    "tokens": 430,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "4118": {
+    "answer": "1.5",
+    "gold": "3",
+    "correct": false,
+    "key": "29fa9cfb0922f406",
+    "evidence": "#### 1.5",
+    "tokens": 455,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "6842": {
+    "answer": "300",
+    "gold": "250",
+    "correct": false,
+    "key": "e61a58b5e874349e",
+    "evidence": "#### 300",
+    "tokens": 411,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "122": {
+    "answer": "64",
+    "gold": "48",
+    "correct": false,
+    "key": "d8e29a3fe7f9a03c",
+    "evidence": "#### 64",
+    "tokens": 447,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "7067": {
+    "answer": "20",
+    "gold": "20",
+    "correct": true,
+    "key": "9c4b6152d6f0aff5",
+    "evidence": "#### 20",
+    "tokens": 605,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "4979": {
+    "answer": "130",
+    "gold": "52",
+    "correct": false,
+    "key": "cc4e63a722c28673",
+    "evidence": "#### 130",
+    "tokens": 267,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "1431": {
+    "answer": "5",
+    "gold": "5",
+    "correct": true,
+    "key": "637878fa6f7bd1fe",
+    "evidence": "#### 5",
+    "tokens": 253,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "5975": {
+    "answer": "9",
+    "gold": "9",
+    "correct": true,
+    "key": "3d335521b6346a66",
+    "evidence": "#### 9",
+    "tokens": 513,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "5654": {
+    "answer": "135",
+    "gold": "135",
+    "correct": true,
+    "key": "188637f59becf6d8",
+    "evidence": "#### 135",
+    "tokens": 296,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "7062": {
+    "answer": null,
+    "gold": "100",
+    "correct": false,
+    "key": "f549483c9ab20b0e",
+    "evidence": "$$5J = 0$$",
+    "tokens": 2048,
+    "eos": false,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "2778": {
+    "answer": "13",
+    "gold": "13",
+    "correct": true,
+    "key": "c1bca3f939125581",
+    "evidence": "#### 13",
+    "tokens": 358,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "5978": {
+    "answer": "14",
+    "gold": "11",
+    "correct": false,
+    "key": "af03974b5bcb09fa",
+    "evidence": "#### 14",
+    "tokens": 1283,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "7039": {
+    "answer": "16",
+    "gold": "8",
+    "correct": false,
+    "key": "327d0265977a62b8",
+    "evidence": "#### 16",
+    "tokens": 329,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "4219": {
+    "answer": "168000",
+    "gold": "168000",
+    "correct": true,
+    "key": "583461b193a44fd5",
+    "evidence": "#### 168000",
+    "tokens": 301,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "1140": {
+    "answer": "2",
+    "gold": "8",
+    "correct": false,
+    "key": "5bf2643bfb34f558",
+    "evidence": "#### 2",
+    "tokens": 397,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "78": {
+    "answer": "4",
+    "gold": "4",
+    "correct": true,
+    "key": "c378b9fcb59bdf69",
+    "evidence": "#### 4",
+    "tokens": 214,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "31": {
+    "answer": "600",
+    "gold": "1200",
+    "correct": false,
+    "key": "1b1d5a98e09c2795",
+    "evidence": "#### 600",
+    "tokens": 201,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "214": {
+    "answer": "8",
+    "gold": "18",
+    "correct": false,
+    "key": "b15cc2ebcdfc730e",
+    "evidence": "#### 8",
+    "tokens": 325,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "3874": {
+    "answer": "640",
+    "gold": "640",
+    "correct": true,
+    "key": "2d06521e72ef9aec",
+    "evidence": "#### 640",
+    "tokens": 257,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "986": {
+    "answer": "0",
+    "gold": "2",
+    "correct": false,
+    "key": "c3981623049464ea",
+    "evidence": "#### 0",
+    "tokens": 263,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "4393": {
+    "answer": "300",
+    "gold": "300",
+    "correct": true,
+    "key": "211e6902471c99b8",
+    "evidence": "#### 300",
+    "tokens": 163,
+    "eos": true,
+    "gpu": "AMD Radeon AI PRO R9700"
+   },
+   "6978": {
+    "answer": "1",
+    "gold": "1",
+    "correct": true,
+    "key": "5a86bff756e334a1",
+    "evidence": "#### 1",
+    "tokens": 356,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "799": {
+    "answer": "40",
+    "gold": "40",
+    "correct": true,
+    "key": "a2b24ebc439cfd4f",
+    "evidence": "#### 40",
+    "tokens": 387,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   }
+  },
+  "W8": {
+   "861": {
+    "answer": "160",
+    "gold": "160",
+    "correct": true,
+    "key": "8cffaaeb41b666a0",
+    "evidence": "160",
+    "tokens": 308,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "2071": {
+    "answer": "38",
+    "gold": "22",
+    "correct": false,
+    "key": "9c831dfdcf2e7828",
+    "evidence": "#### 38",
+    "tokens": 367,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "4454": {
+    "answer": "1200",
+    "gold": "960",
+    "correct": false,
+    "key": "62e2dc6e97a27621",
+    "evidence": "1200",
+    "tokens": 332,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "6660": {
+    "answer": "27",
+    "gold": "50",
+    "correct": false,
+    "key": "37091be5e860cb95",
+    "evidence": "#### 27",
+    "tokens": 593,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "874": {
+    "answer": "300",
+    "gold": "300",
+    "correct": true,
+    "key": "fd203e18ab6af8d5",
+    "evidence": "300",
+    "tokens": 225,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "333": {
+    "answer": "22",
+    "gold": "22",
+    "correct": true,
+    "key": "f50263074bf86e57",
+    "evidence": "#### 22",
+    "tokens": 1158,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "4419": {
+    "answer": "5",
+    "gold": "4",
+    "correct": false,
+    "key": "16fa57046d315e14",
+    "evidence": "#### 5",
+    "tokens": 358,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "191": {
+    "answer": "46",
+    "gold": "96",
+    "correct": false,
+    "key": "fea2050be5e6549d",
+    "evidence": "Rabbits: 0",
+    "tokens": 1123,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "103": {
+    "answer": null,
+    "gold": "258",
+    "correct": false,
+    "key": "a0930ffc66bab33e",
+    "evidence": "But the problem says she erased",
+    "tokens": 2048,
+    "eos": false,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "3344": {
+    "answer": "26",
+    "gold": "26",
+    "correct": true,
+    "key": "89f194fd34b48a65",
+    "evidence": "#### 26",
+    "tokens": 696,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "6282": {
+    "answer": "21",
+    "gold": "21",
+    "correct": true,
+    "key": "17a4592c84c30b7d",
+    "evidence": "21",
+    "tokens": 1143,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "3445": {
+    "answer": "7",
+    "gold": "10",
+    "correct": false,
+    "key": "7da054fee16bdeae",
+    "evidence": "#### 7",
+    "tokens": 503,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "5246": {
+    "answer": "146",
+    "gold": "171",
+    "correct": false,
+    "key": "982d8edd32fd805f",
+    "evidence": "#### 146",
+    "tokens": 290,
+    "eos": true,
+    "gpu": "AMD Radeon AI PRO R9700"
+   },
+   "903": {
+    "answer": "119",
+    "gold": "119",
+    "correct": true,
+    "key": "927088444779ae64",
+    "evidence": "#### 119",
+    "tokens": 254,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "5212": {
+    "answer": "60",
+    "gold": "32",
+    "correct": false,
+    "key": "0a6ca03ef72fab96",
+    "evidence": "60",
+    "tokens": 214,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "6017": {
+    "answer": "600000",
+    "gold": "600000",
+    "correct": true,
+    "key": "7bd26c9eab97172d",
+    "evidence": "#### 600,000",
+    "tokens": 299,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "7356": {
+    "answer": "57",
+    "gold": "57",
+    "correct": true,
+    "key": "8bf6ef16309174e0",
+    "evidence": "#### 57",
+    "tokens": 1728,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "4083": {
+    "answer": "3",
+    "gold": "3",
+    "correct": true,
+    "key": "409a3bd7ae3947c9",
+    "evidence": "3",
+    "tokens": 331,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "6628": {
+    "answer": "30",
+    "gold": "36",
+    "correct": false,
+    "key": "ff5ee24767c3e7b9",
+    "evidence": "30",
+    "tokens": 274,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "6124": {
+    "answer": "59",
+    "gold": "59",
+    "correct": true,
+    "key": "4913890a2eb17197",
+    "evidence": "59",
+    "tokens": 514,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "6732": {
+    "answer": "69000",
+    "gold": "69000",
+    "correct": true,
+    "key": "1d7cef910b71dbb5",
+    "evidence": "69000",
+    "tokens": 491,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "7377": {
+    "answer": "27",
+    "gold": "27",
+    "correct": true,
+    "key": "b0373ec6d6be194d",
+    "evidence": "27",
+    "tokens": 438,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "5977": {
+    "answer": "6000",
+    "gold": "6000",
+    "correct": true,
+    "key": "57ab1cf84c8e4a89",
+    "evidence": "#### 6000",
+    "tokens": 272,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "3673": {
+    "answer": null,
+    "gold": "3",
+    "correct": false,
+    "key": "7f2b432ef9251f82",
+    "evidence": "there is a missing value.",
+    "tokens": 2048,
+    "eos": false,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "4793": {
+    "answer": "26",
+    "gold": "32",
+    "correct": false,
+    "key": "91e8e039a7646098",
+    "evidence": "#### 26",
+    "tokens": 383,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "2640": {
+    "answer": "1",
+    "gold": "10",
+    "correct": false,
+    "key": "f443e6f4d39b0ce4",
+    "evidence": "1",
+    "tokens": 325,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "4234": {
+    "answer": "10",
+    "gold": "10",
+    "correct": true,
+    "key": "c3268d11d3cda2eb",
+    "evidence": "10",
+    "tokens": 245,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "2494": {
+    "answer": "27",
+    "gold": "27",
+    "correct": true,
+    "key": "448be499756f9159",
+    "evidence": "#### 27",
+    "tokens": 1371,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "4247": {
+    "answer": "2",
+    "gold": "2",
+    "correct": true,
+    "key": "74230f0fbebea26b",
+    "evidence": "#### 2",
+    "tokens": 263,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "1893": {
+    "answer": "180.00",
+    "gold": "180",
+    "correct": true,
+    "key": "d382e7a36f6f8bc4",
+    "evidence": "#### 180.00",
+    "tokens": 351,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "719": {
+    "answer": "350",
+    "gold": "250",
+    "correct": false,
+    "key": "2116dbd4815e1beb",
+    "evidence": "350",
+    "tokens": 383,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "2630": {
+    "answer": "18",
+    "gold": "18",
+    "correct": true,
+    "key": "dbb8fe2c9136d478",
+    "evidence": "18",
+    "tokens": 288,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "953": {
+    "answer": "17",
+    "gold": "13",
+    "correct": false,
+    "key": "d7ff68434a05f21d",
+    "evidence": "17",
+    "tokens": 297,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "3526": {
+    "answer": "140",
+    "gold": "240",
+    "correct": false,
+    "key": "f6028dc713c14561",
+    "evidence": "140",
+    "tokens": 357,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "1850": {
+    "answer": null,
+    "gold": "208",
+    "correct": false,
+    "key": "4a76b1fca27bda40",
+    "evidence": "Difference = $1000 - 2088 = -1088$.",
+    "tokens": 2048,
+    "eos": false,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "2246": {
+    "answer": "10",
+    "gold": "10",
+    "correct": true,
+    "key": "9d738b76212a31ea",
+    "evidence": "10",
+    "tokens": 596,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "3438": {
+    "answer": "26",
+    "gold": "90",
+    "correct": false,
+    "key": "5b35ebd6c1eb807c",
+    "evidence": "#### 26",
+    "tokens": 312,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "7437": {
+    "answer": "165",
+    "gold": "165",
+    "correct": true,
+    "key": "830d9ae31d886396",
+    "evidence": "165",
+    "tokens": 455,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "5703": {
+    "answer": "0",
+    "gold": "4",
+    "correct": false,
+    "key": "3dbaed01303d5246",
+    "evidence": "#### 0",
+    "tokens": 607,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "4003": {
+    "answer": "36",
+    "gold": "36",
+    "correct": true,
+    "key": "e8d400705a5bfd97",
+    "evidence": "36",
+    "tokens": 226,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "5905": {
+    "answer": "4",
+    "gold": "4",
+    "correct": true,
+    "key": "6225950df89ee2da",
+    "evidence": "#### 4",
+    "tokens": 1089,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "2607": {
+    "answer": "1500",
+    "gold": "1500",
+    "correct": true,
+    "key": "873334b45bbf1d04",
+    "evidence": "1500",
+    "tokens": 356,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "3588": {
+    "answer": "10",
+    "gold": "30",
+    "correct": false,
+    "key": "943fa7c0eb4d74c5",
+    "evidence": "#### 10",
+    "tokens": 458,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "3627": {
+    "answer": null,
+    "gold": "330",
+    "correct": false,
+    "key": "514ccbf4a78d7835",
+    "evidence": "$$ \\text{Total Steps} = 66 \\times 5 $$",
+    "tokens": 2048,
+    "eos": false,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "5659": {
+    "answer": "345",
+    "gold": "345",
+    "correct": true,
+    "key": "e234366ad4d7af92",
+    "evidence": "345",
+    "tokens": 498,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "3155": {
+    "answer": "5",
+    "gold": "110",
+    "correct": false,
+    "key": "0efaafaa57f5d1df",
+    "evidence": "5",
+    "tokens": 618,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "4657": {
+    "answer": "100",
+    "gold": "75",
+    "correct": false,
+    "key": "fa478b19487be844",
+    "evidence": "#### 100",
+    "tokens": 376,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "2405": {
+    "answer": "19",
+    "gold": "19",
+    "correct": true,
+    "key": "684e6b575f6a7a9b",
+    "evidence": "#### 19",
+    "tokens": 387,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "1634": {
+    "answer": "50",
+    "gold": "50",
+    "correct": true,
+    "key": "feb8eff2267bb37e",
+    "evidence": "50",
+    "tokens": 248,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "947": {
+    "answer": "80",
+    "gold": "80",
+    "correct": true,
+    "key": "99d41bb2e14d8982",
+    "evidence": "The answer is 80.",
+    "tokens": 2048,
+    "eos": false,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "4495": {
+    "answer": "165000",
+    "gold": "165000",
+    "correct": true,
+    "key": "04e80d0278760831",
+    "evidence": "#### 165000",
+    "tokens": 418,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "2570": {
+    "answer": null,
+    "gold": "450",
+    "correct": false,
+    "key": "e7801972bf53975d",
+    "evidence": null,
+    "tokens": 2048,
+    "eos": false,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "5272": {
+    "answer": "280",
+    "gold": "220",
+    "correct": false,
+    "key": "a77892949d8568e8",
+    "evidence": "#### 280",
+    "tokens": 247,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "1420": {
+    "answer": "15",
+    "gold": "15",
+    "correct": true,
+    "key": "5d2e5e52419741b9",
+    "evidence": "#### 15",
+    "tokens": 275,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "4526": {
+    "answer": "1250",
+    "gold": "1340",
+    "correct": false,
+    "key": "3e95021ff183d2be",
+    "evidence": "#### 1250",
+    "tokens": 396,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "567": {
+    "answer": "111.00",
+    "gold": "9",
+    "correct": false,
+    "key": "f04300b875e75dd2",
+    "evidence": "111.00",
+    "tokens": 609,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "5180": {
+    "answer": "750",
+    "gold": "750",
+    "correct": true,
+    "key": "987382325d07d86a",
+    "evidence": "#### 750",
+    "tokens": 354,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "6632": {
+    "answer": "3",
+    "gold": "3",
+    "correct": true,
+    "key": "ac8bc46ed6e45cb9",
+    "evidence": "3",
+    "tokens": 303,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "323": {
+    "answer": "59.00",
+    "gold": "12",
+    "correct": false,
+    "key": "deb575675d479103",
+    "evidence": "#### 59.00",
+    "tokens": 231,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "1285": {
+    "answer": "60",
+    "gold": "60",
+    "correct": true,
+    "key": "9614909ca17f9a1f",
+    "evidence": "#### 60",
+    "tokens": 206,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "5025": {
+    "answer": "1400",
+    "gold": "850",
+    "correct": false,
+    "key": "b6843cc34d044e95",
+    "evidence": "#### 1400",
+    "tokens": 420,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "6111": {
+    "answer": "360",
+    "gold": "180",
+    "correct": false,
+    "key": "59ca0344b498f245",
+    "evidence": "360",
+    "tokens": 721,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "481": {
+    "answer": "78",
+    "gold": "66",
+    "correct": false,
+    "key": "27cbbcd8d9bcf42a",
+    "evidence": "#### 78",
+    "tokens": 323,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "2022": {
+    "answer": "4",
+    "gold": "4",
+    "correct": true,
+    "key": "9dc55043b5ee3d51",
+    "evidence": "#### 4",
+    "tokens": 253,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "3044": {
+    "answer": "10",
+    "gold": "8",
+    "correct": false,
+    "key": "055513f4ce98f045",
+    "evidence": "#### 10",
+    "tokens": 304,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "3956": {
+    "answer": "2",
+    "gold": "4",
+    "correct": false,
+    "key": "71a47f8ceaef6ecb",
+    "evidence": "2",
+    "tokens": 323,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "1590": {
+    "answer": "2",
+    "gold": "2",
+    "correct": true,
+    "key": "460a2702725f06bf",
+    "evidence": "#### 2",
+    "tokens": 282,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "4161": {
+    "answer": "8000",
+    "gold": "8000",
+    "correct": true,
+    "key": "41ea25c74ae35eeb",
+    "evidence": "#### 8000",
+    "tokens": 281,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "5799": {
+    "answer": "15",
+    "gold": "22",
+    "correct": false,
+    "key": "396975114f7df1ac",
+    "evidence": "#### 15",
+    "tokens": 162,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "2717": {
+    "answer": "1595",
+    "gold": "1591",
+    "correct": false,
+    "key": "ee59c2e3591d1cdf",
+    "evidence": "1595",
+    "tokens": 388,
+    "eos": true,
+    "gpu": "AMD Radeon AI PRO R9700"
+   },
+   "1708": {
+    "answer": "201",
+    "gold": "201",
+    "correct": true,
+    "key": "a5c37fdc3047e7c8",
+    "evidence": "#### 201",
+    "tokens": 412,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "193": {
+    "answer": "160",
+    "gold": "160",
+    "correct": true,
+    "key": "a671979eebc932ca",
+    "evidence": "160",
+    "tokens": 334,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "1449": {
+    "answer": "20",
+    "gold": "20",
+    "correct": true,
+    "key": "67950dd2651a4636",
+    "evidence": "#### 20",
+    "tokens": 209,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "4824": {
+    "answer": "10",
+    "gold": "10",
+    "correct": true,
+    "key": "409addb35a3bdad3",
+    "evidence": "#### 10",
+    "tokens": 427,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "4118": {
+    "answer": "1.5",
+    "gold": "3",
+    "correct": false,
+    "key": "599f6e73e55d8643",
+    "evidence": "1.5",
+    "tokens": 376,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "6842": {
+    "answer": "250",
+    "gold": "250",
+    "correct": true,
+    "key": "8353657969bbc728",
+    "evidence": "250",
+    "tokens": 615,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "122": {
+    "answer": "48",
+    "gold": "48",
+    "correct": true,
+    "key": "2eee98dd53e11291",
+    "evidence": "#### 48",
+    "tokens": 1278,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "7067": {
+    "answer": "1.4",
+    "gold": "20",
+    "correct": false,
+    "key": "2707cc4cc5d25412",
+    "evidence": "$\\text{White}_{\\text{added}} = 1.4$.",
+    "tokens": 2048,
+    "eos": false,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "4979": {
+    "answer": "152",
+    "gold": "52",
+    "correct": false,
+    "key": "0cb48296b3a83402",
+    "evidence": "#### 152",
+    "tokens": 311,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "1431": {
+    "answer": "8",
+    "gold": "5",
+    "correct": false,
+    "key": "74cf891833a8139b",
+    "evidence": "#### 8",
+    "tokens": 284,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "5975": {
+    "answer": null,
+    "gold": "9",
+    "correct": false,
+    "key": "d49e302be0a2d87a",
+    "evidence": "$$ \\text{Total Profit} = 10 \\times 17,500 = 175,000 $$",
+    "tokens": 333,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "5654": {
+    "answer": "225",
+    "gold": "135",
+    "correct": false,
+    "key": "bf41ef93d09197bd",
+    "evidence": "#### 225",
+    "tokens": 236,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "7062": {
+    "answer": "100",
+    "gold": "100",
+    "correct": true,
+    "key": "1193be5e7f1a8b8f",
+    "evidence": "#### 100",
+    "tokens": 324,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "2778": {
+    "answer": "13",
+    "gold": "13",
+    "correct": true,
+    "key": "f176492a43c2c777",
+    "evidence": "#### 13",
+    "tokens": 1547,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "5978": {
+    "answer": "2",
+    "gold": "11",
+    "correct": false,
+    "key": "b2b09cf646068657",
+    "evidence": "#### 2",
+    "tokens": 827,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "7039": {
+    "answer": "16",
+    "gold": "8",
+    "correct": false,
+    "key": "64985be17ded5c6e",
+    "evidence": "16",
+    "tokens": 331,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "4219": {
+    "answer": "168000",
+    "gold": "168000",
+    "correct": true,
+    "key": "8cc1bb281ce504d7",
+    "evidence": "#### 168000",
+    "tokens": 281,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "1140": {
+    "answer": "8",
+    "gold": "8",
+    "correct": true,
+    "key": "618d826b562f44c9",
+    "evidence": "#### 8",
+    "tokens": 658,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "78": {
+    "answer": "26",
+    "gold": "4",
+    "correct": false,
+    "key": "9f1851e3e694ef31",
+    "evidence": "#### 26",
+    "tokens": 206,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "31": {
+    "answer": "1200",
+    "gold": "1200",
+    "correct": true,
+    "key": "25dd5cd571520056",
+    "evidence": "1200",
+    "tokens": 240,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "214": {
+    "answer": "4",
+    "gold": "18",
+    "correct": false,
+    "key": "67b2ae5801467a1b",
+    "evidence": "#### 4",
+    "tokens": 776,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "3874": {
+    "answer": "160",
+    "gold": "640",
+    "correct": false,
+    "key": "394c10218011c57d",
+    "evidence": "#### 160",
+    "tokens": 208,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "986": {
+    "answer": "2",
+    "gold": "2",
+    "correct": true,
+    "key": "7768bd88918acb28",
+    "evidence": "#### 2",
+    "tokens": 853,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "4393": {
+    "answer": "150",
+    "gold": "300",
+    "correct": false,
+    "key": "aaeb8663d65ea0eb",
+    "evidence": "150",
+    "tokens": 171,
+    "eos": true,
+    "gpu": "AMD Radeon AI PRO R9700"
+   },
+   "6978": {
+    "answer": "0.2",
+    "gold": "1",
+    "correct": false,
+    "key": "73c3c166d8c01316",
+    "evidence": "#### 0.2",
+    "tokens": 468,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "799": {
+    "answer": "40",
+    "gold": "40",
+    "correct": true,
+    "key": "f32a94aed0c5759d",
+    "evidence": "#### 40",
+    "tokens": 533,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   }
+  },
+  "own-gdn": {
+   "861": {
+    "answer": "160",
+    "gold": "160",
+    "correct": true,
+    "key": "7c50316043767a15",
+    "evidence": "#### 160",
+    "tokens": 285,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "2071": {
+    "answer": null,
+    "gold": "22",
+    "correct": false,
+    "key": "ee1ec462dccc52a9",
+    "evidence": null,
+    "tokens": 2048,
+    "eos": false,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "4454": {
+    "answer": "960",
+    "gold": "960",
+    "correct": true,
+    "key": "741d0a647aedbb8c",
+    "evidence": "#### 960",
+    "tokens": 331,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "6660": {
+    "answer": "26.67",
+    "gold": "50",
+    "correct": false,
+    "key": "6f1eb080bb22de7f",
+    "evidence": "26.67",
+    "tokens": 596,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "874": {
+    "answer": "300",
+    "gold": "300",
+    "correct": true,
+    "key": "7a28b0267b233a0f",
+    "evidence": "300",
+    "tokens": 222,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "333": {
+    "answer": "22",
+    "gold": "22",
+    "correct": true,
+    "key": "868f9e51ef2f6dd2",
+    "evidence": "#### 22",
+    "tokens": 1562,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "4419": {
+    "answer": "5",
+    "gold": "4",
+    "correct": false,
+    "key": "3da6006044571694",
+    "evidence": "#### 5",
+    "tokens": 363,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "191": {
+    "answer": null,
+    "gold": "96",
+    "correct": false,
+    "key": "e339c8cb02fd06da",
+    "evidence": "After 3 weeks, there will be 64 weasels and 32 rabbits.",
+    "tokens": 411,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "103": {
+    "answer": "100",
+    "gold": "258",
+    "correct": false,
+    "key": "fd1b26b5c86c838b",
+    "evidence": "100",
+    "tokens": 429,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "3344": {
+    "answer": "22",
+    "gold": "26",
+    "correct": false,
+    "key": "5d3e974ef0c9fe81",
+    "evidence": "#### 22",
+    "tokens": 652,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "6282": {
+    "answer": "51",
+    "gold": "21",
+    "correct": false,
+    "key": "9f0d675ed1323cf5",
+    "evidence": "51",
+    "tokens": 842,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "3445": {
+    "answer": "21.00",
+    "gold": "10",
+    "correct": false,
+    "key": "11e8a962e5a6e131",
+    "evidence": "#### 21.00",
+    "tokens": 508,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "5246": {
+    "answer": "146",
+    "gold": "171",
+    "correct": false,
+    "key": "238452c40429dcb6",
+    "evidence": "#### 146",
+    "tokens": 482,
+    "eos": true,
+    "gpu": "AMD Radeon AI PRO R9700"
+   },
+   "903": {
+    "answer": "119",
+    "gold": "119",
+    "correct": true,
+    "key": "27e1eba7ac997985",
+    "evidence": "#### 119",
+    "tokens": 255,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "5212": {
+    "answer": "32",
+    "gold": "32",
+    "correct": true,
+    "key": "80daba8f4beb7c9d",
+    "evidence": "$Kody_{current} = 28 + 4 = 32$.",
+    "tokens": 2048,
+    "eos": false,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "6017": {
+    "answer": "600000",
+    "gold": "600000",
+    "correct": true,
+    "key": "6a802bfbd7cdd422",
+    "evidence": "#### 600,000",
+    "tokens": 288,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "7356": {
+    "answer": "57",
+    "gold": "57",
+    "correct": true,
+    "key": "b20cf0aea05552fc",
+    "evidence": "57",
+    "tokens": 764,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "4083": {
+    "answer": "1.13",
+    "gold": "3",
+    "correct": false,
+    "key": "b90f7474853089a4",
+    "evidence": "#### 1.13",
+    "tokens": 456,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "6628": {
+    "answer": "36",
+    "gold": "36",
+    "correct": true,
+    "key": "41c19a72090fcad3",
+    "evidence": "36",
+    "tokens": 313,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "6124": {
+    "answer": "59",
+    "gold": "59",
+    "correct": true,
+    "key": "bace27c6f52a5e09",
+    "evidence": "#### 59",
+    "tokens": 466,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "6732": {
+    "answer": "69000",
+    "gold": "69000",
+    "correct": true,
+    "key": "a662febfd58659be",
+    "evidence": "#### 69,000",
+    "tokens": 437,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "7377": {
+    "answer": "28.35",
+    "gold": "27",
+    "correct": false,
+    "key": "b6020647de46601d",
+    "evidence": "#### 28.35",
+    "tokens": 556,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "5977": {
+    "answer": "6000",
+    "gold": "6000",
+    "correct": true,
+    "key": "412c49e27944f40a",
+    "evidence": "#### 6000",
+    "tokens": 239,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "3673": {
+    "answer": null,
+    "gold": "3",
+    "correct": false,
+    "key": "88e592597c04f99f",
+    "evidence": "$$Difference = \\frac{249 - 2h_L}{3}$$",
+    "tokens": 2048,
+    "eos": false,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "4793": {
+    "answer": "26",
+    "gold": "32",
+    "correct": false,
+    "key": "d254930549eceaae",
+    "evidence": "#### 26",
+    "tokens": 434,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "2640": {
+    "answer": "10",
+    "gold": "10",
+    "correct": true,
+    "key": "864bd2acd65a3c1a",
+    "evidence": "#### 10",
+    "tokens": 323,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "4234": {
+    "answer": "10",
+    "gold": "10",
+    "correct": true,
+    "key": "d746da089b126c89",
+    "evidence": "#### 10",
+    "tokens": 327,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "2494": {
+    "answer": "27",
+    "gold": "27",
+    "correct": true,
+    "key": "8f85c566888584ee",
+    "evidence": "27",
+    "tokens": 1420,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "4247": {
+    "answer": "2",
+    "gold": "2",
+    "correct": true,
+    "key": "a56d4b5e3ba49cf4",
+    "evidence": "#### 2",
+    "tokens": 288,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "1893": {
+    "answer": "180.00",
+    "gold": "180",
+    "correct": true,
+    "key": "0c1517a8568b8d3b",
+    "evidence": "#### 180.00",
+    "tokens": 429,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "719": {
+    "answer": "250",
+    "gold": "250",
+    "correct": true,
+    "key": "67d8ad85d26cf226",
+    "evidence": "#### 250",
+    "tokens": 298,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "2630": {
+    "answer": "18",
+    "gold": "18",
+    "correct": true,
+    "key": "e8cfafc0bd1273d0",
+    "evidence": "18",
+    "tokens": 299,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "953": {
+    "answer": "17",
+    "gold": "13",
+    "correct": false,
+    "key": "937a18e44e19b853",
+    "evidence": "17",
+    "tokens": 211,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "3526": {
+    "answer": "240",
+    "gold": "240",
+    "correct": true,
+    "key": "317e691bc54113e6",
+    "evidence": "#### 240",
+    "tokens": 337,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "1850": {
+    "answer": "208",
+    "gold": "208",
+    "correct": true,
+    "key": "eeb2362a8d3a7ed8",
+    "evidence": "208",
+    "tokens": 442,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "2246": {
+    "answer": "10",
+    "gold": "10",
+    "correct": true,
+    "key": "97dfd49d2671e4de",
+    "evidence": "10",
+    "tokens": 1066,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "3438": {
+    "answer": "90",
+    "gold": "90",
+    "correct": true,
+    "key": "7dd5d8c8ad88e17a",
+    "evidence": "#### 90",
+    "tokens": 505,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "7437": {
+    "answer": "40",
+    "gold": "165",
+    "correct": false,
+    "key": "7434e372abaf7635",
+    "evidence": "#### 40",
+    "tokens": 442,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "5703": {
+    "answer": "0",
+    "gold": "4",
+    "correct": false,
+    "key": "134b43a472009a6b",
+    "evidence": "#### 0",
+    "tokens": 682,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "4003": {
+    "answer": "36",
+    "gold": "36",
+    "correct": true,
+    "key": "25d9859536050cb7",
+    "evidence": "36",
+    "tokens": 203,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "5905": {
+    "answer": "4",
+    "gold": "4",
+    "correct": true,
+    "key": "ddc216067143045a",
+    "evidence": "####\n4",
+    "tokens": 896,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "2607": {
+    "answer": "1500",
+    "gold": "1500",
+    "correct": true,
+    "key": "60cbe94babfb2200",
+    "evidence": "#### 1500",
+    "tokens": 438,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "3588": {
+    "answer": "10",
+    "gold": "30",
+    "correct": false,
+    "key": "eeabd855a3dcc07b",
+    "evidence": "#### 10",
+    "tokens": 520,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "3627": {
+    "answer": "330",
+    "gold": "330",
+    "correct": true,
+    "key": "418c580aee55254a",
+    "evidence": "#### 330",
+    "tokens": 574,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "5659": {
+    "answer": "345",
+    "gold": "345",
+    "correct": true,
+    "key": "1543ff803c6d11a0",
+    "evidence": "#### 345",
+    "tokens": 322,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "3155": {
+    "answer": "150",
+    "gold": "110",
+    "correct": false,
+    "key": "459018dbbb18270d",
+    "evidence": "#### 150",
+    "tokens": 606,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "4657": {
+    "answer": "100",
+    "gold": "75",
+    "correct": false,
+    "key": "7ccfe620ce9ed077",
+    "evidence": "#### 100",
+    "tokens": 270,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "2405": {
+    "answer": "19",
+    "gold": "19",
+    "correct": true,
+    "key": "ed8a9694c467fb81",
+    "evidence": "#### 19",
+    "tokens": 376,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "1634": {
+    "answer": "50",
+    "gold": "50",
+    "correct": true,
+    "key": "5b815ffbc9751a16",
+    "evidence": "50",
+    "tokens": 260,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "947": {
+    "answer": "80",
+    "gold": "80",
+    "correct": true,
+    "key": "49f2bac678024e60",
+    "evidence": "#### 80",
+    "tokens": 670,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "4495": {
+    "answer": "11085909",
+    "gold": "165000",
+    "correct": false,
+    "key": "4161ea263902387b",
+    "evidence": "#### Final Answer\n11,085,909",
+    "tokens": 1845,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "2570": {
+    "answer": "450",
+    "gold": "450",
+    "correct": true,
+    "key": "1532d8e5e425fb3c",
+    "evidence": "#### 450",
+    "tokens": 436,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "5272": {
+    "answer": "220",
+    "gold": "220",
+    "correct": true,
+    "key": "a1f0fb2316e60498",
+    "evidence": "220",
+    "tokens": 399,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "1420": {
+    "answer": "15",
+    "gold": "15",
+    "correct": true,
+    "key": "3ff05bed1b5e606c",
+    "evidence": "#### 15",
+    "tokens": 307,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "4526": {
+    "answer": "1700",
+    "gold": "1340",
+    "correct": false,
+    "key": "a913a1446f082285",
+    "evidence": "#### 1700",
+    "tokens": 308,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "567": {
+    "answer": "0.00",
+    "gold": "9",
+    "correct": false,
+    "key": "7370021a920324b2",
+    "evidence": "#### 0.00",
+    "tokens": 407,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "5180": {
+    "answer": "750",
+    "gold": "750",
+    "correct": true,
+    "key": "95cfb45993db20ed",
+    "evidence": "#### 750",
+    "tokens": 348,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "6632": {
+    "answer": "6",
+    "gold": "3",
+    "correct": false,
+    "key": "45eacf9e3acf1c53",
+    "evidence": "#### 6",
+    "tokens": 288,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "323": {
+    "answer": "11.60",
+    "gold": "12",
+    "correct": false,
+    "key": "c1be82fbca0bf246",
+    "evidence": "#### 11.60",
+    "tokens": 213,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "1285": {
+    "answer": "60",
+    "gold": "60",
+    "correct": true,
+    "key": "664f40269f313eb8",
+    "evidence": "#### 60",
+    "tokens": 229,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "5025": {
+    "answer": "850",
+    "gold": "850",
+    "correct": true,
+    "key": "92c025fcbdc43f68",
+    "evidence": "#### 850",
+    "tokens": 470,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "6111": {
+    "answer": "15",
+    "gold": "180",
+    "correct": false,
+    "key": "a0a44de077b42038",
+    "evidence": "15",
+    "tokens": 351,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "481": {
+    "answer": "66",
+    "gold": "66",
+    "correct": true,
+    "key": "a91b5000128fba22",
+    "evidence": "#### 66",
+    "tokens": 214,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "2022": {
+    "answer": "4",
+    "gold": "4",
+    "correct": true,
+    "key": "629ff085c535df3a",
+    "evidence": "#### 4",
+    "tokens": 262,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "3044": {
+    "answer": "8",
+    "gold": "8",
+    "correct": true,
+    "key": "e6d2b0ef86b9ad87",
+    "evidence": "#### 8",
+    "tokens": 333,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "3956": {
+    "answer": "2",
+    "gold": "4",
+    "correct": false,
+    "key": "5d5d95fdafbb597e",
+    "evidence": "2",
+    "tokens": 313,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "1590": {
+    "answer": "2",
+    "gold": "2",
+    "correct": true,
+    "key": "0f4376ceb475c148",
+    "evidence": "#### 2",
+    "tokens": 477,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "4161": {
+    "answer": "8000",
+    "gold": "8000",
+    "correct": true,
+    "key": "056fcda13289a232",
+    "evidence": "#### 8000",
+    "tokens": 277,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "5799": {
+    "answer": "15",
+    "gold": "22",
+    "correct": false,
+    "key": "8b8733be817aa8b1",
+    "evidence": "15",
+    "tokens": 130,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "2717": {
+    "answer": "1591",
+    "gold": "1591",
+    "correct": true,
+    "key": "fce5a4e641e88cf5",
+    "evidence": "1591",
+    "tokens": 352,
+    "eos": true,
+    "gpu": "AMD Radeon AI PRO R9700"
+   },
+   "1708": {
+    "answer": "143",
+    "gold": "201",
+    "correct": false,
+    "key": "6ed99b967d2716ea",
+    "evidence": "#### 143",
+    "tokens": 384,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "193": {
+    "answer": "160",
+    "gold": "160",
+    "correct": true,
+    "key": "04720dbed658044e",
+    "evidence": "160",
+    "tokens": 311,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "1449": {
+    "answer": "20",
+    "gold": "20",
+    "correct": true,
+    "key": "e1f298f5007925da",
+    "evidence": "#### 20",
+    "tokens": 206,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "4824": {
+    "answer": "10",
+    "gold": "10",
+    "correct": true,
+    "key": "7ce9ee3ccf9ce0b8",
+    "evidence": "#### 10",
+    "tokens": 382,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "4118": {
+    "answer": "3",
+    "gold": "3",
+    "correct": true,
+    "key": "a76fc5c3c7327967",
+    "evidence": "#### 3",
+    "tokens": 372,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "6842": {
+    "answer": "450",
+    "gold": "250",
+    "correct": false,
+    "key": "7000d846da3b4cb0",
+    "evidence": "#### 450",
+    "tokens": 328,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "122": {
+    "answer": "48",
+    "gold": "48",
+    "correct": true,
+    "key": "67443944ed6a7dbe",
+    "evidence": "48",
+    "tokens": 862,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "7067": {
+    "answer": "20",
+    "gold": "20",
+    "correct": true,
+    "key": "0f63d6cf81a89684",
+    "evidence": "#### 20",
+    "tokens": 1713,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "4979": {
+    "answer": "132",
+    "gold": "52",
+    "correct": false,
+    "key": "d3dd2eb871afd00d",
+    "evidence": "132",
+    "tokens": 316,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "1431": {
+    "answer": "8",
+    "gold": "5",
+    "correct": false,
+    "key": "eb9690df45b8255b",
+    "evidence": "#### 8",
+    "tokens": 323,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "5975": {
+    "answer": "9",
+    "gold": "9",
+    "correct": true,
+    "key": "71c783575b654f6c",
+    "evidence": "9",
+    "tokens": 436,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "5654": {
+    "answer": "225",
+    "gold": "135",
+    "correct": false,
+    "key": "c954000fa1ce83cc",
+    "evidence": "#### 225",
+    "tokens": 228,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "7062": {
+    "answer": "100",
+    "gold": "100",
+    "correct": true,
+    "key": "a967f770ec9565cc",
+    "evidence": "#### 100",
+    "tokens": 324,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "2778": {
+    "answer": "13",
+    "gold": "13",
+    "correct": true,
+    "key": "4f97b8503796812d",
+    "evidence": "#### 13",
+    "tokens": 408,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "5978": {
+    "answer": "11",
+    "gold": "11",
+    "correct": true,
+    "key": "3a531b527df4e44c",
+    "evidence": "#### 11",
+    "tokens": 1872,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "7039": {
+    "answer": "32",
+    "gold": "8",
+    "correct": false,
+    "key": "627b37b2dbcc317f",
+    "evidence": "#### 32",
+    "tokens": 373,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "4219": {
+    "answer": "168000",
+    "gold": "168000",
+    "correct": true,
+    "key": "d6d4488ab5483b35",
+    "evidence": "#### 168000",
+    "tokens": 307,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "1140": {
+    "answer": "20",
+    "gold": "8",
+    "correct": false,
+    "key": "b58c15b590b60baf",
+    "evidence": "#### 20",
+    "tokens": 407,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "78": {
+    "answer": "4",
+    "gold": "4",
+    "correct": true,
+    "key": "8b94a30f98f35d54",
+    "evidence": "#### 4",
+    "tokens": 302,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "31": {
+    "answer": "1200",
+    "gold": "1200",
+    "correct": true,
+    "key": "2a1e937c880c326a",
+    "evidence": "#### 1200",
+    "tokens": 226,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "214": {
+    "answer": "6",
+    "gold": "18",
+    "correct": false,
+    "key": "08ba589f5d313707",
+    "evidence": "So, 6 months ago was the 2nd anniversary.",
+    "tokens": 2048,
+    "eos": false,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "3874": {
+    "answer": "160",
+    "gold": "640",
+    "correct": false,
+    "key": "0b5ed4fe7dc792c8",
+    "evidence": "#### 160",
+    "tokens": 277,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "986": {
+    "answer": "2",
+    "gold": "2",
+    "correct": true,
+    "key": "4084c95ad0b9d408",
+    "evidence": "#### 2",
+    "tokens": 277,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "4393": {
+    "answer": "300",
+    "gold": "300",
+    "correct": true,
+    "key": "69a191df5b405b7a",
+    "evidence": "#### 300",
+    "tokens": 163,
+    "eos": true,
+    "gpu": "AMD Radeon AI PRO R9700"
+   },
+   "6978": {
+    "answer": "0",
+    "gold": "1",
+    "correct": false,
+    "key": "3e5a89a17faf8563",
+    "evidence": "#### 0",
+    "tokens": 499,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "799": {
+    "answer": "39",
+    "gold": "40",
+    "correct": false,
+    "key": "ac76bb0f83e0c8fc",
+    "evidence": "39",
+    "tokens": 516,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   }
+  },
+  "own-kv": {
+   "861": {
+    "answer": "160",
+    "gold": "160",
+    "correct": true,
+    "key": "c233dec81ddb528a",
+    "evidence": "#### 160",
+    "tokens": 287,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "2071": {
+    "answer": "30",
+    "gold": "22",
+    "correct": false,
+    "key": "0988539d0f474005",
+    "evidence": "#### 30",
+    "tokens": 585,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "4454": {
+    "answer": "600",
+    "gold": "960",
+    "correct": false,
+    "key": "cb1b8f6d344f2b5f",
+    "evidence": "#### 600",
+    "tokens": 246,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "6660": {
+    "answer": "27",
+    "gold": "50",
+    "correct": false,
+    "key": "bec4667842a815da",
+    "evidence": "#### 27",
+    "tokens": 603,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "874": {
+    "answer": "300",
+    "gold": "300",
+    "correct": true,
+    "key": "f57c1b779fa3351f",
+    "evidence": "#### 300",
+    "tokens": 212,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "333": {
+    "answer": "22",
+    "gold": "22",
+    "correct": true,
+    "key": "3ea05922feb36b1d",
+    "evidence": "#### 22",
+    "tokens": 241,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "4419": {
+    "answer": "5",
+    "gold": "4",
+    "correct": false,
+    "key": "bf69e36f162d557a",
+    "evidence": "#### 5",
+    "tokens": 461,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "191": {
+    "answer": "32",
+    "gold": "96",
+    "correct": false,
+    "key": "bd605a566e5cf731",
+    "evidence": "After 3 weeks, there will be 64 weasels and 32 rabbits left.",
+    "tokens": 391,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "103": {
+    "answer": "278",
+    "gold": "258",
+    "correct": false,
+    "key": "8473178cc7f52197",
+    "evidence": "####278",
+    "tokens": 339,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "3344": {
+    "answer": "24.08",
+    "gold": "26",
+    "correct": false,
+    "key": "b33fc1e7097fec7c",
+    "evidence": "Q = 24.08",
+    "tokens": 2048,
+    "eos": false,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "6282": {
+    "answer": null,
+    "gold": "21",
+    "correct": false,
+    "key": "1fefda408a4b351d",
+    "evidence": "This means the total volume of water in the basin at the end of Day 3 (plus the rain of Day 4) exceeds the capacity.",
+    "tokens": 2048,
+    "eos": false,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "3445": {
+    "answer": "7",
+    "gold": "10",
+    "correct": false,
+    "key": "e0c1931e0e84aff4",
+    "evidence": "#### 7",
+    "tokens": 520,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "5246": {
+    "answer": "176",
+    "gold": "171",
+    "correct": false,
+    "key": "9fe5072ecb2cc8f7",
+    "evidence": "#### 176",
+    "tokens": 459,
+    "eos": true,
+    "gpu": "AMD Radeon AI PRO R9700"
+   },
+   "903": {
+    "answer": "119",
+    "gold": "119",
+    "correct": true,
+    "key": "fe794989bf3134d5",
+    "evidence": "#### 119",
+    "tokens": 187,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "5212": {
+    "answer": "32",
+    "gold": "32",
+    "correct": true,
+    "key": "c217736d457aff0b",
+    "evidence": "#### 32",
+    "tokens": 248,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "6017": {
+    "answer": "600000",
+    "gold": "600000",
+    "correct": true,
+    "key": "444dbb02b128dcdc",
+    "evidence": "#### 600,000",
+    "tokens": 338,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "7356": {
+    "answer": "72",
+    "gold": "57",
+    "correct": false,
+    "key": "bc72fad3a4d84a97",
+    "evidence": "#### 72",
+    "tokens": 410,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "4083": {
+    "answer": "-2.3",
+    "gold": "3",
+    "correct": false,
+    "key": "9fe8f18cb8d2405d",
+    "evidence": "#### -2.3",
+    "tokens": 328,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "6628": {
+    "answer": "36",
+    "gold": "36",
+    "correct": true,
+    "key": "125742cde5beaa7b",
+    "evidence": "#### 36",
+    "tokens": 293,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "6124": {
+    "answer": "59",
+    "gold": "59",
+    "correct": true,
+    "key": "c99936be55a400b4",
+    "evidence": "#### 59",
+    "tokens": 275,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "6732": {
+    "answer": "69000",
+    "gold": "69000",
+    "correct": true,
+    "key": "6a5db1111b82a225",
+    "evidence": "#### 69000",
+    "tokens": 547,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "7377": {
+    "answer": "18",
+    "gold": "27",
+    "correct": false,
+    "key": "91e98664fafc5ab8",
+    "evidence": "#### 18",
+    "tokens": 521,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "5977": {
+    "answer": "24300",
+    "gold": "6000",
+    "correct": false,
+    "key": "908f3132d0ee0bdf",
+    "evidence": "#### 24300",
+    "tokens": 291,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "3673": {
+    "answer": "3",
+    "gold": "3",
+    "correct": true,
+    "key": "1c8af4733582f9e7",
+    "evidence": "#### 3",
+    "tokens": 387,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "4793": {
+    "answer": "26",
+    "gold": "32",
+    "correct": false,
+    "key": "c12261c6bce91d66",
+    "evidence": "#### 26",
+    "tokens": 499,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "2640": {
+    "answer": "10",
+    "gold": "10",
+    "correct": true,
+    "key": "4ad1a0615126a67b",
+    "evidence": "#### 10",
+    "tokens": 323,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "4234": {
+    "answer": "10",
+    "gold": "10",
+    "correct": true,
+    "key": "afb3cd03f4767287",
+    "evidence": "**Final Answer:**\n10",
+    "tokens": 238,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "2494": {
+    "answer": "27",
+    "gold": "27",
+    "correct": true,
+    "key": "14a277c1c7dbfd9d",
+    "evidence": "#### 27",
+    "tokens": 1045,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "4247": {
+    "answer": "2",
+    "gold": "2",
+    "correct": true,
+    "key": "f0aaef6250ec5a5d",
+    "evidence": "#### 2",
+    "tokens": 408,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "1893": {
+    "answer": "-120",
+    "gold": "180",
+    "correct": false,
+    "key": "c247710d185b845a",
+    "evidence": "#### -120",
+    "tokens": 351,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "719": {
+    "answer": "250",
+    "gold": "250",
+    "correct": true,
+    "key": "338d56f329fc524f",
+    "evidence": "#### 250",
+    "tokens": 308,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "2630": {
+    "answer": "43/3",
+    "gold": "18",
+    "correct": false,
+    "key": "5ae658c652fc009e",
+    "evidence": "Carter's road trip will become 14 hours and 20 minutes long.",
+    "tokens": 396,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "953": {
+    "answer": "13",
+    "gold": "13",
+    "correct": true,
+    "key": "94eda7e707137036",
+    "evidence": "#### 13",
+    "tokens": 234,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "3526": {
+    "answer": "240",
+    "gold": "240",
+    "correct": true,
+    "key": "94178ad038433392",
+    "evidence": "#### 240",
+    "tokens": 347,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "1850": {
+    "answer": "208",
+    "gold": "208",
+    "correct": true,
+    "key": "2cfeaa9048f75bf1",
+    "evidence": "#### 208",
+    "tokens": 1222,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "2246": {
+    "answer": "10",
+    "gold": "10",
+    "correct": true,
+    "key": "1d3b0896b2540fbf",
+    "evidence": "#### 10",
+    "tokens": 478,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "3438": {
+    "answer": "26",
+    "gold": "90",
+    "correct": false,
+    "key": "89aa235e68b9df50",
+    "evidence": "#### 26",
+    "tokens": 314,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "7437": {
+    "answer": "40",
+    "gold": "165",
+    "correct": false,
+    "key": "0c975313b942d493",
+    "evidence": "#### 40",
+    "tokens": 412,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "5703": {
+    "answer": "-10",
+    "gold": "4",
+    "correct": false,
+    "key": "f9b7a2bf4834e35b",
+    "evidence": "#### -10",
+    "tokens": 384,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "4003": {
+    "answer": "36",
+    "gold": "36",
+    "correct": true,
+    "key": "2b9af7b4a6f6fce3",
+    "evidence": "#### 36",
+    "tokens": 231,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "5905": {
+    "answer": "4",
+    "gold": "4",
+    "correct": true,
+    "key": "3db208ede2e3cf26",
+    "evidence": "#### 4",
+    "tokens": 1254,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "2607": {
+    "answer": "2100",
+    "gold": "1500",
+    "correct": false,
+    "key": "7048a20f25915182",
+    "evidence": "#### 2100",
+    "tokens": 207,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "3588": {
+    "answer": "10",
+    "gold": "30",
+    "correct": false,
+    "key": "36e3870c552c68a3",
+    "evidence": "#### 10",
+    "tokens": 471,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "3627": {
+    "answer": null,
+    "gold": "330",
+    "correct": false,
+    "key": "96a5b7e6e755042b",
+    "evidence": "Total steps = $66 \\times 5 = 330$.",
+    "tokens": 2048,
+    "eos": false,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "5659": {
+    "answer": "345",
+    "gold": "345",
+    "correct": true,
+    "key": "0994e71595f48c40",
+    "evidence": "#### 345",
+    "tokens": 330,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "3155": {
+    "answer": null,
+    "gold": "110",
+    "correct": false,
+    "key": "136a3b3516fc987c",
+    "evidence": "Remaining bars = $200 - 85 = 115$.",
+    "tokens": 2048,
+    "eos": false,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "4657": {
+    "answer": "100",
+    "gold": "75",
+    "correct": false,
+    "key": "720a097254e6eb35",
+    "evidence": "#### 100",
+    "tokens": 288,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "2405": {
+    "answer": null,
+    "gold": "19",
+    "correct": false,
+    "key": "2488aaa1fdf8055d",
+    "evidence": "The calculation holds up. The total time is 102 minutes.",
+    "tokens": 2048,
+    "eos": false,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "1634": {
+    "answer": "50",
+    "gold": "50",
+    "correct": true,
+    "key": "448929d8101a8f5d",
+    "evidence": "#### 50",
+    "tokens": 264,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "947": {
+    "answer": "80",
+    "gold": "80",
+    "correct": true,
+    "key": "650ad6fc39180aec",
+    "evidence": "#### 80",
+    "tokens": 481,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "4495": {
+    "answer": null,
+    "gold": "165000",
+    "correct": false,
+    "key": "2d6d32e9fff4640c",
+    "evidence": null,
+    "tokens": 2048,
+    "eos": false,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "2570": {
+    "answer": "450",
+    "gold": "450",
+    "correct": true,
+    "key": "8a3d34a92a3fa36d",
+    "evidence": "#### 450",
+    "tokens": 397,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "5272": {
+    "answer": "280",
+    "gold": "220",
+    "correct": false,
+    "key": "7fd1abc07cd572c0",
+    "evidence": "#### 280",
+    "tokens": 351,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "1420": {
+    "answer": "15",
+    "gold": "15",
+    "correct": true,
+    "key": "fd79caa12a3f860f",
+    "evidence": "#### 15",
+    "tokens": 228,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "4526": {
+    "answer": "140",
+    "gold": "1340",
+    "correct": false,
+    "key": "d11c38c4c8f98d8a",
+    "evidence": "#### 140",
+    "tokens": 384,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "567": {
+    "answer": "111",
+    "gold": "9",
+    "correct": false,
+    "key": "373681ad6b7b5953",
+    "evidence": "#### 111",
+    "tokens": 228,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "5180": {
+    "answer": "750",
+    "gold": "750",
+    "correct": true,
+    "key": "cb3c5c3f7891e79f",
+    "evidence": "#### 750",
+    "tokens": 751,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "6632": {
+    "answer": "3",
+    "gold": "3",
+    "correct": true,
+    "key": "7400f7b6df1f656b",
+    "evidence": "#### 3",
+    "tokens": 314,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "323": {
+    "answer": "14.00",
+    "gold": "12",
+    "correct": false,
+    "key": "576a180429a842f6",
+    "evidence": "#### 14.00",
+    "tokens": 439,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "1285": {
+    "answer": "60",
+    "gold": "60",
+    "correct": true,
+    "key": "71d937d1df993d9c",
+    "evidence": "#### 60",
+    "tokens": 227,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "5025": {
+    "answer": "42850",
+    "gold": "850",
+    "correct": false,
+    "key": "a3d4b2e282116638",
+    "evidence": "#### 42850",
+    "tokens": 510,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "6111": {
+    "answer": "15",
+    "gold": "180",
+    "correct": false,
+    "key": "aeabc2b8c9e9c732",
+    "evidence": "#### 15",
+    "tokens": 439,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "481": {
+    "answer": "66",
+    "gold": "66",
+    "correct": true,
+    "key": "5a2399367d1e1cd2",
+    "evidence": "#### 66",
+    "tokens": 190,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "2022": {
+    "answer": "4",
+    "gold": "4",
+    "correct": true,
+    "key": "9fcde1db8911ab68",
+    "evidence": "#### 4",
+    "tokens": 284,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "3044": {
+    "answer": "8",
+    "gold": "8",
+    "correct": true,
+    "key": "7215421ad0320584",
+    "evidence": "#### 8",
+    "tokens": 395,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "3956": {
+    "answer": "4",
+    "gold": "4",
+    "correct": true,
+    "key": "273c6a79de3190ff",
+    "evidence": "#### 4",
+    "tokens": 359,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "1590": {
+    "answer": "2",
+    "gold": "2",
+    "correct": true,
+    "key": "f54f9951d020d18d",
+    "evidence": "#### 2",
+    "tokens": 282,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "4161": {
+    "answer": "8000",
+    "gold": "8000",
+    "correct": true,
+    "key": "fd9a59b0dabb6ba2",
+    "evidence": "#### 8000",
+    "tokens": 281,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "5799": {
+    "answer": "15",
+    "gold": "22",
+    "correct": false,
+    "key": "e60b21cbc859980a",
+    "evidence": "####15",
+    "tokens": 196,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "2717": {
+    "answer": "1591",
+    "gold": "1591",
+    "correct": true,
+    "key": "b3d02499dccfa408",
+    "evidence": "#### 1591",
+    "tokens": 515,
+    "eos": true,
+    "gpu": "AMD Radeon AI PRO R9700"
+   },
+   "1708": {
+    "answer": "107",
+    "gold": "201",
+    "correct": false,
+    "key": "faee7b1bb3d72720",
+    "evidence": "#### 107",
+    "tokens": 269,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "193": {
+    "answer": "160",
+    "gold": "160",
+    "correct": true,
+    "key": "dcf6c979327939c1",
+    "evidence": "#### 160",
+    "tokens": 349,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "1449": {
+    "answer": "20",
+    "gold": "20",
+    "correct": true,
+    "key": "571bb9c70cc44f53",
+    "evidence": "#### 20",
+    "tokens": 240,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "4824": {
+    "answer": "10",
+    "gold": "10",
+    "correct": true,
+    "key": "af5069949b27492d",
+    "evidence": "#### 10",
+    "tokens": 430,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "4118": {
+    "answer": "1.5",
+    "gold": "3",
+    "correct": false,
+    "key": "f761d117c043ef1a",
+    "evidence": "#### 1.5",
+    "tokens": 543,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "6842": {
+    "answer": "450",
+    "gold": "250",
+    "correct": false,
+    "key": "3edb2ed8632e600f",
+    "evidence": "#### 450",
+    "tokens": 582,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "122": {
+    "answer": "32",
+    "gold": "48",
+    "correct": false,
+    "key": "3889d898fefc8e66",
+    "evidence": "#### 32",
+    "tokens": 913,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "7067": {
+    "answer": "140",
+    "gold": "20",
+    "correct": false,
+    "key": "a03519dff36dd942",
+    "evidence": "#### 140",
+    "tokens": 431,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "4979": {
+    "answer": "132",
+    "gold": "52",
+    "correct": false,
+    "key": "a6a027350289a883",
+    "evidence": "#### 132",
+    "tokens": 285,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "1431": {
+    "answer": "5",
+    "gold": "5",
+    "correct": true,
+    "key": "ce3cc99721266d8f",
+    "evidence": "#### 5",
+    "tokens": 249,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "5975": {
+    "answer": "144",
+    "gold": "9",
+    "correct": false,
+    "key": "2466cbfcaa676efa",
+    "evidence": "#### 144",
+    "tokens": 415,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "5654": {
+    "answer": "135",
+    "gold": "135",
+    "correct": true,
+    "key": "9db4a56d81284284",
+    "evidence": "#### 135",
+    "tokens": 306,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "7062": {
+    "answer": "100",
+    "gold": "100",
+    "correct": true,
+    "key": "e59fcc021e1b3396",
+    "evidence": "#### 100",
+    "tokens": 432,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "2778": {
+    "answer": "13",
+    "gold": "13",
+    "correct": true,
+    "key": "92cf375117bc19db",
+    "evidence": "#### 13",
+    "tokens": 428,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "5978": {
+    "answer": "14",
+    "gold": "11",
+    "correct": false,
+    "key": "fa8d31aaad333027",
+    "evidence": "#### 14",
+    "tokens": 391,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "7039": {
+    "answer": "16",
+    "gold": "8",
+    "correct": false,
+    "key": "6362386cfbd2f4f9",
+    "evidence": "#### 16",
+    "tokens": 320,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "4219": {
+    "answer": "168000",
+    "gold": "168000",
+    "correct": true,
+    "key": "44bb79a5b34f4c3c",
+    "evidence": "#### 168000",
+    "tokens": 324,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "1140": {
+    "answer": "8",
+    "gold": "8",
+    "correct": true,
+    "key": "5a6fae83b4e8e3dc",
+    "evidence": "#### 8",
+    "tokens": 905,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "78": {
+    "answer": "4",
+    "gold": "4",
+    "correct": true,
+    "key": "a09fb5ebd8d2daf6",
+    "evidence": "#### 4",
+    "tokens": 247,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "31": {
+    "answer": "1200",
+    "gold": "1200",
+    "correct": true,
+    "key": "8bf21789f5c96428",
+    "evidence": "#### 1200",
+    "tokens": 169,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "214": {
+    "answer": "24",
+    "gold": "18",
+    "correct": false,
+    "key": "2fdb45af84ed8b6e",
+    "evidence": "#### 24",
+    "tokens": 383,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "3874": {
+    "answer": "160",
+    "gold": "640",
+    "correct": false,
+    "key": "7aa0e1d6d846df4a",
+    "evidence": "#### 160",
+    "tokens": 218,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "986": {
+    "answer": "2",
+    "gold": "2",
+    "correct": true,
+    "key": "a45152af75c54ab3",
+    "evidence": "#### 2",
+    "tokens": 250,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "4393": {
+    "answer": "300",
+    "gold": "300",
+    "correct": true,
+    "key": "405d090bbb01df49",
+    "evidence": "#### 300",
+    "tokens": 169,
+    "eos": true,
+    "gpu": "AMD Radeon AI PRO R9700"
+   },
+   "6978": {
+    "answer": "0.2",
+    "gold": "1",
+    "correct": false,
+    "key": "9ffdcfd76f0e3ac9",
+    "evidence": "#### 0.2",
+    "tokens": 1593,
+    "eos": true,
+    "gpu": "AMD Instinct MI250X / MI250"
+   },
+   "799": {
+    "answer": "40",
+    "gold": "40",
+    "correct": true,
+    "key": "ac1a518fda2ab3e2",
+    "evidence": "#### 40",
+    "tokens": 404,
+    "eos": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   }
+  }
+ },
+ "outcome_strata": {
+  "native_right_w8_right": {
+   "n": 16,
+   "correct": {
+    "W0": 16,
+    "W8": 16,
+    "own-gdn": 15,
+    "own-kv": 15
+   },
+   "gdn_vs_kv": {
+    "n": 16,
+    "left_correct": 15,
+    "right_correct": 15,
+    "wins": 1,
+    "losses": 1,
+    "delta": 0.0,
+    "paired_bootstrap95": [
+     -0.1875,
+     0.1875
+    ],
+    "mcnemar_exact_p": 1.0
+   },
+   "only_gdn_correct_ids": [
+    1893
+   ],
+   "only_kv_correct_ids": [
+    799
+   ]
+  },
+  "native_right_w8_wrong": {
+   "n": 32,
+   "correct": {
+    "W0": 32,
+    "W8": 0,
+    "own-gdn": 18,
+    "own-kv": 17
+   },
+   "gdn_vs_kv": {
+    "n": 32,
+    "left_correct": 18,
+    "right_correct": 17,
+    "wins": 6,
+    "losses": 5,
+    "delta": 0.03125,
+    "paired_bootstrap95": [
+     -0.15625,
+     0.21875
+    ],
+    "mcnemar_exact_p": 1.0
+   },
+   "only_gdn_correct_ids": [
+    3438,
+    3627,
+    5272,
+    5025,
+    7067,
+    5975
+   ],
+   "only_kv_correct_ids": [
+    3673,
+    953,
+    3956,
+    1431,
+    5654
+   ]
+  },
+  "native_wrong_w8_wrong": {
+   "n": 16,
+   "correct": {
+    "W0": 0,
+    "W8": 0,
+    "own-gdn": 3,
+    "own-kv": 0
+   },
+   "gdn_vs_kv": {
+    "n": 16,
+    "left_correct": 3,
+    "right_correct": 0,
+    "wins": 3,
+    "losses": 0,
+    "delta": 0.1875,
+    "paired_bootstrap95": [
+     0.0,
+     0.375
+    ],
+    "mcnemar_exact_p": 0.25
+   },
+   "only_gdn_correct_ids": [
+    4454,
+    4118,
+    5978
+   ],
+   "only_kv_correct_ids": []
+  },
+  "native_wrong_w8_right": {
+   "n": 32,
+   "correct": {
+    "W0": 0,
+    "W8": 32,
+    "own-gdn": 22,
+    "own-kv": 18
+   },
+   "gdn_vs_kv": {
+    "n": 32,
+    "left_correct": 22,
+    "right_correct": 18,
+    "wins": 6,
+    "losses": 2,
+    "delta": 0.125,
+    "paired_bootstrap95": [
+     -0.03125,
+     0.28125
+    ],
+    "mcnemar_exact_p": 0.2890625
+   },
+   "only_gdn_correct_ids": [
+    7356,
+    5977,
+    2630,
+    2607,
+    2405,
+    122
+   ],
+   "only_kv_correct_ids": [
+    6632,
+    1140
+   ]
+  }
+ }
+}

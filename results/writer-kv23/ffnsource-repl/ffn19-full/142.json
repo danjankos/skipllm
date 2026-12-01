@@ -1,0 +1,25 @@
+{
+ "id": 142,
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 1024,
+ "eos": false,
+ "text": "To find the percentage of germs left after using both sprays, we can use the concept of **complementary probability** (or the Rule of Succession).\n\n### Step 1: Define the Probabilities\nLet $P_1$ be the probability that a single germ is killed by the first spray.\nLet $P_2$ be the probability that a single germ is killed by the second spray.\n\nFrom the problem description:\n*   The first spray kills 50% of germs, so $P_1 = 0.50$.\n*   The second spray kills 25% of germs, so $P_2 = 0.25$.\n\n### Step 2: Define the Probability of Survival\nLet $P_{survive}$ be the probability that a single germ survives **both** sprays.\nFor a germ to survive both, it must not be killed by the first spray **AND** it must not be killed by the second spray.\n\nThe probability of surviving the first spray is the complement of being killed:\n$$P(\\text{survive } 1) = 1 - P_1 = 1 - 0.50 = 0.50$$\n\nThe probability of surviving the second spray is the complement of being killed:\n$$P(\\text{survive } 2) = 1 - P_2 = 1 - 0.25 = 0.75$$\n\n### Step 3: Calculate the Probability of Surviving Both\nSince the events are independent (the outcome of one spray does not change the probability of the other for the same germ), we multiply their individual probabilities of survival:\n$$P(\\text{survive both}) = P(\\text{survive } 1) \\times P(\\text{survive } 2)$$\n$$P(\\text{survive both}) = 0.50 \\times 0.75 = 0.375$$\n\n### Step 4: Convert to Percentage and Apply the Rule of Succession\nThe probability calculated above ($0.375$) represents the proportion of germs that are **not** killed by the first spray. However, the Rule of Succession states that if a germ is not killed by the first spray, the probability of it surviving the second spray is adjusted by the proportion of the second spray's effectiveness.\n\nThe formula for the final probability of survival is:\n$$P(\\text{final survival}) = P(\\text{survive } 1) \\times \\left(1 - \\frac{P_2}{P_1}\\right)$$\n\nAlternatively, thinking in terms of the \"unkilled\" fraction:\n1.  Start with the total population of 100% germs.\n2.  The first spray kills 50%, leaving **50%** of the germs alive.\n3.  Of these remaining 50% germs, the second spray is only effective at killing 25% of the *original* population. Therefore, it kills 25% of the 50% that are currently alive.\n    *   Calculation: $50\\% \\times 0.25 = 12.5\\%$ of the original population.\n4.  Subtract the total number of new kills from the original population to find the final percentage.\n    *   Original Population = 100%\n    *   Killed by Second Spray = 12.5%\n    *   Final Percentage = $100\\% - 12.5\\% = 87.5\\%$\n\nLet's verify with the probability multiplication method used in Step 3:\nThe probability of a germ surviving the second spray, given it was already surviving the first, is:\n$$P(\\text{survive } 2 | \\text{survive } 1) = 1 - \\frac{P_2}{P_1} = 1 - \\frac{0.25}{0.50} = 1 - 0.5 = 0.5$$\nSo, out of the 50% that survived the first spray, 50% of that group survives the second spray.\n$$0.50 \\times 0.50 = 0.25 \\text{ (or 25% of the original population)}$$\n\nWait, let me re-evaluate the logic in Step 3 vs Step 4. There is a subtle distinction in how the Rule of Succession is applied in different contexts.\n\n**Re-evaluation using the standard \"Rule of Succession\" logic for this specific problem type:**\nThe problem asks for the percentage of germs *left* after using **",
+ "generated_ids_sha256": "f8d93660632995e154ad4140ab263574813b424613647ce9095d5d33d12568df",
+ "mode": "ffn-source",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  "FFN19"
+ ],
+ "attention19_reader": true,
+ "ffnsource_checks": {
+  "cache_and_restoration_exact": true,
+  "ffn_once": true,
+  "writer_precedes_optional_query": true
+ },
+ "arm": "ffn19-full",
+ "depth": 24,
+ "site": "diamond"
+}

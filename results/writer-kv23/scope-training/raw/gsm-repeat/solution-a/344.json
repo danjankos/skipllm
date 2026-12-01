@@ -1,0 +1,22 @@
+{
+ "id": 344,
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 419,
+ "eos": true,
+ "text": "To find the initial number of marbles Archie started with, we can work backwards from the final amount he has left.\n\n**Step 1: Determine the number of marbles remaining after the sewer loss.**\nArchie has 20 marbles left. These 20 represent the remaining portion after he lost half of them down a sewer.\nIf 20 is half of the remaining amount, we can calculate the total remaining amount before the sewer loss:\n$$ \\text{Remaining before sewer} = 20 \\times 2 = 40 $$\n\n**Step 2: Determine the number of marbles lost to the street.**\nThe problem states that he lost 60% of the *original* amount into the street. We know that after this loss, 40 marbles remained.\nLet $x$ be the original number of marbles.\nThe amount lost to the street is $0.60x$.\nThe amount remaining after the street loss is $x - 0.60x = 0.40x$.\nWe know this remaining amount is 40:\n$$ 0.40x = 40 $$\nNow, solve for $x$:\n$$ x = \\frac{40}{0.40} $$\n$$ x = \\frac{400}{4} $$\n$$ x = 100 $$\n\n**Verification:**\n1.  Start with 100 marbles.\n2.  Lose 60% to the street: $100 \\times 0.60 = 60$ marbles lost. Remaining: $100 - 60 = 40$.\n3.  Lose half of the remaining 40 down a sewer: $40 / 2 = 20$ marbles lost. Remaining: $40 - 20 = 20$.\nThe calculation matches the information given.\n\n#### 100",
+ "generated_ids_sha256": "22c7802e9d2fbc18c7d527401972efb239cdc6c1ed7c53436ea761513bb703c6",
+ "arm": "solution-a",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "local",
+ "panel": "gsm-repeat",
+ "checkpoint_sha256": "601321c5023339ef696c6c6561564a8a4e8f2cc4bb419a78d020c4acb5af1554",
+ "design_sha256": "d59d9dbf20a9edee44d14cd0d069e9c69c1cd7d5a13f2370cc98cbd9c1e57fc6"
+}

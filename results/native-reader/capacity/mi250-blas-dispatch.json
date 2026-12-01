@@ -1,0 +1,1857 @@
+{
+  "directory": "/media/PM4500/skipllm/capacity-12mbit/logs/blas-sidework",
+  "configuration": {
+    "entities": 37500,
+    "seed": 147,
+    "depth": 36,
+    "width": 192,
+    "input_shape": [
+      62,
+      36
+    ],
+    "activation_dtype": "BF16",
+    "preference_check": "AMD PyTorch rocBLAS and hipBLASLt loggers",
+    "graph_device": 0,
+    "graph_measurement": "20 warmed replays, weighted by exact update frequency of each input shape"
+  },
+  "paths": {
+    "cublas": {
+      "loaded_libraries": [
+        "/opt/rocm/core-10.1/lib/libhipblas.so.3.7",
+        "/opt/rocm/core-10.1/lib/libhipblaslt.so.1.4",
+        "/opt/rocm/core-10.1/lib/librocblas.so.5.7"
+      ],
+      "api_calls": {
+        "rocblas_gemm_ex": 492,
+        "rocblas_tensile_backend": 492,
+        "hipblaslt_matmul": 0
+      },
+      "by_phase_ms": {
+        "fwd": 4.049797000000003,
+        "dgrad": 2.963066999999981,
+        "wgrad": 11.599108999999952
+      },
+      "shape_attribution": [
+        {
+          "phase": "wgrad",
+          "m": 192,
+          "n": 192,
+          "k": 2232,
+          "calls": 72,
+          "gpu_total_ms": 5.370378999999971,
+          "mean_gpu_us": 74.58859722222184,
+          "strides": [
+            {
+              "a": [
+                192,
+                2232
+              ],
+              "a_stride": [
+                1,
+                192
+              ],
+              "b": [
+                2232,
+                192
+              ],
+              "b_stride": [
+                192,
+                1
+              ],
+              "dtype": "torch.bfloat16",
+              "types_match": true,
+              "calls": 72
+            }
+          ],
+          "kernel_counts": {
+            "Cijk_Ailk_Bjlk_BBS_BH_MT64x128x16_MI32x32x8x1_SE_1LDSB0_APM1_ABV0_ACED0_AF0EM1_AF1EM1_AMAS0_ASE_ASGT_ASLT_ASAE01_ASCE01_ASEM1_AAC0_BL1_BS1_CLR0_DTLA0_DTLB0_DTVA0_DVO0_ETSP_EPS0_EMLL0_FL0_GLVWA4_GLVWB4_GRPM1_GRVW4_GSU1_GSUASB_GLS0_ISA90a_IU1_K1_KLA_LBSPPA0_LBSPPB0_LPA0_LPB0_LDL1_LRVW4_LWPMn1_LDW0_MAC_MIAV0_MO40_MMFGLC_NTA0_NTB0_NTC0_NTD0_NEPBS0_NLCA1_NLCB1_ONLL1_OPLV0_PK0_PAP0_PGR2_PLR1_SIA3_SS0_SU0_SUM0_SUS0_SCIUI1_SPO0_SRVW4_SSO0_SVW4_SNLL0_TSGRA0_TSGRB0_TT1_64_TLDS0_UMLDSA0_UMLDSB0_USFGROn1_VAW2_VSn1_VW1_VWB1_VFLRP0_WSGRA1_WSGRB1_WG64_4_1_WGM15.kd": 72
+          }
+        },
+        {
+          "phase": "wgrad",
+          "m": 1152,
+          "n": 192,
+          "k": 2232,
+          "calls": 19,
+          "gpu_total_ms": 1.3433540000000213,
+          "mean_gpu_us": 70.70284210526427,
+          "strides": [
+            {
+              "a": [
+                1152,
+                2232
+              ],
+              "a_stride": [
+                1,
+                1152
+              ],
+              "b": [
+                2232,
+                192
+              ],
+              "b_stride": [
+                192,
+                1
+              ],
+              "dtype": "torch.bfloat16",
+              "types_match": true,
+              "calls": 19
+            }
+          ],
+          "kernel_counts": {
+            "Cijk_Ailk_Bjlk_BBS_BH_MT64x128x16_MI32x32x8x1_SE_1LDSB0_APM1_ABV0_ACED0_AF0EM1_AF1EM1_AMAS0_ASE_ASGT_ASLT_ASAE01_ASCE01_ASEM1_AAC0_BL1_BS1_CLR0_DTLA0_DTLB0_DTVA0_DVO0_ETSP_EPS0_EMLL0_FL0_GLVWA4_GLVWB8_GRPM1_GRVW8_GSU1_GSUASB_GLS0_ISA90a_IU1_K1_KLA_LBSPPA0_LBSPPB0_LPA0_LPB0_LDL1_LRVW4_LWPMn1_LDW0_MAC_MIAV0_MO40_MMFGLC_NTA0_NTB0_NTC0_NTD0_NEPBS0_NLCA1_NLCB1_ONLL1_OPLV0_PK0_PAP0_PGR2_PLR1_SIA3_SS0_SU0_SUM0_SUS0_SCIUI1_SPO0_SRVW4_SSO0_SVW4_SNLL0_TSGRA0_TSGRB0_TT1_64_TLDS0_UMLDSA0_UMLDSB0_USFGROn1_VAW2_VSn1_VW1_VWB1_VFLRP0_WSGRA1_WSGRB1_WG64_4_1_WGM1.kd": 19
+          }
+        },
+        {
+          "phase": "wgrad",
+          "m": 96,
+          "n": 192,
+          "k": 2232,
+          "calls": 19,
+          "gpu_total_ms": 1.3310310000000027,
+          "mean_gpu_us": 70.05426315789488,
+          "strides": [
+            {
+              "a": [
+                96,
+                2232
+              ],
+              "a_stride": [
+                1,
+                96
+              ],
+              "b": [
+                2232,
+                192
+              ],
+              "b_stride": [
+                192,
+                1
+              ],
+              "dtype": "torch.bfloat16",
+              "types_match": true,
+              "calls": 19
+            }
+          ],
+          "kernel_counts": {
+            "Cijk_Ailk_Bjlk_BBS_BH_MT64x128x16_MI32x32x8x1_SE_1LDSB0_APM1_ABV0_ACED0_AF0EM1_AF1EM1_AMAS0_ASE_ASGT_ASLT_ASAE01_ASCE01_ASEM1_AAC0_BL1_BS1_CLR0_DTLA0_DTLB0_DTVA0_DVO0_ETSP_EPS0_EMLL0_FL0_GLVWA4_GLVWB4_GRPM1_GRVW4_GSU1_GSUASB_GLS0_ISA90a_IU1_K1_KLA_LBSPPA0_LBSPPB0_LPA0_LPB0_LDL1_LRVW4_LWPMn1_LDW0_MAC_MIAV0_MO40_MMFGLC_NTA0_NTB0_NTC0_NTD0_NEPBS0_NLCA1_NLCB1_ONLL1_OPLV0_PK0_PAP0_PGR2_PLR1_SIA3_SS0_SU0_SUM0_SUS0_SCIUI1_SPO0_SRVW4_SSO0_SVW4_SNLL0_TSGRA0_TSGRB0_TT1_64_TLDS0_UMLDSA0_UMLDSB0_USFGROn1_VAW2_VSn1_VW1_VWB1_VFLRP0_WSGRA1_WSGRB1_WG64_4_1_WGM15.kd": 19
+          }
+        },
+        {
+          "phase": "wgrad",
+          "m": 1216,
+          "n": 192,
+          "k": 2232,
+          "calls": 17,
+          "gpu_total_ms": 1.3068759999999748,
+          "mean_gpu_us": 76.87505882352792,
+          "strides": [
+            {
+              "a": [
+                1216,
+                2232
+              ],
+              "a_stride": [
+                1,
+                1216
+              ],
+              "b": [
+                2232,
+                192
+              ],
+              "b_stride": [
+                192,
+                1
+              ],
+              "dtype": "torch.bfloat16",
+              "types_match": true,
+              "calls": 17
+            }
+          ],
+          "kernel_counts": {
+            "Cijk_Ailk_Bjlk_BBS_BH_MT64x128x16_MI32x32x8x1_SE_1LDSB0_APM1_ABV0_ACED0_AF0EM1_AF1EM1_AMAS0_ASE_ASGT_ASLT_ASAE01_ASCE01_ASEM1_AAC0_BL1_BS1_CLR0_DTLA0_DTLB0_DTVA0_DVO0_ETSP_EPS0_EMLL0_FL0_GLVWA4_GLVWB8_GRPM1_GRVW8_GSU1_GSUASB_GLS0_ISA90a_IU1_K1_KLA_LBSPPA0_LBSPPB0_LPA0_LPB0_LDL1_LRVW4_LWPMn1_LDW0_MAC_MIAV0_MO40_MMFGLC_NTA0_NTB0_NTC0_NTD0_NEPBS0_NLCA1_NLCB1_ONLL1_OPLV0_PK0_PAP0_PGR2_PLR1_SIA3_SS0_SU0_SUM0_SUS0_SCIUI1_SPO0_SRVW4_SSO0_SVW4_SNLL0_TSGRA0_TSGRB0_TT1_64_TLDS0_UMLDSA0_UMLDSB0_USFGROn1_VAW2_VSn1_VW1_VWB1_VFLRP0_WSGRA1_WSGRB1_WG64_4_1_WGM1.kd": 17
+          }
+        },
+        {
+          "phase": "wgrad",
+          "m": 192,
+          "n": 576,
+          "k": 2232,
+          "calls": 19,
+          "gpu_total_ms": 1.147814000000042,
+          "mean_gpu_us": 60.411263157896954,
+          "strides": [
+            {
+              "a": [
+                192,
+                2232
+              ],
+              "a_stride": [
+                1,
+                192
+              ],
+              "b": [
+                2232,
+                576
+              ],
+              "b_stride": [
+                576,
+                1
+              ],
+              "dtype": "torch.bfloat16",
+              "types_match": true,
+              "calls": 19
+            }
+          ],
+          "kernel_counts": {
+            "Cijk_Ailk_Bjlk_BBS_BH_MT16x16x32_MI16x16x16x1_SE_1LDSB0_APM1_ABV0_ACED0_AF0EM8_AF1EM1_AMAS0_ASE_ASGT_ASLT_ASAE01_ASCE01_ASEM1_AAC0_BL1_BS1_CLR0_DTLA0_DTLB0_DTVA0_DVO0_ETSP_EPS0_EMLL0_FL0_GLVWA2_GLVWB2_GRPM1_GRVW2_GSU5_GSUAMB_GLS0_ISA90a_IU1_K1_KLA_LBSPPA0_LBSPPB0_LPA0_LPB0_LDL1_LRVW4_LWPMn1_LDW0_MAC_MIAV0_MO40_MMFGLC_NTA0_NTB0_NTC0_NTD0_NEPBS0_NLCA1_NLCB1_ONLL1_OPLV0_PK0_PAP0_PGR2_PLR1_SIA3_SS0_SU0_SUM0_SUS0_SCIUI1_SPO0_SRVW0_SSO0_SVW4_SNLL0_TSGRA0_TSGRB0_TT1_16_TLDS0_UMLDSA0_UMLDSB0_USFGROn1_VAW1_VSn1_VW1_VWB1_VFLRP0_WSGRA1_WSGRB1_WG16_4_1_WGM1.kd": 19,
+            "Cijk_B_PostGSU5_VW2.kd": 19
+          }
+        },
+        {
+          "phase": "fwd",
+          "m": 2232,
+          "n": 192,
+          "k": 576,
+          "calls": 19,
+          "gpu_total_ms": 1.140634999999999,
+          "mean_gpu_us": 60.03342105263152,
+          "strides": [
+            {
+              "a": [
+                2232,
+                576
+              ],
+              "a_stride": [
+                576,
+                1
+              ],
+              "b": [
+                576,
+                192
+              ],
+              "b_stride": [
+                1,
+                576
+              ],
+              "dtype": "torch.bfloat16",
+              "types_match": true,
+              "calls": 19
+            }
+          ],
+          "kernel_counts": {
+            "Cijk_Alik_Bljk_BBS_BH_MT16x64x128_MI16x16x16x1_SE_1LDSB0_APM1_ABV0_ACED0_AF0EM1_AF1EM1_AMAS0_ASE_ASGT_ASLT_ASAE01_ASCE01_ASEM1_AAC0_BL1_BS1_CLR0_DTLA0_DTLB0_DTVA0_DVO0_ETSP_EPS0_EMLL0_FL0_GLVWA8_GLVWB8_GRPM1_GRVW8_GSU1_GSUASB_GLS0_ISA90a_IU1_K1_KLA_LBSPPA256_LBSPPB256_LPA16_LPB16_LDL1_LRVW8_LWPMn1_LDW0_MAC_MIAV0_MO40_MMFGLC_NTA0_NTB0_NTC0_NTD0_NEPBS0_NLCA1_NLCB1_ONLL1_OPLV0_PK0_PAP0_PGR2_PLR9_SIA3_SS0_SU0_SUM0_SUS0_SCIUI1_SPO0_SRVW0_SSO0_SVW4_SNLL0_TSGRA0_TSGRB0_TT1_16_TLDS1_UMLDSA1_UMLDSB1_USFGROn1_VAW2_VSn1_VW1_VWB1_VFLRP0_WSGRA1_WSGRB1_WG16_16_1_WGM1.kd": 19
+          }
+        },
+        {
+          "phase": "fwd",
+          "m": 2232,
+          "n": 192,
+          "k": 608,
+          "calls": 17,
+          "gpu_total_ms": 1.078073999999986,
+          "mean_gpu_us": 63.416117647058,
+          "strides": [
+            {
+              "a": [
+                2232,
+                608
+              ],
+              "a_stride": [
+                608,
+                1
+              ],
+              "b": [
+                608,
+                192
+              ],
+              "b_stride": [
+                1,
+                608
+              ],
+              "dtype": "torch.bfloat16",
+              "types_match": true,
+              "calls": 17
+            }
+          ],
+          "kernel_counts": {
+            "Cijk_Alik_Bljk_BBS_BH_MT16x64x128_MI16x16x16x1_SE_1LDSB0_APM1_ABV0_ACED0_AF0EM1_AF1EM1_AMAS0_ASE_ASGT_ASLT_ASAE01_ASCE01_ASEM1_AAC0_BL1_BS1_CLR0_DTLA0_DTLB0_DTVA0_DVO0_ETSP_EPS0_EMLL0_FL0_GLVWA8_GLVWB8_GRPM1_GRVW8_GSU1_GSUASB_GLS0_ISA90a_IU1_K1_KLA_LBSPPA256_LBSPPB256_LPA16_LPB16_LDL1_LRVW8_LWPMn1_LDW0_MAC_MIAV0_MO40_MMFGLC_NTA0_NTB0_NTC0_NTD0_NEPBS0_NLCA1_NLCB1_ONLL1_OPLV0_PK0_PAP0_PGR2_PLR9_SIA3_SS0_SU0_SUM0_SUS0_SCIUI1_SPO0_SRVW0_SSO0_SVW4_SNLL0_TSGRA0_TSGRB0_TT1_16_TLDS1_UMLDSA1_UMLDSB1_USFGROn1_VAW2_VSn1_VW1_VWB1_VFLRP0_WSGRA1_WSGRB1_WG16_16_1_WGM1.kd": 17
+          }
+        },
+        {
+          "phase": "wgrad",
+          "m": 192,
+          "n": 608,
+          "k": 2232,
+          "calls": 17,
+          "gpu_total_ms": 1.0503759999999456,
+          "mean_gpu_us": 61.786823529408565,
+          "strides": [
+            {
+              "a": [
+                192,
+                2232
+              ],
+              "a_stride": [
+                1,
+                192
+              ],
+              "b": [
+                2232,
+                608
+              ],
+              "b_stride": [
+                608,
+                1
+              ],
+              "dtype": "torch.bfloat16",
+              "types_match": true,
+              "calls": 17
+            }
+          ],
+          "kernel_counts": {
+            "Cijk_Ailk_Bjlk_BBS_BH_MT16x16x32_MI16x16x16x1_SE_1LDSB0_APM1_ABV0_ACED0_AF0EM8_AF1EM1_AMAS0_ASE_ASGT_ASLT_ASAE01_ASCE01_ASEM1_AAC0_BL1_BS1_CLR0_DTLA0_DTLB0_DTVA0_DVO0_ETSP_EPS0_EMLL0_FL0_GLVWA2_GLVWB2_GRPM1_GRVW2_GSU5_GSUAMB_GLS0_ISA90a_IU1_K1_KLA_LBSPPA0_LBSPPB0_LPA0_LPB0_LDL1_LRVW4_LWPMn1_LDW0_MAC_MIAV0_MO40_MMFGLC_NTA0_NTB0_NTC0_NTD0_NEPBS0_NLCA1_NLCB1_ONLL1_OPLV0_PK0_PAP0_PGR2_PLR1_SIA3_SS0_SU0_SUM0_SUS0_SCIUI1_SPO0_SRVW0_SSO0_SVW4_SNLL0_TSGRA0_TSGRB0_TT1_16_TLDS0_UMLDSA0_UMLDSB0_USFGROn1_VAW1_VSn1_VW1_VWB1_VFLRP0_WSGRA1_WSGRB1_WG16_4_1_WGM1.kd": 17,
+            "Cijk_B_PostGSU5_VW2.kd": 17
+          }
+        },
+        {
+          "phase": "dgrad",
+          "m": 2232,
+          "n": 192,
+          "k": 192,
+          "calls": 72,
+          "gpu_total_ms": 0.7880970000000234,
+          "mean_gpu_us": 10.945791666666992,
+          "strides": [
+            {
+              "a": [
+                2232,
+                192
+              ],
+              "a_stride": [
+                192,
+                1
+              ],
+              "b": [
+                192,
+                192
+              ],
+              "b_stride": [
+                1,
+                192
+              ],
+              "dtype": "torch.bfloat16",
+              "types_match": true,
+              "calls": 72
+            },
+            {
+              "a": [
+                2232,
+                192
+              ],
+              "a_stride": [
+                192,
+                1
+              ],
+              "b": [
+                192,
+                192
+              ],
+              "b_stride": [
+                192,
+                1
+              ],
+              "dtype": "torch.bfloat16",
+              "types_match": true,
+              "calls": 72
+            }
+          ],
+          "kernel_counts": {
+            "Cijk_Ailk_Bljk_BBS_BH_MT64x64x32_MI32x32x8x1_SE_1LDSB0_APM1_ABV0_ACED0_AF0EM8_AF1EM1_AMAS0_ASE_ASGT_ASLT_ASAE01_ASCE01_ASEM1_AAC0_BL1_BS1_CLR0_DTLA0_DTLB0_DTVA0_DVO0_ETSP_EPS0_EMLL0_FL0_GLVWA8_GLVWB8_GRPM1_GRVW8_GSU1_GSUASB_GLS0_ISA90a_IU1_K1_KLA_LBSPPA0_LBSPPB128_LPA0_LPB8_LDL1_LRVW8_LWPMn1_LDW0_MAC_MIAV0_MO40_MMFGLC_NTA0_NTB0_NTC0_NTD0_NEPBS0_NLCA1_NLCB1_ONLL1_OPLV0_PK0_PAP0_PGR2_PLR5_SIA3_SS0_SU0_SUM0_SUS0_SCIUI1_SPO0_SRVW4_SSO0_SVW4_SNLL0_TSGRA0_TSGRB0_TT1_32_TLDS1_UMLDSA0_UMLDSB1_USFGROn1_VAW2_VSn1_VW1_VWB1_VFLRP0_WSGRA1_WSGRB1_WG64_4_1_WGM1.kd": 72
+          }
+        },
+        {
+          "phase": "fwd",
+          "m": 2232,
+          "n": 192,
+          "k": 192,
+          "calls": 72,
+          "gpu_total_ms": 0.6717740000000008,
+          "mean_gpu_us": 9.330194444444455,
+          "strides": [
+            {
+              "a": [
+                2232,
+                192
+              ],
+              "a_stride": [
+                192,
+                1
+              ],
+              "b": [
+                192,
+                192
+              ],
+              "b_stride": [
+                1,
+                192
+              ],
+              "dtype": "torch.bfloat16",
+              "types_match": true,
+              "calls": 72
+            },
+            {
+              "a": [
+                2232,
+                192
+              ],
+              "a_stride": [
+                192,
+                1
+              ],
+              "b": [
+                192,
+                192
+              ],
+              "b_stride": [
+                192,
+                1
+              ],
+              "dtype": "torch.bfloat16",
+              "types_match": true,
+              "calls": 72
+            }
+          ],
+          "kernel_counts": {
+            "Cijk_Alik_Bljk_BBS_BH_MT64x64x64_MI32x32x8x1_SE_1LDSB1_APM1_ABV0_ACED0_AF0EM8_AF1EM1_AMAS0_ASE_ASGT_ASLT_ASAE01_ASCE01_ASEM1_AAC0_BL1_BS1_CLR0_DTLA0_DTLB0_DTVA0_DVO0_ETSP_EPS1_EMLL0_FL0_GLVWA8_GLVWB8_GRPM1_GRVW8_GSU1_GSUASB_GLS0_ISA90a_IU1_K1_KLA_LBSPPA128_LBSPPB128_LPA8_LPB8_LDL1_LRVW8_LWPMn1_LDW0_MAC_MIAV0_MO40_MMFGLC_NTA0_NTB0_NTC0_NTD0_NEPBS0_NLCA1_NLCB1_ONLL1_OPLV0_PK0_PAP0_PGR1_PLR9_SIA3_SS0_SU0_SUM0_SUS0_SCIUI1_SPO0_SRVW4_SSO0_SVW4_SNLL0_TSGRA0_TSGRB0_TT1_32_TLDS1_UMLDSA1_UMLDSB1_USFGROn1_VAW2_VSn1_VW1_VWB1_VFLRP0_WSGRA1_WSGRB1_WG64_4_1_WGM15.kd": 72
+          }
+        },
+        {
+          "phase": "dgrad",
+          "m": 2232,
+          "n": 192,
+          "k": 1152,
+          "calls": 19,
+          "gpu_total_ms": 0.5444660000000294,
+          "mean_gpu_us": 28.656105263159446,
+          "strides": [
+            {
+              "a": [
+                2232,
+                1152
+              ],
+              "a_stride": [
+                1152,
+                1
+              ],
+              "b": [
+                1152,
+                192
+              ],
+              "b_stride": [
+                192,
+                1
+              ],
+              "dtype": "torch.bfloat16",
+              "types_match": true,
+              "calls": 19
+            }
+          ],
+          "kernel_counts": {
+            "Cijk_Ailk_Bljk_BBS_BH_MT64x128x64_MI32x32x8x1_SE_1LDSB0_APM1_ABV0_ACED0_AF0EM8_AF1EM1_AMAS0_ASE_ASGT_ASLT_ASAE01_ASCE01_ASEM1_AAC0_BL1_BS1_CLR0_DTLA0_DTLB0_DTVA0_DVO0_ETSP_EPS0_EMLL0_FL0_GLVWA8_GLVWB8_GRPM1_GRVW8_GSU1_GSUASB_GLS0_ISA90a_IU1_K1_KLA_LBSPPA0_LBSPPB128_LPA0_LPB8_LDL1_LRVW8_LWPMn1_LDW0_MAC_MIAV0_MO40_MMFGLC_NTA0_NTB0_NTC0_NTD0_NEPBS0_NLCA1_NLCB1_ONLL1_OPLV0_PK0_PAP0_PGR2_PLR9_SIA3_SS0_SU0_SUM0_SUS0_SCIUI1_SPO0_SRVW4_SSO0_SVW4_SNLL0_TSGRA0_TSGRB0_TT1_64_TLDS1_UMLDSA0_UMLDSB1_USFGROn1_VAW2_VSn1_VW1_VWB1_VFLRP0_WSGRA1_WSGRB1_WG64_4_1_WGM15.kd": 19
+          }
+        },
+        {
+          "phase": "dgrad",
+          "m": 2232,
+          "n": 192,
+          "k": 1216,
+          "calls": 17,
+          "gpu_total_ms": 0.5047870000000257,
+          "mean_gpu_us": 29.693352941177984,
+          "strides": [
+            {
+              "a": [
+                2232,
+                1216
+              ],
+              "a_stride": [
+                1216,
+                1
+              ],
+              "b": [
+                1216,
+                192
+              ],
+              "b_stride": [
+                192,
+                1
+              ],
+              "dtype": "torch.bfloat16",
+              "types_match": true,
+              "calls": 17
+            }
+          ],
+          "kernel_counts": {
+            "Cijk_Ailk_Bljk_BBS_BH_MT64x128x64_MI32x32x8x1_SE_1LDSB0_APM1_ABV0_ACED0_AF0EM8_AF1EM1_AMAS0_ASE_ASGT_ASLT_ASAE01_ASCE01_ASEM1_AAC0_BL1_BS1_CLR0_DTLA0_DTLB0_DTVA0_DVO0_ETSP_EPS0_EMLL0_FL0_GLVWA8_GLVWB8_GRPM1_GRVW8_GSU1_GSUASB_GLS0_ISA90a_IU1_K1_KLA_LBSPPA0_LBSPPB128_LPA0_LPB8_LDL1_LRVW8_LWPMn1_LDW0_MAC_MIAV0_MO40_MMFGLC_NTA0_NTB0_NTC0_NTD0_NEPBS0_NLCA1_NLCB1_ONLL1_OPLV0_PK0_PAP0_PGR2_PLR9_SIA3_SS0_SU0_SUM0_SUS0_SCIUI1_SPO0_SRVW4_SSO0_SVW4_SNLL0_TSGRA0_TSGRB0_TT1_64_TLDS1_UMLDSA0_UMLDSB1_USFGROn1_VAW2_VSn1_VW1_VWB1_VFLRP0_WSGRA1_WSGRB1_WG64_4_1_WGM15.kd": 17
+          }
+        },
+        {
+          "phase": "fwd",
+          "m": 2232,
+          "n": 1216,
+          "k": 192,
+          "calls": 17,
+          "gpu_total_ms": 0.4651040000000066,
+          "mean_gpu_us": 27.359058823529804,
+          "strides": [
+            {
+              "a": [
+                2232,
+                192
+              ],
+              "a_stride": [
+                192,
+                1
+              ],
+              "b": [
+                192,
+                1216
+              ],
+              "b_stride": [
+                1,
+                192
+              ],
+              "dtype": "torch.bfloat16",
+              "types_match": true,
+              "calls": 17
+            }
+          ],
+          "kernel_counts": {
+            "Cijk_Alik_Bljk_BBS_BH_MT128x64x64_MI32x32x8x1_SE_1LDSB1_APM1_ABV0_ACED0_AF0EM8_AF1EM1_AMAS0_ASE_ASGT_ASLT_ASAE01_ASCE01_ASEM1_AAC0_BL1_BS1_CLR0_DTLA0_DTLB0_DTVA0_DVO0_ETSP_EPS0_EMLL0_FL0_GLVWA8_GLVWB8_GRPM1_GRVW8_GSU1_GSUASB_GLS0_ISA90a_IU1_K1_KLA_LBSPPA128_LBSPPB128_LPA8_LPB8_LDL1_LRVW8_LWPMn1_LDW0_MAC_MIAV0_MO40_MMFGLC_NTA0_NTB0_NTC0_NTD0_NEPBS0_NLCA1_NLCB1_ONLL1_OPLV0_PK0_PAP0_PGR2_PLR9_SIA3_SS0_SU0_SUM0_SUS0_SCIUI1_SPO0_SRVW4_SSO0_SVW4_SNLL0_TSGRA0_TSGRB0_TT2_32_TLDS1_UMLDSA1_UMLDSB1_USFGROn1_VAW2_VSn1_VW1_VWB1_VFLRP0_WSGRA1_WSGRB1_WG64_4_1_WGM15.kd": 17
+          }
+        },
+        {
+          "phase": "fwd",
+          "m": 2232,
+          "n": 1152,
+          "k": 192,
+          "calls": 19,
+          "gpu_total_ms": 0.46062700000001133,
+          "mean_gpu_us": 24.24352631579007,
+          "strides": [
+            {
+              "a": [
+                2232,
+                192
+              ],
+              "a_stride": [
+                192,
+                1
+              ],
+              "b": [
+                192,
+                1152
+              ],
+              "b_stride": [
+                1,
+                192
+              ],
+              "dtype": "torch.bfloat16",
+              "types_match": true,
+              "calls": 19
+            }
+          ],
+          "kernel_counts": {
+            "Cijk_Alik_Bljk_BBS_BH_MT64x64x64_MI32x32x8x1_SE_1LDSB1_APM1_ABV0_ACED0_AF0EM8_AF1EM1_AMAS0_ASE_ASGT_ASLT_ASAE01_ASCE01_ASEM1_AAC0_BL1_BS1_CLR0_DTLA0_DTLB0_DTVA0_DVO0_ETSP_EPS1_EMLL0_FL0_GLVWA8_GLVWB8_GRPM1_GRVW8_GSU1_GSUASB_GLS0_ISA90a_IU1_K1_KLA_LBSPPA128_LBSPPB128_LPA8_LPB8_LDL1_LRVW8_LWPMn1_LDW0_MAC_MIAV0_MO40_MMFGLC_NTA0_NTB0_NTC0_NTD0_NEPBS0_NLCA1_NLCB1_ONLL1_OPLV0_PK0_PAP0_PGR1_PLR9_SIA3_SS0_SU32_SUM0_SUS256_SCIUI1_SPO0_SRVW4_SSO0_SVW4_SNLL0_TSGRA0_TSGRB0_TT1_32_TLDS1_UMLDSA1_UMLDSB1_USFGROn1_VAW2_VSn1_VW1_VWB1_VFLRP0_WSGRA1_WSGRB1_WG64_4_1_WGM15.kd": 19
+          }
+        },
+        {
+          "phase": "dgrad",
+          "m": 2232,
+          "n": 192,
+          "k": 96,
+          "calls": 19,
+          "gpu_total_ms": 0.4363069999999716,
+          "mean_gpu_us": 22.963526315787977,
+          "strides": [
+            {
+              "a": [
+                2232,
+                96
+              ],
+              "a_stride": [
+                96,
+                1
+              ],
+              "b": [
+                96,
+                192
+              ],
+              "b_stride": [
+                192,
+                1
+              ],
+              "dtype": "torch.bfloat16",
+              "types_match": true,
+              "calls": 19
+            }
+          ],
+          "kernel_counts": {
+            "Cijk_Ailk_Bljk_BBS_BH_MT64x64x64_MI32x32x8x1_SE_1LDSB0_APM1_ABV0_ACED0_AF0EM8_AF1EM1_AMAS0_ASE_ASGT_ASLT_ASAE01_ASCE01_ASEM1_AAC0_BL1_BS1_CLR0_DTLA0_DTLB0_DTVA0_DVO0_ETSP_EPS0_EMLL0_FL0_GLVWA8_GLVWB8_GRPM1_GRVW8_GSU1_GSUASB_GLS0_ISA90a_IU1_K1_KLA_LBSPPA0_LBSPPB128_LPA0_LPB8_LDL1_LRVW8_LWPMn1_LDW0_MAC_MIAV0_MO40_MMFGLC_NTA0_NTB0_NTC0_NTD0_NEPBS0_NLCA1_NLCB1_ONLL1_OPLV0_PK0_PAP0_PGR2_PLR9_SIA3_SS0_SU0_SUM0_SUS0_SCIUI1_SPO0_SRVW4_SSO0_SVW4_SNLL0_TSGRA0_TSGRB0_TT1_32_TLDS1_UMLDSA0_UMLDSB1_USFGROn1_VAW2_VSn1_VW1_VWB1_VFLRP0_WSGRA1_WSGRB1_WG64_4_1_WGM1.kd": 19
+          }
+        },
+        {
+          "phase": "dgrad",
+          "m": 2232,
+          "n": 576,
+          "k": 192,
+          "calls": 19,
+          "gpu_total_ms": 0.3689449999999197,
+          "mean_gpu_us": 19.418157894732616,
+          "strides": [
+            {
+              "a": [
+                2232,
+                192
+              ],
+              "a_stride": [
+                192,
+                1
+              ],
+              "b": [
+                192,
+                576
+              ],
+              "b_stride": [
+                576,
+                1
+              ],
+              "dtype": "torch.bfloat16",
+              "types_match": true,
+              "calls": 19
+            }
+          ],
+          "kernel_counts": {
+            "Cijk_Ailk_Bljk_BBS_BH_MT128x64x32_MI32x32x8x1_SE_1LDSB0_APM1_ABV0_ACED0_AF0EM8_AF1EM1_AMAS0_ASE_ASGT_ASLT_ASAE01_ASCE01_ASEM1_AAC0_BL1_BS1_CLR0_DTLA0_DTLB0_DTVA0_DVO0_ETSP_EPS0_EMLL0_FL0_GLVWA8_GLVWB8_GRPM1_GRVW8_GSU1_GSUASB_GLS0_ISA90a_IU1_K1_KLA_LBSPPA0_LBSPPB128_LPA0_LPB8_LDL1_LRVW8_LWPMn1_LDW0_MAC_MIAV0_MO40_MMFGLC_NTA0_NTB0_NTC0_NTD0_NEPBS0_NLCA1_NLCB1_ONLL1_OPLV0_PK0_PAP0_PGR2_PLR5_SIA3_SS0_SU0_SUM0_SUS0_SCIUI1_SPO0_SRVW4_SSO0_SVW4_SNLL0_TSGRA0_TSGRB0_TT2_32_TLDS1_UMLDSA0_UMLDSB1_USFGROn1_VAW2_VSn1_VW1_VWB1_VFLRP0_WSGRA1_WSGRB1_WG64_4_1_WGM1.kd": 19
+          }
+        },
+        {
+          "phase": "dgrad",
+          "m": 2232,
+          "n": 608,
+          "k": 192,
+          "calls": 17,
+          "gpu_total_ms": 0.256625,
+          "mean_gpu_us": 15.095588235294118,
+          "strides": [
+            {
+              "a": [
+                2232,
+                192
+              ],
+              "a_stride": [
+                192,
+                1
+              ],
+              "b": [
+                192,
+                608
+              ],
+              "b_stride": [
+                608,
+                1
+              ],
+              "dtype": "torch.bfloat16",
+              "types_match": true,
+              "calls": 17
+            }
+          ],
+          "kernel_counts": {
+            "Cijk_Ailk_Bljk_BBS_BH_MT64x64x32_MI32x32x8x1_SE_1LDSB0_APM1_ABV0_ACED0_AF0EM8_AF1EM1_AMAS0_ASE_ASGT_ASLT_ASAE01_ASCE01_ASEM1_AAC0_BL1_BS1_CLR0_DTLA0_DTLB0_DTVA0_DVO0_ETSP_EPS0_EMLL0_FL0_GLVWA8_GLVWB8_GRPM1_GRVW8_GSU1_GSUASB_GLS0_ISA90a_IU1_K1_KLA_LBSPPA0_LBSPPB128_LPA0_LPB8_LDL1_LRVW8_LWPMn1_LDW0_MAC_MIAV0_MO40_MMFGLC_NTA0_NTB0_NTC0_NTD0_NEPBS0_NLCA1_NLCB1_ONLL1_OPLV0_PK0_PAP0_PGR2_PLR5_SIA3_SS0_SU0_SUM0_SUS0_SCIUI1_SPO0_SRVW4_SSO0_SVW4_SNLL0_TSGRA0_TSGRB0_TT1_32_TLDS1_UMLDSA0_UMLDSB1_USFGROn1_VAW2_VSn1_VW1_VWB1_VFLRP0_WSGRA1_WSGRB1_WG64_4_1_WGM1.kd": 17
+          }
+        },
+        {
+          "phase": "fwd",
+          "m": 2232,
+          "n": 96,
+          "k": 192,
+          "calls": 19,
+          "gpu_total_ms": 0.18094400000000452,
+          "mean_gpu_us": 9.523368421052869,
+          "strides": [
+            {
+              "a": [
+                2232,
+                192
+              ],
+              "a_stride": [
+                192,
+                1
+              ],
+              "b": [
+                192,
+                96
+              ],
+              "b_stride": [
+                1,
+                192
+              ],
+              "dtype": "torch.bfloat16",
+              "types_match": true,
+              "calls": 19
+            }
+          ],
+          "kernel_counts": {
+            "Cijk_Alik_Bljk_BBS_BH_MT64x32x64_MI16x16x16x1_SE_1LDSB0_APM1_ABV0_ACED0_AF0EM8_AF1EM1_AMAS0_ASE_ASGT_ASLT_ASAE01_ASCE01_ASEM1_AAC0_BL1_BS1_CLR0_DTLA0_DTLB0_DTVA0_DVO0_ETSP_EPS0_EMLL0_FL0_GLVWA8_GLVWB8_GRPM1_GRVW8_GSU1_GSUASB_GLS0_ISA90a_IU1_K1_KLA_LBSPPA128_LBSPPB128_LPA16_LPB16_LDL1_LRVW8_LWPMn1_LDW0_MAC_MIAV0_MO40_MMFGLC_NTA0_NTB0_NTC0_NTD0_NEPBS0_NLCA1_NLCB1_ONLL1_OPLV0_PK0_PAP0_PGR2_PLR5_SIA3_SS0_SU0_SUM0_SUS0_SCIUI1_SPO0_SRVW4_SSO0_SVW4_SNLL0_TSGRA0_TSGRB0_TT2_16_TLDS1_UMLDSA1_UMLDSB1_USFGROn1_VAW2_VSn1_VW1_VWB1_VFLRP0_WSGRA1_WSGRB1_WG32_8_1_WGM15.kd": 19
+          }
+        },
+        {
+          "phase": "dgrad",
+          "m": 1984,
+          "n": 192,
+          "k": 4096,
+          "calls": 1,
+          "gpu_total_ms": 0.06384000000001105,
+          "mean_gpu_us": 63.84000000001106,
+          "strides": [
+            {
+              "a": [
+                1984,
+                4096
+              ],
+              "a_stride": [
+                4096,
+                1
+              ],
+              "b": [
+                4096,
+                192
+              ],
+              "b_stride": [
+                192,
+                1
+              ],
+              "dtype": "torch.bfloat16",
+              "types_match": true,
+              "calls": 1
+            }
+          ],
+          "kernel_counts": {
+            "Cijk_Ailk_Bljk_BBS_BH_MT64x80x64_MI16x16x16x1_SN_1LDSB0_APM1_ABV0_ACED0_AF0EM4_AF1EM4_AMAS0_ASE_ASGT_ASLT_ASAE01_ASCE01_ASEM1_AAC0_BL1_BS1_CLR0_DTLA0_DTLB0_DTVA0_DVO0_ETSP_EPS0_EMLL0_FL0_GLVWA2_GLVWB2_GRPM1_GRVW2_GSU1_GSUASB_GLS0_ISA90a_IU1_K1_KLA_LBSPPA0_LBSPPB128_LPA0_LPB4_LDL1_LRVW4_LWPMn1_LDW1_FMA_MIAV0_MO40_MMFGLC_NTA0_NTB0_NTC0_NTD0_NEPBS0_NLCA1_NLCB1_ONLL1_OPLV0_PK0_PAP0_PGR2_PLR5_SIA3_SS0_SU0_SUM0_SUS0_SCIUI1_SPO0_SRVW0_SSO0_SVW4_SNLL0_TSGRA0_TSGRB0_TT1_80_TLDS1_UMLDSA0_UMLDSB1_USFGROn1_VAW1_VSn1_VW1_VWB1_VFLRP0_WSGRA0_WSGRB0_WG64_4_1_WGM8.kd": 1
+          }
+        },
+        {
+          "phase": "fwd",
+          "m": 1984,
+          "n": 4096,
+          "k": 192,
+          "calls": 1,
+          "gpu_total_ms": 0.05263899999999558,
+          "mean_gpu_us": 52.638999999995576,
+          "strides": [
+            {
+              "a": [
+                1984,
+                192
+              ],
+              "a_stride": [
+                192,
+                1
+              ],
+              "b": [
+                192,
+                4096
+              ],
+              "b_stride": [
+                1,
+                192
+              ],
+              "dtype": "torch.bfloat16",
+              "types_match": true,
+              "calls": 1
+            }
+          ],
+          "kernel_counts": {
+            "Cijk_Alik_Bljk_BBS_BH_MT128x64x64_MI32x32x8x1_SE_1LDSB1_APM1_ABV0_ACED0_AF0EM8_AF1EM1_AMAS0_ASE_ASGT_ASLT_ASAE01_ASCE01_ASEM1_AAC0_BL1_BS1_CLR0_DTLA0_DTLB0_DTVA0_DVO0_ETSP_EPS0_EMLL0_FL0_GLVWA8_GLVWB8_GRPM1_GRVW8_GSU1_GSUASB_GLS0_ISA90a_IU1_K1_KLA_LBSPPA128_LBSPPB128_LPA8_LPB8_LDL1_LRVW8_LWPMn1_LDW0_MAC_MIAV0_MO40_MMFGLC_NTA0_NTB0_NTC0_NTD0_NEPBS0_NLCA1_NLCB1_ONLL1_OPLV0_PK0_PAP0_PGR2_PLR9_SIA3_SS0_SU0_SUM0_SUS0_SCIUI1_SPO0_SRVW4_SSO0_SVW4_SNLL0_TSGRA0_TSGRB0_TT2_32_TLDS1_UMLDSA1_UMLDSB1_USFGROn1_VAW2_VSn1_VW1_VWB1_VFLRP0_WSGRA1_WSGRB1_WG64_4_1_WGM1.kd": 1
+          }
+        },
+        {
+          "phase": "wgrad",
+          "m": 4096,
+          "n": 192,
+          "k": 1984,
+          "calls": 1,
+          "gpu_total_ms": 0.049278999999994993,
+          "mean_gpu_us": 49.278999999994994,
+          "strides": [
+            {
+              "a": [
+                4096,
+                1984
+              ],
+              "a_stride": [
+                1,
+                4096
+              ],
+              "b": [
+                1984,
+                192
+              ],
+              "b_stride": [
+                192,
+                1
+              ],
+              "dtype": "torch.bfloat16",
+              "types_match": true,
+              "calls": 1
+            }
+          ],
+          "kernel_counts": {
+            "Cijk_Ailk_Bjlk_BBS_BH_MT64x64x64_MI32x32x8x1_SE_1LDSB0_APM1_ABV0_ACED0_AF0EM8_AF1EM1_AMAS0_ASE_ASGT_ASLT_ASAE01_ASCE01_ASEM1_AAC0_BL1_BS1_CLR0_DTLA0_DTLB0_DTVA0_DVO0_ETSP_EPS0_EMLL0_FL0_GLVWA8_GLVWB8_GRPM1_GRVW8_GSU1_GSUASB_GLS0_ISA90a_IU1_K1_KLA_LBSPPA0_LBSPPB0_LPA0_LPB0_LDL1_LRVW4_LWPMn1_LDW0_MAC_MIAV0_MO40_MMFGLC_NTA0_NTB0_NTC0_NTD0_NEPBS0_NLCA1_NLCB1_ONLL1_OPLV0_PK0_PAP0_PGR2_PLR1_SIA3_SS0_SU0_SUM0_SUS0_SCIUI1_SPO0_SRVW4_SSO0_SVW4_SNLL0_TSGRA0_TSGRB0_TT1_32_TLDS0_UMLDSA0_UMLDSB0_USFGROn1_VAW2_VSn1_VW1_VWB1_VFLRP0_WSGRA1_WSGRB1_WG64_4_1_WGM15.kd": 1
+          }
+        }
+      ],
+      "hot_grid": {
+        "grid": [
+          768,
+          2,
+          1
+        ],
+        "workgroup": [
+          256,
+          1,
+          1
+        ],
+        "workgroups": 6,
+        "calls": 216,
+        "median_us": 76.9605
+      },
+      "rocprof_kernel_trace": "rocprof-graph/graph_kernel_trace.csv"
+    },
+    "cublaslt": {
+      "loaded_libraries": [
+        "/opt/rocm/core-10.1/lib/libhipblas.so.3.7",
+        "/opt/rocm/core-10.1/lib/libhipblaslt.so.1.4",
+        "/opt/rocm/core-10.1/lib/librocblas.so.5.7"
+      ],
+      "api_calls": {
+        "rocblas_gemm_ex": 0,
+        "rocblas_tensile_backend": 0,
+        "hipblaslt_matmul": 492
+      },
+      "by_phase_ms": {
+        "fwd": 5.0535280000000045,
+        "dgrad": 4.599605999999767,
+        "wgrad": 6.2442689999998695
+      },
+      "shape_attribution": [
+        {
+          "phase": "wgrad",
+          "m": 192,
+          "n": 192,
+          "k": 2232,
+          "calls": 72,
+          "gpu_total_ms": 2.1095629999999073,
+          "mean_gpu_us": 29.299486111109825,
+          "strides": [
+            {
+              "a": [
+                192,
+                2232
+              ],
+              "a_stride": [
+                1,
+                192
+              ],
+              "b": [
+                2232,
+                192
+              ],
+              "b_stride": [
+                192,
+                1
+              ],
+              "dtype": "torch.bfloat16",
+              "types_match": true,
+              "calls": 72
+            }
+          ],
+          "kernel_counts": {
+            "Cijk_Ailk_Bjlk_BBS_BH_Bias_HA_S_SAV_UserArgs_MT32x32x64_MI16x16x1_SN_LDSB0_AFC1_AG0_AGGSUA0_AGNTAB0_AFEM1_AFEM1_ASEM1_BL1_BS1_CD1_1_CLR1_CLS0_CADS0_DTLA0_DTLB0_DTLM0_DTVA0_DTVB0_DTVMXSA0_DTVMXSB0_DTVSM0_DPLB0_EPS0_ELFLR0_EMLLn1_FDSI0_GRPM1_GRVWA8_GRVWB8_GSUAMB_GLS0_HPLR0_ISA90a_ICIW0_IU1_K1_LDSSI0_LDSTI0_LBSPPA256_LBSPPB256_LBSPPMXSA0_LBSPPMXSB0_LBSPPM0_LPA16_LPB16_LPMXSA0_LPMXSB0_LPMn1_LRVW4_LWPMn1_MIAV0_MIWT1_1_MXLIBL_MXSFNS_MO40_MGRIPM1_NTn1_NTA0_NTB0_NTC0_NTD0_NTE0_NTMXSA0_NTMXSB0_NTM0_NTWS0_NVn1_NVA0_NVB0_NVC0_NVD0_NVE0_NVMXSA0_NVMXSB0_NVM0_NVWS0_NEPBS2_NLCA1_NLCB1_ONLL1_PAP0_PGL0_PGR2_PLR1_PKA1_SGROB0_SIA3_SS1_SPO1_SRVW0_SSO0_SVW1_SK0_SKFTR0_SKFDPO0_SKWS0_SKXCCM0_SNLL0_SIP1_SGRO0_TDMI0_TDMIM0_TDMLWS0_TDMPLB0_TDMS0_TIN0_THn1_THA0_THB0_THC0_THD0_THE0_THMXSA0_THMXSB0_THM0_THWS0_TLDS0_TLDSMn1_ULSGRO0_USL1_USLMX0_UDFMAC0_UIOFGRO0_UPLRP0_USFGROn1_USI0_VSn1_VWA1_VWB1_WSGRA0_WSGRB0_WS64_WG32_8_1_WGMXCC1.kd": 72
+          }
+        },
+        {
+          "phase": "dgrad",
+          "m": 2232,
+          "n": 192,
+          "k": 192,
+          "calls": 72,
+          "gpu_total_ms": 1.535318999999814,
+          "mean_gpu_us": 21.323874999997415,
+          "strides": [
+            {
+              "a": [
+                2232,
+                192
+              ],
+              "a_stride": [
+                192,
+                1
+              ],
+              "b": [
+                192,
+                192
+              ],
+              "b_stride": [
+                1,
+                192
+              ],
+              "dtype": "torch.bfloat16",
+              "types_match": true,
+              "calls": 72
+            },
+            {
+              "a": [
+                2232,
+                192
+              ],
+              "a_stride": [
+                192,
+                1
+              ],
+              "b": [
+                192,
+                192
+              ],
+              "b_stride": [
+                192,
+                1
+              ],
+              "dtype": "torch.bfloat16",
+              "types_match": true,
+              "calls": 72
+            }
+          ],
+          "kernel_counts": {
+            "Cijk_Ailk_Bljk_BBS_BH_Bias_HA_S_SAV_UserArgs_MT64x32x32_MI16x16x1_SN_LDSB0_AFC1_AG0_AGGSUA0_AGNTAB0_AFEM1_AFEM1_ASEM1_BL1_BS1_CD1_1_CLR1_CLS0_CADS0_DTLA0_DTLB0_DTLM0_DTVA0_DTVB0_DTVMXSA0_DTVMXSB0_DTVSM0_DPLB0_EPS0_ELFLR0_EMLLn1_FDSI0_GRPM1_GRVWA4_GRVWB4_GSUAMB_GLS0_HPLR0_ISA90a_ICIW0_IU1_K1_LDSSI0_LDSTI0_LBSPPA512_LBSPPB128_LBSPPMXSA0_LBSPPMXSB0_LBSPPM0_LPA16_LPB4_LPMXSA0_LPMXSB0_LPMn1_LRVW4_LWPMn1_MIAV0_MIWT2_1_MXLIBL_MXSFNS_MO40_MGRIPM1_NTn1_NTA0_NTB0_NTC0_NTD0_NTE0_NTMXSA0_NTMXSB0_NTM0_NTWS0_NVn1_NVA0_NVB0_NVC0_NVD0_NVE0_NVMXSA0_NVMXSB0_NVM0_NVWS0_NEPBS2_NLCA1_NLCB1_ONLL1_PAP0_PGL0_PGR2_PLR1_PKA1_SGROB0_SIA3_SS1_SPO1_SRVW0_SSO0_SVW1_SK0_SKFTR0_SKFDPO0_SKWS0_SKXCCM0_SNLL0_SIP1_SGRO0_TDMI0_TDMIM0_TDMLWS0_TDMPLB0_TDMS0_TIN0_THn1_THA0_THB0_THC0_THD0_THE0_THMXSA0_THMXSB0_THM0_THWS0_TLDS1_TLDSMn1_ULSGRO0_USL1_USLMX0_UDFMAC0_UIOFGRO0_UPLRP0_USFGROn1_USI0_VSn1_VWA2_VWB1_WSGRA0_WSGRB1_WS64_WG32_8_1_WGMXCC1.kd": 72
+          }
+        },
+        {
+          "phase": "fwd",
+          "m": 2232,
+          "n": 192,
+          "k": 192,
+          "calls": 72,
+          "gpu_total_ms": 1.4351550000000461,
+          "mean_gpu_us": 19.932708333333974,
+          "strides": [
+            {
+              "a": [
+                2232,
+                192
+              ],
+              "a_stride": [
+                192,
+                1
+              ],
+              "b": [
+                192,
+                192
+              ],
+              "b_stride": [
+                1,
+                192
+              ],
+              "dtype": "torch.bfloat16",
+              "types_match": true,
+              "calls": 72
+            },
+            {
+              "a": [
+                2232,
+                192
+              ],
+              "a_stride": [
+                192,
+                1
+              ],
+              "b": [
+                192,
+                192
+              ],
+              "b_stride": [
+                192,
+                1
+              ],
+              "dtype": "torch.bfloat16",
+              "types_match": true,
+              "calls": 72
+            }
+          ],
+          "kernel_counts": {
+            "Cijk_Alik_Bljk_BBS_BH_Bias_HA_S_SAV_UserArgs_MT96x32x64_MI16x16x1_SN_LDSB1_AFC1_AG0_AGGSUA0_AGNTAB0_AFEM1_AFEM1_ASEM1_BL1_BS1_CD1_1_CLR1_CLS0_CADS0_DTLA0_DTLB0_DTLM0_DTVA0_DTVB0_DTVMXSA0_DTVMXSB0_DTVSM0_DPLB0_EPS0_ELFLR0_EMLLn1_FDSI0_GRPM1_GRVWA8_GRVWB8_GSUAMB_GLS0_HPLR0_ISA90a_ICIW0_IU1_K1_LDSSI0_LDSTI0_LBSPPA128_LBSPPB128_LBSPPMXSA0_LBSPPMXSB0_LBSPPM0_LPA16_LPB16_LPMXSA0_LPMXSB0_LPMn1_LRVW8_LWPMn1_MIAV0_MIWT3_1_MXLIBL_MXSFNS_MO40_MGRIPM1_NTn1_NTA0_NTB0_NTC0_NTD0_NTE0_NTMXSA0_NTMXSB0_NTM0_NTWS0_NVn1_NVA0_NVB0_NVC0_NVD0_NVE0_NVMXSA0_NVMXSB0_NVM0_NVWS0_NEPBS2_NLCA1_NLCB1_ONLL1_PAP0_PGL0_PGR2_PLR1_PKA1_SGROB0_SIA3_SS1_SPO1_SRVW0_SSO0_SVW1_SK0_SKFTR0_SKFDPO0_SKWS0_SKXCCM0_SNLL0_SIP1_SGRO0_TDMI0_TDMIM0_TDMLWS0_TDMPLB0_TDMS0_TIN0_THn1_THA0_THB0_THC0_THD0_THE0_THMXSA0_THMXSB0_THM0_THWS0_TLDS1_TLDSMn1_ULSGRO0_USL1_USLMX0_UDFMAC0_UIOFGRO0_UPLRP0_USFGROn1_USI0_VSn1_VWA1_VWB1_WSGRA1_WSGRB1_WS64_WG32_8_1_WGMXCC1.kd": 72
+          }
+        },
+        {
+          "phase": "wgrad",
+          "m": 1152,
+          "n": 192,
+          "k": 2232,
+          "calls": 19,
+          "gpu_total_ms": 1.0960000000000436,
+          "mean_gpu_us": 57.68421052631809,
+          "strides": [
+            {
+              "a": [
+                1152,
+                2232
+              ],
+              "a_stride": [
+                1,
+                1152
+              ],
+              "b": [
+                2232,
+                192
+              ],
+              "b_stride": [
+                192,
+                1
+              ],
+              "dtype": "torch.bfloat16",
+              "types_match": true,
+              "calls": 19
+            }
+          ],
+          "kernel_counts": {
+            "Cijk_Ailk_Bjlk_BBS_BH_Bias_HA_S_SAV_UserArgs_MT64x64x64_MI32x32x1_SN_LDSB0_AFC1_AG0_AGGSUA0_AGNTAB0_AFEM1_AFEM1_ASEM1_BL1_BS1_CD1_1_CLR1_CLS0_CADS0_DTLA0_DTLB0_DTLM0_DTVA0_DTVB0_DTVMXSA0_DTVMXSB0_DTVSM0_DPLB0_EPS0_ELFLR0_EMLLn1_FDSI0_GRPM1_GRVWA8_GRVWB8_GSUAMB_GLS0_HPLR0_ISA90a_ICIW0_IU1_K1_LDSSI0_LDSTI0_LBSPPA0_LBSPPB0_LBSPPMXSA0_LBSPPMXSB0_LBSPPM0_LPA0_LPB0_LPMXSA0_LPMXSB0_LPMn1_LRVW4_LWPMn1_MIAV0_MIWT1_1_MXLIBL_MXSFNS_MO40_MGRIPM1_NTn1_NTA0_NTB0_NTC0_NTD0_NTE0_NTMXSA0_NTMXSB0_NTM0_NTWS0_NVn1_NVA0_NVB0_NVC0_NVD0_NVE0_NVMXSA0_NVMXSB0_NVM0_NVWS0_NEPBS2_NLCA1_NLCB1_ONLL1_PAP0_PGL0_PGR2_PLR1_PKA1_SGROB0_SIA3_SS1_SPO1_SRVW0_SSO0_SVW1_SK0_SKFTR0_SKFDPO0_SKWS0_SKXCCM0_SNLL0_SIP1_SGRO0_TDMI0_TDMIM0_TDMLWS0_TDMPLB0_TDMS0_TIN0_THn1_THA0_THB0_THC0_THD0_THE0_THMXSA0_THMXSB0_THM0_THWS0_TLDS0_TLDSMn1_ULSGRO0_USL1_USLMX0_UDFMAC0_UIOFGRO0_UPLRP0_USFGROn1_USI0_VSn1_VWA1_VWB1_WSGRA0_WSGRB0_WS64_WG64_4_1_WGMXCC1.kd": 19
+          }
+        },
+        {
+          "phase": "fwd",
+          "m": 2232,
+          "n": 1152,
+          "k": 192,
+          "calls": 19,
+          "gpu_total_ms": 0.9921589999999932,
+          "mean_gpu_us": 52.218894736841754,
+          "strides": [
+            {
+              "a": [
+                2232,
+                192
+              ],
+              "a_stride": [
+                192,
+                1
+              ],
+              "b": [
+                192,
+                1152
+              ],
+              "b_stride": [
+                1,
+                192
+              ],
+              "dtype": "torch.bfloat16",
+              "types_match": true,
+              "calls": 19
+            }
+          ],
+          "kernel_counts": {
+            "Cijk_Alik_Bljk_BBS_BH_Bias_HA_S_SAV_UserArgs_MT64x208x32_MI16x16x1_SN_LDSB1_AFC1_AG0_AGGSUA0_AGNTAB0_AFEM1_AFEM1_ASEM1_BL1_BS1_CD1_1_CLR1_CLS0_CADS0_DTLA0_DTLB0_DTLM0_DTVA0_DTVB0_DTVMXSA0_DTVMXSB0_DTVSM0_DPLB0_EPS0_ELFLR0_EMLLn1_FDSI0_GRPM1_GRVWA2_GRVWB2_GSUAMB_GLS0_HPLR0_ISA90a_ICIW0_IU1_K1_LDSSI0_LDSTI0_LBSPPA128_LBSPPB128_LBSPPMXSA0_LBSPPMXSB0_LBSPPM0_LPA4_LPB4_LPMXSA0_LPMXSB0_LPMn1_LRVW4_LWPMn1_MIAV0_MIWT1_13_MXLIBL_MXSFNS_MO40_MGRIPM1_NTn1_NTA0_NTB0_NTC0_NTD0_NTE0_NTMXSA0_NTMXSB0_NTM0_NTWS0_NVn1_NVA0_NVB0_NVC0_NVD0_NVE0_NVMXSA0_NVMXSB0_NVM0_NVWS0_NEPBS2_NLCA1_NLCB1_ONLL1_PAP0_PGL0_PGR2_PLR1_PKA1_SGROB0_SIA3_SS1_SPO1_SRVW0_SSO0_SVW1_SK0_SKFTR0_SKFDPO0_SKWS0_SKXCCM0_SNLL0_SIP1_SGRO0_TDMI0_TDMIM0_TDMLWS0_TDMPLB0_TDMS0_TIN0_THn1_THA0_THB0_THC0_THD0_THE0_THMXSA0_THMXSB0_THM0_THWS0_TLDS1_TLDSMn1_ULSGRO0_USL1_USLMX0_UDFMAC0_UIOFGRO0_UPLRP0_USFGROn1_USI0_VSn1_VWA1_VWB1_WSGRA1_WSGRB1_WS64_WG64_4_1_WGMXCC1.kd": 19
+          }
+        },
+        {
+          "phase": "wgrad",
+          "m": 1216,
+          "n": 192,
+          "k": 2232,
+          "calls": 17,
+          "gpu_total_ms": 0.9675209999999788,
+          "mean_gpu_us": 56.91299999999875,
+          "strides": [
+            {
+              "a": [
+                1216,
+                2232
+              ],
+              "a_stride": [
+                1,
+                1216
+              ],
+              "b": [
+                2232,
+                192
+              ],
+              "b_stride": [
+                192,
+                1
+              ],
+              "dtype": "torch.bfloat16",
+              "types_match": true,
+              "calls": 17
+            }
+          ],
+          "kernel_counts": {
+            "Cijk_Ailk_Bjlk_BBS_BH_Bias_HA_S_SAV_UserArgs_MT64x64x64_MI32x32x1_SN_LDSB0_AFC1_AG0_AGGSUA0_AGNTAB0_AFEM1_AFEM1_ASEM1_BL1_BS1_CD1_1_CLR1_CLS0_CADS0_DTLA0_DTLB0_DTLM0_DTVA0_DTVB0_DTVMXSA0_DTVMXSB0_DTVSM0_DPLB0_EPS0_ELFLR0_EMLLn1_FDSI0_GRPM1_GRVWA8_GRVWB8_GSUAMB_GLS0_HPLR0_ISA90a_ICIW0_IU1_K1_LDSSI0_LDSTI0_LBSPPA0_LBSPPB0_LBSPPMXSA0_LBSPPMXSB0_LBSPPM0_LPA0_LPB0_LPMXSA0_LPMXSB0_LPMn1_LRVW4_LWPMn1_MIAV0_MIWT1_1_MXLIBL_MXSFNS_MO40_MGRIPM1_NTn1_NTA0_NTB0_NTC0_NTD0_NTE0_NTMXSA0_NTMXSB0_NTM0_NTWS0_NVn1_NVA0_NVB0_NVC0_NVD0_NVE0_NVMXSA0_NVMXSB0_NVM0_NVWS0_NEPBS2_NLCA1_NLCB1_ONLL1_PAP0_PGL0_PGR2_PLR1_PKA1_SGROB0_SIA3_SS1_SPO1_SRVW0_SSO0_SVW1_SK0_SKFTR0_SKFDPO0_SKWS0_SKXCCM0_SNLL0_SIP1_SGRO0_TDMI0_TDMIM0_TDMLWS0_TDMPLB0_TDMS0_TIN0_THn1_THA0_THB0_THC0_THD0_THE0_THMXSA0_THMXSB0_THM0_THWS0_TLDS0_TLDSMn1_ULSGRO0_USL1_USLMX0_UDFMAC0_UIOFGRO0_UPLRP0_USFGROn1_USI0_VSn1_VWA1_VWB1_WSGRA0_WSGRB0_WS64_WG64_4_1_WGMXCC1.kd": 17
+          }
+        },
+        {
+          "phase": "fwd",
+          "m": 2232,
+          "n": 1216,
+          "k": 192,
+          "calls": 17,
+          "gpu_total_ms": 0.900798999999999,
+          "mean_gpu_us": 52.98817647058818,
+          "strides": [
+            {
+              "a": [
+                2232,
+                192
+              ],
+              "a_stride": [
+                192,
+                1
+              ],
+              "b": [
+                192,
+                1216
+              ],
+              "b_stride": [
+                1,
+                192
+              ],
+              "dtype": "torch.bfloat16",
+              "types_match": true,
+              "calls": 17
+            }
+          ],
+          "kernel_counts": {
+            "Cijk_Alik_Bljk_BBS_BH_Bias_HA_S_SAV_UserArgs_MT64x256x32_MI32x32x1_SN_LDSB1_AFC1_AG0_AGGSUA0_AGNTAB0_AFEM1_AFEM1_ASEM1_BL1_BS1_CD1_1_CLR1_CLS0_CADS0_DTLA0_DTLB0_DTLM0_DTVA0_DTVB0_DTVMXSA0_DTVMXSB0_DTVSM0_DPLB0_EPS0_ELFLR0_EMLLn1_FDSI0_GRPM1_GRVWA8_GRVWB8_GSUAMB_GLS0_HPLR0_ISA90a_ICIW0_IU1_K1_LDSSI0_LDSTI0_LBSPPA128_LBSPPB128_LBSPPMXSA0_LBSPPMXSB0_LBSPPM0_LPA8_LPB8_LPMXSA0_LPMXSB0_LPMn1_LRVW8_LWPMn1_MIAV0_MIWT2_2_MXLIBL_MXSFNS_MO40_MGRIPM1_NTn1_NTA0_NTB0_NTC0_NTD0_NTE0_NTMXSA0_NTMXSB0_NTM0_NTWS0_NVn1_NVA0_NVB0_NVC0_NVD0_NVE0_NVMXSA0_NVMXSB0_NVM0_NVWS0_NEPBS2_NLCA1_NLCB1_ONLL1_PAP0_PGL0_PGR2_PLR1_PKA1_SGROB0_SIA3_SS1_SPO1_SRVW0_SSO0_SVW1_SK0_SKFTR0_SKFDPO0_SKWS0_SKXCCM0_SNLL0_SIP1_SGRO0_TDMI0_TDMIM0_TDMLWS0_TDMPLB0_TDMS0_TIN0_THn1_THA0_THB0_THC0_THD0_THE0_THMXSA0_THMXSB0_THM0_THWS0_TLDS1_TLDSMn1_ULSGRO0_USL1_USLMX0_UDFMAC0_UIOFGRO0_UPLRP0_USFGROn1_USI0_VSn1_VWA1_VWB1_WSGRA1_WSGRB1_WS64_WG32_8_1_WGMXCC1.kd": 17
+          }
+        },
+        {
+          "phase": "wgrad",
+          "m": 192,
+          "n": 576,
+          "k": 2232,
+          "calls": 19,
+          "gpu_total_ms": 0.8065549999999639,
+          "mean_gpu_us": 42.450263157892834,
+          "strides": [
+            {
+              "a": [
+                192,
+                2232
+              ],
+              "a_stride": [
+                1,
+                192
+              ],
+              "b": [
+                2232,
+                576
+              ],
+              "b_stride": [
+                576,
+                1
+              ],
+              "dtype": "torch.bfloat16",
+              "types_match": true,
+              "calls": 19
+            }
+          ],
+          "kernel_counts": {
+            "Cijk_Ailk_Bjlk_BBS_BH_Bias_HA_S_SAV_UserArgs_MT64x32x64_MI16x16x1_SN_LDSB0_AFC1_AG0_AGGSUA0_AGNTAB0_AFEM1_AFEM1_ASEM1_BL1_BS1_CD1_1_CLR1_CLS0_CADS0_DTLA0_DTLB0_DTLM0_DTVA0_DTVB0_DTVMXSA0_DTVMXSB0_DTVSM0_DPLB0_EPS0_ELFLR0_EMLLn1_FDSI0_GRPM1_GRVWA8_GRVWB8_GSUAMB_GLS0_HPLR0_ISA90a_ICIW0_IU1_K1_LDSSI0_LDSTI0_LBSPPA512_LBSPPB256_LBSPPMXSA0_LBSPPMXSB0_LBSPPM0_LPA16_LPB16_LPMXSA0_LPMXSB0_LPMn1_LRVW4_LWPMn1_MIAV0_MIWT2_1_MXLIBL_MXSFNS_MO40_MGRIPM1_NTn1_NTA0_NTB0_NTC0_NTD0_NTE0_NTMXSA0_NTMXSB0_NTM0_NTWS0_NVn1_NVA0_NVB0_NVC0_NVD0_NVE0_NVMXSA0_NVMXSB0_NVM0_NVWS0_NEPBS2_NLCA1_NLCB1_ONLL1_PAP0_PGL0_PGR2_PLR1_PKA1_SGROB0_SIA3_SS1_SPO1_SRVW0_SSO0_SVW1_SK0_SKFTR0_SKFDPO0_SKWS0_SKXCCM0_SNLL0_SIP1_SGRO0_TDMI0_TDMIM0_TDMLWS0_TDMPLB0_TDMS0_TIN0_THn1_THA0_THB0_THC0_THD0_THE0_THMXSA0_THMXSB0_THM0_THWS0_TLDS0_TLDSMn1_ULSGRO0_USL1_USLMX0_UDFMAC0_UIOFGRO0_UPLRP0_USFGROn1_USI0_VSn1_VWA2_VWB1_WSGRA0_WSGRB0_WS64_WG32_8_1_WGMXCC1.kd": 19
+          }
+        },
+        {
+          "phase": "wgrad",
+          "m": 192,
+          "n": 608,
+          "k": 2232,
+          "calls": 17,
+          "gpu_total_ms": 0.7207970000000059,
+          "mean_gpu_us": 42.39982352941212,
+          "strides": [
+            {
+              "a": [
+                192,
+                2232
+              ],
+              "a_stride": [
+                1,
+                192
+              ],
+              "b": [
+                2232,
+                608
+              ],
+              "b_stride": [
+                608,
+                1
+              ],
+              "dtype": "torch.bfloat16",
+              "types_match": true,
+              "calls": 17
+            }
+          ],
+          "kernel_counts": {
+            "Cijk_Ailk_Bjlk_BBS_BH_Bias_HA_S_SAV_UserArgs_MT32x64x64_MI16x16x1_SN_LDSB0_AFC1_AG0_AGGSUA0_AGNTAB0_AFEM1_AFEM1_ASEM1_BL1_BS1_CD1_1_CLR1_CLS0_CADS0_DTLA0_DTLB0_DTLM0_DTVA0_DTVB0_DTVMXSA0_DTVMXSB0_DTVSM0_DPLB0_EPS0_ELFLR0_EMLLn1_FDSI0_GRPM1_GRVWA8_GRVWB8_GSUAMB_GLS0_HPLR0_ISA90a_ICIW0_IU1_K1_LDSSI0_LDSTI0_LBSPPA256_LBSPPB512_LBSPPMXSA0_LBSPPMXSB0_LBSPPM0_LPA16_LPB16_LPMXSA0_LPMXSB0_LPMn1_LRVW4_LWPMn1_MIAV0_MIWT2_1_MXLIBL_MXSFNS_MO40_MGRIPM1_NTn1_NTA0_NTB0_NTC0_NTD0_NTE0_NTMXSA0_NTMXSB0_NTM0_NTWS0_NVn1_NVA0_NVB0_NVC0_NVD0_NVE0_NVMXSA0_NVMXSB0_NVM0_NVWS0_NEPBS2_NLCA1_NLCB1_ONLL1_PAP0_PGL0_PGR2_PLR1_PKA1_SGROB0_SIA3_SS1_SPO1_SRVW0_SSO0_SVW1_SK0_SKFTR0_SKFDPO0_SKWS0_SKXCCM0_SNLL0_SIP1_SGRO0_TDMI0_TDMIM0_TDMLWS0_TDMPLB0_TDMS0_TIN0_THn1_THA0_THB0_THC0_THD0_THE0_THMXSA0_THMXSB0_THM0_THWS0_TLDS0_TLDSMn1_ULSGRO0_USL1_USLMX0_UDFMAC0_UIOFGRO0_UPLRP0_USFGROn1_USI0_VSn1_VWA2_VWB1_WSGRA0_WSGRB0_WS64_WG16_16_1_WGMXCC1.kd": 17
+          }
+        },
+        {
+          "phase": "dgrad",
+          "m": 2232,
+          "n": 192,
+          "k": 1152,
+          "calls": 19,
+          "gpu_total_ms": 0.7143949999999458,
+          "mean_gpu_us": 37.599736842102416,
+          "strides": [
+            {
+              "a": [
+                2232,
+                1152
+              ],
+              "a_stride": [
+                1152,
+                1
+              ],
+              "b": [
+                1152,
+                192
+              ],
+              "b_stride": [
+                192,
+                1
+              ],
+              "dtype": "torch.bfloat16",
+              "types_match": true,
+              "calls": 19
+            }
+          ],
+          "kernel_counts": {
+            "Cijk_Ailk_Bljk_BBS_BH_Bias_HA_S_SAV_UserArgs_MT64x48x32_MI16x16x1_SN_LDSB0_AFC1_AG0_AGGSUA0_AGNTAB0_AFEM1_AFEM1_ASEM1_BL1_BS1_CD1_1_CLR1_CLS0_CADS0_DTLA0_DTLB0_DTLM0_DTVA0_DTVB0_DTVMXSA0_DTVMXSB0_DTVSM0_DPLB0_EPS0_ELFLR0_EMLLn1_FDSI0_GRPM1_GRVWA2_GRVWB2_GSUAMB_GLS0_HPLR0_ISA90a_ICIW0_IU1_K1_LDSSI0_LDSTI0_LBSPPA512_LBSPPB128_LBSPPMXSA0_LBSPPMXSB0_LBSPPM0_LPA16_LPB4_LPMXSA0_LPMXSB0_LPMn1_LRVW4_LWPMn1_MIAV0_MIWT1_3_MXLIBL_MXSFNS_MO40_MGRIPM1_NTn1_NTA0_NTB0_NTC0_NTD0_NTE0_NTMXSA0_NTMXSB0_NTM0_NTWS0_NVn1_NVA0_NVB0_NVC0_NVD0_NVE0_NVMXSA0_NVMXSB0_NVM0_NVWS0_NEPBS2_NLCA1_NLCB1_ONLL1_PAP0_PGL0_PGR2_PLR1_PKA1_SGROB0_SIA3_SS1_SPO1_SRVW0_SSO0_SVW1_SK0_SKFTR0_SKFDPO0_SKWS0_SKXCCM0_SNLL0_SIP1_SGRO0_TDMI0_TDMIM0_TDMLWS0_TDMPLB0_TDMS0_TIN0_THn1_THA0_THB0_THC0_THD0_THE0_THMXSA0_THMXSB0_THM0_THWS0_TLDS1_TLDSMn1_ULSGRO0_USL1_USLMX0_UDFMAC0_UIOFGRO0_UPLRP0_USFGROn1_USI0_VSn1_VWA1_VWB1_WSGRA0_WSGRB1_WS64_WG64_4_1_WGMXCC1.kd": 19
+          }
+        },
+        {
+          "phase": "fwd",
+          "m": 2232,
+          "n": 192,
+          "k": 608,
+          "calls": 17,
+          "gpu_total_ms": 0.6767939999999799,
+          "mean_gpu_us": 39.8114117647047,
+          "strides": [
+            {
+              "a": [
+                2232,
+                608
+              ],
+              "a_stride": [
+                608,
+                1
+              ],
+              "b": [
+                608,
+                192
+              ],
+              "b_stride": [
+                1,
+                608
+              ],
+              "dtype": "torch.bfloat16",
+              "types_match": true,
+              "calls": 17
+            }
+          ],
+          "kernel_counts": {
+            "Cijk_Alik_Bljk_BBS_BH_Bias_HA_S_SAV_UserArgs_MT64x32x64_MI16x16x1_SN_LDSB0_AFC1_AG0_AGGSUA0_AGNTAB0_AFEM1_AFEM1_ASEM1_BL1_BS1_CD1_1_CLR1_CLS0_CADS0_DTLA0_DTLB0_DTLM0_DTVA0_DTVB0_DTVMXSA0_DTVMXSB0_DTVSM0_DPLB0_EPS0_ELFLR0_EMLLn1_FDSI0_GRPM1_GRVWA8_GRVWB8_GSUAMB_GLS0_HPLR0_ISA90a_ICIW0_IU1_K1_LDSSI0_LDSTI0_LBSPPA128_LBSPPB128_LBSPPMXSA0_LBSPPMXSB0_LBSPPM0_LPA16_LPB16_LPMXSA0_LPMXSB0_LPMn1_LRVW8_LWPMn1_MIAV0_MIWT2_1_MXLIBL_MXSFNS_MO40_MGRIPM1_NTn1_NTA0_NTB0_NTC0_NTD0_NTE0_NTMXSA0_NTMXSB0_NTM0_NTWS0_NVn1_NVA0_NVB0_NVC0_NVD0_NVE0_NVMXSA0_NVMXSB0_NVM0_NVWS0_NEPBS2_NLCA1_NLCB1_ONLL1_PAP0_PGL0_PGR2_PLR1_PKA1_SGROB0_SIA3_SS1_SPO1_SRVW0_SSO0_SVW1_SK0_SKFTR0_SKFDPO0_SKWS0_SKXCCM0_SNLL0_SIP1_SGRO0_TDMI0_TDMIM0_TDMLWS0_TDMPLB0_TDMS0_TIN0_THn1_THA0_THB0_THC0_THD0_THE0_THMXSA0_THMXSB0_THM0_THWS0_TLDS1_TLDSMn1_ULSGRO0_USL1_USLMX0_UDFMAC0_UIOFGRO0_UPLRP0_USFGROn1_USI0_VSn1_VWA1_VWB1_WSGRA1_WSGRB1_WS64_WG32_8_1_WGMXCC1.kd": 17
+          }
+        },
+        {
+          "phase": "dgrad",
+          "m": 2232,
+          "n": 192,
+          "k": 1216,
+          "calls": 17,
+          "gpu_total_ms": 0.6604739999999729,
+          "mean_gpu_us": 38.85141176470429,
+          "strides": [
+            {
+              "a": [
+                2232,
+                1216
+              ],
+              "a_stride": [
+                1216,
+                1
+              ],
+              "b": [
+                1216,
+                192
+              ],
+              "b_stride": [
+                192,
+                1
+              ],
+              "dtype": "torch.bfloat16",
+              "types_match": true,
+              "calls": 17
+            }
+          ],
+          "kernel_counts": {
+            "Cijk_Ailk_Bljk_BBS_BH_Bias_HA_S_SAV_UserArgs_MT64x48x32_MI16x16x1_SN_LDSB0_AFC1_AG0_AGGSUA0_AGNTAB0_AFEM1_AFEM1_ASEM1_BL1_BS1_CD1_1_CLR1_CLS0_CADS0_DTLA0_DTLB0_DTLM0_DTVA0_DTVB0_DTVMXSA0_DTVMXSB0_DTVSM0_DPLB0_EPS0_ELFLR0_EMLLn1_FDSI0_GRPM1_GRVWA2_GRVWB2_GSUAMB_GLS0_HPLR0_ISA90a_ICIW0_IU1_K1_LDSSI0_LDSTI0_LBSPPA512_LBSPPB128_LBSPPMXSA0_LBSPPMXSB0_LBSPPM0_LPA16_LPB4_LPMXSA0_LPMXSB0_LPMn1_LRVW4_LWPMn1_MIAV0_MIWT1_3_MXLIBL_MXSFNS_MO40_MGRIPM1_NTn1_NTA0_NTB0_NTC0_NTD0_NTE0_NTMXSA0_NTMXSB0_NTM0_NTWS0_NVn1_NVA0_NVB0_NVC0_NVD0_NVE0_NVMXSA0_NVMXSB0_NVM0_NVWS0_NEPBS2_NLCA1_NLCB1_ONLL1_PAP0_PGL0_PGR2_PLR1_PKA1_SGROB0_SIA3_SS1_SPO1_SRVW0_SSO0_SVW1_SK0_SKFTR0_SKFDPO0_SKWS0_SKXCCM0_SNLL0_SIP1_SGRO0_TDMI0_TDMIM0_TDMLWS0_TDMPLB0_TDMS0_TIN0_THn1_THA0_THB0_THC0_THD0_THE0_THMXSA0_THMXSB0_THM0_THWS0_TLDS1_TLDSMn1_ULSGRO0_USL1_USLMX0_UDFMAC0_UIOFGRO0_UPLRP0_USFGROn1_USI0_VSn1_VWA1_VWB1_WSGRA0_WSGRB1_WS64_WG64_4_1_WGMXCC1.kd": 17
+          }
+        },
+        {
+          "phase": "dgrad",
+          "m": 2232,
+          "n": 608,
+          "k": 192,
+          "calls": 17,
+          "gpu_total_ms": 0.6332740000000194,
+          "mean_gpu_us": 37.25141176470703,
+          "strides": [
+            {
+              "a": [
+                2232,
+                192
+              ],
+              "a_stride": [
+                192,
+                1
+              ],
+              "b": [
+                192,
+                608
+              ],
+              "b_stride": [
+                608,
+                1
+              ],
+              "dtype": "torch.bfloat16",
+              "types_match": true,
+              "calls": 17
+            }
+          ],
+          "kernel_counts": {
+            "Cijk_Ailk_Bljk_BBS_BH_Bias_HA_S_SAV_UserArgs_MT64x128x32_MI32x32x1_SN_LDSB0_AFC1_AG0_AGGSUA0_AGNTAB0_AFEM1_AFEM1_ASEM1_BL1_BS1_CD1_1_CLR1_CLS0_CADS0_DTLA0_DTLB0_DTLM0_DTVA0_DTVB0_DTVMXSA0_DTVMXSB0_DTVSM0_DPLB0_EPS0_ELFLR0_EMLLn1_FDSI0_GRPM1_GRVWA8_GRVWB8_GSUAMB_GLS0_HPLR0_ISA90a_ICIW0_IU1_K1_LDSSI0_LDSTI0_LBSPPA0_LBSPPB128_LBSPPMXSA0_LBSPPMXSB0_LBSPPM0_LPA0_LPB8_LPMXSA0_LPMXSB0_LPMn1_LRVW8_LWPMn1_MIAV0_MIWT2_1_MXLIBL_MXSFNS_MO40_MGRIPM1_NTn1_NTA0_NTB0_NTC0_NTD0_NTE0_NTMXSA0_NTMXSB0_NTM0_NTWS0_NVn1_NVA0_NVB0_NVC0_NVD0_NVE0_NVMXSA0_NVMXSB0_NVM0_NVWS0_NEPBS2_NLCA1_NLCB1_ONLL1_PAP0_PGL0_PGR2_PLR1_PKA1_SGROB0_SIA3_SS1_SPO1_SRVW0_SSO0_SVW1_SK0_SKFTR0_SKFDPO0_SKWS0_SKXCCM0_SNLL0_SIP1_SGRO0_TDMI0_TDMIM0_TDMLWS0_TDMPLB0_TDMS0_TIN0_THn1_THA0_THB0_THC0_THD0_THE0_THMXSA0_THMXSB0_THM0_THWS0_TLDS1_TLDSMn1_ULSGRO0_USL1_USLMX0_UDFMAC0_UIOFGRO0_UPLRP0_USFGROn1_USI0_VSn1_VWA2_VWB1_WSGRA0_WSGRB1_WS64_WG32_8_1_WGMXCC1.kd": 17
+          }
+        },
+        {
+          "phase": "dgrad",
+          "m": 2232,
+          "n": 576,
+          "k": 192,
+          "calls": 19,
+          "gpu_total_ms": 0.552949000000066,
+          "mean_gpu_us": 29.102578947371896,
+          "strides": [
+            {
+              "a": [
+                2232,
+                192
+              ],
+              "a_stride": [
+                192,
+                1
+              ],
+              "b": [
+                192,
+                576
+              ],
+              "b_stride": [
+                576,
+                1
+              ],
+              "dtype": "torch.bfloat16",
+              "types_match": true,
+              "calls": 19
+            }
+          ],
+          "kernel_counts": {
+            "Cijk_Ailk_Bljk_BBS_BH_Bias_HA_S_SAV_UserArgs_MT64x32x32_MI16x16x1_SN_LDSB0_AFC1_AG0_AGGSUA0_AGNTAB0_AFEM1_AFEM1_ASEM1_BL1_BS1_CD1_1_CLR1_CLS0_CADS0_DTLA0_DTLB0_DTLM0_DTVA0_DTVB0_DTVMXSA0_DTVMXSB0_DTVSM0_DPLB0_EPS0_ELFLR0_EMLLn1_FDSI0_GRPM1_GRVWA4_GRVWB4_GSUAMB_GLS0_HPLR0_ISA90a_ICIW0_IU1_K1_LDSSI0_LDSTI0_LBSPPA512_LBSPPB128_LBSPPMXSA0_LBSPPMXSB0_LBSPPM0_LPA16_LPB4_LPMXSA0_LPMXSB0_LPMn1_LRVW4_LWPMn1_MIAV0_MIWT2_1_MXLIBL_MXSFNS_MO40_MGRIPM1_NTn1_NTA0_NTB0_NTC0_NTD0_NTE0_NTMXSA0_NTMXSB0_NTM0_NTWS0_NVn1_NVA0_NVB0_NVC0_NVD0_NVE0_NVMXSA0_NVMXSB0_NVM0_NVWS0_NEPBS2_NLCA1_NLCB1_ONLL1_PAP0_PGL0_PGR2_PLR1_PKA1_SGROB0_SIA3_SS1_SPO1_SRVW0_SSO0_SVW1_SK0_SKFTR0_SKFDPO0_SKWS0_SKXCCM0_SNLL0_SIP1_SGRO0_TDMI0_TDMIM0_TDMLWS0_TDMPLB0_TDMS0_TIN0_THn1_THA0_THB0_THC0_THD0_THE0_THMXSA0_THMXSB0_THM0_THWS0_TLDS1_TLDSMn1_ULSGRO0_USL1_USLMX0_UDFMAC0_UIOFGRO0_UPLRP0_USFGROn1_USI0_VSn1_VWA2_VWB1_WSGRA0_WSGRB1_WS64_WG32_8_1_WGMXCC1.kd": 19
+          }
+        },
+        {
+          "phase": "fwd",
+          "m": 2232,
+          "n": 192,
+          "k": 576,
+          "calls": 19,
+          "gpu_total_ms": 0.5481510000000012,
+          "mean_gpu_us": 28.85005263157901,
+          "strides": [
+            {
+              "a": [
+                2232,
+                576
+              ],
+              "a_stride": [
+                576,
+                1
+              ],
+              "b": [
+                576,
+                192
+              ],
+              "b_stride": [
+                1,
+                576
+              ],
+              "dtype": "torch.bfloat16",
+              "types_match": true,
+              "calls": 19
+            }
+          ],
+          "kernel_counts": {
+            "Cijk_Alik_Bljk_BBS_BH_Bias_HA_S_SAV_UserArgs_MT64x32x64_MI16x16x1_SN_LDSB0_AFC1_AG0_AGGSUA0_AGNTAB0_AFEM1_AFEM1_ASEM1_BL1_BS1_CD1_1_CLR1_CLS0_CADS0_DTLA0_DTLB0_DTLM0_DTVA0_DTVB0_DTVMXSA0_DTVMXSB0_DTVSM0_DPLB0_EPS0_ELFLR0_EMLLn1_FDSI0_GRPM1_GRVWA8_GRVWB8_GSUAMB_GLS0_HPLR0_ISA90a_ICIW0_IU1_K1_LDSSI0_LDSTI0_LBSPPA128_LBSPPB128_LBSPPMXSA0_LBSPPMXSB0_LBSPPM0_LPA16_LPB16_LPMXSA0_LPMXSB0_LPMn1_LRVW8_LWPMn1_MIAV0_MIWT2_1_MXLIBL_MXSFNS_MO40_MGRIPM1_NTn1_NTA0_NTB0_NTC0_NTD0_NTE0_NTMXSA0_NTMXSB0_NTM0_NTWS0_NVn1_NVA0_NVB0_NVC0_NVD0_NVE0_NVMXSA0_NVMXSB0_NVM0_NVWS0_NEPBS2_NLCA1_NLCB1_ONLL1_PAP0_PGL0_PGR2_PLR1_PKA1_SGROB0_SIA3_SS1_SPO1_SRVW0_SSO0_SVW1_SK0_SKFTR0_SKFDPO0_SKWS0_SKXCCM0_SNLL0_SIP1_SGRO0_TDMI0_TDMIM0_TDMLWS0_TDMPLB0_TDMS0_TIN0_THn1_THA0_THB0_THC0_THD0_THE0_THMXSA0_THMXSB0_THM0_THWS0_TLDS1_TLDSMn1_ULSGRO0_USL1_USLMX0_UDFMAC0_UIOFGRO0_UPLRP0_USFGROn1_USI0_VSn1_VWA1_VWB1_WSGRA1_WSGRB1_WS64_WG32_8_1_WGMXCC1.kd": 19
+          }
+        },
+        {
+          "phase": "wgrad",
+          "m": 96,
+          "n": 192,
+          "k": 2232,
+          "calls": 19,
+          "gpu_total_ms": 0.48559299999996436,
+          "mean_gpu_us": 25.557526315787598,
+          "strides": [
+            {
+              "a": [
+                96,
+                2232
+              ],
+              "a_stride": [
+                1,
+                96
+              ],
+              "b": [
+                2232,
+                192
+              ],
+              "b_stride": [
+                192,
+                1
+              ],
+              "dtype": "torch.bfloat16",
+              "types_match": true,
+              "calls": 19
+            }
+          ],
+          "kernel_counts": {
+            "Cijk_Ailk_Bjlk_BBS_BH_Bias_HA_S_SAV_UserArgs_MT32x32x64_MI16x16x1_SN_LDSB0_AFC1_AG0_AGGSUA0_AGNTAB0_AFEM1_AFEM1_ASEM1_BL1_BS1_CD1_1_CLR1_CLS0_CADS0_DTLA0_DTLB0_DTLM0_DTVA0_DTVB0_DTVMXSA0_DTVMXSB0_DTVSM0_DPLB0_EPS0_ELFLR0_EMLLn1_FDSI0_GRPM1_GRVWA8_GRVWB8_GSUAMB_GLS0_HPLR0_ISA90a_ICIW0_IU1_K1_LDSSI0_LDSTI0_LBSPPA256_LBSPPB256_LBSPPMXSA0_LBSPPMXSB0_LBSPPM0_LPA16_LPB16_LPMXSA0_LPMXSB0_LPMn1_LRVW4_LWPMn1_MIAV0_MIWT1_1_MXLIBL_MXSFNS_MO40_MGRIPM1_NTn1_NTA0_NTB0_NTC0_NTD0_NTE0_NTMXSA0_NTMXSB0_NTM0_NTWS0_NVn1_NVA0_NVB0_NVC0_NVD0_NVE0_NVMXSA0_NVMXSB0_NVM0_NVWS0_NEPBS2_NLCA1_NLCB1_ONLL1_PAP0_PGL0_PGR2_PLR1_PKA1_SGROB0_SIA3_SS1_SPO1_SRVW0_SSO0_SVW1_SK0_SKFTR0_SKFDPO0_SKWS0_SKXCCM0_SNLL0_SIP1_SGRO0_TDMI0_TDMIM0_TDMLWS0_TDMPLB0_TDMS0_TIN0_THn1_THA0_THB0_THC0_THD0_THE0_THMXSA0_THMXSB0_THM0_THWS0_TLDS0_TLDSMn1_ULSGRO0_USL1_USLMX0_UDFMAC0_UIOFGRO0_UPLRP0_USFGROn1_USI0_VSn1_VWA1_VWB1_WSGRA0_WSGRB0_WS64_WG32_8_1_WGMXCC1.kd": 19
+          }
+        },
+        {
+          "phase": "dgrad",
+          "m": 2232,
+          "n": 192,
+          "k": 96,
+          "calls": 19,
+          "gpu_total_ms": 0.44175499999994644,
+          "mean_gpu_us": 23.25026315789192,
+          "strides": [
+            {
+              "a": [
+                2232,
+                96
+              ],
+              "a_stride": [
+                96,
+                1
+              ],
+              "b": [
+                96,
+                192
+              ],
+              "b_stride": [
+                192,
+                1
+              ],
+              "dtype": "torch.bfloat16",
+              "types_match": true,
+              "calls": 19
+            }
+          ],
+          "kernel_counts": {
+            "Cijk_Ailk_Bljk_BBS_BH_Bias_HA_S_SAV_UserArgs_MT64x16x32_MI16x16x1_SN_LDSB0_AFC1_AG0_AGGSUA0_AGNTAB0_AFEM1_AFEM1_ASEM1_BL1_BS1_CD1_1_CLR1_CLS0_CADS0_DTLA0_DTLB0_DTLM0_DTVA0_DTVB0_DTVMXSA0_DTVMXSB0_DTVSM0_DPLB0_EPS0_ELFLR0_EMLLn1_FDSI0_GRPM1_GRVWA2_GRVWB2_GSUAMB_GLS0_HPLR0_ISA90a_ICIW0_IU1_K1_LDSSI0_LDSTI0_LBSPPA512_LBSPPB128_LBSPPMXSA0_LBSPPMXSB0_LBSPPM0_LPA16_LPB4_LPMXSA0_LPMXSB0_LPMn1_LRVW4_LWPMn1_MIAV0_MIWT1_1_MXLIBL_MXSFNS_MO40_MGRIPM1_NTn1_NTA0_NTB0_NTC0_NTD0_NTE0_NTMXSA0_NTMXSB0_NTM0_NTWS0_NVn1_NVA0_NVB0_NVC0_NVD0_NVE0_NVMXSA0_NVMXSB0_NVM0_NVWS0_NEPBS2_NLCA1_NLCB1_ONLL1_PAP0_PGL0_PGR2_PLR1_PKA1_SGROB0_SIA3_SS1_SPO1_SRVW0_SSO0_SVW1_SK0_SKFTR0_SKFDPO0_SKWS0_SKXCCM0_SNLL0_SIP1_SGRO0_TDMI0_TDMIM0_TDMLWS0_TDMPLB0_TDMS0_TIN0_THn1_THA0_THB0_THC0_THD0_THE0_THMXSA0_THMXSB0_THM0_THWS0_TLDS1_TLDSMn1_ULSGRO0_USL1_USLMX0_UDFMAC0_UIOFGRO0_UPLRP0_USFGROn1_USI0_VSn1_VWA1_VWB1_WSGRA0_WSGRB1_WS64_WG64_4_1_WGMXCC1.kd": 19
+          }
+        },
+        {
+          "phase": "fwd",
+          "m": 2232,
+          "n": 96,
+          "k": 192,
+          "calls": 19,
+          "gpu_total_ms": 0.41422899999999074,
+          "mean_gpu_us": 21.801526315788987,
+          "strides": [
+            {
+              "a": [
+                2232,
+                192
+              ],
+              "a_stride": [
+                192,
+                1
+              ],
+              "b": [
+                192,
+                96
+              ],
+              "b_stride": [
+                1,
+                192
+              ],
+              "dtype": "torch.bfloat16",
+              "types_match": true,
+              "calls": 19
+            }
+          ],
+          "kernel_counts": {
+            "Cijk_Alik_Bljk_BBS_BH_Bias_HA_S_SAV_UserArgs_MT32x64x64_MI16x16x1_SN_LDSB0_AFC1_AG0_AGGSUA0_AGNTAB0_AFEM1_AFEM1_ASEM1_BL1_BS1_CD1_1_CLR1_CLS0_CADS0_DTLA0_DTLB0_DTLM0_DTVA0_DTVB0_DTVMXSA0_DTVMXSB0_DTVSM0_DPLB0_EPS0_ELFLR0_EMLLn1_FDSI0_GRPM1_GRVWA8_GRVWB8_GSUAMB_GLS0_HPLR0_ISA90a_ICIW0_IU1_K1_LDSSI0_LDSTI0_LBSPPA128_LBSPPB128_LBSPPMXSA0_LBSPPMXSB0_LBSPPM0_LPA16_LPB16_LPMXSA0_LPMXSB0_LPMn1_LRVW8_LWPMn1_MIAV0_MIWT2_1_MXLIBL_MXSFNS_MO40_MGRIPM1_NTn1_NTA0_NTB0_NTC0_NTD0_NTE0_NTMXSA0_NTMXSB0_NTM0_NTWS0_NVn1_NVA0_NVB0_NVC0_NVD0_NVE0_NVMXSA0_NVMXSB0_NVM0_NVWS0_NEPBS2_NLCA1_NLCB1_ONLL1_PAP0_PGL0_PGR2_PLR1_PKA1_SGROB0_SIA3_SS1_SPO1_SRVW0_SSO0_SVW1_SK0_SKFTR0_SKFDPO0_SKWS0_SKXCCM0_SNLL0_SIP1_SGRO0_TDMI0_TDMIM0_TDMLWS0_TDMPLB0_TDMS0_TIN0_THn1_THA0_THB0_THC0_THD0_THE0_THMXSA0_THMXSB0_THM0_THWS0_TLDS1_TLDSMn1_ULSGRO0_USL1_USLMX0_UDFMAC0_UIOFGRO0_UPLRP0_USFGROn1_USI0_VSn1_VWA1_VWB1_WSGRA1_WSGRB1_WS64_WG16_16_1_WGMXCC1.kd": 19
+          }
+        },
+        {
+          "phase": "fwd",
+          "m": 1984,
+          "n": 4096,
+          "k": 192,
+          "calls": 1,
+          "gpu_total_ms": 0.08624099999999453,
+          "mean_gpu_us": 86.24099999999453,
+          "strides": [
+            {
+              "a": [
+                1984,
+                192
+              ],
+              "a_stride": [
+                192,
+                1
+              ],
+              "b": [
+                192,
+                4096
+              ],
+              "b_stride": [
+                1,
+                192
+              ],
+              "dtype": "torch.bfloat16",
+              "types_match": true,
+              "calls": 1
+            }
+          ],
+          "kernel_counts": {
+            "Cijk_Alik_Bljk_BBS_BH_Bias_HA_S_SAV_UserArgs_MT128x128x32_MI32x32x1_SN_LDSB1_AFC1_AG0_AGGSUA0_AGNTAB0_AFEM1_AFEM1_ASEM1_BL1_BS1_CD1_1_CLR1_CLS0_CADS0_DTLA0_DTLB0_DTLM0_DTVA0_DTVB0_DTVMXSA0_DTVMXSB0_DTVSM0_DPLB0_EPS0_ELFLR0_EMLLn1_FDSI0_GRPM1_GRVWA8_GRVWB8_GSUAMB_GLS0_HPLR0_ISA90a_ICIW0_IU1_K1_LDSSI0_LDSTI0_LBSPPA128_LBSPPB128_LBSPPMXSA0_LBSPPMXSB0_LBSPPM0_LPA8_LPB8_LPMXSA0_LPMXSB0_LPMn1_LRVW8_LWPMn1_MIAV0_MIWT2_2_MXLIBL_MXSFNS_MO40_MGRIPM1_NTn1_NTA0_NTB0_NTC0_NTD0_NTE0_NTMXSA0_NTMXSB0_NTM0_NTWS0_NVn1_NVA0_NVB0_NVC0_NVD0_NVE0_NVMXSA0_NVMXSB0_NVM0_NVWS0_NEPBS2_NLCA1_NLCB1_ONLL1_PAP0_PGL0_PGR2_PLR1_PKA1_SGROB0_SIA3_SS1_SPO1_SRVW0_SSO0_SVW1_SK0_SKFTR0_SKFDPO0_SKWS0_SKXCCM0_SNLL0_SIP1_SGRO0_TDMI0_TDMIM0_TDMLWS0_TDMPLB0_TDMS0_TIN0_THn1_THA0_THB0_THC0_THD0_THE0_THMXSA0_THMXSB0_THM0_THWS0_TLDS1_TLDSMn1_ULSGRO0_USL1_USLMX0_UDFMAC0_UIOFGRO0_UPLRP0_USFGROn1_USI0_VSn1_VWA1_VWB1_WSGRA1_WSGRB1_WS64_WG64_4_1_WGMXCC1.kd": 1
+          }
+        },
+        {
+          "phase": "dgrad",
+          "m": 1984,
+          "n": 192,
+          "k": 4096,
+          "calls": 1,
+          "gpu_total_ms": 0.061440000000002326,
+          "mean_gpu_us": 61.44000000000233,
+          "strides": [
+            {
+              "a": [
+                1984,
+                4096
+              ],
+              "a_stride": [
+                4096,
+                1
+              ],
+              "b": [
+                4096,
+                192
+              ],
+              "b_stride": [
+                192,
+                1
+              ],
+              "dtype": "torch.bfloat16",
+              "types_match": true,
+              "calls": 1
+            }
+          ],
+          "kernel_counts": {
+            "Cijk_Ailk_Bljk_BBS_BH_Bias_HA_S_SAV_UserArgs_MT64x64x64_MI32x32x1_SN_LDSB0_AFC1_AG0_AGGSUA0_AGNTAB0_AFEM1_AFEM1_ASEM1_BL1_BS1_CD1_1_CLR1_CLS0_CADS0_DTLA0_DTLB0_DTLM0_DTVA0_DTVB0_DTVMXSA0_DTVMXSB0_DTVSM0_DPLB0_EPS0_ELFLR0_EMLLn1_FDSI0_GRPM1_GRVWA8_GRVWB8_GSUAMB_GLS0_HPLR0_ISA90a_ICIW0_IU1_K1_LDSSI0_LDSTI0_LBSPPA0_LBSPPB128_LBSPPMXSA0_LBSPPMXSB0_LBSPPM0_LPA0_LPB8_LPMXSA0_LPMXSB0_LPMn1_LRVW8_LWPMn1_MIAV0_MIWT1_1_MXLIBL_MXSFNS_MO40_MGRIPM1_NTn1_NTA0_NTB0_NTC0_NTD0_NTE0_NTMXSA0_NTMXSB0_NTM0_NTWS0_NVn1_NVA0_NVB0_NVC0_NVD0_NVE0_NVMXSA0_NVMXSB0_NVM0_NVWS0_NEPBS0_NLCA1_NLCB1_ONLL1_PAP0_PGL0_PGR2_PLR1_PKA1_SGROB0_SIA3_SS1_SPO0_SRVW0_SSO0_SVW1_SK0_SKFTR0_SKFDPO0_SKWS0_SKXCCM0_SNLL0_SIP1_SGRO0_TDMI0_TDMIM0_TDMLWS0_TDMPLB0_TDMS0_TIN0_THn1_THA0_THB0_THC0_THD0_THE0_THMXSA0_THMXSB0_THM0_THWS0_TLDS1_TLDSMn1_ULSGRO0_USL1_USLMX0_UDFMAC0_UIOFGRO0_UPLRP0_USFGROn1_USI0_VSn1_VWA1_VWB1_WSGRA0_WSGRB1_WS64_WG64_4_1_WGMXCC1.kd": 1
+          }
+        },
+        {
+          "phase": "wgrad",
+          "m": 4096,
+          "n": 192,
+          "k": 1984,
+          "calls": 1,
+          "gpu_total_ms": 0.05824000000000524,
+          "mean_gpu_us": 58.24000000000524,
+          "strides": [
+            {
+              "a": [
+                4096,
+                1984
+              ],
+              "a_stride": [
+                1,
+                4096
+              ],
+              "b": [
+                1984,
+                192
+              ],
+              "b_stride": [
+                192,
+                1
+              ],
+              "dtype": "torch.bfloat16",
+              "types_match": true,
+              "calls": 1
+            }
+          ],
+          "kernel_counts": {
+            "Cijk_Ailk_Bjlk_BBS_BH_Bias_HA_S_SAV_UserArgs_MT64x64x64_MI32x32x1_SN_LDSB0_AFC1_AG0_AGGSUA0_AGNTAB0_AFEM1_AFEM1_ASEM1_BL1_BS1_CD1_1_CLR1_CLS0_CADS0_DTLA0_DTLB0_DTLM0_DTVA0_DTVB0_DTVMXSA0_DTVMXSB0_DTVSM0_DPLB0_EPS0_ELFLR0_EMLLn1_FDSI0_GRPM1_GRVWA8_GRVWB8_GSUAMB_GLS0_HPLR0_ISA90a_ICIW0_IU1_K1_LDSSI0_LDSTI0_LBSPPA0_LBSPPB0_LBSPPMXSA0_LBSPPMXSB0_LBSPPM0_LPA0_LPB0_LPMXSA0_LPMXSB0_LPMn1_LRVW4_LWPMn1_MIAV0_MIWT1_1_MXLIBL_MXSFNS_MO40_MGRIPM1_NTn1_NTA0_NTB0_NTC0_NTD0_NTE0_NTMXSA0_NTMXSB0_NTM0_NTWS0_NVn1_NVA0_NVB0_NVC0_NVD0_NVE0_NVMXSA0_NVMXSB0_NVM0_NVWS0_NEPBS2_NLCA1_NLCB1_ONLL1_PAP0_PGL0_PGR2_PLR1_PKA1_SGROB0_SIA3_SS1_SPO1_SRVW0_SSO0_SVW1_SK0_SKFTR0_SKFDPO0_SKWS0_SKXCCM0_SNLL0_SIP1_SGRO0_TDMI0_TDMIM0_TDMLWS0_TDMPLB0_TDMS0_TIN0_THn1_THA0_THB0_THC0_THD0_THE0_THMXSA0_THMXSB0_THM0_THWS0_TLDS0_TLDSMn1_ULSGRO0_USL1_USLMX0_UDFMAC0_UIOFGRO0_UPLRP0_USFGROn1_USI0_VSn1_VWA1_VWB1_WSGRA0_WSGRB0_WS64_WG64_4_1_WGMXCC1.kd": 1
+          }
+        }
+      ],
+      "hot_grid": {
+        "grid": [
+          9216,
+          1,
+          1
+        ],
+        "workgroup": [
+          256,
+          1,
+          1
+        ],
+        "workgroups": 36,
+        "calls": 72,
+        "median_us": 29.4405
+      },
+      "rocprof_kernel_trace": "rocprof-lt/lt_kernel_trace.csv"
+    }
+  },
+  "graph_abba": [
+    {
+      "preference": "cublas",
+      "cases": [
+        {
+          "rows": 62,
+          "input_len": 30,
+          "report": false,
+          "replay_ms": 45.60428161621094,
+          "occurrences": 75
+        },
+        {
+          "rows": 62,
+          "input_len": 36,
+          "report": false,
+          "replay_ms": 44.1949462890625,
+          "occurrences": 225
+        },
+        {
+          "rows": 62,
+          "input_len": 54,
+          "report": true,
+          "replay_ms": 44.770877075195315,
+          "occurrences": 75
+        },
+        {
+          "rows": 63,
+          "input_len": 30,
+          "report": false,
+          "replay_ms": 37.990499877929686,
+          "occurrences": 75
+        },
+        {
+          "rows": 63,
+          "input_len": 36,
+          "report": false,
+          "replay_ms": 48.33757629394531,
+          "occurrences": 225
+        },
+        {
+          "rows": 63,
+          "input_len": 54,
+          "report": true,
+          "replay_ms": 52.320770263671875,
+          "occurrences": 75
+        }
+      ],
+      "weighted_replay_ms": 45.828399658203125
+    },
+    {
+      "preference": "cublaslt",
+      "cases": [
+        {
+          "rows": 62,
+          "input_len": 30,
+          "report": false,
+          "replay_ms": 46.5740234375,
+          "occurrences": 75
+        },
+        {
+          "rows": 62,
+          "input_len": 36,
+          "report": false,
+          "replay_ms": 41.52745666503906,
+          "occurrences": 225
+        },
+        {
+          "rows": 62,
+          "input_len": 54,
+          "report": true,
+          "replay_ms": 53.212554931640625,
+          "occurrences": 75
+        },
+        {
+          "rows": 63,
+          "input_len": 30,
+          "report": false,
+          "replay_ms": 37.64976501464844,
+          "occurrences": 75
+        },
+        {
+          "rows": 63,
+          "input_len": 36,
+          "report": false,
+          "replay_ms": 46.58957214355469,
+          "occurrences": 225
+        },
+        {
+          "rows": 63,
+          "input_len": 54,
+          "report": true,
+          "replay_ms": 61.004388427734376,
+          "occurrences": 75
+        }
+      ],
+      "weighted_replay_ms": 46.27918182373047
+    },
+    {
+      "preference": "cublaslt",
+      "cases": [
+        {
+          "rows": 62,
+          "input_len": 30,
+          "report": false,
+          "replay_ms": 44.43824157714844,
+          "occurrences": 75
+        },
+        {
+          "rows": 62,
+          "input_len": 36,
+          "report": false,
+          "replay_ms": 42.360781860351565,
+          "occurrences": 225
+        },
+        {
+          "rows": 62,
+          "input_len": 54,
+          "report": true,
+          "replay_ms": 53.2312744140625,
+          "occurrences": 75
+        },
+        {
+          "rows": 63,
+          "input_len": 30,
+          "report": false,
+          "replay_ms": 37.36149291992187,
+          "occurrences": 75
+        },
+        {
+          "rows": 63,
+          "input_len": 36,
+          "report": false,
+          "replay_ms": 46.97834167480469,
+          "occurrences": 225
+        },
+        {
+          "rows": 63,
+          "input_len": 54,
+          "report": true,
+          "replay_ms": 60.96148681640625,
+          "occurrences": 75
+        }
+      ],
+      "weighted_replay_ms": 46.40098663330078
+    },
+    {
+      "preference": "cublas",
+      "cases": [
+        {
+          "rows": 62,
+          "input_len": 30,
+          "report": false,
+          "replay_ms": 45.587399291992185,
+          "occurrences": 75
+        },
+        {
+          "rows": 62,
+          "input_len": 36,
+          "report": false,
+          "replay_ms": 44.24976501464844,
+          "occurrences": 225
+        },
+        {
+          "rows": 62,
+          "input_len": 54,
+          "report": true,
+          "replay_ms": 44.66908264160156,
+          "occurrences": 75
+        },
+        {
+          "rows": 63,
+          "input_len": 30,
+          "report": false,
+          "replay_ms": 38.046688842773435,
+          "occurrences": 75
+        },
+        {
+          "rows": 63,
+          "input_len": 36,
+          "report": false,
+          "replay_ms": 48.38045043945313,
+          "occurrences": 225
+        },
+        {
+          "rows": 63,
+          "input_len": 54,
+          "report": true,
+          "replay_ms": 52.706793212890624,
+          "occurrences": 75
+        }
+      ],
+      "weighted_replay_ms": 45.89006103515625
+    }
+  ],
+  "graph_weighted_mean_ms": {
+    "cublas": 45.85923034667969,
+    "cublaslt": 46.34008422851562
+  },
+  "lt_separate_capture_stream": {
+    "exit_status": 124,
+    "error": "Hip error: 'operation not permitted when stream is capturing'(900) at /__w/rockrel/rockrel/rocm-libraries/projects/hipblaslt/library/src/amd_detail/hipblaslt.cpp:169",
+    "gcd": 6
+  },
+  "lt_same_capture_stream_control": {
+    "gcd": 6,
+    "input_shape": [
+      62,
+      36
+    ],
+    "exit_status": 0,
+    "ms_per_replay": 41.905548095703125
+  }
+}

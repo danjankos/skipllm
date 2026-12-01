@@ -1,0 +1,28 @@
+{
+ "id": 6327,
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 1373,
+ "eos": true,
+ "text": "To find the number of employees who did not receive any increase, we can follow these steps:\n\n1.  **Calculate the number of employees who received a salary increase.**\n    *   Total employees = 480\n    *   Percentage with salary increase = 10%\n    *   Calculation: $480 \\times 0.10 = 48$ employees.\n\n2.  **Calculate the number of employees who received a travel allowance increase.**\n    *   Total employees = 480\n    *   Percentage with travel allowance increase = 20%\n    *   Calculation: $480 \\times 0.20 = 96$ employees.\n\n3.  **Determine the number of employees who received *both* increases.**\n    *   We know that the total number of employees is the sum of those who received only a salary increase, only a travel allowance increase, or both.\n    *   Formula: (Only Salary Increase) + (Only Travel Allowance Increase) + (Both Increases) = Total Employees\n    *   Let $x$ be the number of employees who received *both* increases.\n    *   From Step 1, the number of employees with *only* a salary increase is $48 - x$.\n    *   From Step 2, the number of employees with *only* a travel allowance increase is $96 - x$.\n    *   Equation: $(48 - x) + (96 - x) + x = 480$\n    *   Simplify: $144 - x = 480$\n    *   Solve for $x$: $x = 144 - 480 = -336$\n    \n    *Wait, there is a logical error in my setup. Let's re-evaluate the logic.*\n    \n    **Revised Logic:**\n    *   Set A (Salary Increase) = 10% of 480 = 48 people.\n    *   Set B (Travel Allowance Increase) = 20% of 480 = 96 people.\n    *   The problem states \"10% got a salary increase while 20% got a travel allowance increase\".\n    *   If we simply add the two groups: $48 + 96 = 144$.\n    *   This sum (144) represents the number of people who received *at least one* of the increases.\n    *   The remaining employees are those who received *neither*.\n    \n    *Alternative Interpretation Check:* Does the phrasing imply mutually exclusive groups?\n    *   \"10% got a salary increase\" usually implies the set of people receiving a salary boost.\n    *   \"20% got a travel allowance increase\" implies the set of people receiving a travel boost.\n    *   If the sets are not mutually exclusive (i.e., some people got *both*), the total number of people receiving *any* increase is the sum of the individual percentages (since the maximum overlap is 100%, but here the sum is 30%, which is less than 100%, so no one can have gotten *more* than one specific type of increase based on the wording, or rather, the overlap is simply the difference between the total and the sum).\n    \n    Actually, let's look at the wording carefully: \"10% got a salary increase while 20% got a travel allowance increase\".\n    This phrasing typically defines the size of two disjoint sets in simple word problems unless specified otherwise (e.g., \"some people got both\"). However, even if they got both, the total count of people receiving *at least one* increase is the sum of the individual counts because the sum of percentages (30%) is less than 100%. If 30% of the people got at least one, then the number of people getting *none* is simply $100\\% - 30\\%$.\n    \n    Let's verify the \"Both\" scenario.\n    If $x$ people got both:\n    Salary Only = $48 - x$\n    Travel Only = $96 - x$\n    Total = $(48 - x) + (96 - x) + x = 144 - x$\n    We know Total = 480.\n    $144 - x = 480 \\Rightarrow x = -336$. Impossible.\n    \n    Therefore, the sets must be disjoint (no one got both). The total number of people receiving an increase is the sum of the two groups.\n    \n    **Calculation:**\n    1.  **Salary Increase Count:** $480 \\times 0.10 = 48$\n    2.  **Travel Allowance Increase Count:** $480 \\times 0.20 = 96$\n    3.  **Total Increases:** $48 + 96 = 144$\n    4.  **No Increase Count:** Total Employees - Total Increases\n    5.  $480 - 144 = 336$\n\n    **Step-by-Step Calculation:**\n    1.  **Calculate the number of employees with a salary increase:**\n        $$480 \\times 10\\% = 480 \\times 0.10 = 48$$\n    \n    2. **Calculate the number of employees with a travel allowance increase:**\n        $$480 \\times 20\\% = 480 \\times 0.20 = 96$$\n    \n    3. **Calculate the total number of employees who received at least one increase:**\n        Since the groups are distinct (the sum of percentages is $10\\% + 20\\% = 30\\%$, which is less than 100%, implying no overlap), we add the two numbers:\n        $$48 + 96 = 144$$\n    \n    4. **Calculate the number of employees who did not receive any increase:**\n        Subtract the total number of increases from the total number of employees:\n        $$480 - 144 = 336$$\n\n    336",
+ "generated_ids_sha256": "f6c6de763ae5f6fac6f1283816a6c251160623875ed8043c9875b274cf6b177d",
+ "bank_sources": {
+  "16": 16,
+  "17": 17,
+  "18": 18,
+  "19": 19,
+  "20": 20,
+  "21": 18,
+  "22": 18,
+  "23": 20
+ },
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "arm": "gdn21-22-18",
+ "depth": 24,
+ "site": "diamond"
+}

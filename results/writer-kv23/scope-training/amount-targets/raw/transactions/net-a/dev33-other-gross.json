@@ -1,0 +1,22 @@
+{
+ "id": "dev33-other-gross",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 928,
+ "eos": true,
+ "text": "To find the original purchase invoice amount, we need to determine the total number of tiles ordered and the cost per tile.\n\n**Step 1: Calculate the total number of tiles ordered.**\n*   Number of crews: 8\n*   Tiles per pallet per crew: 3\n*   Tiles per pallet: 2\n*   Total tiles per crew = $3 \\text{ tiles/pallet} \\times 2 \\text{ tiles/pallet} = 6 \\text{ tiles}$.\n*   Total tiles for all crews = $8 \\text{ crews} \\times 6 \\text{ tiles/crew} = 48 \\text{ tiles}$.\n\n**Step 2: Determine the number of starred tiles.**\n*   The problem states that \"2 of the allocations had a star.\"\n*   Since there are 8 crews, and each crew has 3 allocations (pallets), there are $8 \\times 3 = 24$ allocations in total.\n*   The number of starred allocations is 2.\n*   Therefore, the number of starred tiles = $2 \\text{ allocations} \\times 2 \\text{ tiles/allocation} = 4 \\text{ tiles}$.\n\n**Step 3: Calculate the number of non-starred tiles.**\n*   Total tiles = 48\n*   Starred tiles = 4\n*   Non-starred tiles = $48 - 4 = 44 \\text{ tiles}$.\n\n**Step 4: Calculate the cost of the non-starred stock.**\n*   The second customer bought everything except the starred stock.\n*   Cost per item = $12.\n*   Cost of non-starred stock = $44 \\text{ tiles} \\times \\$12/\\text{tile} = \\$528$.\n\n**Step 5: Calculate the revenue from reselling the non-starred stock.**\n*   Number of items sold = 44.\n*   Resale price per item = $5.\n*   Total revenue = $44 \\text{ items} \\times \\$5/\\text{item} = \\$220$.\n\n**Step 6: Calculate the original purchase invoice amount.**\n*   The original purchase invoice amount is the cost of the non-starred stock plus the cost of the starred stock.\n*   Cost of starred stock = $4 \\text{ tiles} \\times \\$12/\\text{tile} = \\$48$.\n*   Original Invoice = Cost of non-starred stock + Cost of starred stock\n*   Original Invoice = $\\$528 + \\$48 = \\$576$.\n\nAlternatively, you can view it as:\nOriginal Invoice = (Revenue from non-starred) + (Cost of starred)\nOriginal Invoice = $\\$220 + \\$48 = \\$268$? No, wait. The question asks for the \"original purchase invoice\". This is the total cost of the goods before any sales.\nTotal Cost = (Cost of non-starred) + (Cost of starred)\nTotal Cost = ($44 \\times 12$) + ($4 \\times 12$)\nTotal Cost = $44 \\times 12 + 4 \\times 12 = 48 \\times 12 = 576$.\n\nLet's re-read carefully: \"What was the dollar amount on the original purchase invoice?\"\nThis refers to the total cost of the 48 tiles.\nTotal tiles = 48.\nCost per tile = $12.\nTotal Cost = $48 \\times 12 = 576$.\n\nThe resale information ($5 per item) and the starred stock count are extraneous details used to verify the quantity or perhaps to confuse, but the core calculation is simply Total Tiles $\\times$ Cost Per Tile.\n\nCalculation Check:\nCrews: 8\nTiles/crew: $3 \\times 2 = 6$\nTotal Tiles: $8 \\times 6 = 48$\nCost per tile: $12\nTotal Invoice: $48 \\times 12 = 576$.\n\nThe resale price ($5) and the fact that 2 allocations were starred do not change the total cost of the original order.\n\n#### 576",
+ "generated_ids_sha256": "7daddf2ba1089711e358d735abe59fdecabf3ad68c09ad048cc1e08ce950d26f",
+ "arm": "net-a",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "local",
+ "panel": "transactions",
+ "checkpoint_sha256": "e4989f5de6d996744855f26c7711615940e26713ceae6b524177f37c11f3b88c",
+ "design_sha256": "54840514bb4a335c6874bfc9513a81a0399d195b23d4e89d0a031e3a02e8e46a"
+}

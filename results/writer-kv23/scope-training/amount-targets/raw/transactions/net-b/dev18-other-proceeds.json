@@ -1,0 +1,22 @@
+{
+ "id": "dev18-other-proceeds",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 592,
+ "eos": true,
+ "text": "To find the total revenue from the resale, we need to determine the total number of items sold and the price per item.\n\n**Step 1: Calculate the total number of items ordered.**\nThe order consisted of 4 stations.\nFor each station, 2 crates were set aside.\nEach crate contained 4 radios.\nTotal items = (Number of stations) $\\times$ (Crates per station) $\\times$ (Items per crate)\nTotal items = $4 \\times 2 \\times 4 = 32$ items.\n\n**Step 2: Determine the number of items sold.**\nThe problem states that \"one of the allocations had a star\" and the buyer received \"all the items in the unstarred allocations and nothing more.\"\nThis implies that the starred allocation contained the items that were *not* sold.\nTherefore, the number of items sold is the total number of items minus the number of items in the starred allocation.\nLet $N$ be the total items (32) and $S$ be the items in the starred allocation.\nNumber of items sold = $N - S$.\n\nWe need to determine $S$. The problem states \"one of the allocations had a star.\" This phrasing usually implies a single specific allocation (one specific station's allocation) was marked with a star, or it refers to the fact that *exactly one* allocation was marked. Given the context of such problems, it typically means there was 1 starred allocation out of the 4.\nSo, $S = 1$ allocation $\\times$ 4 items/allocation = 4 items.\nAlternatively, if the star marked the *entire* order, the sold amount would be 0, but the text says \"one of the allocations had a star\" and the buyer received \"all the items in the unstarred allocations,\" implying the starred one was the exception. If the star marked the whole order, the buyer would receive nothing, which contradicts the phrasing \"received all the items in the unstarred allocations\" (which would be zero). Thus, the star marked one specific allocation.\n\nSo, $S = 4$ items.\nNumber of items sold = $32 - 4 = 28$ items.\n\n**Step 3: Calculate the total revenue.**\nThe resale price per item is $7.\nTotal Revenue = (Number of items sold) $\\times$ (Price per item)\nTotal Revenue = $28 \\times 7$\n\nCalculation:\n$28 \\times 7 = (20 \\times 7) + (8 \\times 7) = 140 + 56 = 196$.\n\nThe total revenue is $196.\n\n#### 196",
+ "generated_ids_sha256": "80334a02b190ebf5f8a9f47d86edbcc6c32733e3ecf216b596ef2851cacc1955",
+ "arm": "net-b",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "local",
+ "panel": "transactions",
+ "checkpoint_sha256": "db41645e2133b1ebe42a310aff72324832898790b9ed066b9a6c60a13c8cbe80",
+ "design_sha256": "54840514bb4a335c6874bfc9513a81a0399d195b23d4e89d0a031e3a02e8e46a"
+}

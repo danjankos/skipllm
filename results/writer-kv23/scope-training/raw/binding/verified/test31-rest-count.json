@@ -1,0 +1,22 @@
+{
+ "id": "test31-rest-count",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 587,
+ "eos": true,
+ "text": "To find the number of melons that went to the resale buyer, we need to determine the total number of melons in the order, subtract the ones kept by the highlighted kiosk, and then calculate the remaining amount.\n\n**Step 1: Calculate the total number of melons in the order.**\nThe problem states that each kiosk was assigned 8 crates of 2 melons each.\n*   Melons per kiosk = $8 \\text{ crates/kiosk} \\times 2 \\text{ melons/crate} = 16 \\text{ melons/kiosk}$.\n*   Number of kiosks = 3.\n*   Total melons = $16 \\text{ melons/kiosk} \\times 3 \\text{ kiosks} = 48 \\text{ melons}$.\n\n**Step 2: Calculate the number of melons kept by the highlighted kiosk.**\nThe problem states that the highlighted kiosk kept its stock.\n*   Melons kept = 16 melons.\n\n**Step 3: Calculate the number of melons supplied to the resale buyer.**\nThe buyer received the remaining melons after the highlighted kiosk kept its stock.\n*   Melons to resale buyer = Total melons - Melons kept\n*   Melons to resale buyer = $48 - 16 = 32$.\n\nAlternatively, we can calculate the number of melons per kiosk that were sold:\n*   Melons sold per kiosk = Total melons per kiosk - Melons kept = $16 - 16 = 0$.\n*   Total sold = $0 \\times 3 = 0$.\n*   Wait, let me re-read the prompt carefully. \"All other kiosks supplied the buyer.\" This implies the *buyer* is the entity receiving the melons from the other kiosks. The highlighted kiosk kept its stock.\n*   Total melons = 48.\n*   Highlighted kiosk kept = 16.\n*   Remaining melons = $48 - 16 = 32$.\n*   These 32 melons were supplied by the other 2 kiosks.\n*   Therefore, the number of melons going to the resale buyer is 32.\n\nLet's double-check the math.\nTotal melons = $3 \\times (8 \\times 2) = 48$.\nHighlighted kiosk kept = 16.\nRemaining = $48 - 16 = 32$.\nThe question asks \"How many melons went to the resale buyer?\". Since the remaining melons were supplied by the other kiosks to the buyer, the answer is 32.\n\n#### 32",
+ "generated_ids_sha256": "481010066358718ceab420b004b3ec5e8359316a30abf88acda3f4bcd5d64104",
+ "arm": "verified",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "binding",
+ "checkpoint_sha256": "67eb7fcc6fcbf4d39246c744ee80755c66be91fdf3e2163a94d492fd98e45e14",
+ "design_sha256": "d59d9dbf20a9edee44d14cd0d069e9c69c1cd7d5a13f2370cc98cbd9c1e57fc6"
+}

@@ -1,0 +1,22 @@
+{
+ "id": 7206,
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 436,
+ "eos": true,
+ "text": "Let $x$ be the total number of chocolates in the box.\n\n1.  **Analyze the initial distribution:**\n    *   Half of the chocolates have nuts: $\\frac{x}{2}$.\n    *   Half of the chocolates do not have nuts: $\\frac{x}{2}$.\n\n2.  **Analyze the consumption:**\n    *   Students eat 80% of the ones with nuts.\n        *   Amount eaten from nuts = $0.80 \\times \\frac{x}{2} = 0.40x$.\n        *   Amount remaining from nuts = Total nuts - Eaten = $\\frac{x}{2} - 0.40x = 0.50x - 0.40x = 0.10x$.\n    *   Students eat half of the ones without nuts.\n        *   Amount eaten from no-nuts = $0.50 \\times \\frac{x}{2} = 0.25x$.\n        *   Amount remaining from no-nuts = Total no-nuts - Eaten = $\\frac{x}{2} - 0.25x = 0.50x - 0.25x = 0.25x$.\n\n3.  **Set up the equation for the remaining chocolates:**\n    The total number of remaining chocolates is the sum of the remaining nuts and the remaining no-nuts.\n    $$ \\text{Remaining} = (\\text{Remaining from nuts}) + (\\text{Remaining from no-nuts}) $$\n    $$ 28 = 0.10x + 0.25x $$\n\n4.  **Solve for $x$:**\n    $$ 28 = 0.35x $$\n    $$ x = \\frac{28}{0.35} $$\n    $$ x = \\frac{2800}{35} $$\n    $$ x = 80 $$\n\nThere were 80 chocolates in the box.\n\n80",
+ "generated_ids_sha256": "403de9264f948d89df2e61651709800a77d7da1fb8704f3aed10b99604ef63d2",
+ "bank": 21,
+ "query_source": 20,
+ "state_source": 20,
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "projection": "split",
+ "arm": "split-20-20",
+ "depth": 24,
+ "site": "local"
+}

@@ -1,0 +1,92 @@
+{
+ "gpu": "AMD Radeon AI PRO R9700",
+ "context": "batch 1, 40 prompt tokens, fixed 32 cached steps; one warm-up then 8 paired passages, randomized order, synchronized wall ms/token including argmax",
+ "counts": {
+  "mid19-full": {
+   "suffix_writer_projection_calls": 22,
+   "matrix_flops": 3762552832,
+   "cache_bytes_41": 10825728,
+   "matrix_operand_bytes": 3763515392
+  },
+  "mid19-skip": {
+   "suffix_writer_projection_calls": 22,
+   "matrix_flops": 3687055360,
+   "cache_bytes_41": 10825728,
+   "matrix_operand_bytes": 3687997440
+  },
+  "W0": {
+   "suffix_writer_projection_calls": 22,
+   "matrix_flops": 3762552832,
+   "cache_bytes_41": 10825728,
+   "matrix_operand_bytes": 3763515392
+  },
+  "W8": {
+   "suffix_writer_projection_calls": 22,
+   "matrix_flops": 3762552832,
+   "cache_bytes_41": 10825728,
+   "matrix_operand_bytes": 3763515392
+  }
+ },
+ "trials": [
+  {
+   "mid19-skip": 22.973859312514833,
+   "W0": 22.070953844377073,
+   "W8": 23.43531434325996,
+   "mid19-full": 23.34049109413172
+  },
+  {
+   "W8": 23.462222249690967,
+   "mid19-skip": 23.87842818734498,
+   "W0": 22.265885656452156,
+   "mid19-full": 23.63365937526396
+  },
+  {
+   "W0": 22.223941593438212,
+   "mid19-skip": 23.145189186834614,
+   "W8": 23.625527000149305,
+   "mid19-full": 23.3268414685881
+  },
+  {
+   "W8": 23.311889093747595,
+   "W0": 22.20617318744189,
+   "mid19-skip": 23.301181687202188,
+   "mid19-full": 23.412891750012932
+  },
+  {
+   "W8": 23.315028436627472,
+   "mid19-full": 23.372423937871645,
+   "W0": 22.042897344363155,
+   "mid19-skip": 23.558674406558566
+  },
+  {
+   "W0": 22.51280159362068,
+   "W8": 23.331343343670596,
+   "mid19-skip": 23.625609406735748,
+   "mid19-full": 23.40932318747946
+  },
+  {
+   "mid19-skip": 23.443073968337558,
+   "W8": 23.292813999432838,
+   "mid19-full": 23.43863043734018,
+   "W0": 22.13280484374991
+  },
+  {
+   "W8": 23.648418468837917,
+   "mid19-full": 23.53728028083424,
+   "mid19-skip": 23.576893312565517,
+   "W0": 22.540478156770405
+  }
+ ],
+ "median_ms": {
+  "W0": 22.21505739044005,
+  "W8": 23.38332884346528,
+  "mid19-full": 23.411107468746195,
+  "mid19-skip": 23.500874187448062
+ },
+ "median_paired_speedup_vs_native": {
+  "W0": 1.0,
+  "W8": 0.9496044651882682,
+  "mid19-full": 0.9470335860434296,
+  "mid19-skip": 0.9529522745814489
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "id": 6220,
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 638,
+ "eos": true,
+ "text": "To find the size of the 6th biggest doll, we can work backwards from the largest doll or use a geometric progression formula.\n\n**1. Understand the Relationship**\nThe problem states that each doll is $\\frac{2}{3}$ the size of the doll that contains it.\nLet $S_n$ be the size of the $n$-th biggest doll.\nThe relationship is:\n$$S_n = \\frac{2}{3} \\times S_{n+1}$$\nRearranging this to solve for the next larger doll (the one containing the current one):\n$$S_{n+1} = \\frac{3}{2} \\times S_n$$\n\n**2. Identify the Starting Point**\nThe problem states the **biggest doll** is 243 cm tall. This is the 1st biggest doll ($S_1$).\n$$S_1 = 243 \\text{ cm}$$\n\n**3. Calculate the Size of the 6th Biggest Doll**\nWe need to find $S_6$. We start with $S_1$ and multiply by the growth factor $\\frac{3}{2}$ five times to get to $S_6$.\n\n*   **1st biggest doll:** $243$\n*   **2nd biggest doll:** $243 \\times \\frac{3}{2} = 364.5$\n*   **3rd biggest doll:** $364.5 \\times \\frac{3}{2} = 546.75$\n*   **4th biggest doll:** $546.75 \\times \\frac{3}{2} = 820.125$\n*   **5th biggest doll:** $820.125 \\times \\frac{3}{2} = 1230.1875$\n*   **6th biggest doll:** $1230.1875 \\times \\frac{3}{2} = 1845.28125$\n\n**Alternative Calculation Method (Geometric Series):**\nThe size of the $n$-th doll can be calculated as:\n$$S_n = S_1 \\times \\left(\\frac{3}{2}\\right)^{n-1}$$\nFor the 6th doll ($n=6$):\n$$S_6 = 243 \\times \\left(\\frac{3}{2}\\right)^{6-1} = 243 \\times \\left(\\frac{3}{2}\\right)^5$$\n$$S_6 = 243 \\times \\frac{243}{32}$$\n$$S_6 = \\frac{59049}{32}$$\n$$S_6 = 1845.28125$$\n\n#### 1845.28125",
+ "generated_ids_sha256": "b5d5cc2b8751f38243b116fb34007423efd3991f66af6aa652077bc646bed513",
+ "arm": "uniform",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "math",
+ "checkpoint_sha256": "2b3be8e2f091312f5d95ce627afcde4846e9e63dfcfd73e8cebe263973367374",
+ "design_sha256": "31cdfe4f7d39821c60408e806a1f36c723e9e19920bf2cb5ec5d2d5dce35216e"
+}

@@ -1,0 +1,22 @@
+{
+ "id": "dev20-marked-net",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 640,
+ "eos": true,
+ "text": "To find out how much of the original payment was still out of pocket, we need to calculate the total cost of the inventory and the total revenue from the resale, then find the difference.\n\n### Step 1: Calculate the total number of cups ordered\nLuz paid for an order for 5 kiosks.\nEach kiosk received 8 trays.\nEach tray contained 4 cups.\n\n$$ \\text{Total Cups} = 5 \\text{ kiosks} \\times 8 \\text{ trays/kiosk} \\times 4 \\text{ cups/tray} $$\n$$ \\text{Total Cups} = 160 \\text{ cups} $$\n\n### Step 2: Calculate the total cost of the original order\nThe invoice cost was $7 per item.\n$$ \\text{Total Cost} = 160 \\text{ cups} \\times \\$7/\\text{cup} $$\n$$ \\text{Total Cost} = \\$1,120 $$\n\n### Step 3: Calculate the number of cups sold to the second customer\nThe problem states that \"one of the allocations had a star\" and a \"second customer bought only the starred stock.\"\nThis implies that only 1 specific allocation (out of the 5 kiosks) was sold to a second customer.\nSince the original order was for 5 kiosks, and only 1 was sold to a second customer, the remaining stock is for the other 4 kiosks.\n\n$$ \\text{Cups Sold to Second Customer} = 1 \\text{ allocation} \\times 8 \\text{ trays/allocation} \\times 4 \\text{ cups/tray} $$\n$$ \\text{Cups Sold to Second Customer} = 32 \\text{ cups} $$\n\n### Step 4: Calculate the total revenue from resale\nEach item resold fetched $3.\n$$ \\text{Total Revenue} = 32 \\text{ cups} \\times \\$3/\\text{cup} $$\n$$ \\text{Total Revenue} = \\$96 $$\n\n### Step 5: Calculate the remaining amount out of pocket\nThe amount out of pocket is the total cost minus the total revenue.\n$$ \\text{Out of Pocket} = \\text{Total Cost} - \\text{Total Revenue} $$\n$$ \\text{Out of Pocket} = \\$1,120 - \\$96 $$\n$$ \\text{Out of Pocket} = \\$1,024 $$\n\nAlternatively, you can calculate the cost of the unsold stock:\nUnsold stock = Total Cups - Sold Cups = $160 - 32 = 128$ cups.\nCost of unsold stock = $128 \\times \\$7 = \\$896$.\nOut of pocket = Cost of unsold stock + Cost of sold stock (which is the revenue) = $896 + 96 = 1024$.\n\nBoth methods yield the same result.\n\n#### 1024",
+ "generated_ids_sha256": "17ebc1572ed0352d85d55ceb470e24905db6d1f67bb2caed55c7dd8f12f5991f",
+ "arm": "verified",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "local",
+ "panel": "transactions",
+ "checkpoint_sha256": "67eb7fcc6fcbf4d39246c744ee80755c66be91fdf3e2163a94d492fd98e45e14",
+ "design_sha256": "54840514bb4a335c6874bfc9513a81a0399d195b23d4e89d0a031e3a02e8e46a"
+}

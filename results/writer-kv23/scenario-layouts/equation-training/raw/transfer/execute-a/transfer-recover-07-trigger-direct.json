@@ -1,0 +1,22 @@
+{
+ "id": "transfer-recover-07-trigger-direct",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 501,
+ "eos": true,
+ "text": "To find the number of drills in the room before the changes, we can break down the problem into two steps: determining the number of drills that were used and then adding that back to the remaining drills.\n\n**Step 1: Calculate the number of drills used.**\nThe problem states that 90 drills were sent out for service and 57 came back.\n$$ \\text{Drills Used} = \\text{Sent Out} - \\text{Returned} $$\n$$ \\text{Drills Used} = 90 - 57 = 33 $$\n\n**Step 2: Calculate the initial number of drills.**\nThe initial count includes the drills that were used (33) plus the drills that were returned (57).\n$$ \\text{Initial Count} = \\text{Drills Used} + \\text{Returned} $$\n$$ \\text{Initial Count} = 33 + 57 = 90 $$\n\nAlternatively, you can view the total change:\n*   Start with the final count: 102\n*   Subtract the drills that came back (57) to find the count after they were used: $102 - 57 = 45$\n*   Subtract the drills that were sent out (90) to find the initial count: $45 - 90 = -45$ (This logic is flawed because the net change is positive).\n\nLet's stick to the direct addition method which is clearer:\nThe room started with a certain number.\n1. 90 were taken away.\n2. 57 were added back.\n3. The result is 102.\n\nLet $x$ be the initial number.\n$$ x - 90 + 57 = 102 $$\n$$ x - 33 = 102 $$\n$$ x = 102 + 33 $$\n$$ x = 135 $$\n\nLet's re-verify the calculation:\nIf there were 135 drills:\n1.  Send 90 out: $135 - 90 = 45$ remaining.\n2.  57 come back: $45 + 57 = 102$.\nThe final count matches the problem statement.\n\n#### 135",
+ "generated_ids_sha256": "8d6d05085a67ec27a25452e2b6a390a4c4ac06a39046f1fff8ae527312a96c64",
+ "arm": "execute-a",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "transfer",
+ "checkpoint_sha256": "411da6b579d29b3a97b576ba46e37c7db24aa3c51c7b6a0cc3255c553860516e",
+ "design_sha256": "a7d9e90c1ea2f5592593491485f61384e04186c691aa2c9da560aa49ac7d77fb"
+}

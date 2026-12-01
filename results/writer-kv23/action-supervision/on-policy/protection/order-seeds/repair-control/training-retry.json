@@ -1,0 +1,45 @@
+{
+ "description": "First training attempt could not export its weights because the destination directory was absent. Repeated with the same warm file, inputs, order and optimizer settings. Only the successful retry was evaluated. Repeated loss histories can differ even at identical training order. Lost first weights prevent a comparison of their final answers.",
+ "orders": {
+  "a": {
+   "training_log": "results/writer-kv23/logs/local-0-0-writer_protection_repair_control.py-train-a.log",
+   "log_sha256": "4322a0e499cfd3c7528b6f4e4806543d427e6ae0e91a3cda74fc35c75ae35af2",
+   "exported_checkpoint_sha256": "55c4efc3ebd1c46dc32de4d8b3cf6dc43cfac5eae5bbfb056236dd452905f51f",
+   "step40_first": {
+    "step": 40,
+    "kl": 0.0006342241540551186,
+    "ce": null,
+    "grad": 0.1705722063779831
+   },
+   "step40_exported_retry": {
+    "step": 40,
+    "kl": 0.0006502008764073253,
+    "ce": null,
+    "grad": 0.15960156917572021
+   },
+   "same_logged_points": 2,
+   "n_logged_points": 18,
+   "successful_gpu_seconds": 243.84120887285098
+  },
+  "b": {
+   "training_log": "results/writer-kv23/logs/local-1-0-writer_protection_repair_control.py-train-b.log",
+   "log_sha256": "3b2730a1df8c0661cb4bbe4edd5d880ee91d852b211d81d082dc08abe55d355b",
+   "exported_checkpoint_sha256": "5c483558d31f4eb28bdf691bb76c45880514512c009849417de632d88527c0fe",
+   "step40_first": {
+    "step": 40,
+    "kl": 0.00010767701314762235,
+    "ce": null,
+    "grad": 0.041394270956516266
+   },
+   "step40_exported_retry": {
+    "step": 40,
+    "kl": 0.00018322074902243912,
+    "ce": null,
+    "grad": 0.05328773707151413
+   },
+   "same_logged_points": 2,
+   "n_logged_points": 18,
+   "successful_gpu_seconds": 237.99189779395238
+  }
+ }
+}

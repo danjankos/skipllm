@@ -1,0 +1,106 @@
+{
+  "format": "worked solution, last number after final #### or in response, EOS required",
+  "instruction": "Show your calculation briefly. End with #### followed by the final number.",
+  "max_new_tokens": 1024,
+  "questions": 6,
+  "prefill": "native",
+  "correct": {
+    "fixed": 4
+  },
+  "records": [
+    {
+      "id": "86",
+      "gold": "22",
+      "modes": {
+        "fixed": {
+          "text": "The first time the alarm rang, it rang 4 times.\nThe second time the alarm rang, it rang for 3 times as long as the first time, so it rang 4*3 = 12 times.\nThe third time the alarm rang, it rang for half as long as the second time, so it rang 12/2 = 6 times.\nIn all, the alarm rang 4 + 12 + 6 = 22 times.\n#### 22",
+          "steps": 107,
+          "short_steps": 107,
+          "eos": true,
+          "parsed": "22",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "597",
+      "gold": "90",
+      "modes": {
+        "fixed": {
+          "text": "Let $x$ be the smallest angle.\nLet $y$ be the angle that is three times the smallest angle, so $y = 3x$.\nLet $z$ be the angle that is three times the smallest angle, so $z = 3x$.\nLet $w$ be the angle that is twice the smallest angle, so $w = 2x$.\n\nThe three angles in the triangle are $x, 2x, 3x$ and the largest angle is $3x$.\nThe sum of the angles in the triangle is $180^\\circ$ and the largest angle is $3x$.\n$3x + 2x + x = 180^\\circ$\n$3x + 3x + 2x = 180^\\circ$\n$3x + 6x + 2x = 180^\\circ$\n$3x + 8x = 180^\\circ$\n$11x = 180^\\circ$\n$x = \\frac{180^\\circ}{11}$\n\nThe largest angle is $3x$\n$3x = 3 \\times \\frac{180^\\circ}{11}$\n$3x = \\frac{540^\\circ}{11}$\n\nAlternatively, we can use the fact that the sum of the angles in the triangle is $180^\\circ$ and the smallest angle is $x$.\nThe sum of the angles is $x + 2x + 3x = 6x = 180^\\circ$.\n$6x = 180^\\circ$\n$x = 180^\\circ / 6 = 30^\\circ$.\nThe largest angle is $3x = 3 \\times 30^\\circ = 90^\\circ$.\n\nWait, the problem states that one angle is twice the smallest angle and the other is three times the smallest angle. Let's re-read the problem.\nThe problem states that one angle is twice the smallest angle and one angle is three times the smallest angle.\nLet $x$ be the smallest angle.\nThe smallest angle is $x$.\nThe angle that is twice the smallest angle is $2x$.\nThe angle that is three times the smallest angle is $3x$.\nThe sum of the angles is $x + 2x + 3x = 6x = 180^\\circ$.\nThe largest angle is $3x$.\n$6x = 180^\\circ$\n$x = 180^\\circ / 6 = 30^\\circ$.\nThe largest angle is $3x = 3 \\times 30^\\circ = 90^\\circ$.\n\nLet's check the question.\nThe problem states that one angle is twice the smallest angle and one angle is three times the smallest angle.\nThe problem states that the three angles in the triangle add up to 180 degrees.\nThe smallest angle is $x$.\nThe angle that is twice the smallest angle is $2x$.\nThe angle that is three times the smallest angle is $3x$.\nThe sum of the angles is $x+2x+3x = 6x = 180^\\circ$.\nThe largest angle is $3x$.\n$6x = 180^\\circ$.\n$x = 180^\\circ/6 = 30^\\circ$.\nThe largest angle is $3x = 3 \\times 30^\\circ = 90^\\circ$.\n\nLet's re-read the problem.\nThe problem states that one angle is twice the smallest angle and one angle is three times the smallest angle.\nThe problem states that the three angles in the triangle add up to 180 degrees.\nThe largest angle is $3x$.\nThe largest angle is $3x = 90^\\circ$.\n\nLet's check the final answer.\nThe largest angle is $90^\\circ$.\n\n####90",
+          "steps": 880,
+          "short_steps": 880,
+          "eos": true,
+          "parsed": "90",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "327",
+      "gold": "31",
+      "modes": {
+        "fixed": {
+          "text": "Oscar starts with 24 lollipops.\nHe gives away 14 lollipops to his friends.\nHe buys twice as many lollipops as he gave to his friends, so he buys $2 \\times 14 = 28$ lollipops.\nHe eats 3 more than he did in the morning (2) and 2 more in the morning (2) so he has $2+2=4$ lollipops left after eating.\nHe eats 2 more in the morning, so he has $2+2=4$ lollipops left after eating.\nHe eats 2 more in the morning, so he has $2+2=4$ lollipops left after eating.\nSo, he has $24 + 28 + 4 + 4 + 2 = 52 lollipops.\nWait, he has $24 + 28 + 4 + 4 + 2 = 52 lollipops.\nLet's check the eating:\nHe has 24 lollipops - 24 lollipops (24 + 24) = 48 lollipops.\nHe has 48 lollipops - 2 (24) = 46 lollipops.\nHe has 46 lollipops - 3 (24) = 43 lollipops.\nHe has 43 lollipops - 2 (24) = 41 lollipops.\nHe has 41 lollipops - 2 (24) = 41 lollipops.\n\n#### 41",
+          "steps": 355,
+          "short_steps": 355,
+          "eos": true,
+          "parsed": "41",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "850",
+      "gold": "70",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n**Farm X:**\nGoats sold: 10 goats\nGoats remaining: $55 - 10 = 45$ goats\n\n**Farm Y:**\nGoats sold: $2 \\times 10 = 20$ goats\nGoats remaining: $45 - 20 = 25$ goats\n\n**Total Goats:**\nTotal goats remaining: $45 + 25 = 70$ goats\n\n####70",
+          "steps": 107,
+          "short_steps": 107,
+          "eos": true,
+          "parsed": "70",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "1057",
+      "gold": "24",
+      "modes": {
+        "fixed": {
+          "text": "Here is the step-by-step calculation:\n\n**1. Calculate the number of movies watched on Sunday:**\nThe number of movies watched on Sunday is half the number watched on Saturday.\nNumber of movies on Sunday = $\\frac{1}{2} \\times$ Number of movies on Saturday\nNumber of movies on Sunday = $\\frac{1}{2} \\times 4$ movies\nNumber of movies on Sunday = 2 movies\n\n**2. Calculate the total movies watched in 4 weeks:**\nThe total number of movies watched in 4 weeks is the sum of the movies watched on Saturday and Sunday in 4 weeks.\n\n*   **Total movies on Saturday:** $4 \\text{ movies} \\times 4 \\text{ weeks} = 16 \\text{ movies}$\n*   **Total movies on Sunday:** $2 \\text{ movies} \\times 4 \\text{ weeks} = 8 \\text{ movies}$\n\n**3. Calculate the total movies watched:**\nTotal movies = (Total movies on Saturday) + (Total movies on Sunday)\nTotal movies = $16 + 8$\nTotal movies = 24 movies\n\n####24",
+          "steps": 250,
+          "short_steps": 250,
+          "eos": true,
+          "parsed": "24",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "1110",
+      "gold": "60",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Calculate the total distance Soledad hikes in one day:**\n   She is planning to hike 125 miles twice a day, so the total distance she hikes is $125 \\times 2 = 250$ miles per day.\n\n2. **Calculate the total distance Soledad needs to hike:**\n   The total distance she needs to hike is 9,300 miles.\n\n3. **Calculate the total distance she hikes per day (in miles):**\n   $250 \\text{ miles} \\times 2 \\text{ times} = 500 \\text{ miles per day}$\n\n4. **Calculate the total distance she needs to hike (in miles) per day:**\n   $9,300 \\text{ miles} \\div 500 \\text{ miles per day} = 18.6 \\text{ miles per day}$\n\n5. **Calculate the total distance she needs to hike (in miles) per day, considering the required increase:**\n   The total distance she needs to hike is 9,300 miles.\n   The total distance she hikes per day is 500 miles.\n   The total distance she needs to hike is $9,300 - 500 = 8,800$ miles.\n\n6. **Calculate the required increase in miles per day:**\n   The required increase is the difference between the total distance she needs to hike and the total distance she hikes per day:\n   $8,800 \\text{ miles} \\div 18.6 \\text{ miles per day} = 48.6$ miles per day.\n\nAlternatively, we can calculate the required increase in miles per day:\n$9,300 \\text{ miles} \\div 18.6 \\text{ miles per day} = 500 \\text{ miles per day}$ (This is the required increase)\n\n####500",
+          "steps": 430,
+          "short_steps": 430,
+          "eos": true,
+          "parsed": "500",
+          "correct": false
+        }
+      }
+    }
+  ],
+  "execution": {
+    "device": "cuda:0",
+    "workers": 1,
+    "torch": "2.12.0a0+git78258b9",
+    "gpu": "AMD Instinct MI250X / MI250",
+    "hip": "7.14.60850"
+  },
+  "strict_final_correct": {
+    "fixed": 4
+  }
+}

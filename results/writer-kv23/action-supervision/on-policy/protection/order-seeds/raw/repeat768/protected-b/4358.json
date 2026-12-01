@@ -1,0 +1,22 @@
+{
+ "id": 4358,
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 826,
+ "eos": true,
+ "text": "To solve this problem, we need to find a number of slices that is divisible by both the number of pizzas and the number of children. This is a classic application of the **Least Common Multiple (LCM)**.\n\n### Step 1: Identify the given values\n*   Number of pizzas ($P$) = 5\n*   Number of children ($C$) = 20\n*   Possible number of slices per pizza ($S$) = 6, 8, or 10\n\n### Step 2: Determine the condition for equal distribution\nFor everyone to receive an equal number of slices, the total number of slices ($T$) must be divisible by both the number of pizzas and the number of children.\n*   Total slices must be divisible by 5 (since there are 5 pizzas).\n*   Total slices must be divisible by 20 (since there are 20 children).\n\nTherefore, the total number of slices ($T$) must be a multiple of the **Least Common Multiple (LCM)** of 5 and 20.\n\n### Step 3: Calculate the LCM of 5 and 20\nWe can find the LCM by listing the multiples of each number:\n*   Multiples of 5: 5, 10, 15, **20**, 25, 30, ...\n*   Multiples of 20: 20, 40, 60, ...\n\nThe first number that appears in both lists is 20.\n$$ \\text{LCM}(5, 20) = 20 $$\n\nThis means the total number of slices must be a multiple of 20.\n\n### Step 4: Determine the number of slices per pizza\nThe problem states she can choose to divide each pizza into 6, 8, or 10 slices. Let $x$ be the number of slices per pizza.\nThe total number of slices ($T$) will be:\n$$ T = 5 \\times x $$\n\nWe need to find an $x$ from the allowed options (6, 8, 10) such that $5x$ is a multiple of 20.\n\nLet's test the options:\n1.  **If $x = 6$**:\n    Total slices = $5 \\times 6 = 30$.\n    Is 30 divisible by 20? No ($30 / 20 = 1.5$).\n    *Result: Not equal.*\n\n2.  **If $x = 8$**:\n    Total slices = $5 \\times 8 = 40$.\n    Is 40 divisible by 20? Yes ($40 / 20 = 2$).\n    *Result: Equal.*\n\n3.  **If $x = 10$**:\n    Total slices = $5 \\times 10 = 50$.\n    Is 50 divisible by 20? No ($50 / 20 = 2.5$).\n    *Result: Not equal.*\n\nAlternatively, we can look at the relationship directly:\nWe need $5x$ to be a multiple of 20.\n$$ 5x = 20k $$\nDivide both sides by 5:\n$$ x = 4k $$\nThis means $x$ must be a multiple of 4.\nLooking at the options (6, 8, 10), only **8** is a multiple of 4.\n\n### Conclusion\nTo ensure everyone receives an equal amount of pizza without throwing any away, the mother must divide each pizza into **8** slices. This results in a total of 40 slices, which is evenly distributed among the 20 children (2 slices each).\n\n#### 8",
+ "generated_ids_sha256": "e94d44f1422815a805014827960a1c17ea1b3dd227d0d828fd8ee8b9e9d250f4",
+ "arm": "protected-b",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "local",
+ "panel": "repeat768",
+ "checkpoint_sha256": "522d4a8b88237f2e9702743f6ff47f94091a8af7a3642f155bc755d509ee9c71",
+ "design_sha256": "80b1cec37399a1fc019fd5d3526bd1982228d5a015a997fd190dc50e86d6d8b1"
+}

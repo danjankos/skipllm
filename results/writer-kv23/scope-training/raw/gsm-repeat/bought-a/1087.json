@@ -1,0 +1,22 @@
+{
+ "id": 1087,
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 886,
+ "eos": true,
+ "text": "To find the number of books borrowed by lunchtime, we can break down the problem step-by-step using an algebraic approach or a step-by-step logical deduction.\n\n**Step 1: Define the variables**\nLet $B_{lunch}$ be the number of books borrowed by lunchtime.\nLet $B_{evening}$ be the number of books borrowed by evening.\nLet $R_{evening}$ be the number of books remaining by evening.\n\n**Step 2: Analyze the changes in the number of books**\n*   **Initial state:** 100 books.\n*   **After lunchtime:** 40 books were added.\n    *   Current count = $100 + 40 = 140$.\n    *   At this point, $B_{lunch}$ books were borrowed.\n    *   Remaining books after lunch = $140 - B_{lunch}$.\n*   **After evening:** 30 more books were added.\n    *   Current count = $(140 - B_{lunch}) + 30 = 170 - B_{lunch}$.\n    *   At this point, $B_{lunch} + B_{evening}$ books were borrowed in total.\n    *   Remaining books by evening = $170 - (B_{lunch} + B_{evening})$.\n\n**Step 3: Set up the equation based on the final condition**\nWe are given that the number of books remaining by the evening is 60.\n$$170 - (B_{lunch} + B_{evening}) = 60$$\n\n**Step 4: Solve for the total number of borrowed books**\nRearranging the equation to solve for the total borrowed ($B_{total} = B_{lunch} + B_{evening}$):\n$$170 - 60 = B_{total}$$\n$$110 = B_{total}$$\n\nSo, the total number of books borrowed by the evening is 110.\n\n**Step 5: Solve for the number of books borrowed by lunchtime**\nWe know that the total borrowed (110) is the sum of the books borrowed by lunchtime and the books borrowed by evening.\n$$B_{total} = B_{lunch} + B_{evening}$$\n$$110 = B_{lunch} + B_{evening}$$\n\nWe also know from the problem description that \"By evening, 30 more books had been borrowed.\" This implies:\n$$B_{evening} = 30$$\n\nNow, substitute $B_{evening} = 30$ into the total equation:\n$$110 = B_{lunch} + 30$$\n$$B_{lunch} = 110 - 30$$\n$$B_{lunch} = 80$$\n\n**Alternative Verification (Step-by-Step Logic):**\n1.  Start with 100 books.\n2.  Add 40 books: Total is 140.\n3.  Let $x$ be the number borrowed by lunch. Remaining = $140 - x$.\n4.  Add 30 books: Total is $170 - x$.\n5.  Let $y$ be the number borrowed by evening. Remaining = $170 - x - y$.\n6.  We know remaining is 60. So, $170 - x - y = 60$.\n7.  The problem states \"By evening, 30 more books had been borrowed.\" This means $y = 30$.\n8.  Substitute $y=30$ into the equation: $170 - x - 30 = 60$.\n9.  $140 - x = 60$.\n10. $x = 140 - 60$.\n11. $x = 80$.\n\nThe number of books borrowed by lunchtime is 80.\n\n80",
+ "generated_ids_sha256": "9d192e6a97bd2ee4eaca517b045f41e8a37067d2050fe39a8a0a10b422830237",
+ "arm": "bought-a",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "gsm-repeat",
+ "checkpoint_sha256": "dceef33110ebbe77803983f3851e19ed96bfdac09ed01f31264d1967bc2fb63f",
+ "design_sha256": "d59d9dbf20a9edee44d14cd0d069e9c69c1cd7d5a13f2370cc98cbd9c1e57fc6"
+}

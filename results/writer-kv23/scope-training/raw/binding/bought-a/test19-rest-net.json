@@ -1,0 +1,22 @@
+{
+ "id": "test19-rest-net",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 867,
+ "eos": true,
+ "text": "To find the remaining amount of money, we need to calculate the total cost of the melons and the total revenue from the sales, then find the difference.\n\n### Step 1: Calculate the total number of melons\nThe dealer bought melons for 6 kiosks.\nEach kiosk was assigned 8 crates.\nEach crate contained 3 melons.\n\nTotal melons = (Number of kiosks) $\\times$ (Crates per kiosk) $\\times$ (Melons per crate)\n$$ \\text{Total melons} = 6 \\times 8 \\times 3 = 144 \\text{ melons} $$\n\n### Step 2: Calculate the total cost of the melons\nThe dealer paid $9 for every melon.\nTotal Cost = (Total melons) $\\times$ ($9 per melon)\n$$ \\text{Total Cost} = 144 \\times 9 = 1296 \\text{ dollars} $$\n\n### Step 3: Calculate the total number of items sold\nThe problem states that \"Every shipment except the one for the highlighted kiosk went to the second buyer.\"\nThis implies that the shipment for the highlighted kiosk was not sold to the second buyer. However, we need to determine if the highlighted kiosk's melons were sold at all.\nThe text says \"One kiosk was highlighted on the dispatch sheet.\" It does not explicitly state that the kiosk was unsold or that the shipment was returned. In standard word problem logic, unless stated otherwise (e.g., \"the shipment was returned\"), the items in the highlighted kiosk's shipment are assumed to be sold to the second buyer as well, or the question implies the *difference* in sales volume.\n\nLet's re-read carefully: \"Every shipment except the one for the highlighted kiosk went to the second buyer.\"\nThis means:\n- Shipment 1 (Highlighted): Sold to Buyer 2 (assuming the kiosk is still in business and the shipment is dispatched).\n- Shipment 2, 3, 4, 5, 6: Sold to Buyer 2.\n\nTotal items sold = Total melons = 144.\nThe phrase \"credited the sale\" implies the money was received. If the highlighted kiosk's shipment was not sold, the revenue would be lower. But usually, in these problems, the \"highlighted\" status is a distractor regarding the *quantity* sold, or it implies the kiosk is still active. Let's assume the kiosk is still active and the shipment was sold. If the kiosk were closed, the problem would likely specify \"the kiosk was closed\" or \"the shipment was returned.\" Without that information, we assume the full 144 melons were sold.\n\nTotal Revenue = (Total melons) $\\times$ ($2 per item)\n$$ \\text{Total Revenue} = 144 \\times 2 = 288 \\text{ dollars} $$\n\n### Step 4: Calculate the remaining amount\nRemaining Amount = Total Cost - Total Revenue\n$$ \\text{Remaining Amount} = 1296 - 288 $$\n\nCalculation:\n$$ 1296 - 288 = 1008 $$\n\nLet's double-check the logic.\n- Cost: $144 \\times 9 = 1296$.\n- Sales: 144 items sold at $2 each = $288.\n- Difference: $1296 - 288 = 1008$.\n\nThe mention of the \"highlighted kiosk\" and \"dispatch sheet\" is likely to test if the student understands that the quantity of melons is the same regardless of the kiosk highlighted, or to ensure the student doesn't subtract the highlighted kiosk's cost from the revenue (which would be incorrect). The key is that the *total* number of melons is 144, and they were all sold.\n\nFinal Answer: 1008\n\n#### 1008",
+ "generated_ids_sha256": "ed995bfad49d82e0feeb7872eea3ff158abdddc689c0aaead3e07d4e578ae6cb",
+ "arm": "bought-a",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "binding",
+ "checkpoint_sha256": "dceef33110ebbe77803983f3851e19ed96bfdac09ed01f31264d1967bc2fb63f",
+ "design_sha256": "d59d9dbf20a9edee44d14cd0d069e9c69c1cd7d5a13f2370cc98cbd9c1e57fc6"
+}

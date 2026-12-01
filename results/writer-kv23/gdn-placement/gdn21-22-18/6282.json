@@ -1,0 +1,28 @@
+{
+ "id": 6282,
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 612,
+ "eos": true,
+ "text": "To find the minimum amount of rain on the fourth day, we need to calculate the total volume of water accumulated over the first three days and determine how much of that volume was already drained by the river. The remaining amount must be the water that overtopped the area on the fourth day.\n\n### Step 1: Calculate the total rainfall for the first three days\n\n*   **Day 1:** The text states, \"The first day it rained 10 inches.\"\n    *   $R_1 = 10$ inches.\n\n*   **Day 2:** The text states, \"The second day it rained twice that much.\"\n    *   $R_2 = 2 \\times 10 = 20$ inches.\n\n*   **Day 3:** The text states, \"On the third day, it rained 50% more than the second day.\"\n    *   Increase = $50\\%$ of $20 = 10$ inches.\n    *   $R_3 = 20 + 10 = 30$ inches.\n\n*   **Total Accumulation (Days 1-3):**\n    *   $Total_{accumulated} = 10 + 20 + 30 = 60$ inches.\n\n### Step 2: Convert the accumulated rainfall to a common unit (feet)\n\nThe capacity of the area is given in feet, so we must convert the total rainfall from inches to feet.\n*   Conversion factor: $1 \\text{ foot} = 12 \\text{ inches}$.\n*   $Total_{accumulated} = \\frac{60}{12} = 5$ feet.\n\n### Step 3: Calculate the total drainage capacity\n\nThe area can drain out water equivalent to 3 inches per day.\n*   Duration of drainage: 3 days (since the overflow happened on the 4th day, the river drained for 3 full days).\n*   Total Drainage = $3 \\text{ days} \\times 3 \\text{ inches/day} = 9$ inches.\n\n*   Convert total drainage to feet:\n    *   $Total_{drained} = \\frac{9}{12} = 0.75$ feet.\n\n### Step 4: Determine the overflow amount\n\nThe water that overtopped the area is the total accumulated water minus the water that was successfully drained.\n*   $Overflow = Total_{accumulated} - Total_{drained}$\n*   $Overflow = 5 \\text{ feet} - 0.75 \\text{ feet}$\n*   $Overflow = 4.25$ feet.\n\n### Conclusion\n\nThe minimum amount it rained on the fourth day is the amount of water that resulted in the overflow.\n\n#### 4.25",
+ "generated_ids_sha256": "d194413a940380fe0a80323f0ebdcceb6a4002cc0bd4edc570a4e27c4f4322e8",
+ "bank_sources": {
+  "16": 16,
+  "17": 17,
+  "18": 18,
+  "19": 19,
+  "20": 20,
+  "21": 18,
+  "22": 18,
+  "23": 20
+ },
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "arm": "gdn21-22-18",
+ "depth": 24,
+ "site": "diamond"
+}

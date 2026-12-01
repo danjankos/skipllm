@@ -1,0 +1,20 @@
+{
+ "id": 5035,
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 1118,
+ "eos": true,
+ "text": "To calculate the total amount of money you will have after 2 months, we need to apply the monthly interest rate to the initial investment.\n\n**1. Identify the given values:**\n*   Initial Investment ($P$): $300\n*   Monthly Interest Rate ($r$): 10% or 0.10\n*   Time Period ($t$): 2 months\n\n**2. Determine the formula:**\nSince the interest is paid at the end of every month, this is a compound interest scenario where the interest is added to the principal for the next period.\nThe formula for the total amount ($A$) after $n$ periods is:\n$$A = P(1 + r)^n$$\n\n**3. Perform the calculation:**\n*   **Step 1:** Calculate the amount after the first month.\n    $$A_1 = 300 \\times (1 + 0.10)^1$$\n    $$A_1 = 300 \\times 1.10 = 330$$\n    So, after 1 month, you have $330.\n\n*   **Step 2:** Calculate the amount after the second month.\n    Now, the principal is $330, and the interest rate is still 10%.\n    $$A_2 = 330 \\times (1 + 0.10)^1$$\n    $$A_2 = 330 \\times 1.10$$\n    $$A_2 = 363$$\n\nAlternatively, you can calculate the total interest earned first:\n*   Total Interest = $300 \\times 0.10 \\times 2 = 60$\n*   Total Amount = Principal + Total Interest = $300 + 60 = 360$\n\nWait, let's re-verify the compound calculation logic.\nIn the first month: $300 \\times 1.10 = 330$.\nIn the second month: The bank pays interest on the *new* balance of $330.\n$330 \\times 1.10 = 363$.\n\nLet's re-calculate the simple interest method just to be sure the question implies simple or compound. Usually, \"interest at the end of every month\" implies compounding unless stated otherwise.\nMonth 1 End: $300 + (300 \\times 0.10) = 330$.\nMonth 2 End: $330 + (330 \\times 0.10) = 330 + 33 = 363$.\n\nLet's re-read the simple interest calculation in my thought process above.\nTotal Interest = $300 \\times 0.10 \\times 2 = 60$.\nTotal Amount = $300 + 60 = 360$.\nThis is the result if the interest is calculated on the original principal only (Simple Interest).\nHowever, \"interest at the end of every month\" typically implies the bank compounds the interest. If I put money in, it earns interest. That interest is then added to the account. The next month, the bank earns interest on that new, higher balance.\nTherefore, the correct mathematical interpretation is compound interest.\n\nLet's re-calculate $330 \\times 1.10$:\n$330 \\times 1 = 330$\n$330 \\times 0.1 = 33$\n$330 + 33 = 363$.\n\nLet's re-calculate the simple interest result ($360$) to see the difference.\n$300 \\times 1.1 = 330$\n$330 \\times 1.1 = 363$.\n\nWait, did I make a mistake in the simple interest mental math?\n$300 \\times 0.1 = 30$.\n$300 + 30 = 330$.\n$330 \\times 0.1 = 33$.\n$330 + 33 = 363$.\n\nOkay, both the compound calculation ($330 \\times 1.1$) and the sequential addition ($330 + 33$) yield **363**. My previous mental check for simple interest ($300 + 60 = 360$) was correct for simple interest, but the sequential addition for compound interest yields 363.\n\nLet's double check the math one more time.\nStart: 300\nMonth 1 Interest: $300 \\times 0.10 = 30$\nEnd of Month 1 Balance: $300 + 30 = 330$\n\nMonth 2 Interest: $330 \\times 0.10 = 33$\nEnd of Month 2 Balance: $330 + 33 = 363$\n\nThe result is definitely 363.\n\n#### 363",
+ "generated_ids_sha256": "24f5700ce7916964d7202a6a218ae574aef61e5c1f89af70cc685a96f2504058",
+ "arm": "early-targets",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "writer_sha256": "ebbe904163008e5a2d3cba355d2e7ad490bb60d260613af33863ff6046cd7536",
+ "site": "diamond"
+}

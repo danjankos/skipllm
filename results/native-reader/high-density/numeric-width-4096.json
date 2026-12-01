@@ -1,0 +1,40 @@
+{
+  "width": 4096,
+  "device": "AMD Instinct MI250X / MI250",
+  "batch": 1,
+  "dtype": "bf16",
+  "simulated_weights": true,
+  "protocol": "six interleaved retained repeats each. Full prefill including first logit/argmax; 4 teacher-forced decode slots per call; synchronized timers. No selector.",
+  "ms": {
+    "20": {
+      "prefill_ms": 27.141938015120104,
+      "decode_ms_11": 16.498781249538297,
+      "decode_ms_0": 22.792206251324387,
+      "decode_ms_15": 14.221530873328447
+    },
+    "44": {
+      "prefill_ms": 29.887727010645904,
+      "decode_ms_15": 14.455384996836074,
+      "decode_ms_0": 23.186473747045966,
+      "decode_ms_11": 16.77811187619227
+    },
+    "56": {
+      "prefill_ms": 30.437860506935976,
+      "decode_ms_0": 23.17376599967247,
+      "decode_ms_11": 16.756159126089187,
+      "decode_ms_15": 14.446517252508784
+    },
+    "238": {
+      "prefill_ms": 51.36822100030258,
+      "decode_ms_11": 17.027179623255506,
+      "decode_ms_0": 23.557786124001723,
+      "decode_ms_15": 14.683331373817055
+    },
+    "850": {
+      "prefill_ms": 131.74585701199248,
+      "decode_ms_0": 25.133766623184783,
+      "decode_ms_11": 18.130534499505302,
+      "decode_ms_15": 15.640592751879012
+    }
+  }
+}

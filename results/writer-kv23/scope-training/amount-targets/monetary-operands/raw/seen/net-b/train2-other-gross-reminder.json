@@ -1,0 +1,22 @@
+{
+ "id": "train2-other-gross-reminder",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 610,
+ "eos": true,
+ "text": "To determine the total amount paid to purchase the original order, we need to calculate the cost of the items that were actually purchased and sold.\n\n**1. Analyze the Order Structure:**\n*   **Number of clinics:** 6\n*   **Trays per allocation:** 7\n*   **Bottles per tray:** 7\n*   **Purchase price per item:** $15\n\nFirst, let's calculate the total number of items in the original order:\n$$ \\text{Total Items} = 6 \\text{ clinics} \\times 7 \\text{ trays/clinic} \\times 7 \\text{ bottles/tray} = 294 \\text{ items} $$\n\n**2. Analyze the Resale Activity:**\n*   **Allocations kept:** 1\n*   **Allocations sent to resale:** $6 - 1 = 5$\n\nThe problem states that \"all other goods sent to resale.\" This implies that the 5 remaining allocations were sold.\n*   **Number of items sold:** $5 \\text{ allocations} \\times 7 \\text{ trays/allocation} \\times 7 \\text{ bottles/tray} = 245 \\text{ items}$.\n\n**3. Calculate the Cost of Goods Sold (Resale):**\nThe resale price was $2 per item.\n$$ \\text{Cost of Resale} = 245 \\text{ items} \\times \\$2/\\text{item} = \\$490 $$\n\n**4. Calculate the Cost of Goods Purchased (Original Order):**\nThe purchase price was $15 per item for the entire original order of 294 items.\n$$ \\text{Total Purchase Cost} = 294 \\text{ items} \\times \\$15/\\text{item} $$\n$$ 294 \\times 15 = 4410 $$\n\n$$ \\text{Total Purchase Cost} = \\$4,410 $$\n\n**5. Verification via Ledger Entries:**\nThe problem mentions that the resale receipt and the inventory purchase were entered in the ledger.\n*   The \"inventory purchase\" entry records the cost of the 294 items at $15 each ($4,410).\n*   The \"resale receipt\" entry records the revenue from the 245 items sold at $2 each ($490).\n*   The question asks specifically for the **dollars paid to purchase the whole original order**. This corresponds directly to the cost of the 294 items.\n\nCalculation check:\n$$ 6 \\times 7 \\times 7 \\times 15 = 294 \\times 15 = 4410 $$\n\nThe total amount paid to purchase the whole original order is $4,410.\n\n#### 4410",
+ "generated_ids_sha256": "b06fb818ceb85be948572dbb0dc652a81b8e853c7ad443900c5262af7e47c00e",
+ "arm": "net-b",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "seen",
+ "checkpoint_sha256": "db41645e2133b1ebe42a310aff72324832898790b9ed066b9a6c60a13c8cbe80",
+ "design_sha256": "0289b920f8c404347f12c15515fec52b3e573e3d2253592c94568b33018c09d8"
+}

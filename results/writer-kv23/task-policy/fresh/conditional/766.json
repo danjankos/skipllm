@@ -1,0 +1,20 @@
+{
+ "id": 766,
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 365,
+ "eos": true,
+ "text": "To find the number of meals that are neither kosher nor vegan, we can use the principle of set theory, specifically the Principle of Inclusion-Exclusion.\n\n**1. Identify the given values:**\n*   Total number of clients ($N$) = 30\n*   Number of clients needing vegan meals ($V$) = 7\n*   Number of clients needing kosher meals ($K$) = 8\n*   Number of clients needing both vegan and kosher meals ($V \\cap K$) = 3\n\n**2. Determine the number of clients needing at least one of the meals:**\nFirst, we calculate the number of clients who need at least one of the two types of meals (either vegan, kosher, or both). We use the formula for the union of two sets:\n$$|V \\cup K| = |V| + |K| - |V \\cap K|$$\n\nSubstituting the given values:\n$$|V \\cup K| = 7 + 8 - 3$$\n$$|V \\cup K| = 15 - 3$$\n$$|V \\cup K| = 12$$\n\nSo, 12 clients need at least one of the meals.\n\n**3. Calculate the number of clients needing neither meal:**\nThe total number of clients is the sum of those who need at least one meal and those who need neither.\n$$|Neither| = \\text{Total} - |V \\cup K|$$\n$$|Neither| = 30 - 12$$\n$$|Neither| = 18$$\n\n**Conclusion:**\nMegan delivers meals that are neither kosher nor vegan to 18 clients.\n\n18",
+ "generated_ids_sha256": "fd613377ea4c30ddbe26e08e335e55f0417984f94699548ad5eeeebaf6f469ec",
+ "arm": "conditional",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "local",
+ "checkpoint_sha256": "73c05bbdbcb09bf719493fb51ef36d7e9d53248dc68cf46693b7430a3c7d5337"
+}

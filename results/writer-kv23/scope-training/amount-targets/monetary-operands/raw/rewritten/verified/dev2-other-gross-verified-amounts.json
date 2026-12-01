@@ -1,0 +1,22 @@
+{
+ "id": "dev2-other-gross-verified-amounts",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 591,
+ "eos": true,
+ "text": "To find the total amount paid to purchase the whole original order, we need to determine the total number of radios in the original order and then multiply that by the purchase price per item.\n\n**Step 1: Calculate the number of radios in one allocation.**\nEach allocation consists of 3 crates, and each crate holds 7 radios.\n$$ \\text{Radios per allocation} = 3 \\times 7 = 21 \\text{ radios} $$\n\n**Step 2: Calculate the total number of radios in the original order.**\nAmir ordered radios for 6 stations.\n$$ \\text{Total radios} = 6 \\text{ stations} \\times 21 \\text{ radios/station} = 126 \\text{ radios} $$\n\n**Step 3: Calculate the total number of radios in the canceled allocation.**\nThe problem states that one allocation was canceled.\n$$ \\text{Canceled radios} = 21 \\text{ radios} $$\n\n**Step 4: Calculate the number of radios remaining in inventory.**\nThe remaining inventory consists of the radios from the 5 remaining allocations.\n$$ \\text{Remaining radios} = 126 \\text{ (total)} - 21 \\text{ (canceled)} = 105 \\text{ radios} $$\n\n**Step 5: Calculate the total number of radios in the resale inventory.**\nThe buyer took all the other allocations.\n$$ \\text{Resale radios} = 105 \\text{ radios} $$\n\n**Step 6: Calculate the total number of radios in the original order.**\nThis is the sum of the remaining inventory and the canceled allocation.\n$$ \\text{Original Order Total} = 105 + 21 = 126 \\text{ radios} $$\n*(Note: This matches our calculation in Step 2, confirming the logic.)*\n\n**Step 7: Calculate the total purchase cost.**\nThe purchase price was $6 per item.\n$$ \\text{Total Purchase Cost} = 126 \\text{ items} \\times \\$6/\\text{item} = \\$756 $$\n\n**Step 8: Verify with the ledger data.**\nThe ledger states the purchase cost was $756.\nThe ledger states the resale brought in $420.\nLet's check the resale value:\n$$ \\text{Resale Value} = 105 \\text{ items} \\times \\$4/\\text{item} = \\$420 $$\nThis matches the ledger record.\n\nThe question asks: \"How many dollars were paid to purchase the whole original order?\"\nBased on the calculation in Step 7, the total purchase cost is $756.\n\n#### 756",
+ "generated_ids_sha256": "d915fe9b8b3b002fe0981714130a4a8c9bfa6f8880ff9396f68baf495f005dd6",
+ "arm": "verified",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "rewritten",
+ "checkpoint_sha256": "67eb7fcc6fcbf4d39246c744ee80755c66be91fdf3e2163a94d492fd98e45e14",
+ "design_sha256": "0289b920f8c404347f12c15515fec52b3e573e3d2253592c94568b33018c09d8"
+}

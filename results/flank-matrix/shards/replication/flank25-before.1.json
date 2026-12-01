@@ -1,0 +1,106 @@
+{
+  "format": "worked solution, last number after final #### or in response, EOS required",
+  "instruction": "Show your calculation briefly. End with #### followed by the final number.",
+  "max_new_tokens": 1024,
+  "questions": 6,
+  "prefill": "native",
+  "correct": {
+    "fixed": 1
+  },
+  "records": [
+    {
+      "id": "86",
+      "gold": "22",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **First time the alarm rang:** 4 times\n2. **Second time the alarm rang:** 3 times * 4 = 12 times\n3. **Third time the alarm rang:** 12 / 2 = 6 times\n\n**Total times the alarm rang:** 4 + 12 + 6 = 18 times\n\n####18",
+          "steps": 86,
+          "short_steps": 86,
+          "eos": true,
+          "parsed": "18",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "597",
+      "gold": "90",
+      "modes": {
+        "fixed": {
+          "text": "Let the smallest angle be $x$.\nThe other two angles are then $2x$ and $3x$.\nThe sum of the three angles in the triangle is $x + 2x + 3x = 180$ degrees.\nCombining like terms, we get $5x = 180$ degrees.\nDividing both sides by 5, we get $x = 32$ degrees.\nThe three angles in the triangle are:\nSmallest angle: $x = 32$ degrees\nSecond angle: $2x = 2 \\times 32 = 64$ degrees\nThird angle: $3x = 3 \\times 32 = 126$ degrees\nThe largest angle is $126$ degrees.\nCheck: $32 + 64 + 126 = 180$ degrees.\n#### 126",
+          "steps": 198,
+          "short_steps": 198,
+          "eos": true,
+          "parsed": "126",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "327",
+      "gold": "31",
+      "modes": {
+        "fixed": {
+          "text": "Oscar starts with 24 lollipops.\nHe eats 2: $24 - 2 = 22$\nHe gives 14 to his friends: $22 - 14 = 10$\nHe buys twice as many lollipops as he gave to his friends: $14 \\times 2 = 28$\nHe has $10 + 28 = 38$ lollipops.\nHe eats 3 more: $38 - 3 = 35$\nHe eats 2 more in the morning: $35 - 2 = 33$\n#### 33",
+          "steps": 141,
+          "short_steps": 141,
+          "eos": true,
+          "parsed": "33",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "850",
+      "gold": "70",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n**Farm X:**\nInitial goats: 55\nSold: 10\nRemaining goats: $55 - 10 = 45$\n\n**Farm Y:**\nInitial goats: 45\nSold: Twice as many as Farm X, so $2 \\times 10 = 20$\nRemaining goats: $45 - 20 = 25$\n\n**Total goats left:**\nTotal remaining goats: $45 + 25 = 80$\n\n####80",
+          "steps": 118,
+          "short_steps": 118,
+          "eos": true,
+          "parsed": "80",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "1057",
+      "gold": "24",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Movies watched on Saturday:** Jill and her friends watch 4 movies every Saturday.\n2. **Movies watched on Sunday:** Half the number of movies on Sunday is 4 / 2 = 2 movies.\n3. **Total movies watched in one weekend:** Saturday + Sunday = 4 + 2 = 6 movies.\n4. **Total movies watched in 4 weeks:** 4 weeks * 6 movies/week = 24 movies.\n\n####24",
+          "steps": 109,
+          "short_steps": 109,
+          "eos": true,
+          "parsed": "24",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "1110",
+      "gold": "60",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Calculate the total miles Soledad needs to hike:**\n   Total miles = 9,300 miles\n\n2. **Calculate the total miles she will hike by walking twice a day:**\n   Miles per day (walking) = 125 miles/day * 2 days/day = 250 miles/day\n   Total miles hiked by walking for the month = 250 miles/day * 30 days = 7,500 miles\n\n3. **Calculate the remaining miles she needs to hike:**\n   Remaining miles = Total miles - Miles hiked by walking\n   Remaining miles = 9,300 miles - 7,500 miles = 2,200 miles\n\n4. **Calculate the required hike per day:**\n   Required hike per day = Remaining miles / Number of days\n   Required hike per day = 2,200 miles / 30 days = 70 miles/day\n\n####70",
+          "steps": 217,
+          "short_steps": 217,
+          "eos": true,
+          "parsed": "70",
+          "correct": false
+        }
+      }
+    }
+  ],
+  "execution": {
+    "device": "cuda:0",
+    "workers": 1,
+    "torch": "2.12.0a0+git78258b9",
+    "gpu": "AMD Instinct MI250X / MI250",
+    "hip": "7.14.60850"
+  },
+  "strict_final_correct": {
+    "fixed": 1
+  }
+}

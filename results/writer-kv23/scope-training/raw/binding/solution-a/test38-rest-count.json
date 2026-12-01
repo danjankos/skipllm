@@ -1,0 +1,22 @@
+{
+ "id": "test38-rest-count",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 790,
+ "eos": true,
+ "text": "To find the number of stools that went to the resale buyer, we need to determine the total number of stools ordered, subtract the number of stools sent to the highlighted warehouse, and then divide by the number of buyers.\n\n**Step 1: Calculate the total number of stools ordered.**\n*   Number of warehouses: 5\n*   Pallets per warehouse: 2\n*   Stools per pallet: 7\n*   Total stools = $5 \\text{ warehouses} \\times 2 \\text{ pallets/warehouse} \\times 7 \\text{ stools/pallet}$\n*   Total stools = $10 \\times 7 = 70$ stools.\n\n**Step 2: Calculate the number of stools sent to the highlighted warehouse.**\n*   The problem states that \"One warehouse was highlighted on the dispatch sheet.\"\n*   This implies that the shipment for this specific warehouse was sent to the **second buyer** (since the problem asks how many went to the resale buyer, implying the highlighted one did not).\n*   Stools for highlighted warehouse = $2 \\text{ pallets} \\times 7 \\text{ stools/pallet} = 14$ stools.\n\n**Step 3: Calculate the number of stools sent to the resale buyer.**\n*   Total stools = 70\n*   Stools to highlighted warehouse = 14\n*   Stools to resale buyer = Total - Stools to highlighted\n*   Stools to resale buyer = $70 - 14 = 56$.\n\n**Alternative Calculation Method (Verification):**\n*   Stools for the highlighted warehouse: 14\n*   Stools for the other 4 warehouses: $4 \\times 14 = 56$\n*   Total for resale buyer: $56 + 14 = 70$\n*   Number of buyers: 2 (highlighted + resale)\n*   Stools per buyer: $70 / 2 = 35$\n*   Stools for resale buyer: $35 \\times 1 = 35$? Wait, let me re-read the logic.\n\nLet's re-evaluate the logic based on the phrasing \"Every shipment except the one for the highlighted warehouse went to the second buyer.\"\n1.  **Total Order**: 70 stools.\n2.  **Highlighted Warehouse**: 14 stools.\n3.  **Remaining Shipment**: $70 - 14 = 56$ stools.\n4.  **Buyers**: The text says \"Every shipment except the one for the highlighted warehouse went to the second buyer.\"\n    *   This means the 56 stools went to the **second buyer**.\n    *   The highlighted warehouse went to the **first buyer** (implied, as it is the exception).\n5.  **Question**: \"How many stools went to the resale buyer?\"\n    *   The \"resale buyer\" is identified as the \"second buyer\".\n    *   Therefore, the number of stools for the resale buyer is the number of stools sent to the second buyer.\n    *   Number of stools = 56.\n\nLet's double check the math.\nTotal Stools = $5 \\times 2 \\times 7 = 70$.\nHighlighted Warehouse Stools = $2 \\times 7 = 14$.\nStools not highlighted = $70 - 14 = 56$.\nThese 56 stools went to the second buyer.\nThe resale price is $1 per item.\nThe question asks for the number of stools, not the price.\nSo the answer is 56.\n\n#### 56",
+ "generated_ids_sha256": "b4cd5d016d5e5732770f9e5d5251b7fbea88873d1ff9198fc845a6e8710d25fc",
+ "arm": "solution-a",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "local",
+ "panel": "binding",
+ "checkpoint_sha256": "601321c5023339ef696c6c6561564a8a4e8f2cc4bb419a78d020c4acb5af1554",
+ "design_sha256": "d59d9dbf20a9edee44d14cd0d069e9c69c1cd7d5a13f2370cc98cbd9c1e57fc6"
+}

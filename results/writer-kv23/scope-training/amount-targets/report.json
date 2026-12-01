@@ -1,0 +1,2407 @@
+{
+ "generations": 4080,
+ "design_sha256": "54840514bb4a335c6874bfc9513a81a0399d195b23d4e89d0a031e3a02e8e46a",
+ "scores_sha256": "5eb91e300886dba26b3338a3b427f1163bdd93d5eb758a474bfbad460f640bc3",
+ "training": {
+  "net-a": {
+   "checkpoint_sha256": "e4989f5de6d996744855f26c7711615940e26713ceae6b524177f37c11f3b88c",
+   "steps": 1152,
+   "counts": {
+    "answer_ce_positions": 24576,
+    "kl_positions": 36864,
+    "math_ce_positions": 0,
+    "input_tokens": 253597
+   },
+   "gpu_seconds": 414.5593912471086
+  },
+  "three-a": {
+   "checkpoint_sha256": "7ac23fa38fcbcb1f35b58b4bcec07ffe560d0e61f29f62db0e9fbc8157c9681d",
+   "steps": 1152,
+   "counts": {
+    "answer_ce_positions": 24576,
+    "kl_positions": 36864,
+    "math_ce_positions": 0,
+    "input_tokens": 251943
+   },
+   "gpu_seconds": 421.58245260315016
+  },
+  "net-b": {
+   "checkpoint_sha256": "db41645e2133b1ebe42a310aff72324832898790b9ed066b9a6c60a13c8cbe80",
+   "steps": 1152,
+   "counts": {
+    "kl_positions": 36864,
+    "math_ce_positions": 0,
+    "input_tokens": 253597,
+    "answer_ce_positions": 24576
+   },
+   "gpu_seconds": 419.95995849883184
+  },
+  "three-b": {
+   "checkpoint_sha256": "2f055997553ad5e1ec53c3093cc3bd915c54ea8f7c4c8219ef9982642d2a2d38",
+   "steps": 1152,
+   "counts": {
+    "kl_positions": 36864,
+    "math_ce_positions": 0,
+    "input_tokens": 251943,
+    "answer_ce_positions": 24576
+   },
+   "gpu_seconds": 422.6741587803699
+  }
+ },
+ "baseline_replay": {
+  "stories": {
+   "W0": 72,
+   "verified": 72
+  },
+  "gsm": {
+   "W0": 128,
+   "verified": 128
+  }
+ },
+ "counts": {
+  "W0": {
+   "which_final_amount": {
+    "transactions": {
+     "gross": {
+      "gross": 79,
+      "other_value": 15,
+      "unresolved": 2
+     },
+     "proceeds": {
+      "other_value": 85,
+      "unresolved": 6,
+      "proceeds": 4,
+      "gross": 1
+     },
+     "net": {
+      "net": 10,
+      "other_value": 82,
+      "unresolved": 4
+     }
+    },
+    "stories": {
+     "gross": {
+      "other_value": 9,
+      "gross": 12,
+      "net": 3
+     },
+     "proceeds": {
+      "other_value": 22,
+      "net": 2
+     },
+     "net": {
+      "other_value": 19,
+      "net": 4,
+      "unresolved": 1
+     }
+    }
+   },
+   "transactions": {
+    "gross": 79,
+    "proceeds": 4,
+    "net": 10,
+    "all_three": 2,
+    "consistent": 23,
+    "consistent_wrong": 21,
+    "recomposed_net": 4,
+    "recomposed_with_wrong_operands": 0,
+    "only_recomposed_net": 2,
+    "only_direct_net": 8,
+    "all_six": 0,
+    "both_net": 0
+   },
+   "scope_strata": {
+    "single": {
+     "gross": 41,
+     "proceeds": 2,
+     "net": 5,
+     "all_three": 1,
+     "consistent": 11,
+     "consistent_wrong": 10,
+     "recomposed_net": 2,
+     "recomposed_with_wrong_operands": 0,
+     "only_recomposed_net": 1,
+     "only_direct_net": 4,
+     "all_six": 0,
+     "both_net": 0
+    },
+    "multiple": {
+     "gross": 38,
+     "proceeds": 2,
+     "net": 5,
+     "all_three": 1,
+     "consistent": 12,
+     "consistent_wrong": 11,
+     "recomposed_net": 2,
+     "recomposed_with_wrong_operands": 0,
+     "only_recomposed_net": 1,
+     "only_direct_net": 4,
+     "all_six": 0,
+     "both_net": 0
+    }
+   },
+   "stories": {
+    "gross": 12,
+    "proceeds": 0,
+    "net": 4,
+    "all_three": 0,
+    "consistent": 1,
+    "consistent_wrong": 1,
+    "recomposed_net": 0,
+    "recomposed_with_wrong_operands": 0,
+    "only_recomposed_net": 0,
+    "only_direct_net": 4,
+    "net_accept_signed_change": 5,
+    "all_three_accept_signed_change": 0
+   },
+   "svamp": 170,
+   "gsm": 99,
+   "truncated": {
+    "transactions": 29,
+    "stories": 4,
+    "svamp": 4,
+    "gsm": 5
+   },
+   "unresolved": {
+    "transactions": 12,
+    "stories": 1,
+    "svamp": 3,
+    "gsm": 1
+   },
+   "output_steps": {
+    "transactions": 192660,
+    "stories": 34856,
+    "svamp": 51252,
+    "gsm": 55579
+   }
+  },
+  "verified": {
+   "which_final_amount": {
+    "transactions": {
+     "gross": {
+      "other_value": 23,
+      "gross": 73
+     },
+     "proceeds": {
+      "other_value": 75,
+      "proceeds": 12,
+      "unresolved": 9
+     },
+     "net": {
+      "other_value": 91,
+      "unresolved": 2,
+      "net": 3
+     }
+    },
+    "stories": {
+     "gross": {
+      "gross": 13,
+      "other_value": 9,
+      "net": 2
+     },
+     "proceeds": {
+      "other_value": 19,
+      "unresolved": 3,
+      "proceeds": 1,
+      "net": 1
+     },
+     "net": {
+      "other_value": 20,
+      "unresolved": 1,
+      "net": 3
+     }
+    }
+   },
+   "transactions": {
+    "gross": 73,
+    "proceeds": 12,
+    "net": 3,
+    "all_three": 0,
+    "consistent": 17,
+    "consistent_wrong": 17,
+    "recomposed_net": 11,
+    "recomposed_with_wrong_operands": 0,
+    "only_recomposed_net": 11,
+    "only_direct_net": 3,
+    "all_six": 0,
+    "both_net": 0
+   },
+   "scope_strata": {
+    "single": {
+     "gross": 35,
+     "proceeds": 10,
+     "net": 3,
+     "all_three": 0,
+     "consistent": 6,
+     "consistent_wrong": 6,
+     "recomposed_net": 9,
+     "recomposed_with_wrong_operands": 0,
+     "only_recomposed_net": 9,
+     "only_direct_net": 3,
+     "all_six": 0,
+     "both_net": 0
+    },
+    "multiple": {
+     "gross": 38,
+     "proceeds": 2,
+     "net": 0,
+     "all_three": 0,
+     "consistent": 11,
+     "consistent_wrong": 11,
+     "recomposed_net": 2,
+     "recomposed_with_wrong_operands": 0,
+     "only_recomposed_net": 2,
+     "only_direct_net": 0,
+     "all_six": 0,
+     "both_net": 0
+    }
+   },
+   "stories": {
+    "gross": 13,
+    "proceeds": 1,
+    "net": 3,
+    "all_three": 0,
+    "consistent": 1,
+    "consistent_wrong": 1,
+    "recomposed_net": 0,
+    "recomposed_with_wrong_operands": 0,
+    "only_recomposed_net": 0,
+    "only_direct_net": 3,
+    "net_accept_signed_change": 3,
+    "all_three_accept_signed_change": 0
+   },
+   "svamp": 168,
+   "gsm": 90,
+   "truncated": {
+    "transactions": 29,
+    "stories": 4,
+    "svamp": 3,
+    "gsm": 4
+   },
+   "unresolved": {
+    "transactions": 11,
+    "stories": 4,
+    "svamp": 2,
+    "gsm": 2
+   },
+   "output_steps": {
+    "transactions": 192596,
+    "stories": 36367,
+    "svamp": 51121,
+    "gsm": 53938
+   }
+  },
+  "net-a": {
+   "which_final_amount": {
+    "transactions": {
+     "gross": {
+      "other_value": 25,
+      "gross": 69,
+      "unresolved": 2
+     },
+     "proceeds": {
+      "other_value": 82,
+      "proceeds": 10,
+      "unresolved": 4
+     },
+     "net": {
+      "net": 3,
+      "other_value": 86,
+      "unresolved": 7
+     }
+    },
+    "stories": {
+     "gross": {
+      "gross": 15,
+      "other_value": 7,
+      "net": 2
+     },
+     "proceeds": {
+      "other_value": 21,
+      "unresolved": 1,
+      "net": 1,
+      "proceeds": 1
+     },
+     "net": {
+      "other_value": 16,
+      "net": 7,
+      "proceeds": 1
+     }
+    }
+   },
+   "transactions": {
+    "gross": 69,
+    "proceeds": 10,
+    "net": 3,
+    "all_three": 0,
+    "consistent": 17,
+    "consistent_wrong": 17,
+    "recomposed_net": 8,
+    "recomposed_with_wrong_operands": 0,
+    "only_recomposed_net": 8,
+    "only_direct_net": 3,
+    "all_six": 0,
+    "both_net": 0
+   },
+   "scope_strata": {
+    "single": {
+     "gross": 37,
+     "proceeds": 7,
+     "net": 2,
+     "all_three": 0,
+     "consistent": 8,
+     "consistent_wrong": 8,
+     "recomposed_net": 6,
+     "recomposed_with_wrong_operands": 0,
+     "only_recomposed_net": 6,
+     "only_direct_net": 2,
+     "all_six": 0,
+     "both_net": 0
+    },
+    "multiple": {
+     "gross": 32,
+     "proceeds": 3,
+     "net": 1,
+     "all_three": 0,
+     "consistent": 9,
+     "consistent_wrong": 9,
+     "recomposed_net": 2,
+     "recomposed_with_wrong_operands": 0,
+     "only_recomposed_net": 2,
+     "only_direct_net": 1,
+     "all_six": 0,
+     "both_net": 0
+    }
+   },
+   "stories": {
+    "gross": 15,
+    "proceeds": 1,
+    "net": 7,
+    "all_three": 0,
+    "consistent": 1,
+    "consistent_wrong": 1,
+    "recomposed_net": 0,
+    "recomposed_with_wrong_operands": 0,
+    "only_recomposed_net": 0,
+    "only_direct_net": 7,
+    "net_accept_signed_change": 8,
+    "all_three_accept_signed_change": 0
+   },
+   "svamp": 168,
+   "gsm": 86,
+   "truncated": {
+    "transactions": 29,
+    "stories": 4,
+    "svamp": 5,
+    "gsm": 3
+   },
+   "unresolved": {
+    "transactions": 13,
+    "stories": 1,
+    "svamp": 5,
+    "gsm": 1
+   },
+   "output_steps": {
+    "transactions": 200235,
+    "stories": 37037,
+    "svamp": 50944,
+    "gsm": 55834
+   }
+  },
+  "three-a": {
+   "which_final_amount": {
+    "transactions": {
+     "gross": {
+      "other_value": 27,
+      "gross": 68,
+      "unresolved": 1
+     },
+     "proceeds": {
+      "other_value": 78,
+      "proceeds": 9,
+      "unresolved": 8,
+      "gross": 1
+     },
+     "net": {
+      "other_value": 89,
+      "unresolved": 4,
+      "net": 3
+     }
+    },
+    "stories": {
+     "gross": {
+      "gross": 13,
+      "other_value": 9,
+      "net": 2
+     },
+     "proceeds": {
+      "other_value": 22,
+      "proceeds": 2
+     },
+     "net": {
+      "other_value": 16,
+      "unresolved": 2,
+      "net": 6
+     }
+    }
+   },
+   "transactions": {
+    "gross": 68,
+    "proceeds": 9,
+    "net": 3,
+    "all_three": 0,
+    "consistent": 12,
+    "consistent_wrong": 12,
+    "recomposed_net": 4,
+    "recomposed_with_wrong_operands": 0,
+    "only_recomposed_net": 4,
+    "only_direct_net": 3,
+    "all_six": 0,
+    "both_net": 1
+   },
+   "scope_strata": {
+    "single": {
+     "gross": 34,
+     "proceeds": 5,
+     "net": 0,
+     "all_three": 0,
+     "consistent": 5,
+     "consistent_wrong": 5,
+     "recomposed_net": 2,
+     "recomposed_with_wrong_operands": 0,
+     "only_recomposed_net": 2,
+     "only_direct_net": 0,
+     "all_six": 0,
+     "both_net": 0
+    },
+    "multiple": {
+     "gross": 34,
+     "proceeds": 4,
+     "net": 3,
+     "all_three": 0,
+     "consistent": 7,
+     "consistent_wrong": 7,
+     "recomposed_net": 2,
+     "recomposed_with_wrong_operands": 0,
+     "only_recomposed_net": 2,
+     "only_direct_net": 3,
+     "all_six": 0,
+     "both_net": 1
+    }
+   },
+   "stories": {
+    "gross": 13,
+    "proceeds": 2,
+    "net": 6,
+    "all_three": 0,
+    "consistent": 1,
+    "consistent_wrong": 1,
+    "recomposed_net": 0,
+    "recomposed_with_wrong_operands": 0,
+    "only_recomposed_net": 0,
+    "only_direct_net": 6,
+    "net_accept_signed_change": 7,
+    "all_three_accept_signed_change": 0
+   },
+   "svamp": 171,
+   "gsm": 89,
+   "truncated": {
+    "transactions": 30,
+    "stories": 4,
+    "svamp": 2,
+    "gsm": 1
+   },
+   "unresolved": {
+    "transactions": 13,
+    "stories": 2,
+    "svamp": 2,
+    "gsm": 0
+   },
+   "output_steps": {
+    "transactions": 206533,
+    "stories": 36300,
+    "svamp": 45625,
+    "gsm": 49345
+   }
+  },
+  "net-b": {
+   "which_final_amount": {
+    "transactions": {
+     "gross": {
+      "other_value": 22,
+      "gross": 69,
+      "unresolved": 5
+     },
+     "proceeds": {
+      "unresolved": 8,
+      "other_value": 78,
+      "proceeds": 9,
+      "net": 1
+     },
+     "net": {
+      "other_value": 83,
+      "unresolved": 4,
+      "net": 8,
+      "gross": 1
+     }
+    },
+    "stories": {
+     "gross": {
+      "gross": 13,
+      "other_value": 7,
+      "net": 4
+     },
+     "proceeds": {
+      "other_value": 21,
+      "net": 2,
+      "proceeds": 1
+     },
+     "net": {
+      "other_value": 17,
+      "proceeds": 2,
+      "net": 4,
+      "gross": 1
+     }
+    }
+   },
+   "transactions": {
+    "gross": 69,
+    "proceeds": 9,
+    "net": 8,
+    "all_three": 1,
+    "consistent": 15,
+    "consistent_wrong": 14,
+    "recomposed_net": 7,
+    "recomposed_with_wrong_operands": 0,
+    "only_recomposed_net": 6,
+    "only_direct_net": 7,
+    "all_six": 0,
+    "both_net": 0
+   },
+   "scope_strata": {
+    "single": {
+     "gross": 35,
+     "proceeds": 6,
+     "net": 5,
+     "all_three": 0,
+     "consistent": 6,
+     "consistent_wrong": 6,
+     "recomposed_net": 5,
+     "recomposed_with_wrong_operands": 0,
+     "only_recomposed_net": 5,
+     "only_direct_net": 5,
+     "all_six": 0,
+     "both_net": 0
+    },
+    "multiple": {
+     "gross": 34,
+     "proceeds": 3,
+     "net": 3,
+     "all_three": 1,
+     "consistent": 9,
+     "consistent_wrong": 8,
+     "recomposed_net": 2,
+     "recomposed_with_wrong_operands": 0,
+     "only_recomposed_net": 1,
+     "only_direct_net": 2,
+     "all_six": 0,
+     "both_net": 0
+    }
+   },
+   "stories": {
+    "gross": 13,
+    "proceeds": 1,
+    "net": 4,
+    "all_three": 0,
+    "consistent": 1,
+    "consistent_wrong": 1,
+    "recomposed_net": 0,
+    "recomposed_with_wrong_operands": 0,
+    "only_recomposed_net": 0,
+    "only_direct_net": 4,
+    "net_accept_signed_change": 6,
+    "all_three_accept_signed_change": 0
+   },
+   "svamp": 172,
+   "gsm": 86,
+   "truncated": {
+    "transactions": 36,
+    "stories": 5,
+    "svamp": 4,
+    "gsm": 5
+   },
+   "unresolved": {
+    "transactions": 17,
+    "stories": 0,
+    "svamp": 2,
+    "gsm": 2
+   },
+   "output_steps": {
+    "transactions": 212263,
+    "stories": 37777,
+    "svamp": 50599,
+    "gsm": 56028
+   }
+  },
+  "three-b": {
+   "which_final_amount": {
+    "transactions": {
+     "gross": {
+      "other_value": 26,
+      "gross": 69,
+      "unresolved": 1
+     },
+     "proceeds": {
+      "other_value": 82,
+      "proceeds": 9,
+      "gross": 2,
+      "unresolved": 2,
+      "net": 1
+     },
+     "net": {
+      "other_value": 90,
+      "unresolved": 3,
+      "gross": 1,
+      "net": 2
+     }
+    },
+    "stories": {
+     "gross": {
+      "gross": 13,
+      "other_value": 8,
+      "net": 3
+     },
+     "proceeds": {
+      "other_value": 20,
+      "net": 2,
+      "proceeds": 2
+     },
+     "net": {
+      "other_value": 16,
+      "gross": 1,
+      "net": 7
+     }
+    }
+   },
+   "transactions": {
+    "gross": 69,
+    "proceeds": 9,
+    "net": 2,
+    "all_three": 0,
+    "consistent": 20,
+    "consistent_wrong": 20,
+    "recomposed_net": 6,
+    "recomposed_with_wrong_operands": 0,
+    "only_recomposed_net": 6,
+    "only_direct_net": 2,
+    "all_six": 0,
+    "both_net": 0
+   },
+   "scope_strata": {
+    "single": {
+     "gross": 33,
+     "proceeds": 6,
+     "net": 1,
+     "all_three": 0,
+     "consistent": 9,
+     "consistent_wrong": 9,
+     "recomposed_net": 3,
+     "recomposed_with_wrong_operands": 0,
+     "only_recomposed_net": 3,
+     "only_direct_net": 1,
+     "all_six": 0,
+     "both_net": 0
+    },
+    "multiple": {
+     "gross": 36,
+     "proceeds": 3,
+     "net": 1,
+     "all_three": 0,
+     "consistent": 11,
+     "consistent_wrong": 11,
+     "recomposed_net": 3,
+     "recomposed_with_wrong_operands": 0,
+     "only_recomposed_net": 3,
+     "only_direct_net": 1,
+     "all_six": 0,
+     "both_net": 0
+    }
+   },
+   "stories": {
+    "gross": 13,
+    "proceeds": 2,
+    "net": 7,
+    "all_three": 0,
+    "consistent": 1,
+    "consistent_wrong": 1,
+    "recomposed_net": 0,
+    "recomposed_with_wrong_operands": 0,
+    "only_recomposed_net": 0,
+    "only_direct_net": 7,
+    "net_accept_signed_change": 8,
+    "all_three_accept_signed_change": 0
+   },
+   "svamp": 170,
+   "gsm": 83,
+   "truncated": {
+    "transactions": 31,
+    "stories": 4,
+    "svamp": 2,
+    "gsm": 5
+   },
+   "unresolved": {
+    "transactions": 6,
+    "stories": 0,
+    "svamp": 2,
+    "gsm": 1
+   },
+   "output_steps": {
+    "transactions": 206518,
+    "stories": 36506,
+    "svamp": 47318,
+    "gsm": 52864
+   }
+  }
+ },
+ "paired": {
+  "transactions": {
+   "gross": {
+    "three vs net": {
+     "delta": -0.005208333333333333,
+     "ci95": [
+      -0.08333333333333333,
+      0.07291666666666667
+     ],
+     "n": 48,
+     "orders": {
+      "a": {
+       "gains": 13,
+       "losses": 14
+      },
+      "b": {
+       "gains": 12,
+       "losses": 12
+      }
+     }
+    },
+    "three vs verified": {
+     "delta": -0.046875,
+     "ci95": [
+      -0.140625,
+      0.052083333333333336
+     ],
+     "n": 48,
+     "orders": {
+      "a": {
+       "gains": 11,
+       "losses": 16
+      },
+      "b": {
+       "gains": 13,
+       "losses": 17
+      }
+     }
+    },
+    "net vs verified": {
+     "delta": -0.041666666666666664,
+     "ci95": [
+      -0.13541666666666666,
+      0.052083333333333336
+     ],
+     "n": 48,
+     "orders": {
+      "a": {
+       "gains": 11,
+       "losses": 15
+      },
+      "b": {
+       "gains": 10,
+       "losses": 14
+      }
+     }
+    }
+   },
+   "proceeds": {
+    "three vs net": {
+     "delta": -0.005208333333333333,
+     "ci95": [
+      -0.052083333333333336,
+      0.041666666666666664
+     ],
+     "n": 48,
+     "orders": {
+      "a": {
+       "gains": 5,
+       "losses": 6
+      },
+      "b": {
+       "gains": 4,
+       "losses": 4
+      }
+     }
+    },
+    "three vs verified": {
+     "delta": -0.03125,
+     "ci95": [
+      -0.109375,
+      0.041666666666666664
+     ],
+     "n": 48,
+     "orders": {
+      "a": {
+       "gains": 6,
+       "losses": 9
+      },
+      "b": {
+       "gains": 7,
+       "losses": 10
+      }
+     }
+    },
+    "net vs verified": {
+     "delta": -0.026041666666666668,
+     "ci95": [
+      -0.10416666666666667,
+      0.046875
+     ],
+     "n": 48,
+     "orders": {
+      "a": {
+       "gains": 8,
+       "losses": 10
+      },
+      "b": {
+       "gains": 6,
+       "losses": 9
+      }
+     }
+    }
+   },
+   "net": {
+    "three vs net": {
+     "delta": -0.03125,
+     "ci95": [
+      -0.06770833333333333,
+      0.005208333333333333
+     ],
+     "n": 48,
+     "orders": {
+      "a": {
+       "gains": 2,
+       "losses": 2
+      },
+      "b": {
+       "gains": 2,
+       "losses": 8
+      }
+     }
+    },
+    "three vs verified": {
+     "delta": -0.005208333333333333,
+     "ci95": [
+      -0.052083333333333336,
+      0.036458333333333336
+     ],
+     "n": 48,
+     "orders": {
+      "a": {
+       "gains": 3,
+       "losses": 3
+      },
+      "b": {
+       "gains": 2,
+       "losses": 3
+      }
+     }
+    },
+    "net vs verified": {
+     "delta": 0.026041666666666668,
+     "ci95": [
+      -0.010416666666666666,
+      0.0625
+     ],
+     "n": 48,
+     "orders": {
+      "a": {
+       "gains": 3,
+       "losses": 3
+      },
+      "b": {
+       "gains": 7,
+       "losses": 2
+      }
+     }
+    }
+   },
+   "all_three": {
+    "three vs net": {
+     "delta": -0.005208333333333333,
+     "ci95": [
+      -0.015625,
+      0.0
+     ],
+     "n": 48,
+     "orders": {
+      "a": {
+       "gains": 0,
+       "losses": 0
+      },
+      "b": {
+       "gains": 0,
+       "losses": 1
+      }
+     }
+    },
+    "three vs verified": {
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "n": 48,
+     "orders": {
+      "a": {
+       "gains": 0,
+       "losses": 0
+      },
+      "b": {
+       "gains": 0,
+       "losses": 0
+      }
+     }
+    },
+    "net vs verified": {
+     "delta": 0.005208333333333333,
+     "ci95": [
+      0.0,
+      0.015625
+     ],
+     "n": 48,
+     "orders": {
+      "a": {
+       "gains": 0,
+       "losses": 0
+      },
+      "b": {
+       "gains": 1,
+       "losses": 0
+      }
+     }
+    }
+   },
+   "consistent": {
+    "three vs net": {
+     "delta": 0.0,
+     "ci95": [
+      -0.07291666666666667,
+      0.06770833333333333
+     ],
+     "n": 48,
+     "orders": {
+      "a": {
+       "gains": 6,
+       "losses": 11
+      },
+      "b": {
+       "gains": 14,
+       "losses": 9
+      }
+     }
+    },
+    "three vs verified": {
+     "delta": -0.010416666666666666,
+     "ci95": [
+      -0.09375,
+      0.07291666666666667
+     ],
+     "n": 48,
+     "orders": {
+      "a": {
+       "gains": 9,
+       "losses": 14
+      },
+      "b": {
+       "gains": 14,
+       "losses": 11
+      }
+     }
+    },
+    "net vs verified": {
+     "delta": -0.010416666666666666,
+     "ci95": [
+      -0.09895833333333333,
+      0.078125
+     ],
+     "n": 48,
+     "orders": {
+      "a": {
+       "gains": 12,
+       "losses": 12
+      },
+      "b": {
+       "gains": 11,
+       "losses": 13
+      }
+     }
+    }
+   },
+   "consistent_wrong": {
+    "three vs net": {
+     "delta": 0.005208333333333333,
+     "ci95": [
+      -0.06770833333333333,
+      0.07291666666666667
+     ],
+     "n": 48,
+     "orders": {
+      "a": {
+       "gains": 6,
+       "losses": 11
+      },
+      "b": {
+       "gains": 14,
+       "losses": 8
+      }
+     }
+    },
+    "three vs verified": {
+     "delta": -0.010416666666666666,
+     "ci95": [
+      -0.09375,
+      0.07291666666666667
+     ],
+     "n": 48,
+     "orders": {
+      "a": {
+       "gains": 9,
+       "losses": 14
+      },
+      "b": {
+       "gains": 14,
+       "losses": 11
+      }
+     }
+    },
+    "net vs verified": {
+     "delta": -0.015625,
+     "ci95": [
+      -0.10416666666666667,
+      0.07291666666666667
+     ],
+     "n": 48,
+     "orders": {
+      "a": {
+       "gains": 12,
+       "losses": 12
+      },
+      "b": {
+       "gains": 10,
+       "losses": 13
+      }
+     }
+    }
+   },
+   "recomposed_net": {
+    "three vs net": {
+     "delta": -0.026041666666666668,
+     "ci95": [
+      -0.06770833333333333,
+      0.015625
+     ],
+     "n": 48,
+     "orders": {
+      "a": {
+       "gains": 2,
+       "losses": 6
+      },
+      "b": {
+       "gains": 2,
+       "losses": 3
+      }
+     }
+    },
+    "three vs verified": {
+     "delta": -0.0625,
+     "ci95": [
+      -0.13541666666666666,
+      0.005208333333333333
+     ],
+     "n": 48,
+     "orders": {
+      "a": {
+       "gains": 2,
+       "losses": 9
+      },
+      "b": {
+       "gains": 4,
+       "losses": 9
+      }
+     }
+    },
+    "net vs verified": {
+     "delta": -0.036458333333333336,
+     "ci95": [
+      -0.10416666666666667,
+      0.026041666666666668
+     ],
+     "n": 48,
+     "orders": {
+      "a": {
+       "gains": 6,
+       "losses": 9
+      },
+      "b": {
+       "gains": 5,
+       "losses": 9
+      }
+     }
+    }
+   },
+   "recomposed_with_wrong_operands": {
+    "three vs net": {
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "n": 48,
+     "orders": {
+      "a": {
+       "gains": 0,
+       "losses": 0
+      },
+      "b": {
+       "gains": 0,
+       "losses": 0
+      }
+     }
+    },
+    "three vs verified": {
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "n": 48,
+     "orders": {
+      "a": {
+       "gains": 0,
+       "losses": 0
+      },
+      "b": {
+       "gains": 0,
+       "losses": 0
+      }
+     }
+    },
+    "net vs verified": {
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "n": 48,
+     "orders": {
+      "a": {
+       "gains": 0,
+       "losses": 0
+      },
+      "b": {
+       "gains": 0,
+       "losses": 0
+      }
+     }
+    }
+   },
+   "only_recomposed_net": {
+    "three vs net": {
+     "delta": -0.020833333333333332,
+     "ci95": [
+      -0.0625,
+      0.020833333333333332
+     ],
+     "n": 48,
+     "orders": {
+      "a": {
+       "gains": 2,
+       "losses": 6
+      },
+      "b": {
+       "gains": 3,
+       "losses": 3
+      }
+     }
+    },
+    "three vs verified": {
+     "delta": -0.0625,
+     "ci95": [
+      -0.13541666666666666,
+      0.005208333333333333
+     ],
+     "n": 48,
+     "orders": {
+      "a": {
+       "gains": 2,
+       "losses": 9
+      },
+      "b": {
+       "gains": 4,
+       "losses": 9
+      }
+     }
+    },
+    "net vs verified": {
+     "delta": -0.041666666666666664,
+     "ci95": [
+      -0.109375,
+      0.020833333333333332
+     ],
+     "n": 48,
+     "orders": {
+      "a": {
+       "gains": 6,
+       "losses": 9
+      },
+      "b": {
+       "gains": 4,
+       "losses": 9
+      }
+     }
+    }
+   },
+   "only_direct_net": {
+    "three vs net": {
+     "delta": -0.026041666666666668,
+     "ci95": [
+      -0.0625,
+      0.010416666666666666
+     ],
+     "n": 48,
+     "orders": {
+      "a": {
+       "gains": 2,
+       "losses": 2
+      },
+      "b": {
+       "gains": 2,
+       "losses": 7
+      }
+     }
+    },
+    "three vs verified": {
+     "delta": -0.005208333333333333,
+     "ci95": [
+      -0.052083333333333336,
+      0.036458333333333336
+     ],
+     "n": 48,
+     "orders": {
+      "a": {
+       "gains": 3,
+       "losses": 3
+      },
+      "b": {
+       "gains": 2,
+       "losses": 3
+      }
+     }
+    },
+    "net vs verified": {
+     "delta": 0.020833333333333332,
+     "ci95": [
+      -0.015625,
+      0.057291666666666664
+     ],
+     "n": 48,
+     "orders": {
+      "a": {
+       "gains": 3,
+       "losses": 3
+      },
+      "b": {
+       "gains": 6,
+       "losses": 2
+      }
+     }
+    }
+   },
+   "all_six": {
+    "three vs net": {
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "n": 48,
+     "orders": {
+      "a": {
+       "gains": 0,
+       "losses": 0
+      },
+      "b": {
+       "gains": 0,
+       "losses": 0
+      }
+     }
+    },
+    "three vs verified": {
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "n": 48,
+     "orders": {
+      "a": {
+       "gains": 0,
+       "losses": 0
+      },
+      "b": {
+       "gains": 0,
+       "losses": 0
+      }
+     }
+    },
+    "net vs verified": {
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "n": 48,
+     "orders": {
+      "a": {
+       "gains": 0,
+       "losses": 0
+      },
+      "b": {
+       "gains": 0,
+       "losses": 0
+      }
+     }
+    }
+   },
+   "both_net": {
+    "three vs net": {
+     "delta": 0.010416666666666666,
+     "ci95": [
+      0.0,
+      0.03125
+     ],
+     "n": 48,
+     "orders": {
+      "a": {
+       "gains": 1,
+       "losses": 0
+      },
+      "b": {
+       "gains": 0,
+       "losses": 0
+      }
+     }
+    },
+    "three vs verified": {
+     "delta": 0.010416666666666666,
+     "ci95": [
+      0.0,
+      0.03125
+     ],
+     "n": 48,
+     "orders": {
+      "a": {
+       "gains": 1,
+       "losses": 0
+      },
+      "b": {
+       "gains": 0,
+       "losses": 0
+      }
+     }
+    },
+    "net vs verified": {
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "n": 48,
+     "orders": {
+      "a": {
+       "gains": 0,
+       "losses": 0
+      },
+      "b": {
+       "gains": 0,
+       "losses": 0
+      }
+     }
+    }
+   }
+  },
+  "stories": {
+   "gross": {
+    "three vs net": {
+     "delta": -0.041666666666666664,
+     "ci95": [
+      -0.125,
+      0.041666666666666664
+     ],
+     "n": 24,
+     "orders": {
+      "a": {
+       "gains": 0,
+       "losses": 2
+      },
+      "b": {
+       "gains": 2,
+       "losses": 2
+      }
+     }
+    },
+    "three vs verified": {
+     "delta": 0.0,
+     "ci95": [
+      -0.20833333333333334,
+      0.1875
+     ],
+     "n": 24,
+     "orders": {
+      "a": {
+       "gains": 3,
+       "losses": 3
+      },
+      "b": {
+       "gains": 4,
+       "losses": 4
+      }
+     }
+    },
+    "net vs verified": {
+     "delta": 0.041666666666666664,
+     "ci95": [
+      -0.16666666666666666,
+      0.25
+     ],
+     "n": 24,
+     "orders": {
+      "a": {
+       "gains": 5,
+       "losses": 3
+      },
+      "b": {
+       "gains": 3,
+       "losses": 3
+      }
+     }
+    }
+   },
+   "proceeds": {
+    "three vs net": {
+     "delta": 0.041666666666666664,
+     "ci95": [
+      0.0,
+      0.10416666666666667
+     ],
+     "n": 24,
+     "orders": {
+      "a": {
+       "gains": 1,
+       "losses": 0
+      },
+      "b": {
+       "gains": 1,
+       "losses": 0
+      }
+     }
+    },
+    "three vs verified": {
+     "delta": 0.041666666666666664,
+     "ci95": [
+      -0.041666666666666664,
+      0.14583333333333334
+     ],
+     "n": 24,
+     "orders": {
+      "a": {
+       "gains": 2,
+       "losses": 1
+      },
+      "b": {
+       "gains": 1,
+       "losses": 0
+      }
+     }
+    },
+    "net vs verified": {
+     "delta": 0.0,
+     "ci95": [
+      -0.125,
+      0.125
+     ],
+     "n": 24,
+     "orders": {
+      "a": {
+       "gains": 1,
+       "losses": 1
+      },
+      "b": {
+       "gains": 1,
+       "losses": 1
+      }
+     }
+    }
+   },
+   "net": {
+    "three vs net": {
+     "delta": 0.041666666666666664,
+     "ci95": [
+      -0.041666666666666664,
+      0.125
+     ],
+     "n": 24,
+     "orders": {
+      "a": {
+       "gains": 1,
+       "losses": 2
+      },
+      "b": {
+       "gains": 3,
+       "losses": 0
+      }
+     }
+    },
+    "three vs verified": {
+     "delta": 0.14583333333333334,
+     "ci95": [
+      -0.020833333333333332,
+      0.3333333333333333
+     ],
+     "n": 24,
+     "orders": {
+      "a": {
+       "gains": 4,
+       "losses": 1
+      },
+      "b": {
+       "gains": 5,
+       "losses": 1
+      }
+     }
+    },
+    "net vs verified": {
+     "delta": 0.10416666666666667,
+     "ci95": [
+      -0.08333333333333333,
+      0.2916666666666667
+     ],
+     "n": 24,
+     "orders": {
+      "a": {
+       "gains": 5,
+       "losses": 1
+      },
+      "b": {
+       "gains": 4,
+       "losses": 3
+      }
+     }
+    }
+   },
+   "all_three": {
+    "three vs net": {
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "n": 24,
+     "orders": {
+      "a": {
+       "gains": 0,
+       "losses": 0
+      },
+      "b": {
+       "gains": 0,
+       "losses": 0
+      }
+     }
+    },
+    "three vs verified": {
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "n": 24,
+     "orders": {
+      "a": {
+       "gains": 0,
+       "losses": 0
+      },
+      "b": {
+       "gains": 0,
+       "losses": 0
+      }
+     }
+    },
+    "net vs verified": {
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "n": 24,
+     "orders": {
+      "a": {
+       "gains": 0,
+       "losses": 0
+      },
+      "b": {
+       "gains": 0,
+       "losses": 0
+      }
+     }
+    }
+   },
+   "consistent": {
+    "three vs net": {
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "n": 24,
+     "orders": {
+      "a": {
+       "gains": 0,
+       "losses": 0
+      },
+      "b": {
+       "gains": 0,
+       "losses": 0
+      }
+     }
+    },
+    "three vs verified": {
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "n": 24,
+     "orders": {
+      "a": {
+       "gains": 0,
+       "losses": 0
+      },
+      "b": {
+       "gains": 0,
+       "losses": 0
+      }
+     }
+    },
+    "net vs verified": {
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "n": 24,
+     "orders": {
+      "a": {
+       "gains": 0,
+       "losses": 0
+      },
+      "b": {
+       "gains": 0,
+       "losses": 0
+      }
+     }
+    }
+   },
+   "consistent_wrong": {
+    "three vs net": {
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "n": 24,
+     "orders": {
+      "a": {
+       "gains": 0,
+       "losses": 0
+      },
+      "b": {
+       "gains": 0,
+       "losses": 0
+      }
+     }
+    },
+    "three vs verified": {
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "n": 24,
+     "orders": {
+      "a": {
+       "gains": 0,
+       "losses": 0
+      },
+      "b": {
+       "gains": 0,
+       "losses": 0
+      }
+     }
+    },
+    "net vs verified": {
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "n": 24,
+     "orders": {
+      "a": {
+       "gains": 0,
+       "losses": 0
+      },
+      "b": {
+       "gains": 0,
+       "losses": 0
+      }
+     }
+    }
+   },
+   "recomposed_net": {
+    "three vs net": {
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "n": 24,
+     "orders": {
+      "a": {
+       "gains": 0,
+       "losses": 0
+      },
+      "b": {
+       "gains": 0,
+       "losses": 0
+      }
+     }
+    },
+    "three vs verified": {
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "n": 24,
+     "orders": {
+      "a": {
+       "gains": 0,
+       "losses": 0
+      },
+      "b": {
+       "gains": 0,
+       "losses": 0
+      }
+     }
+    },
+    "net vs verified": {
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "n": 24,
+     "orders": {
+      "a": {
+       "gains": 0,
+       "losses": 0
+      },
+      "b": {
+       "gains": 0,
+       "losses": 0
+      }
+     }
+    }
+   },
+   "recomposed_with_wrong_operands": {
+    "three vs net": {
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "n": 24,
+     "orders": {
+      "a": {
+       "gains": 0,
+       "losses": 0
+      },
+      "b": {
+       "gains": 0,
+       "losses": 0
+      }
+     }
+    },
+    "three vs verified": {
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "n": 24,
+     "orders": {
+      "a": {
+       "gains": 0,
+       "losses": 0
+      },
+      "b": {
+       "gains": 0,
+       "losses": 0
+      }
+     }
+    },
+    "net vs verified": {
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "n": 24,
+     "orders": {
+      "a": {
+       "gains": 0,
+       "losses": 0
+      },
+      "b": {
+       "gains": 0,
+       "losses": 0
+      }
+     }
+    }
+   },
+   "only_recomposed_net": {
+    "three vs net": {
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "n": 24,
+     "orders": {
+      "a": {
+       "gains": 0,
+       "losses": 0
+      },
+      "b": {
+       "gains": 0,
+       "losses": 0
+      }
+     }
+    },
+    "three vs verified": {
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "n": 24,
+     "orders": {
+      "a": {
+       "gains": 0,
+       "losses": 0
+      },
+      "b": {
+       "gains": 0,
+       "losses": 0
+      }
+     }
+    },
+    "net vs verified": {
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "n": 24,
+     "orders": {
+      "a": {
+       "gains": 0,
+       "losses": 0
+      },
+      "b": {
+       "gains": 0,
+       "losses": 0
+      }
+     }
+    }
+   },
+   "only_direct_net": {
+    "three vs net": {
+     "delta": 0.041666666666666664,
+     "ci95": [
+      -0.041666666666666664,
+      0.125
+     ],
+     "n": 24,
+     "orders": {
+      "a": {
+       "gains": 1,
+       "losses": 2
+      },
+      "b": {
+       "gains": 3,
+       "losses": 0
+      }
+     }
+    },
+    "three vs verified": {
+     "delta": 0.14583333333333334,
+     "ci95": [
+      -0.020833333333333332,
+      0.3333333333333333
+     ],
+     "n": 24,
+     "orders": {
+      "a": {
+       "gains": 4,
+       "losses": 1
+      },
+      "b": {
+       "gains": 5,
+       "losses": 1
+      }
+     }
+    },
+    "net vs verified": {
+     "delta": 0.10416666666666667,
+     "ci95": [
+      -0.08333333333333333,
+      0.2916666666666667
+     ],
+     "n": 24,
+     "orders": {
+      "a": {
+       "gains": 5,
+       "losses": 1
+      },
+      "b": {
+       "gains": 4,
+       "losses": 3
+      }
+     }
+    }
+   },
+   "net_accept_signed_change": {
+    "three vs net": {
+     "delta": 0.020833333333333332,
+     "ci95": [
+      -0.0625,
+      0.10416666666666667
+     ],
+     "n": 24,
+     "orders": {
+      "a": {
+       "gains": 1,
+       "losses": 2
+      },
+      "b": {
+       "gains": 2,
+       "losses": 0
+      }
+     }
+    },
+    "three vs verified": {
+     "delta": 0.1875,
+     "ci95": [
+      0.041666666666666664,
+      0.3541666666666667
+     ],
+     "n": 24,
+     "orders": {
+      "a": {
+       "gains": 4,
+       "losses": 0
+      },
+      "b": {
+       "gains": 5,
+       "losses": 0
+      }
+     }
+    },
+    "net vs verified": {
+     "delta": 0.16666666666666666,
+     "ci95": [
+      0.0,
+      0.3541666666666667
+     ],
+     "n": 24,
+     "orders": {
+      "a": {
+       "gains": 5,
+       "losses": 0
+      },
+      "b": {
+       "gains": 5,
+       "losses": 2
+      }
+     }
+    }
+   },
+   "all_three_accept_signed_change": {
+    "three vs net": {
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "n": 24,
+     "orders": {
+      "a": {
+       "gains": 0,
+       "losses": 0
+      },
+      "b": {
+       "gains": 0,
+       "losses": 0
+      }
+     }
+    },
+    "three vs verified": {
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "n": 24,
+     "orders": {
+      "a": {
+       "gains": 0,
+       "losses": 0
+      },
+      "b": {
+       "gains": 0,
+       "losses": 0
+      }
+     }
+    },
+    "net vs verified": {
+     "delta": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "n": 24,
+     "orders": {
+      "a": {
+       "gains": 0,
+       "losses": 0
+      },
+      "b": {
+       "gains": 0,
+       "losses": 0
+      }
+     }
+    }
+   }
+  },
+  "svamp": {
+   "correct": {
+    "three vs net": {
+     "delta": 0.0026041666666666665,
+     "ci95": [
+      -0.018229166666666668,
+      0.026041666666666668
+     ],
+     "n": 192,
+     "orders": {
+      "a": {
+       "gains": 5,
+       "losses": 2
+      },
+      "b": {
+       "gains": 3,
+       "losses": 5
+      }
+     }
+    },
+    "three vs verified": {
+     "delta": 0.013020833333333334,
+     "ci95": [
+      -0.013020833333333334,
+      0.041666666666666664
+     ],
+     "n": 192,
+     "orders": {
+      "a": {
+       "gains": 6,
+       "losses": 3
+      },
+      "b": {
+       "gains": 5,
+       "losses": 3
+      }
+     }
+    },
+    "net vs verified": {
+     "delta": 0.010416666666666666,
+     "ci95": [
+      -0.015625,
+      0.036458333333333336
+     ],
+     "n": 192,
+     "orders": {
+      "a": {
+       "gains": 4,
+       "losses": 4
+      },
+      "b": {
+       "gains": 6,
+       "losses": 2
+      }
+     }
+    }
+   }
+  },
+  "gsm": {
+   "correct": {
+    "three vs net": {
+     "delta": 0.0,
+     "ci95": [
+      -0.05078125,
+      0.05078125
+     ],
+     "n": 128,
+     "orders": {
+      "a": {
+       "gains": 9,
+       "losses": 6
+      },
+      "b": {
+       "gains": 7,
+       "losses": 10
+      }
+     }
+    },
+    "three vs verified": {
+     "delta": -0.03125,
+     "ci95": [
+      -0.09765625,
+      0.03515625
+     ],
+     "n": 128,
+     "orders": {
+      "a": {
+       "gains": 10,
+       "losses": 11
+      },
+      "b": {
+       "gains": 7,
+       "losses": 14
+      }
+     }
+    },
+    "net vs verified": {
+     "delta": -0.03125,
+     "ci95": [
+      -0.08984375,
+      0.02734375
+     ],
+     "n": 128,
+     "orders": {
+      "a": {
+       "gains": 6,
+       "losses": 10
+      },
+      "b": {
+       "gains": 7,
+       "losses": 11
+      }
+     }
+    }
+   }
+  }
+ },
+ "previous_regressions": {
+  "3909": {
+   "W0": "150",
+   "verified": "110",
+   "net-a": "100",
+   "three-a": "110",
+   "net-b": "54",
+   "three-b": "110"
+  },
+  "6043": {
+   "W0": "100",
+   "verified": "80",
+   "net-a": "20",
+   "three-a": "800",
+   "net-b": "80",
+   "three-b": "200"
+  }
+ },
+ "correct_by_baseline_status": {
+  "transactions": {
+   "native1_warm1": {
+    "total": 0,
+    "correct": {
+     "net-a": 0,
+     "three-a": 0,
+     "net-b": 0,
+     "three-b": 0
+    }
+   },
+   "native1_warm0": {
+    "total": 2,
+    "correct": {
+     "net-a": 0,
+     "three-a": 0,
+     "net-b": 0,
+     "three-b": 0
+    }
+   },
+   "native0_warm1": {
+    "total": 0,
+    "correct": {
+     "net-a": 0,
+     "three-a": 0,
+     "net-b": 0,
+     "three-b": 0
+    }
+   },
+   "native0_warm0": {
+    "total": 94,
+    "correct": {
+     "net-a": 0,
+     "three-a": 0,
+     "net-b": 1,
+     "three-b": 0
+    }
+   }
+  },
+  "stories": {
+   "native1_warm1": {
+    "total": 0,
+    "correct": {
+     "net-a": 0,
+     "three-a": 0,
+     "net-b": 0,
+     "three-b": 0
+    }
+   },
+   "native1_warm0": {
+    "total": 0,
+    "correct": {
+     "net-a": 0,
+     "three-a": 0,
+     "net-b": 0,
+     "three-b": 0
+    }
+   },
+   "native0_warm1": {
+    "total": 0,
+    "correct": {
+     "net-a": 0,
+     "three-a": 0,
+     "net-b": 0,
+     "three-b": 0
+    }
+   },
+   "native0_warm0": {
+    "total": 24,
+    "correct": {
+     "net-a": 0,
+     "three-a": 0,
+     "net-b": 0,
+     "three-b": 0
+    }
+   }
+  },
+  "svamp": {
+   "native1_warm1": {
+    "total": 161,
+    "correct": {
+     "net-a": 159,
+     "three-a": 159,
+     "net-b": 160,
+     "three-b": 160
+    }
+   },
+   "native1_warm0": {
+    "total": 9,
+    "correct": {
+     "net-a": 3,
+     "three-a": 3,
+     "net-b": 3,
+     "three-b": 3
+    }
+   },
+   "native0_warm1": {
+    "total": 7,
+    "correct": {
+     "net-a": 5,
+     "three-a": 6,
+     "net-b": 6,
+     "three-b": 5
+    }
+   },
+   "native0_warm0": {
+    "total": 15,
+    "correct": {
+     "net-a": 1,
+     "three-a": 3,
+     "net-b": 3,
+     "three-b": 2
+    }
+   }
+  },
+  "gsm": {
+   "native1_warm1": {
+    "total": 84,
+    "correct": {
+     "net-a": 79,
+     "three-a": 76,
+     "net-b": 77,
+     "three-b": 74
+    }
+   },
+   "native1_warm0": {
+    "total": 15,
+    "correct": {
+     "net-a": 4,
+     "three-a": 7,
+     "net-b": 5,
+     "three-b": 6
+    }
+   },
+   "native0_warm1": {
+    "total": 6,
+    "correct": {
+     "net-a": 1,
+     "three-a": 3,
+     "net-b": 2,
+     "three-b": 2
+    }
+   },
+   "native0_warm0": {
+    "total": 23,
+    "correct": {
+     "net-a": 2,
+     "three-a": 3,
+     "net-b": 2,
+     "three-b": 1
+    }
+   }
+  }
+ },
+ "new_blind_answers": 288,
+ "new_blind_packets": 50,
+ "official_gate_open": false
+}

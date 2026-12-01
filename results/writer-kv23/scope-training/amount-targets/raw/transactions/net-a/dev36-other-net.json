@@ -1,0 +1,22 @@
+{
+ "id": "dev36-other-net",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 793,
+ "eos": true,
+ "text": "To find out how much of the original payment was still out of pocket, we need to calculate the total value of the items sold and subtract the total amount paid.\n\n**Step 1: Calculate the total number of items.**\nThe order set aside 3 trays for each of the 5 kiosks.\n$$ \\text{Total trays} = 5 \\text{ kiosks} \\times 3 \\text{ trays/kiosk} = 15 \\text{ trays} $$\nEach tray contains 2 cups.\n$$ \\text{Total cups} = 15 \\text{ trays} \\times 2 \\text{ cups/tray} = 30 \\text{ cups} $$\n\n**Step 2: Calculate the total value of the original payment.**\nThe invoice cost $9 per item.\n$$ \\text{Total Cost} = 30 \\text{ items} \\times \\$9/\\text{item} = \\$270 $$\n\n**Step 3: Calculate the total value of the items sold.**\nThe seller resold every item except the one with the star.\nThe problem states that \"Everything without a star changed hands.\"\nSince there is only 1 item with a star, the number of items sold is:\n$$ \\text{Items Sold} = \\text{Total items} - 1 = 30 - 1 = 29 \\text{ items} $$\nEach sold item fetched $4.\n$$ \\text{Total Revenue} = 29 \\text{ items} \\times \\$4/\\text{item} = \\$116 $$\n\n**Step 4: Calculate the amount still out of pocket.**\nThe amount out of pocket is the total cost minus the total revenue.\n$$ \\text{Out of Pocket} = \\text{Total Cost} - \\text{Total Revenue} $$\n$$ \\text{Out of Pocket} = \\$270 - \\$116 = \\$154 $$\n\nAlternatively, you can calculate the value of the star item and subtract that from the total cost:\nValue of star item = $9\nValue of sold items = $116\nOut of pocket = $270 - ($116 + $9) = $270 - $125 = $145.\n*Wait, let me re-read the calculation in Step 4.*\n$270 - 116 = 154$.\nLet's re-verify the subtraction:\n$270 - 116 = 154$.\nLet's re-verify the alternative method:\nTotal Cost = 270.\nTotal Revenue = 116.\nDifference = 154.\nWhere did the previous mental check go wrong?\n\"Value of sold items = $116\".\n\"Value of star item = $9\".\n\"Out of pocket = 270 - (116 + 9)\"? No, the star item was *retained*, not sold. So the revenue is only from the 29 items. The star item is not in the revenue.\nSo the calculation is simply: Total Cost - Total Revenue.\n$270 - 116 = 154$.\n\nLet's double check the logic.\nTotal Cost = 30 * 9 = 270.\nSold items = 29.\nRevenue = 29 * 4 = 116.\nRemaining money = 270 - 116 = 154.\n\nThe star item cost $9 and was kept. It is not part of the revenue.\nThe calculation holds.\n\n#### 154",
+ "generated_ids_sha256": "c8c4a587444fd74be3c22c4b264adda61eca78307b184d5e4186b370f51d9cac",
+ "arm": "net-a",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "transactions",
+ "checkpoint_sha256": "e4989f5de6d996744855f26c7711615940e26713ceae6b524177f37c11f3b88c",
+ "design_sha256": "54840514bb4a335c6874bfc9513a81a0399d195b23d4e89d0a031e3a02e8e46a"
+}

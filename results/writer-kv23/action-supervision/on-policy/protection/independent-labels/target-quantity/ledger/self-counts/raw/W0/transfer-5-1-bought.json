@@ -1,0 +1,17 @@
+{
+ "id": "transfer-5-1-bought",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 700,
+ "eos": true,
+ "text": "To find the total number of cans bought originally, we need to calculate the total number of cans required for all jobs and then add the cans sold for the canceled job.\n\n**Step 1: Calculate the number of cans for the original 6 jobs.**\n*   Number of jobs: 6\n*   Cans per job: 3\n*   Total cans for 6 jobs = $6 \\times 3 = 18$ cans.\n\n**Step 2: Calculate the number of cans for the canceled job.**\n*   The problem states that Ben orders paint for 6 jobs, and \"Each job uses 6 crates\".\n*   Cans per job = 6 crates $\\times$ 3 cans/crate = 18 cans.\n*   Since one job is canceled, the number of cans allocated to that specific job remains the same as the original plan for that job.\n*   Cans for canceled job = 18 cans.\n\n**Step 3: Calculate the total number of cans bought altogether.**\n*   Total cans = (Cans for 6 jobs) + (Cans for the canceled job)\n*   Total cans = $18 + 18 = 36$ cans.\n\nAlternatively, you can think of it as:\n*   Total jobs planned = 6\n*   Cans per job = 18\n*   Total cans = $6 \\times 18 = 108$ cans.\n*   Cans sold = 18 cans (from the canceled job).\n*   Total bought = $108 - 18 = 90$ cans.\n\nWait, let me re-read the prompt carefully to ensure I didn't misinterpret \"Each job uses 6 crates\".\n\"Ben orders paint for 6 jobs. Each job uses 6 crates...\"\nThis implies the total demand is for 6 jobs, and each of those 6 jobs requires 6 crates.\nSo, Total Crates = $6 \\text{ jobs} \\times 6 \\text{ crates/job} = 36$ crates.\nTotal Cans = $36 \\text{ crates} \\times 3 \\text{ cans/crate} = 108$ cans.\n\nThe canceled job is one of the 6 jobs.\nCans sold = 18 cans (the amount allocated to the canceled job).\nTotal cans bought = Total planned cans - Cans sold\nTotal cans bought = $108 - 18 = 90$.\n\nLet's double check the logic.\n1.  **Original Plan**: 6 jobs. Each job needs 6 crates. Each crate has 3 cans.\n    *   Crates needed = $6 \\times 6 = 36$.\n    *   Cans needed = $36 \\times 3 = 108$.\n2.  **Cancellation**: One job is canceled.\n    *   The cans allocated to this job are sold.\n    *   Cans sold = 18.\n3.  **Final Calculation**:\n    *   Total bought = Total needed - Sold\n    *   Total bought = $108 - 18 = 90$.\n\nThe calculation is straightforward.\n\n#### 90",
+ "generated_ids_sha256": "023c3bcb54d96d537d073ad85c8ad5d5a4e0e03f8a2bf4e49ddd1e2de40483fa",
+ "arm": "W0",
+ "depth": 24,
+ "mode": "own",
+ "sources": [],
+ "site": "local",
+ "design_sha256": "8f2cf21c9aeafd167d5ca7566053871b81c9bb873b823e51c6b82ef52f7843b7",
+ "checkpoint_sha256": null,
+ "question": "Ben orders paint for 6 jobs. Each job uses 6 crates, each holding 3 cans. The supplier charges $13 per can. One job is canceled and Ben sells the cans allocated to that job for $11 each. How many cans were bought altogether in the original purchase, before any were sold?",
+ "predicted_counts": null
+}

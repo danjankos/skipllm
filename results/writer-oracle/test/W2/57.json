@@ -1,0 +1,15 @@
+{
+ "id": 57,
+ "arm": "W2",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  20
+ ],
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 385,
+ "eos": true,
+ "text": "To find the maximum number of boxes that can be loaded, we need to determine the remaining capacity of the bridge and divide it by the weight of a single box.\n\n**Step 1: Calculate the remaining capacity of the bridge.**\nThe bridge has a maximum carrying capacity of 5000 pounds.\nThe combined weight of the driver and the empty truck is 3755 pounds.\nTo find the space available for boxes, we subtract the truck's weight from the bridge's limit:\n$$ \\text{Remaining Capacity} = 5000 - 3755 = 1245 \\text{ pounds} $$\n\n**Step 2: Calculate the number of boxes that fit in the remaining capacity.**\nEach box weighs 15 pounds. We divide the remaining capacity by the weight of one box:\n$$ \\text{Number of Boxes} = \\frac{1245}{15} $$\n\nLet's perform the division:\n$$ 1245 \\div 15 = 83 $$\n\n**Verification:**\nIf we load 83 boxes:\n$$ 83 \\times 15 = 1245 \\text{ pounds} $$\nTotal weight = Truck Weight + Box Weight\n$$ 3755 + 1245 = 5000 \\text{ pounds} $$\nThis matches the bridge's limit exactly.\n\nIf we tried to load 84 boxes:\n$$ 84 \\times 15 = 1260 \\text{ pounds} $$\nTotal weight = $3755 + 1260 = 5015$ pounds, which exceeds the 5000-pound limit.\n\nTherefore, the maximum number of boxes is 83.\n\n#### 83",
+ "generated_ids_sha256": "dfbbc27033a021ec6f776fa6a7f18a708d8820935aa14ba51b4dd705d0a62e3b"
+}

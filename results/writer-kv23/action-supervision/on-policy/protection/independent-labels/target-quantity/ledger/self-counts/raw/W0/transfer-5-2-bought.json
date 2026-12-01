@@ -1,0 +1,17 @@
+{
+ "id": "transfer-5-2-bought",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 405,
+ "eos": true,
+ "text": "To find the total number of cans bought originally, we need to calculate the number of cans for each job and then sum them up.\n\n**Step 1: Calculate the number of cans per job.**\n*   Each job uses 3 crates.\n*   Each crate holds 2 cans.\n*   Cans per job = $3 \\text{ crates/job} \\times 2 \\text{ cans/crate} = 6 \\text{ cans/job}$.\n\n**Step 2: Calculate the total number of jobs.**\n*   Ben orders paint for 7 jobs.\n*   Total jobs = 7.\n\n**Step 3: Calculate the total number of cans bought originally.**\n*   Total cans = (Cans per job) $\\times$ (Total jobs)\n*   Total cans = $6 \\text{ cans/job} \\times 7 \\text{ jobs} = 42 \\text{ cans}$.\n\n**Step 4: Verify the impact of the canceled job (optional but good for checking logic).**\n*   The problem states \"One job is canceled\".\n*   If we subtract the canceled job's allocation from the original total: $42 - (6 \\text{ cans}) = 36 \\text{ cans}$.\n*   The problem states Ben sells the cans allocated to that job for $2 each. This implies the canceled job still had cans allocated to it (otherwise there would be nothing to sell), and he sells those specific 6 cans.\n*   The question asks for the number of cans bought **before any were sold**. This confirms our calculation of the original total is correct.\n\n**Calculation Summary:**\n$$ \\text{Total Cans} = 7 \\text{ jobs} \\times 3 \\text{ crates/job} \\times 2 \\text{ cans/crate} = 42 \\text{ cans} $$\n\n#### 42",
+ "generated_ids_sha256": "69d144d1b62359153a410ef68446f8b757c0a006a82c70fc827db109e2342097",
+ "arm": "W0",
+ "depth": 24,
+ "mode": "own",
+ "sources": [],
+ "site": "diamond",
+ "design_sha256": "8f2cf21c9aeafd167d5ca7566053871b81c9bb873b823e51c6b82ef52f7843b7",
+ "checkpoint_sha256": null,
+ "question": "Ben orders paint for 7 jobs. Each job uses 3 crates, each holding 2 cans. The supplier charges $13 per can. One job is canceled and Ben sells the cans allocated to that job for $2 each. How many cans were bought altogether in the original purchase, before any were sold?",
+ "predicted_counts": null
+}

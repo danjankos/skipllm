@@ -1,0 +1,16 @@
+{
+ "id": "dev36-other-gross",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 684,
+ "eos": true,
+ "text": "To find the original purchase invoice amount, let's break down the transaction step by step.\n\n### 1. Calculate the total number of cups\nThe order was for 5 kiosks, and 3 trays were set aside for each.\n$$ \\text{Total trays} = 5 \\text{ kiosks} \\times 3 \\text{ trays/kiosk} = 15 \\text{ trays} $$\nEach tray contains 2 cups.\n$$ \\text{Total cups} = 15 \\text{ trays} \\times 2 \\text{ cups/tray} = 30 \\text{ cups} $$\n\n### 2. Analyze the allocation and the \"star\"\nThe problem states that on the delivery list, one allocation had a star.\n*   **Items with a star**: The seller retained these.\n*   **Items without a star**: These changed hands (were sold).\n\nLet $S$ be the number of items with a star and $N$ be the number of items without a star.\n$$ S + N = 30 $$\n\nThe problem states: \"Everything without a star changed hands; the seller retained everything else.\"\nThis implies that the items sold were the ones **without** the star.\nTherefore, the number of cups sold ($N$) is equal to the number of items without a star.\n$$ N = \\text{Number of sold cups} $$\n\n### 3. Calculate the revenue from the sold items\nEach item resold fetched $4.\n$$ \\text{Revenue} = N \\times \\$4 $$\n\nWe need to determine $N$. The problem mentions \"one of the allocations had a star.\" This implies there is exactly one star on the list.\nIf there is exactly one star, then there are $30 - 1 = 29$ items without a star.\n$$ N = 29 $$\n\nSo, the seller sold 29 cups.\n$$ \\text{Revenue} = 29 \\times \\$4 = \\$116 $$\n\n### 4. Calculate the original purchase invoice amount\nThe original purchase invoice cost $9 per item.\n$$ \\text{Total Cost} = \\text{Total cups} \\times \\$9 $$\n$$ \\text{Total Cost} = 30 \\times \\$9 = \\$270 $$\n\nThe question asks for the dollar amount on the **original purchase invoice**. This is the total cost incurred before any sales occurred.\n\n### Verification\n*   Total items: 30.\n*   One item has a star (retained by seller).\n*   29 items do not have a star (sold).\n*   Sold items revenue: $29 \\times 4 = 116$.\n*   Original cost: $30 \\times 9 = 270$.\n*   The logic holds: The seller kept the 1 item (cost $9), sold the other 29 (revenue $116). The net profit would be $116 - 9 = 107$, but the question only asks for the invoice amount.\n\nThe original purchase invoice amount is $270.\n\n#### 270",
+ "generated_ids_sha256": "a67623c294610c880dbc3c40718c9b4dfb7b9aa2ff521b047c0f890631203b6c",
+ "arm": "W0",
+ "depth": 24,
+ "mode": "own",
+ "sources": [],
+ "site": "diamond",
+ "panel": "transactions",
+ "checkpoint_sha256": null,
+ "design_sha256": "54840514bb4a335c6874bfc9513a81a0399d195b23d4e89d0a031e3a02e8e46a"
+}

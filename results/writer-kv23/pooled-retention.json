@@ -1,0 +1,235 @@
+{
+ "scope": "Descriptive pooling of two disjoint 512-question draws from the same train split, at 2048 generated tokens, using only identical frozen arms. The second study followed inspection of the first.",
+ "groups": {
+  "all": {
+   "target23 vs W8": {
+    "n": 1024,
+    "left_correct": 799,
+    "right_correct": 799,
+    "wins": 70,
+    "losses": 70,
+    "delta": 0.0,
+    "paired_bootstrap95": [
+     -0.0224609375,
+     0.0224609375
+    ],
+    "mcnemar_exact_p": 1.0
+   },
+   "W8 vs W0": {
+    "n": 1024,
+    "left_correct": 799,
+    "right_correct": 811,
+    "wins": 84,
+    "losses": 96,
+    "delta": -0.01171875,
+    "paired_bootstrap95": [
+     -0.037109375,
+     0.013671875
+    ],
+    "mcnemar_exact_p": 0.4123505574140877
+   },
+   "target23 vs W0": {
+    "n": 1024,
+    "left_correct": 799,
+    "right_correct": 811,
+    "wins": 73,
+    "losses": 85,
+    "delta": -0.01171875,
+    "paired_bootstrap95": [
+     -0.0361328125,
+     0.0126953125
+    ],
+    "mcnemar_exact_p": 0.38157344546443395
+   }
+  },
+  "native_correct": {
+   "target23 vs W8": {
+    "n": 811,
+    "left_correct": 726,
+    "right_correct": 715,
+    "wins": 49,
+    "losses": 38,
+    "delta": 0.013563501849568433,
+    "paired_bootstrap95": [
+     -0.008631319358816275,
+     0.036991368680641186
+    ],
+    "mcnemar_exact_p": 0.2836071084054854
+   },
+   "W8 vs W0": {
+    "n": 811,
+    "left_correct": 715,
+    "right_correct": 811,
+    "wins": 0,
+    "losses": 96,
+    "delta": -0.11837237977805179,
+    "paired_bootstrap95": [
+     -0.1405672009864365,
+     -0.09617755856966707
+    ],
+    "mcnemar_exact_p": 2.524354896707238e-29
+   },
+   "target23 vs W0": {
+    "n": 811,
+    "left_correct": 726,
+    "right_correct": 811,
+    "wins": 0,
+    "losses": 85,
+    "delta": -0.10480887792848335,
+    "paired_bootstrap95": [
+     -0.12577065351418001,
+     -0.08384710234278668
+    ],
+    "mcnemar_exact_p": 5.169878828456423e-26
+   }
+  },
+  "native_incorrect": {
+   "target23 vs W8": {
+    "n": 213,
+    "left_correct": 73,
+    "right_correct": 84,
+    "wins": 21,
+    "losses": 32,
+    "delta": -0.051643192488262914,
+    "paired_bootstrap95": [
+     -0.11737089201877934,
+     0.014084507042253521
+    ],
+    "mcnemar_exact_p": 0.16897782228771874
+   },
+   "W8 vs W0": {
+    "n": 213,
+    "left_correct": 84,
+    "right_correct": 0,
+    "wins": 84,
+    "losses": 0,
+    "delta": 0.39436619718309857,
+    "paired_bootstrap95": [
+     0.3286384976525822,
+     0.460093896713615
+    ],
+    "mcnemar_exact_p": 1.0339757656912846e-25
+   },
+   "target23 vs W0": {
+    "n": 213,
+    "left_correct": 73,
+    "right_correct": 0,
+    "wins": 73,
+    "losses": 0,
+    "delta": 0.3427230046948357,
+    "paired_bootstrap95": [
+     0.28169014084507044,
+     0.4084507042253521
+    ],
+    "mcnemar_exact_p": 2.117582368135751e-22
+   }
+  }
+ },
+ "matches_native_wrong_number": {
+  "retention-long": {
+   "paired_match_frequency": {
+    "n": 106,
+    "left_correct": 41,
+    "right_correct": 32,
+    "wins": 15,
+    "losses": 6,
+    "delta": 0.08490566037735849,
+    "paired_bootstrap95": [
+     0.0,
+     0.16981132075471697
+    ],
+    "mcnemar_exact_p": 0.0783538818359375
+   },
+   "w8_correct_to_joint_native_wrong": [
+    "1497",
+    "2607",
+    "5977",
+    "6282",
+    "6656",
+    "6732",
+    "6842",
+    "6981"
+   ],
+   "w8_native_wrong_to_joint_correct": [
+    "142",
+    "4657",
+    "5070"
+   ]
+  },
+  "coverage-dev": {
+   "paired_match_frequency": {
+    "n": 91,
+    "left_correct": 32,
+    "right_correct": 28,
+    "wins": 11,
+    "losses": 7,
+    "delta": 0.04395604395604396,
+    "paired_bootstrap95": [
+     -0.04395604395604396,
+     0.13186813186813187
+    ],
+    "mcnemar_exact_p": 0.480682373046875
+   },
+   "w8_correct_to_joint_native_wrong": [
+    "2419",
+    "2420",
+    "2852",
+    "2976",
+    "307",
+    "3574",
+    "412"
+   ],
+   "w8_native_wrong_to_joint_correct": [
+    "259",
+    "3151",
+    "3668",
+    "4318",
+    "5478",
+    "805"
+   ]
+  },
+  "pooled": {
+   "paired_match_frequency": {
+    "n": 197,
+    "left_correct": 73,
+    "right_correct": 60,
+    "wins": 26,
+    "losses": 13,
+    "delta": 0.06598984771573604,
+    "paired_bootstrap95": [
+     0.005076142131979695,
+     0.12690355329949238
+    ],
+    "mcnemar_exact_p": 0.05325191409792752
+   },
+   "w8_correct_to_joint_native_wrong": [
+    "1497",
+    "2419",
+    "2420",
+    "2607",
+    "2852",
+    "2976",
+    "307",
+    "3574",
+    "412",
+    "5977",
+    "6282",
+    "6656",
+    "6732",
+    "6842",
+    "6981"
+   ],
+   "w8_native_wrong_to_joint_correct": [
+    "142",
+    "259",
+    "3151",
+    "3668",
+    "4318",
+    "4657",
+    "5070",
+    "5478",
+    "805"
+   ]
+  }
+ }
+}

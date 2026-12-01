@@ -1,0 +1,22 @@
+{
+ "id": 10,
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 598,
+ "eos": true,
+ "text": "To find the number of people on the ship in the first hundred years, we need to determine the population of the ship at that specific time point.\n\n**Step 1: Determine the population of the ship in the first hundred years.**\nThe problem states that the monster has been eating for 300 years in total.\n- The monster rises every 100 years.\n- Therefore, the first rise occurred 100 years ago.\n- The second rise occurred 200 years ago.\n- The third rise occurred 300 years ago.\n\nThe monster has been eating for 300 years, which means it has eaten on the ships corresponding to the first, second, and third rises.\n- Rise 1 (100 years ago): 1st ship\n- Rise 2 (200 years ago): 2nd ship\n- Rise 3 (300 years ago): 3rd ship\n\nThe problem states that \"each new ship has twice as many people as the last ship.\" This implies a geometric progression where the population of the $n$-th ship is $2^{n-1}$ times the population of the first ship.\n\nLet $P_1$ be the population of the first ship (the one eaten in the first hundred years).\nThe populations of the subsequent ships are:\n- Ship 2: $2 \\times P_1$\n- Ship 3: $2 \\times (2 \\times P_1) = 4 \\times P_1$\n\nThe total number of people consumed over the 300-year period is the sum of the people eaten on these three ships:\n$$ \\text{Total People} = P_1 + 2P_1 + 4P_1 $$\n$$ \\text{Total People} = 7P_1 $$\n\nWe are given that the total number of people consumed is 847.\n$$ 7P_1 = 847 $$\n\nSolving for $P_1$:\n$$ P_1 = \\frac{847}{7} $$\n$$ P_1 = 121 $$\n\n**Step 2: Verify the calculation.**\n- Ship 1 (100 years ago): 121 people\n- Ship 2 (200 years ago): $121 \\times 2 = 242$ people\n- Ship 3 (300 years ago): $121 \\times 4 = 484$ people\n- Total: $121 + 242 + 484 = 847$ people.\nThe calculation holds true.\n\nThe number of people on the ship the monster ate in the first hundred years is 121.\n\n121",
+ "generated_ids_sha256": "feaa4056a9fa0a954c6ae8be66d1a7b113ef8d055e3a5df74ae3005090418b60",
+ "arm": "repair-b",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "local",
+ "panel": "repeat768",
+ "checkpoint_sha256": "5c483558d31f4eb28bdf691bb76c45880514512c009849417de632d88527c0fe",
+ "design_sha256": "f44ca3de7345b5c01ae257f4e1c8c4c44e4a677cad3632f3efa0fc665fb864c7"
+}

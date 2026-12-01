@@ -1,0 +1,22 @@
+{
+ "id": "test33-rest-count",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 512,
+ "eos": true,
+ "text": "To find the number of folders that went to the resale buyer, we need to break down the order into its constituent parts and determine the quantity for each.\n\n**Step 1: Calculate the total number of folders in the order.**\nThe problem states that each of the 8 offices was assigned 8 boxes, and each box contained 2 folders.\n$$ \\text{Total Folders} = 8 \\text{ offices} \\times 8 \\text{ boxes/office} \\times 2 \\text{ folders/box} $$\n$$ \\text{Total Folders} = 128 \\text{ folders} $$\n\n**Step 2: Determine the number of folders sent to the highlighted office.**\nThe problem states that \"One office was highlighted on the dispatch sheet.\" This implies that the shipment for this specific office was sent directly to the buyer (or at least, it is not part of the \"except\" clause).\n$$ \\text{Folders to Highlighted Office} = 8 \\text{ boxes} \\times 2 \\text{ folders/box} = 16 \\text{ folders} $$\n\n**Step 3: Calculate the number of folders sent to the second buyer.**\nThe problem states that \"Every shipment except the one for the highlighted office went to the second buyer.\"\n$$ \\text{Folders to Second Buyer} = \\text{Total Folders} - \\text{Folders to Highlighted Office} $$\n$$ \\text{Folders to Second Buyer} = 128 - 16 = 112 \\text{ folders} $$\n\n**Step 4: Calculate the number of folders sold at the resale price.**\nThe resale price was $2 per item. We need to find out how many folders were sold at this price. The problem implies that the resale buyer received the shipment sent to the second buyer.\n$$ \\text{Resale Folders} = 112 \\text{ folders} $$\n\n**Calculation Summary:**\n1.  **Total Folders**: $8 \\times 8 \\times 2 = 128$\n2.  **Excluded Folders (Highlighted Office)**: $8 \\times 2 = 16$\n3.  **Folders to Resale Buyer**: $128 - 16 = 112$\n\nThe resale buyer received 112 folders.\n\n112",
+ "generated_ids_sha256": "0d3b10012e5e56e74e7f3b74f6d6bc7fd48484cfc5b3cbd99a9f921adb556302",
+ "arm": "verified",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "local",
+ "panel": "binding",
+ "checkpoint_sha256": "67eb7fcc6fcbf4d39246c744ee80755c66be91fdf3e2163a94d492fd98e45e14",
+ "design_sha256": "d59d9dbf20a9edee44d14cd0d069e9c69c1cd7d5a13f2370cc98cbd9c1e57fc6"
+}

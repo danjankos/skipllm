@@ -1,0 +1,68 @@
+{
+ "training_examples": 384,
+ "final_number_equals_last_numeric_calculator_result": 359,
+ "marked_calculations": 897,
+ "protocol": "Frozen models, original 384 GSM8K training examples and exact IDs, full 24 layers. Each token follows the human reference prefix. Numeric spans cover the final #### number and numeric right-hand sides inside calculator annotations. Score tokens overlapping digits; all-token correctness uses teacher forcing within each span.",
+ "summary": {
+  "final": {
+   "digit_tokens": 835,
+   "numeric_spans": 384,
+   "arms": {
+    "W0": {
+     "top1_correct_digit_tokens": 835,
+     "first_digit_token_correct": 384,
+     "all_digit_tokens_correct": 384,
+     "mean_gold_nll": 0.011430013503008023
+    },
+    "W8": {
+     "top1_correct_digit_tokens": 831,
+     "first_digit_token_correct": 380,
+     "all_digit_tokens_correct": 380,
+     "mean_gold_nll": 0.019762092257989996
+    },
+    "target23": {
+     "top1_correct_digit_tokens": 834,
+     "first_digit_token_correct": 383,
+     "all_digit_tokens_correct": 383,
+     "mean_gold_nll": 0.012001626647833982
+    }
+   },
+   "native_w8": {
+    "both_correct": 831,
+    "native_only": 4,
+    "w8_only": 0,
+    "both_wrong": 0
+   }
+  },
+  "calculation": {
+   "digit_tokens": 1884,
+   "numeric_spans": 897,
+   "arms": {
+    "W0": {
+     "top1_correct_digit_tokens": 1876,
+     "first_digit_token_correct": 891,
+     "all_digit_tokens_correct": 889,
+     "mean_gold_nll": 0.04282872661015289
+    },
+    "W8": {
+     "top1_correct_digit_tokens": 1866,
+     "first_digit_token_correct": 886,
+     "all_digit_tokens_correct": 879,
+     "mean_gold_nll": 0.049221152905939335
+    },
+    "target23": {
+     "top1_correct_digit_tokens": 1871,
+     "first_digit_token_correct": 888,
+     "all_digit_tokens_correct": 884,
+     "mean_gold_nll": 0.04863916368091392
+    }
+   },
+   "native_w8": {
+    "both_correct": 1866,
+    "native_only": 10,
+    "w8_only": 0,
+    "both_wrong": 8
+   }
+  }
+ }
+}

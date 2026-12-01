@@ -1,0 +1,22 @@
+{
+ "id": "test10-rest-count",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 856,
+ "eos": true,
+ "text": "To find the number of bottles that went to the resale buyer, we need to determine the total number of bottles in the order, subtract the number of bottles kept by the dealer, and then calculate the remaining amount.\n\n**Step 1: Calculate the total number of bottles in the order.**\nThe problem states that each of the 6 outlets was assigned 2 cases of 6 bottles each.\n*   Bottles per outlet = 2 cases $\\times$ 6 bottles/case = 12 bottles.\n*   Total outlets = 6.\n*   Total bottles = $6 \\text{ outlets} \\times 12 \\text{ bottles/outlet} = 72$ bottles.\n\n**Step 2: Calculate the total cost of the order.**\nThe dealer paid $12 for every bottle.\n*   Total Cost = $72 \\text{ bottles} \\times \\$12/\\text{bottle} = \\$864$.\n\n**Step 3: Calculate the number of bottles kept by the dealer.**\nThe dealer kept the highlighted outlet's stock.\n*   Bottles kept = 12 bottles (as calculated in Step 1).\n\n**Step 4: Calculate the number of bottles sold to the resale buyer.**\nThe dealer sold the remaining bottles at a resale price of $5 per item.\n*   Resale Price = $5/bottle.\n*   Total Cost = $864.\n*   Total Resale Price = $864 / 5 = 172.8$.\n*   Number of bottles sold = Total Resale Price / Resale Price per bottle.\n*   Number of bottles sold = $172.8 / 5 = 34.56$.\n\nSince you cannot sell a fraction of a bottle, we round to the nearest whole number.\n*   $34.56$ rounds to $35$.\n\nLet's double-check the logic.\nTotal bottles = 72.\nBottles kept = 12.\nBottles sold = $72 - 12 = 60$.\nIf the dealer sold 60 bottles at $5 each, the total revenue would be $60 \\times 5 = 300$.\nThe total cost was $864.\nThe profit would be $300 - 864 = -564$. This implies the dealer made a loss, which is possible, but the question asks \"How many bottles went to the resale buyer?\".\nThe calculation $72 - 12 = 60$ is the direct subtraction of physical items. The price per bottle ($5) is extra information to determine the *value* of the sale, but the *quantity* of bottles sold is simply the remainder of the inventory.\n\nLet's re-read carefully: \"The dealer kept the highlighted outlet's stock and sold what was left.\"\nThis implies the number of bottles sold is strictly the difference between the total stock and the kept stock.\nTotal Stock = 72.\nKept Stock = 12.\nSold Stock = $72 - 12 = 60$.\n\nThe price information ($5 per item) might be a distractor or used to verify if the transaction is valid, but it does not change the count of items sold. The dealer sold whatever was left in the inventory.\n\nCalculation:\n1.  **Total Bottles**: $6 \\text{ outlets} \\times 2 \\text{ cases/outlet} \\times 6 \\text{ bottles/case} = 72 \\text{ bottles}$.\n2.  **Bottles Kept**: 1 outlet $\\times$ 12 bottles/outlet = 12 bottles.\n3.  **Bottles Sold**: $72 - 12 = 60$ bottles.\n\nThe resale price of $5 per item confirms the value of the sale, but the quantity is determined by the inventory difference.\n\n#### 60",
+ "generated_ids_sha256": "393a22414a6c7d8098cd95ea6bc976d6442a2cf2f2f0cd97fdb655407f403fb9",
+ "arm": "bought-a",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "local",
+ "panel": "binding",
+ "checkpoint_sha256": "dceef33110ebbe77803983f3851e19ed96bfdac09ed01f31264d1967bc2fb63f",
+ "design_sha256": "d59d9dbf20a9edee44d14cd0d069e9c69c1cd7d5a13f2370cc98cbd9c1e57fc6"
+}

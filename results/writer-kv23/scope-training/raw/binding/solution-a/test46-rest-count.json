@@ -1,0 +1,22 @@
+{
+ "id": "test46-rest-count",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 367,
+ "eos": true,
+ "text": "To find the number of bottles that went to the resale buyer, we need to determine the total number of bottles in the original order, subtract the number of bottles excluded (the highlighted outlet), and then divide by the resale price per item.\n\n**Step 1: Calculate the total number of bottles in the original order.**\nThe problem states that each of the 3 outlets was assigned 7 cases of 3 bottles each.\n*   Bottles per case = 3\n*   Cases per outlet = 7\n*   Total outlets = 3\n\nTotal bottles = (Bottles per case) $\\times$ (Cases per outlet) $\\times$ (Number of outlets)\n$$ \\text{Total bottles} = 3 \\times 7 \\times 3 = 63 \\text{ bottles} $$\n\n**Step 2: Calculate the number of bottles excluded.**\nOne outlet was highlighted, and its allocation was excluded from the sale.\n*   Bottles per highlighted outlet = 7 cases $\\times$ 3 bottles/case = 21 bottles.\n\nExcluded bottles = 21\n\n**Step 3: Calculate the number of bottles included in the sale.**\nThe sale included everything else (Total bottles - Excluded bottles).\n*   Included bottles = $63 - 21 = 42$ bottles\n\n**Step 4: Calculate the number of bottles sold at the resale price.**\nThe resale price was $3 per item.\n*   Number of items sold = (Included bottles) / (Resale price per item)\n*   Number of items sold = $42 / 3 = 14$\n\nThe number of bottles that went to the resale buyer is 14.\n\n14",
+ "generated_ids_sha256": "97c715df177917cf5a8065271177ce1f1cedecf640bbc8562c390b98f9855872",
+ "arm": "solution-a",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "binding",
+ "checkpoint_sha256": "601321c5023339ef696c6c6561564a8a4e8f2cc4bb419a78d020c4acb5af1554",
+ "design_sha256": "d59d9dbf20a9edee44d14cd0d069e9c69c1cd7d5a13f2370cc98cbd9c1e57fc6"
+}

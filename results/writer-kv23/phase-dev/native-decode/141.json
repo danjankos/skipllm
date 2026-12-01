@@ -1,0 +1,30 @@
+{
+ "id": 141,
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 537,
+ "eos": true,
+ "text": "Let's break down the problem step by step to find the number of worker bees.\n\n**1. Define the variables:**\nLet $Q$ be the number of queens.\nLet $B$ be the number of baby bees.\nLet $W$ be the number of worker bees.\n\n**2. Translate the statements into equations:**\n*   \"There are 700 bees in a hive.\"\n    $$Q + B + W = 700$$\n*   \"There are twice as many worker bees as baby bees.\"\n    $$W = 2B$$\n*   \"There are twice as many babies as queens.\"\n    $$B = 2Q$$\n\n**3. Solve the system of equations:**\nWe can express all variables in terms of $Q$ (the number of queens) to solve for the total.\n\n*   From the second equation: $W = 2B$\n*   Substitute $B = 2Q$ into the equation for $W$:\n    $$W = 2(2Q) = 4Q$$\n*   Now we have expressions for $B$ and $W$ in terms of $Q$:\n    *   $B = 2Q$\n    *   $W = 4Q$\n\n**4. Substitute into the total sum equation:**\nSubstitute $B$ and $W$ into the first equation ($Q + B + W = 700$):\n$$Q + (2Q) + (4Q) = 700$$\n\nCombine the like terms:\n$$7Q = 700$$\n\nSolve for $Q$:\n$$Q = \\frac{700}{7}$$\n$$Q = 100$$\n\n**5. Calculate the number of worker bees:**\nNow that we know $Q = 100$, we can find $W$ using the relationship $W = 4Q$:\n$$W = 4 \\times 100$$\n$$W = 400$$\n\n**Verification:**\n*   Queens ($Q$) = 100\n*   Babies ($B$) = $2 \\times 100 = 200$\n*   Workers ($W$) = $2 \\times 200 = 400$\n*   Total = $100 + 200 + 400 = 700$.\nThe calculation holds true.\n\n#### 400",
+ "generated_ids_sha256": "60aac4e5ef721dd01e509cd9fe6cb4925fea09e3469f5cac76a402c8423fc632",
+ "mode": "phase",
+ "sources": [],
+ "prefill_sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "decode_sources": [],
+ "phase_checks": {
+  "cache_and_logits_exact": true,
+  "lengths": [
+   40,
+   1,
+   1
+  ],
+  "audit_prompt_next_token": 198
+ },
+ "arm": "native-decode",
+ "depth": 24,
+ "site": "diamond"
+}

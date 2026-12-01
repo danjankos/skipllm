@@ -1,0 +1,23 @@
+{
+ "id": "transfer-0-2-bought",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 913,
+ "eos": true,
+ "text": "To find the total number of masks bought, we need to determine the number of masks required for the production that was canceled and the number of masks required for the remaining productions.\n\n**Step 1: Calculate the number of masks for the original production.**\n*   Number of productions: 3\n*   Number of scenes per production: 4\n*   Masks per scene: 2\n*   Total masks per production = $4 \\text{ scenes} \\times 2 \\text{ masks/scene} = 8 \\text{ masks}$.\n*   Total masks for 3 productions = $3 \\times 8 = 24 \\text{ masks}$.\n\n**Step 2: Calculate the number of masks for the canceled production.**\n*   The problem states that one production is canceled.\n*   Since the canceled production had the same structure as the others (4 scenes, 2 masks per scene), it required:\n*   Masks for canceled production = 8 masks.\n\n**Step 3: Calculate the total masks bought before any were sold.**\n*   Total bought = (Masks for original 3 productions) + (Masks for canceled production)\n*   Total bought = $24 + 8 = 32$.\n\nAlternatively, you can view it as:\n*   Total productions = 3 (including the canceled one).\n*   Total scenes = $3 \\times 4 = 12$.\n*   Total masks = $12 \\times 2 = 24$.\n*   Wait, the question asks \"How many masks were **bought** altogether... before any were sold?\".\n    *   The text says \"Iris buys props for 3 productions.\" This implies she purchased the full set for all 3.\n    *   \"One production is canceled.\" This means she bought the props for the canceled one as well, but then sold them.\n    *   So, the total purchase amount includes the canceled production.\n    *   Total masks purchased = (Masks for Prod 1) + (Masks for Prod 2) + (Masks for Prod 3).\n    *   Total masks = $8 + 8 + 8 = 24$.\n    *   *Correction on Step 3 logic above*: The question asks for the total bought *before* any were sold. The fact that one was canceled doesn't change the fact that she bought the props for that production. She bought 8 for the canceled one, 8 for the first, and 8 for the second.\n    *   Let's re-read carefully: \"Iris buys props for 3 productions... One production is canceled.\"\n    *   Does \"bought altogether\" mean the sum of masks for all 3 productions? Yes.\n    *   Calculation: $3 \\text{ productions} \\times 8 \\text{ masks/production} = 24 \\text{ masks}$.\n    *   The selling price information ($2 per mask) is irrelevant to the *total* number bought, only relevant if we were calculating profit or net value.\n\nLet's re-verify the logic.\n1.  **Original Purchase**: She buys for 3 productions.\n    *   Production 1: 4 scenes * 2 masks = 8 masks.\n    *   Production 2: 4 scenes * 2 masks = 8 masks.\n    *   Production 3: 4 scenes * 2 masks = 8 masks.\n    *   Total bought = $8 + 8 + 8 = 24$ masks.\n2.  **Cancellation**: One production is canceled. This means she sells the 8 masks from that specific production.\n3.  **Final Question**: \"How many masks were bought altogether in the original purchase, before any were sold?\"\n    *   This asks for the total quantity purchased before the sale event.\n    *   Total bought = 24.\n\nThe selling price ($2/mask) is extra information not needed to find the total quantity purchased.\n\nCalculation:\n$$3 \\text{ productions} \\times (4 \\text{ scenes/production} \\times 2 \\text{ masks/scene}) = 3 \\times 8 = 24$$\n\n#### 24",
+ "generated_ids_sha256": "1943eda7d6465702c07f20aa95debd544c57f181ccd3f9f1725ff7928684237a",
+ "arm": "new-matched-original",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "design_sha256": "8f2cf21c9aeafd167d5ca7566053871b81c9bb873b823e51c6b82ef52f7843b7",
+ "checkpoint_sha256": "46122874d974b43fd1e74cc1b7e1e971598815832cde17bcbb4fe299d2a96c78",
+ "question": "Iris buys props for 3 productions. Each production has 4 scenes and needs 2 masks per scene. She pays $4 per mask. One production is canceled. She sells all its masks for $2 per mask. How many masks were bought altogether in the original purchase, before any were sold?",
+ "predicted_counts": null
+}

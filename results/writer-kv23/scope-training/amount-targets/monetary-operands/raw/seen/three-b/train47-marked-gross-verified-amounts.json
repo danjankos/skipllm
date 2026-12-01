@@ -1,0 +1,22 @@
+{
+ "id": "train47-marked-gross-verified-amounts",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 779,
+ "eos": true,
+ "text": "To find the total amount paid to purchase the whole original order, we need to determine the number of bundles in the marked allocation and then calculate the total cost based on the purchase price per item.\n\n**Step 1: Calculate the total number of items in the original order.**\nThe problem states that each of the 6 offices received an allocation of 8 bundles, and each bundle holds 7 folders.\n$$ \\text{Total Items} = 6 \\text{ offices} \\times 8 \\text{ bundles/office} \\times 7 \\text{ items/bundle} $$\n$$ \\text{Total Items} = 336 \\text{ items} $$\n\n**Step 2: Determine the number of items in the marked allocation.**\nThe total purchase cost is given as $4368. The purchase price per item is $13.\nFirst, let's find the total number of items purchased by dividing the total cost by the purchase price per item:\n$$ \\text{Total Items Purchased} = \\frac{\\text{Total Cost}}{\\text{Purchase Price per Item}} $$\n$$ \\text{Total Items Purchased} = \\frac{4368}{13} = 336 \\text{ items} $$\n\nThis confirms our calculation in Step 1. Now, we need to find out how many items were in the *marked* allocation.\nThe problem states that \"Only its contents were sold\" and the resale price was $10 per item. The ledger records that the resale brought in $560.\nFirst, let's find the total number of items sold by dividing the resale revenue by the resale price per item:\n$$ \\text{Total Items Sold} = \\frac{\\text{Resale Revenue}}{\\text{Resale Price per Item}} $$\n$$ \\text{Total Items Sold} = \\frac{560}{10} = 56 \\text{ items} $$\n\nSince the marked allocation was the *only* one sold, the number of items in the marked allocation is equal to the number of items sold:\n$$ \\text{Items in Marked Allocation} = 56 \\text{ items} $$\n\n**Step 3: Calculate the number of items in the unmarked allocation.**\nSubtract the items in the marked allocation from the total items purchased:\n$$ \\text{Items in Unmarked Allocation} = \\text{Total Items} - \\text{Items in Marked Allocation} $$\n$$ \\text{Items in Unmarked Allocation} = 336 - 56 = 280 \\text{ items} $$\n\n**Step 4: Calculate the total cost of the original order.**\nThe purchase price per item is $13. We multiply the total number of items by this price.\n$$ \\text{Total Cost} = \\text{Total Items} \\times \\text{Purchase Price per Item} $$\n$$ \\text{Total Cost} = 336 \\times 13 $$\n$$ \\text{Total Cost} = 4368 $$\n\nAlternatively, we can calculate the cost of the marked allocation and subtract it from the total cost:\n*   Cost of marked allocation: $56 \\text{ items} \\times \\$13/\\text{item} = \\$728$\n*   Cost of unmarked allocation: $280 \\text{ items} \\times \\$13/\\text{item} = \\$3640$\n*   Total Cost: $728 + 3640 = 4368$\n\nBoth methods yield the same result.\n\n#### 4368",
+ "generated_ids_sha256": "6322c070653ab7662e83e9751525136b4d069130b0edb2a2cf5cdbfe2f34b013",
+ "arm": "three-b",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "local",
+ "panel": "seen",
+ "checkpoint_sha256": "2f055997553ad5e1ec53c3093cc3bd915c54ea8f7c4c8219ef9982642d2a2d38",
+ "design_sha256": "0289b920f8c404347f12c15515fec52b3e573e3d2253592c94568b33018c09d8"
+}

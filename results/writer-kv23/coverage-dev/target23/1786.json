@@ -1,0 +1,20 @@
+{
+ "id": 1786,
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 1073,
+ "eos": true,
+ "text": "To find the percentage chance Jerry gets 5 pieces of candy, we need to determine the total number of eggs, the number of purple eggs, and the number of blue eggs, then calculate the probability based on the candy distribution rules.\n\n### Step 1: Determine the Total Number of Eggs\nLet $T$ be the total number of Easter eggs.\nWe are given:\n- $\\frac{4}{5}$ of the eggs are blue.\n- $\\frac{1}{5}$ of the eggs are purple.\n\nThe sum of these fractions is:\n$$ \\frac{4}{5} + \\frac{1}{5} = \\frac{5}{5} = 1 $$\nThis means all eggs are accounted for by the blue and purple groups. Therefore, the total number of eggs $T$ can be represented as a multiple of 5. Let's assume the total number of eggs is $5k$ for some integer $k$.\n\n### Step 2: Calculate the Number of Purple and Blue Eggs\n- **Purple Eggs**: $\\frac{1}{5}$ of $5k = k$.\n- **Blue Eggs**: $\\frac{4}{5}$ of $5k = 4k$.\n\nSo, we have:\n- $k$ purple eggs.\n- $4k$ blue eggs.\n- Total eggs = $5k$.\n\n### Step 3: Calculate the Number of Pieces of Candy\nThe problem states:\n- **Purple Eggs**: Half have 5 pieces each, and 1/4 have 1 piece each.\n  - Purple eggs with 5 pieces: $\\frac{1}{2} \\times k = \\frac{k}{2}$.\n  - Purple eggs with 1 piece: $\\frac{1}{4} \\times k = \\frac{k}{4}$.\n  - Total purple eggs = $\\frac{k}{2} + \\frac{k}{4} = \\frac{2k + k}{4} = \\frac{3k}{4}$.\n  - *Note: For the number of eggs to be an integer, $k$ must be a multiple of 4. Let's set $k = 4$ to make the math clean.*\n\n- **Blue Eggs**: 1/4 have 5 pieces each, and the rest have 1 piece each.\n  - Blue eggs with 5 pieces: $\\frac{1}{4} \\times 4k = k$.\n  - Blue eggs with 1 piece: The remaining portion.\n    - Remaining portion = $1 - \\frac{1}{4} = \\frac{3}{4}$.\n    - Number of blue eggs with 1 piece = $\\frac{3}{4} \\times 4k = 3k$.\n  - Total blue eggs = $k + 3k = 4k$. (Matches our earlier calculation).\n\n**Total Pieces of Candy Calculation**:\n- From Purple eggs:\n  - $5$ pieces: $\\frac{k}{2}$\n  - $1$ piece: $\\frac{k}{4}$\n  - Total pieces = $\\frac{k}{2} + \\frac{k}{4} = \\frac{3k}{4}$.\n- From Blue eggs:\n  - $5$ pieces: $k$\n  - $1$ piece: $3k$\n  - Total pieces = $k + 3k = 4k$.\n\n**Total Pieces of Candy in the System**:\n$$ \\text{Total Pieces} = \\frac{3k}{4} + 4k = \\frac{3k + 16k}{4} = \\frac{19k}{4} $$\n\n### Step 4: Calculate the Probability\nJerry opens one egg at random. The probability of getting 5 pieces of candy is the ratio of the total number of 5-piece eggs to the total number of eggs.\n\n- **Total number of 5-piece eggs**:\n  - Purple: $\\frac{k}{2}$\n  - Blue: $k$\n  - Total 5-piece eggs = $\\frac{k}{2} + k = \\frac{3k}{2}$.\n\n- **Total number of eggs**:\n  - $5k$.\n\n- **Probability ($P$)**:\n  $$ P = \\frac{\\text{Total 5-piece eggs}}{\\text{Total eggs}} = \\frac{\\frac{3k}{2}}{5k} $$\n  $$ P = \\frac{3k}{2} \\times \\frac{1}{5k} $$\n  $$ P = \\frac{3}{10} $$\n\nThe $k$ cancels out, meaning the specific number of eggs doesn't change the probability.\n\n### Step 5: Convert to Percentage\nTo convert the probability to a percentage:\n$$ P\\% = \\frac{3}{10} \\times 100\\% = 30\\% $$\n\nThe percentage chance Jerry will get 5 pieces of candy is 30%.\n\n30",
+ "generated_ids_sha256": "9be6633e94f42f53634a0fd98e84dc8feb1814489025e216ca741b9ce28203d3",
+ "arm": "target23",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "writer_sha256": "ded91a11f7eeed70434510dd527d19aa4c4a494bcec5e938cf282d652a889d40",
+ "site": "diamond"
+}

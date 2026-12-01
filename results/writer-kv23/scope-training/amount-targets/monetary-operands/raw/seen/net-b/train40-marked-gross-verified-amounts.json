@@ -1,0 +1,22 @@
+{
+ "id": "train40-marked-gross-verified-amounts",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 609,
+ "eos": true,
+ "text": "To find the total amount paid to purchase the whole original order, we need to determine the cost of the items that were actually purchased and sold, and then add the cost of the item that was canceled.\n\n**Step 1: Calculate the cost of the original allocation.**\nThe problem states that the purchase price was $9 per item.\nThe ledger records that the entire inventory purchase cost $648.\nSince the purchase price is uniform ($9/item), we can find the total number of items purchased by dividing the total cost by the price per item:\n$$ \\text{Total Items} = \\frac{\\text{Total Cost}}{\\text{Price per Item}} = \\frac{648}{9} = 72 \\text{ items} $$\n\n**Step 2: Determine the number of items in the canceled allocation.**\nThe original order was for 6 shops. Each shop received an allocation of 2 cases holding 6 globes each.\n$$ \\text{Items per allocation} = 2 \\text{ cases} \\times 6 \\text{ items/case} = 12 \\text{ items} $$\nSince there were 6 shops:\n$$ \\text{Total Original Items} = 6 \\text{ shops} \\times 12 \\text{ items/shipment} = 72 \\text{ items} $$\nThis matches our calculation from Step 1.\n\nThe problem states that \"One allocation was canceled.\"\n$$ \\text{Canceled Items} = 12 \\text{ items} $$\n\n**Step 3: Calculate the cost of the canceled allocation.**\nThe purchase price was $9 per item.\n$$ \\text{Cost of Canceled Items} = 12 \\text{ items} \\times \\$9/\\text{item} = \\$108 $$\n\n**Step 4: Calculate the cost of the remaining items.**\nThe total cost of the inventory purchase was $648.\n$$ \\text{Cost of Remaining Items} = \\text{Total Cost} - \\text{Cost of Canceled Items} $$\n$$ \\text{Cost of Remaining Items} = 648 - 108 = 540 $$\n\n**Step 5: Calculate the total amount paid for the whole original order.**\nThe total amount paid is the sum of the cost of the canceled items and the cost of the remaining items.\n$$ \\text{Total Paid} = \\text{Cost of Canceled Items} + \\text{Cost of Remaining Items} $$\n$$ \\text{Total Paid} = 108 + 540 = 648 $$\n\nAlternatively, since the entire original order was purchased before the cancellation, the total amount paid is simply the total cost recorded for the inventory purchase.\n$$ \\text{Total Paid} = \\$648 $$\n\n#### 648",
+ "generated_ids_sha256": "3773e8b03855f395214d72e0d328c8b0be45f6d4b01bfe2370612d83bb717e9f",
+ "arm": "net-b",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "local",
+ "panel": "seen",
+ "checkpoint_sha256": "db41645e2133b1ebe42a310aff72324832898790b9ed066b9a6c60a13c8cbe80",
+ "design_sha256": "0289b920f8c404347f12c15515fec52b3e573e3d2253592c94568b33018c09d8"
+}

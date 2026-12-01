@@ -1,0 +1,28 @@
+{
+ "id": 4175,
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 572,
+ "eos": true,
+ "text": "To find the total number of snacks dropped, we need to calculate the number of drops for each of the three scenarios based on the number of people (30) and the given probabilities.\n\n**Step 1: Calculate the number of people purchasing a single snack.**\nSince 30 people have used the machine once each, the total number of purchases is:\n$$30 \\text{ people} \\times 1 \\text{ purchase/person} = 30 \\text{ purchases}$$\n\n**Step 2: Calculate the number of drops for the first scenario.**\nThe machine fails to drop a snack in 1 out of 6 cases.\n$$\\text{Drops}_1 = 30 \\times \\frac{1}{6} = 5 \\text{ drops}$$\n\n**Step 3: Calculate the number of drops for the second scenario.**\nThe machine accidentally drops two snacks in 1 out of 10 cases.\n$$\\text{Drops}_2 = 30 \\times \\frac{1}{10} = 3 \\text{ drops}$$\n\n**Step 4: Calculate the number of drops for the third scenario.**\nThe machine drops the purchased snack in the remaining cases.\nFirst, determine the probability of this success:\n$$\\text{Probability}_{\\text{success}} = 1 - \\left(\\frac{1}{6} + \\frac{1}{10}\\right)$$\nFind a common denominator for the fractions (which is 30):\n$$\\frac{1}{6} = \\frac{5}{30}$$\n$$\\frac{1}{10} = \\frac{3}{30}$$\n$$\\text{Probability}_{\\text{success}} = 1 - \\left(\\frac{5}{30} + \\frac{3}{30}\\right) = 1 - \\frac{8}{30} = \\frac{22}{30} = \\frac{11}{15}$$\n\nNow, calculate the number of drops for this scenario:\n$$\\text{Drops}_3 = 30 \\times \\frac{11}{15} = 2 \\times 11 = 22 \\text{ drops}$$\n\n**Step 5: Sum the total number of drops.**\n$$\\text{Total Drops} = \\text{Drops}_1 + \\text{Drops}_2 + \\text{Drops}_3$$\n$$\\text{Total Drops} = 5 + 3 + 22 = 30$$\n\nThe vending machine has dropped a total of 30 snacks.\n\n30",
+ "generated_ids_sha256": "7093b3614b9096fc2762e791d9c237e98c849ac4cb27694c0339e70ff611f0c8",
+ "bank_sources": {
+  "16": 16,
+  "17": 17,
+  "18": 18,
+  "19": 19,
+  "20": 20,
+  "21": 18,
+  "22": 20,
+  "23": 20
+ },
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "arm": "gdn21-18",
+ "depth": 24,
+ "site": "diamond"
+}

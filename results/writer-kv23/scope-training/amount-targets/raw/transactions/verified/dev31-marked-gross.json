@@ -1,0 +1,22 @@
+{
+ "id": "dev31-marked-gross",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 515,
+ "eos": true,
+ "text": "To find the original purchase invoice amount, we need to determine the total number of towels sold and the total revenue generated, then work backward to the cost per item.\n\n**Step 1: Calculate the total number of towels sold.**\nThe order set aside 8 cartons for each of the 4 hotels.\n$$ \\text{Total cartons} = 4 \\text{ hotels} \\times 8 \\text{ cartons/hotel} = 32 \\text{ cartons} $$\nEach carton contains 2 towels.\n$$ \\text{Total towels} = 32 \\text{ cartons} \\times 2 \\text{ towels/carton} = 64 \\text{ towels} $$\n\n**Step 2: Calculate the total revenue from resales.**\nEvery item with a star changed hands, meaning all 64 towels were sold.\nThe resale price was $5 per item.\n$$ \\text{Total Revenue} = 64 \\text{ towels} \\times \\$5/\\text{towel} = \\$320 $$\n\n**Step 3: Determine the number of items with a star.**\nThe problem states that \"Everything with a star changed hands; the seller retained everything else.\"\nThis implies that the seller kept the towels that did *not* have a star.\nLet $S$ be the number of items with a star.\nThe number of items without a star is $64 - S$.\nThe seller retained $64 - S$ items.\nThe seller sold $S$ items.\nWe know the total revenue is $320.\n$$ S \\times \\$5 = \\$320 $$\n$$ S = \\frac{320}{5} = 64 $$\nSo, all 64 towels had a star. Consequently, the seller retained 0 items.\n\n**Step 4: Calculate the original purchase invoice amount.**\nThe seller paid the original invoice amount for all 64 towels.\nLet $C$ be the cost per item (the value on the original invoice).\n$$ \\text{Total Cost} = 64 \\times C $$\nWe know the Total Cost equals the Total Revenue.\n$$ 64C = 320 $$\n$$ C = \\frac{320}{64} $$\n$$ C = 5 $$\n\nThe cost per item is $5.\n\n#### 5\n\n5",
+ "generated_ids_sha256": "bcbbeac4a0d55e09ed7b97c472beeaa99c884b0042f43a75ed6051dccb51035d",
+ "arm": "verified",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "transactions",
+ "checkpoint_sha256": "67eb7fcc6fcbf4d39246c744ee80755c66be91fdf3e2163a94d492fd98e45e14",
+ "design_sha256": "54840514bb4a335c6874bfc9513a81a0399d195b23d4e89d0a031e3a02e8e46a"
+}

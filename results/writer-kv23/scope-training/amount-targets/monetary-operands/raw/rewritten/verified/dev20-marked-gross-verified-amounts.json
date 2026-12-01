@@ -1,0 +1,22 @@
+{
+ "id": "dev20-marked-gross-verified-amounts",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 584,
+ "eos": true,
+ "text": "To find the total amount paid to purchase the whole original order, we need to determine the total number of items purchased and multiply that by the purchase price per item.\n\n**Step 1: Calculate the number of items in one allocation.**\nEach allocation consists of 8 trays, and each tray holds 4 cups.\n$$ \\text{Items per allocation} = 8 \\text{ trays} \\times 4 \\text{ cups/tray} = 32 \\text{ cups} $$\n\n**Step 2: Calculate the total number of items in the original order.**\nLuz ordered cups for 5 kiosks, and each received one allocation.\n$$ \\text{Total items} = 5 \\text{ kiosks} \\times 32 \\text{ items/kiosks} = 160 \\text{ items} $$\n\n**Step 3: Calculate the total cost of the original order.**\nThe purchase price was $7 per item.\n$$ \\text{Total Cost} = 160 \\text{ items} \\times \\$7/\\text{item} = \\$1120 $$\n\n**Verification using the ledger data:**\nThe problem states the ledger records the entire inventory purchase cost as $1120.\nThe problem states the resale brought in $96.\nThe problem states one allocation was marked, meaning 1/5 of the items were sold at the resale price ($3/item), and the remaining 4/5 were sold at the original price ($7/item).\n\nLet's verify the math:\n*   **Sold at $3/item (1/5 of 160 items):**\n    $$ 160 \\times \\frac{1}{5} = 32 \\text{ items} $$\n    $$ 32 \\times \\$3 = \\$96 $$\n    (This matches the \"resale brought in $96\" figure).\n\n*   **Sold at $7/item (4/5 of 160 items):**\n    $$ 160 \\times \\frac{4}{5} = 128 \\text{ items} $$\n    $$ 128 \\times \\$7 = \\$896 $$\n\n*   **Total Revenue:**\n    $$ \\$96 + \\$896 = \\$992 $$\n\n*   **Total Cost:**\n    $$ 160 \\times \\$7 = \\$1120 $$\n\nThe ledger records the purchase cost as $1120, which matches our calculation. The question asks for the total dollars paid to purchase the whole original order.\n\n$$ \\text{Total Cost} = 160 \\times 7 = 1120 $$\n\n#### 1120",
+ "generated_ids_sha256": "f09b878d8f7f3c6a4d24edec2b37e0b1bb640b03c57d44d86021d27be8ed7379",
+ "arm": "verified",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "local",
+ "panel": "rewritten",
+ "checkpoint_sha256": "67eb7fcc6fcbf4d39246c744ee80755c66be91fdf3e2163a94d492fd98e45e14",
+ "design_sha256": "0289b920f8c404347f12c15515fec52b3e573e3d2253592c94568b33018c09d8"
+}

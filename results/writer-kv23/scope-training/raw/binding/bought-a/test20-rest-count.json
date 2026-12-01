@@ -1,0 +1,22 @@
+{
+ "id": "test20-rest-count",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 710,
+ "eos": true,
+ "text": "To find the number of stools that went to the resale buyer, we need to determine the total number of stools in the original order, subtract the number of stools kept by the dealer, and then calculate the remaining amount.\n\n**Step 1: Calculate the total number of stools in the original order.**\n*   Number of warehouses: 5\n*   Pallets per warehouse: 8\n*   Stools per pallet: 7\n*   Total stools = $5 \\text{ warehouses} \\times 8 \\text{ pallets/warehouse} \\times 7 \\text{ stools/pallet}$\n*   Total stools = $5 \\times 56 = 280$ stools.\n\n**Step 2: Calculate the number of stools kept by the dealer.**\n*   The dealer paid $5 for every stool, so the total cost is $5 \\times 280 = \\$1400$.\n*   The dealer kept the stock from the **highlighted** warehouse.\n*   The problem states \"One warehouse was highlighted,\" implying that only **1** warehouse's stock was kept.\n*   Stools kept = $1 \\text{ warehouse} \\times 8 \\text{ pallets/warehouse} \\times 7 \\text{ stools/pallet} = 56$ stools.\n\n**Step 3: Calculate the number of stools sold to the resale buyer.**\n*   The dealer sold the remaining stock.\n*   Stools sold = Total stools - Stools kept\n*   Stools sold = $280 - 56 = 224$.\n\nAlternatively, you can calculate the number of stools per warehouse first:\n*   Stools per warehouse = $8 \\times 7 = 56$.\n*   Stools kept = $1 \\times 56 = 56$.\n*   Stools sold per warehouse = $56 - 56 = 0$.\n*   Total sold = $0 \\times 5 \\text{ warehouses} = 0$? Wait, let me re-read the logic.\n\n*Correction in Logic Check:*\nThe dealer bought **5** warehouses.\nThe dealer paid for **all** stools in the entire order.\nThe dealer kept the stock from **one** specific warehouse.\nThe resale buyer bought the **rest**.\n\nLet's re-calculate based on the \"per warehouse\" logic to ensure accuracy.\n*   Stools in one warehouse = $8 \\times 7 = 56$.\n*   Stools kept (from the highlighted warehouse) = $56$.\n*   Stools remaining in that warehouse = $56 - 56 = 0$.\n*   Stools remaining in the other 4 warehouses = $4 \\times 56 = 224$.\n*   Total sold = $0 + 224 = 224$.\n\nThe calculation holds. The dealer sold the stock from the 4 warehouses that were not highlighted.\n\n**Final Calculation:**\nTotal Stools = $5 \\times 8 \\times 7 = 280$\nStools Kept = $1 \\times 8 \\times 7 = 56$\nStools Sold = $280 - 56 = 224$\n\n#### 224",
+ "generated_ids_sha256": "8017bcc760bbacf9f1916bd073262e68498157ebd8b7eb5173cb2b7b5967bf47",
+ "arm": "bought-a",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "local",
+ "panel": "binding",
+ "checkpoint_sha256": "dceef33110ebbe77803983f3851e19ed96bfdac09ed01f31264d1967bc2fb63f",
+ "design_sha256": "d59d9dbf20a9edee44d14cd0d069e9c69c1cd7d5a13f2370cc98cbd9c1e57fc6"
+}

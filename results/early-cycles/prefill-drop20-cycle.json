@@ -1,0 +1,78 @@
+{
+  "format": "worked solution, last number after final #### or in response, EOS required",
+  "instruction": "Show your calculation briefly. End with #### followed by the final number.",
+  "max_new_tokens": 1024,
+  "questions": 4,
+  "prefill": "path",
+  "correct": {
+    "fixed": 3
+  },
+  "records": [
+    {
+      "id": "1054",
+      "gold": "2400",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Area of a square tile:**\n    * Side length of a tile = 1 ft\n    * Area of a square tile = $1 \\text{ ft} \\times 1 \\text{ ft} = 1 \\text{ sq ft}$\n\n2. **Number of tiles needed:**\n    * Total area of the kitchen floor = $200 \\text{ sq ft}$\n    * Number of tiles needed = $200 \\text{ sq ft} / 1 \\text{ sq ft/tile} = 200 \\text{ tiles}$\n\n3. **Total cost:**\n    * Cost per tile = $\\$12$\n    * Total cost = $200 \\text{ tiles} \\times \\$12/\\text{tile} = \\$2400$\n\n####2400",
+          "steps": 186,
+          "short_steps": 186,
+          "eos": true,
+          "parsed": "2400",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "86",
+      "gold": "22",
+      "modes": {
+        "fixed": {
+          "text": "Here is the step-by-step calculation:\n\n1. **Calculate the time the alarm rang for the second time:**\n   The first time it rang for 4 times, so the time it rang for 4 times is 4*3=12 times.\n   The second time it rang for 3 times as long as the first time, so it rang for 3*4=12 times.\n\n2. **Calculate the time the alarm rang for the third time:**\n   The time it rang for the second time was 12 times, so it rang for half as long as the second time, which is 12/2=6 times.\n\n3. **Calculate the total number of times the alarm rang:**\n   The total number of times the alarm rang is the sum of the times it rang for the first time, the second time, and the third time:\n   Total times = 4 + 12 + 6\n   Total times = 24\n\n####24",
+          "steps": 214,
+          "short_steps": 214,
+          "eos": true,
+          "parsed": "24",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "1233",
+      "gold": "81",
+      "modes": {
+        "fixed": {
+          "text": "Here is the step-by-step calculation:\n\n1. **Initial number of apples:** Walter bought 60 apples.\n2. **Apples eaten:** Walter ate 2/5*60 = 24 apples.\n3. **Remaining apples after eating:** $60 - 24 = 36$ apples.\n4. **Apples given to his sister:** 25% of the remaining apples, which is 25%*36 = 9 apples.\n5. **Apples remaining after giving his sister:** $36 - 9 = 27$ apples.\n6. **Apples sold to his uncle:** Walter sold the remaining apples to his uncle, which is 27 apples.\n7. **Total money he received from the uncle:** $27 apples * $3/uncle = $81.\n#### 81",
+          "steps": 190,
+          "short_steps": 190,
+          "eos": true,
+          "parsed": "81",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "156",
+      "gold": "1400",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation for the bananas needed for 2 months:\n\n1. **Calculate the monthly bananas needed for the baboons:**\n   Baboons need 100 bananas every month.\n   Baboons need 2 months for 2 months.\n   Baboons need $100 \\times 2 = 200$ bananas.\n\n2. **Calculate the bananas needed for the gorillas:**\n   Gorillas need 400 bananas every month.\n   Gorillas need $400 \\times 2 = 800$ bananas.\n\n3. **Calculate the bananas needed for the monkeys:**\n   Monkey need 200 bananas every month.\n   Monkey need $200 \\times 2 = 400$ bananas.\n\n4. **Calculate the total bananas needed:**\n   Total bananas needed = (Monkey need) + (Gorillas need) + (Baboons need)\n   Total bananas needed = $400 + 800 + 200 = 1400$ bananas.\n\n####1400",
+          "steps": 232,
+          "short_steps": 232,
+          "eos": true,
+          "parsed": "1400",
+          "correct": true
+        }
+      }
+    }
+  ],
+  "execution": {
+    "device": "cuda:0",
+    "workers": 1,
+    "torch": "2.12.0a0+git78258b9",
+    "gpu": "AMD Instinct MI250X / MI250",
+    "hip": "7.14.60850"
+  },
+  "strict_final_correct": {
+    "fixed": 3
+  }
+}

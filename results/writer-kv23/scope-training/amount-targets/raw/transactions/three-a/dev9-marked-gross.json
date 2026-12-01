@@ -1,0 +1,22 @@
+{
+ "id": "dev9-marked-gross",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 606,
+ "eos": true,
+ "text": "To find the total cost of the entire shipment, we need to determine the total number of items in the shipment and the cost per item.\n\n**Step 1: Calculate the total number of items in the shipment.**\n*   **Number of crews:** 7\n*   **Items per crew:** 6 pallets\n*   **Items per pallet:** 6 tiles\n*   **Total items per crew:** $6 \\text{ pallets} \\times 6 \\text{ tiles/pallet} = 36 \\text{ tiles}$\n*   **Total items in shipment:** $7 \\text{ crews} \\times 36 \\text{ tiles/crew} = 252 \\text{ tiles}$\n\n**Step 2: Calculate the cost of the unstarred stock.**\n*   **Total items:** 252\n*   **Items resold:** The problem states \"All the remaining stock was resold.\" This implies that the unstarred stock (which stayed in storage) was *not* resold.\n*   **Items resold:** $252 - 1 = 251$ (since there was exactly one starred allocation).\n*   **Cost per item:** $15\n*   **Cost of resold stock:** $251 \\times 15 = 3765$\n\n**Step 3: Calculate the cost of the starred stock.**\n*   **Total items:** 252\n*   **Items resold:** 251\n*   **Items remaining (unstarred):** 1\n*   **Cost per item:** $15\n*   **Cost of unstarred stock:** $1 \\times 15 = 15$\n\n**Step 4: Calculate the total cost of the shipment.**\nThe total cost is the sum of the cost of the resold stock and the cost of the unstarred stock.\n*   **Total Cost:** $3765 + 15 = 3780$\n\nAlternatively, you can calculate the total cost based on the number of items that *were* resold and the number of items that *were not* resold:\n*   Total Cost = (Cost of Resold Items) + (Cost of Unsold Items)\n*   Total Cost = $(251 \\times 15) + (1 \\times 15)$\n*   Total Cost = $251 \\times 15 + 15$\n*   Total Cost = $15 \\times (251 + 1)$\n*   Total Cost = $15 \\times 252$\n*   Total Cost = $3780$\n\nThe entire shipment cost $3780$ dollars before anything was resold.\n\n3780",
+ "generated_ids_sha256": "be23addb4c5f13043c6f69898d5510f67cdcdc84152d4ede8aa4c5b930777afd",
+ "arm": "three-a",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "transactions",
+ "checkpoint_sha256": "7ac23fa38fcbcb1f35b58b4bcec07ffe560d0e61f29f62db0e9fbc8157c9681d",
+ "design_sha256": "54840514bb4a335c6874bfc9513a81a0399d195b23d4e89d0a031e3a02e8e46a"
+}

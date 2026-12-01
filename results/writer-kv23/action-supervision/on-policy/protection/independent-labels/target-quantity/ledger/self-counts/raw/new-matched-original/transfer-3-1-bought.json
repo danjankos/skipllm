@@ -1,0 +1,23 @@
+{
+ "id": "transfer-3-1-bought",
+ "gpu": "AMD Radeon AI PRO R9700",
+ "steps": 910,
+ "eos": true,
+ "text": "To find the total number of bulbs bought in the original purchase, we need to calculate the number of bulbs for each garden and then sum them up.\n\n**Step 1: Calculate the number of bulbs for one garden.**\n*   Each garden has 6 beds.\n*   Each bed has 5 bulbs.\n*   Bulbs per garden = $6 \\text{ beds} \\times 5 \\text{ bulbs/bed} = 30 \\text{ bulbs}$.\n\n**Step 2: Calculate the number of bulbs for the original order.**\n*   The order covers 7 gardens.\n*   Total bulbs for 7 gardens = $7 \\text{ gardens} \\times 30 \\text{ bulbs/garden} = 210 \\text{ bulbs}$.\n\n**Step 3: Calculate the number of bulbs sold.**\n*   Leila sells the bulbs intended for the canceled garden.\n*   The canceled garden had 30 bulbs.\n*   She sells them at $4 per bulb.\n*   Total sold = $30 \\text{ bulbs} \\times \\$4/\\text{bulb} = 120 \\text{ bulbs}$.\n\n**Step 4: Calculate the total bulbs bought before any were sold.**\n*   Total bought = (Total bulbs for original order) - (Total bulbs sold)\n*   Total bought = $210 - 120 = 90$.\n\nAlternatively, you can think of it as:\n*   Total bulbs bought = (Bulbs for 7 gardens) - (Bulbs for 1 canceled garden)\n*   Total bulbs bought = $210 - 30 = 180$.\n*   Wait, let's re-read the question carefully: \"How many bulbs were bought altogether in the original purchase, before any were sold?\"\n*   The \"original purchase\" refers to the order of 7 gardens.\n*   The \"sold\" bulbs are the ones from the canceled garden.\n*   So, the number of bulbs *remaining* in the original purchase is the total for 7 gardens minus the total for the canceled garden.\n*   Total for 7 gardens = 210.\n*   Total for canceled garden = 30.\n*   Remaining bulbs = $210 - 30 = 180$.\n\nLet's re-verify the logic.\n1.  **Original Order**: 7 gardens $\\times$ 30 bulbs/garden = 210 bulbs.\n2.  **Sold**: The canceled garden's bulbs (30 bulbs) are sold.\n3.  **Question**: \"How many bulbs were bought altogether in the original purchase, before any were sold?\"\n    *   This phrasing is slightly ambiguous. Does it mean \"How many bulbs were in the original order?\" (which is 210) or \"How many bulbs were in the original order *after* the cancellation was processed?\"\n    *   Contextually, \"before any were sold\" usually implies the state of the inventory *after* the cancellation but *before* the sale transaction is finalized, or it asks for the count of bulbs that were part of the original order minus the ones sold.\n    *   If the question meant \"How many bulbs were in the original order?\", the answer would simply be 210. However, the mention of selling the canceled garden's bulbs suggests we need to account for that subtraction.\n    *   Let's interpret \"before any were sold\" as the quantity of bulbs remaining in the original order after the canceled garden's bulbs are removed from the stock.\n    *   Calculation: $210 \\text{ (total for 7 gardens)} - 30 \\text{ (sold from canceled garden)} = 180$.\n\nLet's double check the math.\n- 1 garden: 6 beds * 5 bulbs = 30 bulbs.\n- 7 gardens: 30 * 7 = 210 bulbs.\n- Canceled garden: 30 bulbs.\n- Sold: 30 bulbs.\n- Remaining in original purchase: 210 - 30 = 180.\n\nThe calculation holds.\n\n180",
+ "generated_ids_sha256": "bae68f46a26fac5a662cb8e87a0036d49d70f20aaf36c23548831e7ae3df2390",
+ "arm": "new-matched-original",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "x570",
+ "design_sha256": "8f2cf21c9aeafd167d5ca7566053871b81c9bb873b823e51c6b82ef52f7843b7",
+ "checkpoint_sha256": "46122874d974b43fd1e74cc1b7e1e971598815832cde17bcbb4fe299d2a96c78",
+ "question": "Leila pays $5 for each of the bulbs she orders. The order covers 7 gardens, each with 6 beds of 5 bulbs. One garden project is canceled. Leila sells the bulbs intended for that garden at $4 per bulb. How many bulbs were bought altogether in the original purchase, before any were sold?",
+ "predicted_counts": null
+}

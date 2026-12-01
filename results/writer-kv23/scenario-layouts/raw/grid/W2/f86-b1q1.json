@@ -1,0 +1,19 @@
+{
+ "id": "f86-b1q1",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 962,
+ "eos": true,
+ "text": "To find the number of roses left in the garden, we need to track the changes in the total number of roses.\n\n**Step 1: Determine the initial number of roses in the garden.**\nThe problem states that Jessica cut some more roses from her flower garden which had a total of 12 roses.\n*   Initial garden roses = 12\n\n**Step 2: Determine the number of roses cut from the garden.**\nThe problem states that Jessica cut \"some more roses\". However, the text does not specify the exact number of roses she cut.\n*   Let $x$ be the number of roses cut.\n*   The number of roses remaining in the garden = Initial garden roses - Roses cut\n*   Remaining in garden = $12 - x$\n\n**Step 3: Calculate the total number of roses in the vase.**\nThe problem states that there are now 21 roses in the vase.\n*   Total in vase = 21\n\n**Step 4: Calculate the number of roses in the vase before Jessica cut any.**\nJessica cut roses from the garden to put into the vase.\n*   Total in vase = (Roses in garden before cut) + (Roses cut from garden)\n*   We know the total in the vase is 21.\n*   We know the initial garden had 12 roses.\n*   Let $y$ be the number of roses in the vase before Jessica cut any.\n*   $y + x = 21$\n*   From Step 2, we know $x = 12 - (\\text{Roses left in garden})$.\n*   So, $y + (12 - \\text{Roses left in garden}) = 21$.\n*   $y = 21 - 12 + \\text{Roses left in garden} = 9 + \\text{Roses left in garden}$.\n\nThis approach is getting circular. Let's re-read carefully.\n\"There were 13 roses in the vase.\" (Initial state of the vase)\n\"Jessica cut some more roses from her flower garden which had a total of 12 roses.\" (Action: Garden had 12, she took some out).\n\"There are now 21 roses in the vase.\" (Final state of the vase).\n\nLet's break down the flow of roses:\n1.  **Start**: Vase has 13 roses. Garden has 12 roses.\n2.  **Action**: Jessica cuts roses from the garden. Let's say she cuts $k$ roses.\n    *   Roses in garden = $12 - k$.\n    *   Roses in vase = 13 (initially).\n3.  **Transfer**: She puts the $k$ roses from the garden into the vase.\n    *   Roses in vase = $13 + k$.\n4.  **Final State**: The problem states \"There are now 21 roses in the vase.\"\n    *   So, $13 + k = 21$.\n    *   Solving for $k$ (roses cut from garden): $k = 21 - 13 = 8$.\n\nSo, Jessica cut 8 roses from the garden.\nNow, calculate the number of roses left in the garden.\n*   Initial garden roses = 12.\n*   Roses cut from garden = 8.\n*   Roses left in garden = $12 - 8 = 4$.\n\nLet's double check the logic.\n- Vase starts with 13.\n- Garden has 12.\n- She cuts roses from the garden.\n- She puts them in the vase.\n- Final vase count is 21.\n- Difference between final and initial vase count is $21 - 13 = 8$.\n- This 8 represents the number of roses she moved from the garden to the vase.\n- Since the garden started with 12, and she moved 8, the remaining roses in the garden are $12 - 8 = 4$.\n\nThe calculation is straightforward:\n1.  Find the number of roses moved from garden to vase: $21 (\\text{final vase}) - 13 (\\text{initial vase}) = 8$.\n2.  Subtract the moved roses from the original garden total: $12 (\\text{original garden}) - 8 (\\text{moved}) = 4$.\n\n#### 4",
+ "generated_ids_sha256": "60b0d77d6e0cf9d9f9f8881614c4f6529843ddc8bc0402a49a92fd588c2e1cc7",
+ "arm": "W2",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  20
+ ],
+ "site": "diamond",
+ "panel": "grid",
+ "checkpoint_sha256": null,
+ "design_sha256": "90009742e89d249429285529b1b2989d02463227bde51ace6a4e26519d792bef"
+}

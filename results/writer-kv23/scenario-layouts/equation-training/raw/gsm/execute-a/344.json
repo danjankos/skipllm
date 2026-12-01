@@ -1,0 +1,22 @@
+{
+ "id": 344,
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 648,
+ "eos": true,
+ "text": "To find the initial number of marbles Archie started with, we can work backwards from the final amount he has left.\n\n**Step 1: Determine the number of marbles remaining after the sewer loss.**\nArchie has 20 marbles left. These 20 represent the remaining portion after he lost half of them down a sewer.\n*   Let $R$ be the remaining marbles (20).\n*   Let $S$ be the marbles lost in the sewer.\n*   The problem states he lost **half** of the remaining ones.\n*   Therefore, $R = S + \\frac{1}{2}S = \\frac{3}{2}S$.\n*   Alternatively, if he lost half, the remaining amount is half of the original remaining amount.\n    *   $20 = \\frac{1}{2} \\times (\\text{Marbles before sewer})$\n    *   $\\text{Marbles before sewer} = 20 \\times 2 = 40$.\n\nSo, before losing the marbles in the sewer, he had **40** marbles.\n\n**Step 2: Determine the number of marbles before the street loss.**\nNow we look at the state before the street loss. He had 40 marbles. He lost **60%** of them into the street.\n*   Let $I$ be the initial number of marbles.\n*   Let $L$ be the marbles lost in the street.\n*   The remaining amount is $I - L = 40$.\n*   We know that $L = 60\\%$ of $I$, or $L = 0.60I$.\n*   So, the equation is: $I - 0.60I = 40$.\n*   Simplifying the left side: $0.40I = 40$.\n*   Solving for $I$: $I = \\frac{40}{0.40}$.\n*   $I = \\frac{400}{4} = 100$.\n\nAlternatively, if he lost 60%, he kept 40% of the original amount.\n*   $40\\%$ of $I = 40$.\n*   $0.40I = 40$.\n*   $I = 100$.\n\n**Verification:**\n1.  Start with 100 marbles.\n2.  Lose 60% into the street: $100 \\times 0.60 = 60$ lost. Remaining: $100 - 60 = 40$.\n3.  Lose half of the remaining (40) down a sewer: $40 / 2 = 20$ lost. Remaining: $40 - 20 = 20$.\n4.  He has 20 left. This matches the problem statement.\n\n#### 100",
+ "generated_ids_sha256": "fc5a359a3a93f4c265cbc559ec2ab60c514d57ca2ff010045d11ff688dba4fd9",
+ "arm": "execute-a",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "local",
+ "panel": "gsm",
+ "checkpoint_sha256": "411da6b579d29b3a97b576ba46e37c7db24aa3c51c7b6a0cc3255c553860516e",
+ "design_sha256": "a7d9e90c1ea2f5592593491485f61384e04186c691aa2c9da560aa49ac7d77fb"
+}

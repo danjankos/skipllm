@@ -1,0 +1,106 @@
+{
+  "format": "worked solution, last number after final #### or in response, EOS required",
+  "instruction": "Show your calculation briefly. End with #### followed by the final number.",
+  "max_new_tokens": 1024,
+  "questions": 6,
+  "prefill": "native",
+  "correct": {
+    "fixed": 2
+  },
+  "records": [
+    {
+      "id": "430",
+      "gold": "132",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Calculate the total cost of the items:**\n   *   Pot and pans: $120.00\n   *   Mixing bowls: $20.00\n   *   Utas: $5.00 each * 5 utensils = $25.00\n   Total cost: $120.00 + $20.00 + $25.00 = $370.00\n\n2. **Calculate the discount:**\n   *   Discount: $370.00 * 20% = $74.00\n\n3. **Calculate the final price:**\n   *   Final price: $370.00 - $74.00 = $306.00\n\n####306.00",
+          "steps": 183,
+          "short_steps": 183,
+          "eos": true,
+          "parsed": "306.00",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "305",
+      "gold": "4",
+      "modes": {
+        "fixed": {
+          "text": "He beat 80% of the people.\nSo he lost to 100% - 80% = 20% of the people.\nHe beat 20 people because 20 x .8 = 16 people.\nHe lost to 20 people because 20 x .1 = 2 people.\n#### 2",
+          "steps": 79,
+          "short_steps": 79,
+          "eos": true,
+          "parsed": "2",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "172",
+      "gold": "51",
+      "modes": {
+        "fixed": {
+          "text": "Here is the step-by-step calculation:\n\n1. **Sally Thirtytwo's age:** 8 years old.\n2. **Sally Four's age:** Sally Four is the same age as Sally Thirtytwo, so Sally Four's age is 8 years old.\n3. **Granny Red's age:** Granny Red is two times as old as Sally Four, so Granny Red's age is $2 \\times 8 = 16$ years old.\n4. **Sally Two's age:** Granny Red is two times as old as Sally Two, so Sally Two's age is $16 / 2 = 8$ years old.\n5. **Total age:** Sally Four's age + Granny Red's age + Sally Two's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's",
+          "steps": 1024,
+          "short_steps": 1024,
+          "eos": false,
+          "parsed": "5",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "1225",
+      "gold": "3",
+      "modes": {
+        "fixed": {
+          "text": "Let $c$ be the number of cupcakes Carly made.\nCarly made 2 less than three times as many brownies as cupcakes.\nThree times as many brownies as cupcakes is $3c$.\n2 less than three times as many brownies as cupcakes is $3c - 2$.\nThe total number of cupcakes and brownies is $c + 3c - 2 = 4c - 2$.\nThe number of cupcakes and brownies are 5 people $\\times$ 2 treats/person = 10 treats.\nThe total number of cupcakes and brownies is 10.\n$4c - 2 = 10$\n$4c = 10 + 2$\n$4c = 12$\n$c = 12 / 4 = 3$ cupcakes.\n#### 3",
+          "steps": 178,
+          "short_steps": 178,
+          "eos": true,
+          "parsed": "3",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "312",
+      "gold": "32",
+      "modes": {
+        "fixed": {
+          "text": "Here is the step-by-step calculation:\n\n1. **Jane's age:** Jane is 30 - 3 = 27 years old.\n2. ** Trent's age:** Trent is 27 + 5 = 32 years old.\n####32",
+          "steps": 63,
+          "short_steps": 63,
+          "eos": true,
+          "parsed": "32",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "829",
+      "gold": "14000",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Week 1:** Production = 50,000 bars\n2. ** Week 2:** Production = $\\frac{1}{2} \\times 50,000 = 25,000$ bars\n3. ** Week 3:** Production = $3 \\times 50,000 = 15,000$ bars\n4. **Week 4:** Production = 50,000 - 25,000 + 15,000 = 7,000 bars\n*\n\n####7000",
+          "steps": 140,
+          "short_steps": 140,
+          "eos": true,
+          "parsed": "7000",
+          "correct": false
+        }
+      }
+    }
+  ],
+  "execution": {
+    "device": "cuda:0",
+    "workers": 1,
+    "torch": "2.12.0a0+git78258b9",
+    "gpu": "AMD Instinct MI250X / MI250",
+    "hip": "7.14.60850"
+  },
+  "strict_final_correct": {
+    "fixed": 2
+  }
+}

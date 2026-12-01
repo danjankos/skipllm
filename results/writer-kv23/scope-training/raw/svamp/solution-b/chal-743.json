@@ -1,0 +1,22 @@
+{
+ "id": "chal-743",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 506,
+ "eos": true,
+ "text": "To find the number of apples the tree had to begin with, we can work backward from the final count or set up an algebraic equation.\n\n**Method 1: Working Backward**\n1.  **Current Count:** The tree has 6 apples *after* the new ones grew.\n2.  **Subtract New Apples:** We need to remove the 2 apples that grew on the tree to get back to the state before they grew.\n    $$6 - 2 = 4$$\n3.  **Subtract Picked Apples:** Rachel picked 7 apples from the tree. We need to remove these to get back to the very beginning.\n    $$4 - 7 = -3$$\n\n*Wait, this result is negative, which implies a logical error in the interpretation of the sequence. Let's re-read the problem carefully.*\n\n\"Rachel picked 7 apples... Thereafter 2 new apples grew... Now the tree has 6 apples still on it.\"\n\nLet's re-evaluate the order of events:\n1.  **Start:** Let $x$ be the initial number of apples.\n2.  **Action 1:** Rachel picks 7 apples.\n    *   Remaining apples: $x - 7$.\n3.  **Action 2:** 2 new apples grow.\n    *   Current apples: $(x - 7) + 2 = x - 5$.\n4.  **Final State:** The tree has 6 apples.\n    *   Equation: $x - 5 = 6$.\n\nSolving for $x$:\n$$x = 6 + 5$$\n$$x = 11$$\n\nLet's verify this scenario:\n*   Start with 11 apples.\n*   Rachel picks 7: $11 - 7 = 4$ apples left.\n*   2 new apples grow: $4 + 2 = 6$ apples.\n*   Final count is 6. This matches the problem statement.\n\n**Method 2: Algebraic Equation**\nLet $x$ be the initial number of apples.\n$$x - 7 + 2 = 6$$\n$$x - 5 = 6$$\n$$x = 6 + 5$$\n$$x = 11$$\n\nThe tree started with 11 apples.\n\n11",
+ "generated_ids_sha256": "70195f7869f6699041cfdf2221fcedb395a4455dff607befaeadde59e68fc23d",
+ "arm": "solution-b",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "svamp",
+ "checkpoint_sha256": "d9acbf8320e9fc2b2f60121175b38d71911122ea1d8c98985da5f3decf4d70bd",
+ "design_sha256": "d59d9dbf20a9edee44d14cd0d069e9c69c1cd7d5a13f2370cc98cbd9c1e57fc6"
+}

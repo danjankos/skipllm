@@ -1,0 +1,22 @@
+{
+ "id": 7235,
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 733,
+ "eos": true,
+ "text": "To solve this problem, we need to determine the ages of all three individuals relative to a common starting point and then calculate the future age of Charlie when the specific condition is met.\n\n### Step 1: Define Variables and Establish Relationships\n\nLet $C$ be Charlie's current age.\nLet $B$ be Bobby's current age.\nLet $J$ be Jenny's current age.\n\nFrom the problem statement, we have two equations:\n1.  \"Jenny is older than Charlie by five years\": $J = C + 5$\n2.  \"Charlie is older than Bobby by three years\": $C = B + 3$\n\nFrom equation (2), we can express Bobby's age in terms of Charlie's:\n$$B = C - 3$$\n\n### Step 2: Determine the Condition for the Future\n\nThe question asks: \"How old will Charlie be when Jenny becomes twice as old as Bobby?\"\n\nLet $t$ be the number of years from now until this condition is met.\nAt time $t$:\n*   Jenny's age will be $J + t$\n*   Bobby's age will be $B + t$\n*   Charlie's age will be $C + t$\n\nThe condition is:\n$$J + t = 2(B + t)$$\n\n### Step 3: Solve for $t$\n\nSubstitute the expressions for $J$ and $B$ in terms of $C$ into the condition equation:\n$$ (C + 5) + t = 2((C - 3) + t) $$\n\nExpand the right side:\n$$ C + 5 + t = 2(C - 3) + 2t $$\n$$ C + 5 + t = 2C - 6 + 2t $$\n\nRearrange the terms to solve for $t$:\nSubtract $C$ from both sides:\n$$ 5 + t = C - 6 + 2t $$\n\nSubtract $t$ from both sides:\n$$ 5 = C - 6 + t $$\n\nAdd 6 to both sides:\n$$ 11 = C + t $$\n\nSo, the age of Charlie at that time will be $11$.\n\n### Step 4: Verify the Calculation\n\nLet's test this with a specific age for Charlie to ensure the logic holds.\n*   If Charlie is **11** years old:\n    *   Jenny is $11 + 5 = 16$ years old.\n    *   Bobby is $11 - 3 = 8$ years old.\n*   We need to find $t$ such that Jenny becomes twice as old as Bobby.\n    *   Current ratio: $16 / 8 = 2$.\n    *   Since the ratio is already 2, **$t = 0$**.\n*   If $t = 0$, Charlie's age is $11 + 0 = 11$.\n*   At $t=0$, Jenny is 16 and Bobby is 8. $16 = 2 \\times 8$. The condition is met.\n\nThe calculation holds true regardless of the specific starting age of Charlie, as the relative difference ($J-B = 13$) and the target ratio ($2:1$) determine the time point uniquely.\n\nThe age of Charlie at that time is 11.\n\n#### 11",
+ "generated_ids_sha256": "f1ab7dcbeb3a271f7ed8946a47238f760c6dc9ed47a089dce57d593d8f7b3dc5",
+ "arm": "sold-b",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "gsm-repeat",
+ "checkpoint_sha256": "1e7af6baf604d92753e50be8177d4bafc2a5f26634e55816044ab9bb9ff7649e",
+ "design_sha256": "d59d9dbf20a9edee44d14cd0d069e9c69c1cd7d5a13f2370cc98cbd9c1e57fc6"
+}

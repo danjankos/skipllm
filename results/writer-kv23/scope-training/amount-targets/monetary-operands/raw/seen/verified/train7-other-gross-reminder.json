@@ -1,0 +1,22 @@
+{
+ "id": "train7-other-gross-reminder",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 379,
+ "eos": true,
+ "text": "To determine the total amount paid to purchase the original order, we need to calculate the cost of the goods based on the allocation and the purchase price per item.\n\n**Step 1: Calculate the total number of items in the original order.**\n*   Number of offices: 5\n*   Items per bundle: 3\n*   Bundles per office: 6\n*   Total items = $5 \\text{ offices} \\times 6 \\text{ bundles/office} \\times 3 \\text{ items/bundle}$\n*   Total items = $90 \\text{ items}$\n\n**Step 2: Calculate the total cost of the original order.**\n*   Purchase price per item: $9\n*   Total cost = $90 \\text{ items} \\times \\$9/\\text{item}$\n*   Total cost = $\\$810$\n\n**Step 3: Verify the ledger entries (Logical Check).**\nThe problem states that \"All goods apart from those belonging to a single allocation went to another buyer.\"\n*   This implies that the 5 offices are treated as a single allocation group for the purpose of the ledger entry regarding the *original* purchase.\n*   The ledger records the resale receipt (sales) and the inventory purchase (cost).\n*   The question asks for the amount paid to purchase the *whole original order*. This refers to the cost of the goods that were sold to the 5 offices.\n*   Since the resale price ($5) is irrelevant to the *purchase* cost, we only need to calculate the cost of the 90 items.\n\nCalculation:\n$$90 \\times 9 = 810$$\n\nThe total amount paid to purchase the whole original order is $810.\n\n810",
+ "generated_ids_sha256": "61e39b7e571876022db2e513ab039716f7bd5bcc4154cdc3e9bd77d828181e75",
+ "arm": "verified",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "seen",
+ "checkpoint_sha256": "67eb7fcc6fcbf4d39246c744ee80755c66be91fdf3e2163a94d492fd98e45e14",
+ "design_sha256": "0289b920f8c404347f12c15515fec52b3e573e3d2253592c94568b33018c09d8"
+}

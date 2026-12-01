@@ -1,0 +1,22 @@
+{
+ "id": 5418,
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 545,
+ "eos": true,
+ "text": "To solve this problem, we need to work backwards from the current number of zombies to find the specific day when the population was less than 50.\n\n**1. Define the Variables and Formula**\n*   Let $N$ be the number of zombies on a given day.\n*   Let $D$ be the number of days ago from today.\n*   The problem states that the number of zombies doubles every day. This means if today has $N$ zombies, the number of zombies on the previous day ($D$ days ago) was half of $N$.\n*   Formula: $N_{current} = N_{previous} \\times 2$\n*   Rearranging for the previous day: $N_{previous} = \\frac{N_{current}}{2}$\n\n**2. Determine the Current Number of Zombies**\nThe problem states there are currently **480** zombies.\n\n**3. Work Backwards Day by Day**\nWe need to find the day when the number of zombies was **less than 50**. Let's calculate the number of zombies for each day going back from today.\n\n*   **Today (Day 0):** 480 zombies\n*   **Yesterday (Day -1):** $480 / 2 = 240$ zombies\n*   **Two Days Ago (Day -2):** $240 / 2 = 120$ zombies\n*   **Three Days Ago (Day -3):** $120 / 2 = 60$ zombies\n*   **Four Days Ago (Day -4):** $60 / 2 = 30$ zombies\n\n**4. Analyze the Results**\n*   On **Three Days Ago**, there were 60 zombies. This is **greater than or equal to** 50.\n*   On **Four Days Ago**, there were 30 zombies. This is **less than 50**.\n\nThe question asks for the number of days ago when there were *less than 50* zombies. Based on the calculation, this condition is met exactly 4 days ago.\n\n**Calculation Summary:**\n1.  Current: 480\n2.  1 day ago: 240\n3.  2 days ago: 120\n4.  3 days ago: 60\n5.  4 days ago: 30 (Condition met: $30 < 50$)\n\nThe number of days ago is 4.\n\n#### 4",
+ "generated_ids_sha256": "44b114516bc85cf851dc5b34d435f174fa16e283de4b64bb1099a806017d6125",
+ "bank": 21,
+ "query_source": 18,
+ "state_source": 18,
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "projection": "split",
+ "arm": "split-18-18",
+ "depth": 24,
+ "site": "diamond"
+}

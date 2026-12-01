@@ -1,0 +1,20 @@
+{
+ "id": 766,
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 471,
+ "eos": true,
+ "text": "To find the number of meals that are neither kosher nor vegan, we can use the principle of inclusion-exclusion for sets.\n\n**1. Identify the given values:**\n*   Total number of clients ($N$) = 30\n*   Number of clients needing vegan meals ($V$) = 7\n*   Number of clients needing kosher meals ($K$) = 8\n*   Number of clients needing both vegan and kosher meals ($V \\cap K$) = 3\n\n**2. Determine the number of clients needing at least one of the meals:**\nFirst, we calculate the number of clients who need either vegan or kosher meals (or both). We use the formula:\n$$|V \\cup K| = |V| + |K| - |V \\cap K|$$\n\nSubstituting the values:\n$$|V \\cup K| = 7 + 8 - 3$$\n$$|V \\cup K| = 15 - 3$$\n$$|V \\cup K| = 12$$\n\nSo, 12 clients need at least one of the specific meal types.\n\n**3. Calculate the number of clients needing neither:**\nThe total number of clients is the sum of those who need at least one meal, those who need neither, and those who need both (though the intersection is already handled in the union calculation).\nLet $N$ be the total clients, $|V \\cup K|$ be the union, and $N_{neither}$ be the number needing neither.\n$$N = |V \\cup K| + N_{neither}$$\n\nRearranging to solve for $N_{neither}$:\n$$N_{neither} = N - |V \\cup K|$$\n$$N_{neither} = 30 - 12$$\n$$N_{neither} = 18$$\n\n**Calculation Summary:**\n*   Total clients: 30\n*   Clients needing Vegan or Kosher (Venn Diagram Union): $7 + 8 - 3 = 12$\n*   Clients needing Neither: $30 - 12 = 18$\n\n#### 18",
+ "generated_ids_sha256": "1145c7fb3c1f60a53a9f8738cfec38cc0406bb26aedf67b595477b27ca651d83",
+ "arm": "uniform",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "local",
+ "checkpoint_sha256": "2b3be8e2f091312f5d95ce627afcde4846e9e63dfcfd73e8cebe263973367374"
+}

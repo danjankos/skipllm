@@ -1,0 +1,19 @@
+{
+ "id": 415,
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 1024,
+ "eos": false,
+ "text": "Let $J_a, J_s, J_t, J_s, J_s, J_s$ be the number of apples gathered by Joanne and her sister from the tallest, shortest, and average trees, respectively.\n\n**1. Define the variables for Joanne's gathering:**\n*   Let $x$ be the number of apples Joanne gathered from the tallest trees.\n*   The problem states she gathered half this amount from the shortest trees: $0.5x$.\n*   She gathered more apples from the average trees. Let this amount be $y$.\n*   Total for Joanne: $J = x + 0.5x + y = 1.5x + y$.\n\n**2. Define the variables for the sister's gathering:**\n*   The sister gathers twice as many apples from the tallest trees as Joanne: $2x$.\n*   The sister gathers 3 times as many apples from the shortest trees as Joanne: $3(0.5x) = 1.5x$.\n*   The sister gathers 0 apples from the average trees.\n*   Total for Sister: $S = 2x + 1.5x + 0 = 3.5x$.\n\n**3. Set up the equation for the total combined harvest:**\nThe problem states the combined total is 500 apples.\n$$J + S = 500$$\nSubstitute the expressions in terms of $x$:\n$$(1.5x + y) + 3.5x = 500$$\nCombine the $x$ terms:\n$$5.0x + y = 500$$\nFrom this, we can express $y$ as:\n$$y = 500 - 5x$$\n\n**4. Analyze the constraints to find $x$:**\n*   $x$ must be a positive integer (you can't gather 0.5 apples of an apple).\n*   $y$ must be a positive integer (you can't gather a fraction of an apple).\n*   Since $y = 500 - 5x$, for $y$ to be an integer, $500 - 5x$ must be an integer. Since 500 and 5 are integers, $x$ must be an integer. This is already satisfied.\n*   For $y > 0$:\n    $$500 - 5x > 0$$\n    $$500 > 5x$$\n    $$100 > x$$\n    So, $x$ can be any integer from 1 to 99.\n\n**5. Re-read the problem for hidden constraints:**\nThe problem asks \"how many apples did Joanne gather from the average trees?\". The result depends on the specific value of $x$.\nLet's re-read carefully: \"Joanne gathers 30 apples from the tallest trees\".\nAh, I missed that specific number in the first sentence.\n\"Joanne gathers 30 apples from the tallest trees\".\nSo, $x = 30$.\n\n**6. Calculate the values:**\n*   $x = 30$ (Joanne from tallest)\n*   Sister from tallest = $2 \\times 30 = 60$\n*   Joanne from shortest = $0.5 \\times 30 = 15$\n*   Sister from shortest = $3 \\times 15 = 45$\n*   Sister from average = 0\n*   Sister Total = $60 + 45 = 105$\n*   Sister from tallest + shortest = 105.\n*   Joanne from tallest + shortest = $30 + 15 = 45$.\n*   Sister gathers 3 times as many from shortest as Joanne ($45 \\times 3 = 135$). Wait, let's re-calculate sister's shortest.\n    *   Joanne shortest = 15.\n    *   Sister shortest = $3 \\times 15 = 45$. Correct.\n    *   Sister total = $60 (\\text{tallest}) + 45 (\\text{shortest}) + 0 (\\text{average}) = 105$.\n*   Total combined = 500.\n*   Therefore, Joanne's average trees harvest ($y$) = Total - (Sister's total)\n    *   $y = 500 - 105 = 395$.\n\nLet's double check the logic.\nJoanne:\n- Tallest: 30\n- Shortest: $30 / 2 = 15$\n- Average: $y$",
+ "generated_ids_sha256": "7f4235130d8d3a3c543b1621e312b722cff083aba7b25979f9f9d403408a2246",
+ "arm": "k23",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond"
+}

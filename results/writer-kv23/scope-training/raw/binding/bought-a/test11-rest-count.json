@@ -1,0 +1,22 @@
+{
+ "id": "test11-rest-count",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 506,
+ "eos": true,
+ "text": "To find the number of gears that went to the resale buyer, we need to determine the total number of gears ordered, subtract the gears kept by the highlighted workshop, and then calculate the remaining amount.\n\n**Step 1: Calculate the total number of gears ordered.**\nThe problem states that each of the 8 workshops was assigned 4 bins of 6 gears each.\n*   Gears per workshop = $4 \\text{ bins} \\times 6 \\text{ gears/bin} = 24 \\text{ gears}$.\n*   Total workshops = 8.\n*   Total gears ordered = $8 \\text{ workshops} \\times 24 \\text{ gears/workshop} = 192 \\text{ gears}$.\n\n**Step 2: Calculate the total cost of the gears.**\nThe dealer paid $14 for every gear in the entire order.\n*   Total cost = $192 \\text{ gears} \\times \\$14/\\text{gear} = \\$2,688$.\n\n**Step 3: Calculate the number of gears kept by the highlighted workshop.**\nThe highlighted workshop kept its stock. We need to determine how many gears this workshop received.\n*   The problem states the dealer paid $14 for *every* gear in the *entire order*. This implies the highlighted workshop was part of the 8 workshops that received gear.\n*   Therefore, the highlighted workshop also received 24 gears.\n*   Gears kept = 24.\n\n**Step 4: Calculate the number of gears supplied to the resale buyer.**\nThe resale buyer received the gears from the other workshops.\n*   Resale gears = Total gears ordered - Gears kept\n*   Resale gears = $192 - 24 = 168$.\n\n**Alternative Calculation Method (Verification):**\n1.  **Gears per workshop**: 24.\n2.  **Gears per workshop sold**: $24 - 24 = 0$ (The highlighted workshop kept all its stock).\n3.  **Number of workshops sold**: $8 - 1 = 7$.\n4.  **Total gears sold**: $7 \\text{ workshops} \\times 24 \\text{ gears/workshop} = 168$.\n\nBoth methods yield the same result.\n\n#### 168",
+ "generated_ids_sha256": "ef33952da868e784fa19aec28b6ffce3ea74ff913329fd088b723f6beb49d2a4",
+ "arm": "bought-a",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "local",
+ "panel": "binding",
+ "checkpoint_sha256": "dceef33110ebbe77803983f3851e19ed96bfdac09ed01f31264d1967bc2fb63f",
+ "design_sha256": "d59d9dbf20a9edee44d14cd0d069e9c69c1cd7d5a13f2370cc98cbd9c1e57fc6"
+}

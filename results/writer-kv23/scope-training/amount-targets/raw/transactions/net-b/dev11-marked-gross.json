@@ -1,0 +1,22 @@
+{
+ "id": "dev11-marked-gross",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 806,
+ "eos": true,
+ "text": "To find the original purchase invoice amount, we need to determine the total cost of the bulbs based on the sales and profits described.\n\n**Step 1: Calculate the total number of bulbs.**\nThe order set aside 4 sacks for each of the 8 gardens.\nNumber of sacks = $4 \\times 8 = 32$ sacks.\nBulbs per sack = 6.\nTotal bulbs = $32 \\times 6 = 192$ bulbs.\n\n**Step 2: Determine the number of items sold.**\nThe problem states that \"Everything with a star changed hands.\"\nThis implies that the seller sold the bulbs that had the star.\nThe problem does not specify how many items had a star, but it implies that the *entire* inventory of bulbs with stars was sold.\nHowever, let's re-read carefully: \"On the delivery list, one of the allocations had a star. Everything with a star changed hands; the seller retained everything else.\"\nThis phrasing suggests that the specific allocation containing the star was the one sold.\nLet $N$ be the number of items with a star.\nThe seller sold $N$ items.\nThe seller kept $192 - N$ items.\n\n**Step 3: Analyze the profit to find the cost per item.**\nThe seller resold each item for $4.\nThe original cost was $15 per item.\nProfit per item = Selling Price - Cost Price\nProfit per item = $4 - $15 = -$11.\n\nThe seller made a loss of $11 on every item they sold.\nTotal Profit = (Number of items sold) $\\times$ (Profit per item)\nTotal Profit = $N \\times (-11) = -11N$.\n\n**Step 4: Relate the profit to the invoice amount.**\nLet $P$ be the total invoice amount (Total Cost).\n$P = 192 \\times 15 = 2880$.\nThe total revenue from selling the sold items is $4 \\times N$.\nThe total revenue from the retained items is $0$ (since they were not sold).\nTotal Revenue = $4N$.\n\nThe relationship between Total Cost, Total Revenue, and Profit is:\nTotal Revenue = Total Cost + Total Profit\n$4N = 2880 - 11N$\n\n**Step 5: Solve for $N$ (the number of items with a star).**\n$4N + 11N = 2880$\n$15N = 2880$\n$N = \\frac{2880}{15}$\n$N = 192$\n\nSo, all 192 items had a star. This means the entire inventory was sold.\n\n**Step 6: Calculate the original invoice amount.**\nThe invoice amount is the total cost of the bulbs.\nInvoice Amount = Total Cost\nInvoice Amount = $15 \\times 192$\nInvoice Amount = $2880$\n\nAlternatively, using the revenue equation:\nTotal Revenue = $4 \\times 192 = 768$.\nTotal Cost = Total Revenue - Total Profit\nTotal Cost = $768 - (192 \\times -11)$\nTotal Cost = $768 - (-2112)$\nTotal Cost = $768 + 2112 = 2880$.\n\nThe calculation holds up. The fact that the seller made a loss on every single item sold confirms that the entire stock was sold, and the invoice amount is simply the total cost of that stock.\n\nOriginal Purchase Invoice Amount = $2880$.\n\n#### 2880",
+ "generated_ids_sha256": "95205aadd859d6dcce625b1d7baa0d4e5a7a50492327baba079f62db2d863509",
+ "arm": "net-b",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "local",
+ "panel": "transactions",
+ "checkpoint_sha256": "db41645e2133b1ebe42a310aff72324832898790b9ed066b9a6c60a13c8cbe80",
+ "design_sha256": "54840514bb4a335c6874bfc9513a81a0399d195b23d4e89d0a031e3a02e8e46a"
+}

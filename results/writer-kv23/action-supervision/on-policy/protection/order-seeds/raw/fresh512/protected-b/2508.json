@@ -1,0 +1,22 @@
+{
+ "id": 2508,
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 483,
+ "eos": true,
+ "text": "To find the total number of employees laid off across all three rounds, we need to calculate the number of people removed in each round sequentially, as the number of remaining employees decreases after each round.\n\n**Round 1:**\n*   **Initial employees:** 1000\n*   **Percentage laid off:** 10%\n*   **Calculation:** $1000 \\times 0.10 = 100$\n*   **Employees remaining:** $1000 - 100 = 900$\n\n**Round 2:**\n*   **Current employees:** 900\n*   **Percentage laid off:** 10%\n*   **Calculation:** $900 \\times 0.10 = 90$\n*   **Employees remaining:** $900 - 90 = 810$\n\n**Round 3:**\n*   **Current employees:** 810\n*   **Percentage laid off:** 10%\n*   **Calculation:** $810 \\times 0.10 = 81$\n*   **Employees remaining:** $810 - 81 = 729$\n\n**Total Employees Laid Off:**\nTo find the total, we sum the number of people laid off in each round:\n$$100 + 90 + 81 = 271$$\n\nAlternatively, this can be viewed as a geometric series where the first term $a = 1000 \\times 0.10 = 100$ and the common ratio $r = 0.9$. The sum of the first $n$ terms is $S_n = a \\times \\frac{1-r^n}{1-r}$.\n$$S_3 = 100 \\times \\frac{1 - 0.9^3}{1 - 0.9} = 100 \\times \\frac{1 - 0.729}{0.1} = 100 \\times \\frac{0.271}{0.1} = 100 \\times 2.71 = 271$$\n\n#### 271",
+ "generated_ids_sha256": "4895384fb60ae47c1b94f9c9bbfd7c684f067c54e2d2cf6b9e580724fe4af1f0",
+ "arm": "protected-b",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "local",
+ "panel": "fresh512",
+ "checkpoint_sha256": "522d4a8b88237f2e9702743f6ff47f94091a8af7a3642f155bc755d509ee9c71",
+ "design_sha256": "80b1cec37399a1fc019fd5d3526bd1982228d5a015a997fd190dc50e86d6d8b1"
+}

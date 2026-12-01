@@ -1,0 +1,22 @@
+{
+ "id": 1971,
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 1129,
+ "eos": true,
+ "text": "To calculate the monthly wage for each employee, we need to work backwards from the final wage distribution to the initial revenue, applying the tax and expense percentages in reverse order.\n\n### Step 1: Define the Variables\nLet $R$ be the monthly revenue.\n$R = \\$400,000$\n\nLet $W$ be the monthly wage per employee.\nNumber of employees ($N$) = 10\n\n### Step 2: Set Up the Equation\nThe problem states the following deductions are made sequentially from the remaining amount:\n1.  **Tax**: 10% of the original revenue.\n2.  **Marketing**: 5% of the remaining amount after tax.\n3.  **Operational Costs**: 20% of the remaining amount after marketing.\n4.  **Wages**: 15% of the remaining amount after operational costs.\n\nThe final amount remaining after all deductions is the total wages paid to all employees.\nTotal Wages = $N \\times W = 10 \\times W = 10W$.\n\nThe equation representing the flow of money is:\n$$ \\text{Revenue} - (\\text{Tax} + \\text{Marketing} + \\text{Operational Costs} + \\text{Wages}) = \\text{Total Wages} $$\n\nAlternatively, we can express the total deduction as a percentage of the original revenue:\n$$ \\text{Total Deduction Percentage} = 100\\% - (\\text{Tax} + \\text{Marketing} + \\text{Operational Costs} + \\text{Wage Percentage}) $$\n\nFirst, let's determine the percentage of the revenue that goes to wages:\n*   **Tax**: $10\\%$\n*   **Marketing**: $5\\%$ of the remaining amount.\n    *   Remaining after tax = $90\\%$ of Revenue.\n    *   Marketing = $5\\%$ of $90\\%$ of Revenue = $0.05 \\times 0.90 = 4.5\\%$.\n*   **Operational Costs**: $20\\%$ of the remaining amount.\n    *   Remaining after tax and marketing = $90\\% - 4.5\\% = 85.5\\%$ of Revenue.\n    *   Operational Costs = $20\\%$ of $85.5\\%$ of Revenue = $0.20 \\times 0.855 = 17.1\\%$.\n*   **Wages**: $15\\%$ of the remaining amount.\n    *   Remaining after tax, marketing, and operational costs = $85.5\\% - 17.1\\% = 68.4\\%$ of Revenue.\n    *   Wages = $15\\%$ of $68.4\\%$ of Revenue = $0.15 \\times 0.684 = 10.26\\%$.\n\nSo, the total percentage of the revenue allocated to wages is $10.26\\%$.\n\n### Step 3: Calculate Total Wages\nTotal Wages = $10.26\\%$ of $400,000$\n$$ \\text{Total Wages} = 0.1026 \\times 400,000 $$\n$$ \\text{Total Wages} = 41,040 $$\n\n### Step 4: Calculate Wage per Employee\nSince there are 10 employees receiving the same wage:\n$$ \\text{Wage per Employee} = \\frac{\\text{Total Wages}}{10} $$\n$$ \\text{Wage per Employee} = \\frac{41,040}{10} $$\n$$ \\text{Wage per Employee} = 4,104 $$\n\n### Verification\nLet's verify the calculation forward:\n1.  **Start**: $400,000\n2.  **Tax (10%)**: $400,000 \\times 0.10 = 40,000$\n    *   Remaining: $360,000$\n3.  **Marketing (5% of remaining)**: $360,000 \\times 0.05 = 18,000$\n    *   Remaining: $342,000$\n4.  **Operational Costs (20% of remaining)**: $342,000 \\times 0.20 = 68,400$\n    *   Remaining: $273,600$\n5.  **Wages (15% of remaining)**: $273,600 \\times 0.15 = 41,040$\n    *   Remaining: $232,560$\n\nTotal Wages = $41,040$.\nNumber of employees = 10.\nWage per employee = $4,104$.\n\nThe calculation holds.\n\n4104",
+ "generated_ids_sha256": "e5007c8ba6f4e76d2f0b2e43fc90ee5fc3213a7e7c7bb7ccadac294268577c76",
+ "arm": "protected",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "local",
+ "panel": "fresh512",
+ "checkpoint_sha256": "3f8585bfcb85ba297530def2353efdd9d60cb43ee779026c2ecfe3b60bf068fd",
+ "design_sha256": "80b1cec37399a1fc019fd5d3526bd1982228d5a015a997fd190dc50e86d6d8b1"
+}

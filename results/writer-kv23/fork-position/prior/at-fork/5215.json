@@ -1,0 +1,20 @@
+{
+ "id": 5215,
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 498,
+ "eos": true,
+ "text": "To solve this problem, we need to track the number of hairs at each stage of the process: washing, brushing, and growing back.\n\n**Step 1: Analyze the initial state**\nLet $N$ be the number of hairs Anya has to grow back.\nThe problem states she starts with $N$ hairs.\n*   **Initial Hairs:** $N$\n\n**Step 2: Analyze the washing process**\nAnya washes 32 hairs down the drain.\n*   **Hairs remaining after washing:** $N - 32$\n\n**Step 3: Analyze the brushing process**\nShe brushes out half that amount (half of the 32 hairs washed).\n*   Hairs brushed out: $32 / 2 = 16$\n*   **Hairs remaining after brushing:** $(N - 32) - 16 = N - 48$\n\n**Step 4: Analyze the growing back process**\nShe grows back $N$ hairs.\n*   **Final Hairs:** $(N - 48) + N = 2N - 48$\n\n**Step 5: Apply the final condition**\nThe problem states that after these steps, she must always have **one more hair** than she started with.\n*   Final Hairs = Initial Hairs + 1\n*   $2N - 48 = N + 1$\n\n**Step 6: Solve for $N$**\nSubtract $N$ from both sides:\n$$2N - N - 48 = 1$$\n$$N - 48 = 1$$\n\nAdd 48 to both sides:\n$$N = 49$$\n\n**Verification:**\n1.  Start with 49 hairs.\n2.  Wash 32: $49 - 32 = 17$ hairs left.\n3.  Brush out half of 32 (16): $17 - 16 = 1$ hair left.\n4.  Grow back 49: $1 + 49 = 50$ hairs.\n5.  Compare to start: $50 - 49 = 1$ hair more.\nThe condition is met.\n\n#### 49",
+ "generated_ids_sha256": "7f00a35f031b7cc8f944210be1f12c3ab023e5c3f4d947c44d43d8a7393bd17e",
+ "arm": "at-fork",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "local",
+ "checkpoint_sha256": "7e69a88dd05dd71a12708ae6c37f06ac6e6fefeccc7d9c6ba026d9416ee99732"
+}

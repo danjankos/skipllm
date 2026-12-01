@@ -1,0 +1,25 @@
+{
+ "id": 320,
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 516,
+ "eos": true,
+ "text": "To find the number of women left at the party, we can break the problem down into logical steps:\n\n**Step 1: Calculate the total number of people initially present.**\nThere were 25 men and 15 women.\n$$Total_{initial} = 25 + 15 = 40$$\n\n**Step 2: Calculate the number of people who left.**\nThe problem states that $\\frac{1}{4}$ of the total number of people left.\n$$People_{left} = \\frac{1}{4} \\times 40 = 10$$\n\n**Step 3: Calculate the number of people remaining.**\nWe can find the total number of people remaining by subtracting the number of people who left from the initial total.\n$$People_{remaining} = Total_{initial} - People_{left}$$\n$$People_{remaining} = 40 - 10 = 30$$\n\n**Step 4: Calculate the number of women remaining.**\nWe are given that 22 men stayed at the party. We can find the number of women remaining by subtracting the number of men from the total number of people remaining.\n$$Women_{remaining} = People_{remaining} - Men_{remaining}$$\n$$Women_{remaining} = 30 - 22 = 8$$\n\n**Alternative Method (Verification):**\n1.  **Men Remaining:** 22 (given).\n2.  **Men Who Left:** Total Men - Men Remaining = $25 - 22 = 3$.\n3.  **Women Who Left:** Total People - (Total People - Women Remaining) is not quite right. Let's stick to the ratio.\n    *   Total People = 40.\n    *   People Leaving = $1/4$ of 40 = 10.\n    *   Since 3 men left, the remaining men must be $25 - 3 = 22$. This matches the problem statement.\n    *   Therefore, the remaining women must be the total remaining people minus the remaining men.\n    *   Total Remaining = $100\\% - 25\\% = 75\\%$ of 40 = 30.\n    *   Women Remaining = Total Remaining - Remaining Men = $30 - 22 = 8$.\n\nBoth methods yield the same result.\n\n8",
+ "generated_ids_sha256": "32ed523ef3eb3477619898aa75453d928d86e904c312afc9a9813cc8570f4c4d",
+ "mode": "ffn-source",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  "FFN19"
+ ],
+ "attention19_reader": false,
+ "ffnsource_checks": {
+  "cache_and_restoration_exact": true,
+  "ffn_once": true,
+  "writer_precedes_optional_query": true
+ },
+ "arm": "ffn19-skip",
+ "depth": 24,
+ "site": "diamond"
+}

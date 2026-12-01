@@ -1,0 +1,22 @@
+{
+ "id": 7235,
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 750,
+ "eos": true,
+ "text": "To solve this problem, we need to determine the ages of all three individuals relative to a common starting point and then calculate the future age when the condition is met.\n\n### Step 1: Define Variables and Establish Relationships\nLet $C$ be Charlie's current age.\nLet $B$ be Bobby's current age.\nLet $J$ be Jenny's current age.\n\nFrom the problem statement, we have two equations:\n1.  \"Jenny is older than Charlie by five years\": $J = C + 5$\n2.  \"Charlie is older than Bobby by three years\": $C = B + 3$\n\nFrom these, we can express Jenny's age in terms of Bobby's age:\n$$J = (B + 3) + 5 = B + 8$$\n\nSo, the ages are:\n*   $B = B$\n*   $C = B + 3$\n*   $J = B + 8$\n\n### Step 2: Determine the Condition for the Future\nThe question asks: \"How old will Charlie be when Jenny becomes twice as old as Bobby?\"\n\nLet $x$ be the number of years from now until this condition is met.\nAt time $x$:\n*   Jenny's age will be $J + x = (B + 8) + x$\n*   Bobby's age will be $B + x$\n*   Charlie's age will be $C + x = (B + 3) + x$\n\nThe condition is that Jenny's age is twice Bobby's age:\n$$(B + 8) + x = 2 \\times (B + x)$$\n\n### Step 3: Solve for $x$\nExpand the equation:\n$$B + 8 + x = 2B + 2x$$\n\nRearrange the terms to solve for $x$:\n$$8 - B = 2B - x + x$$\n$$8 - B = B$$\n$$8 = 2B$$\n$$B = 4$$\n\nSo, Bobby is currently 4 years old.\n\nNow, we can find the other ages:\n*   Charlie's current age ($C$) = $B + 3 = 4 + 3 = 7$.\n*   Jenny's current age ($J$) = $B + 8 = 4 + 8 = 12$.\n\n### Step 4: Calculate Charlie's Future Age\nWe need to find the value of $C + x$ when the condition is met.\nFirst, find $x$ (the number of years until the condition is met):\nFrom the equation $8 - B = B$, we know $B = 4$.\nSubstitute $B = 4$ into the equation for $x$:\n$$8 - 4 = 4$$\n$$x = 4$$\n\nSo, 4 years will pass.\n\nNow, calculate Charlie's age in 4 years:\n$$\\text{Charlie's future age} = C + x = 7 + 4 = 11$$\n\n**Verification:**\n*   Current ages: Charlie = 7, Bobby = 4, Jenny = 12.\n*   In 4 years: Charlie = 11, Bobby = 8, Jenny = 16.\n*   Is Jenny twice as old as Bobby? $16 = 2 \\times 8$. Yes.\n*   Is Charlie 11? Yes.\n\n#### 11",
+ "generated_ids_sha256": "008bc202db98eeba201ab24b688d6b37fc367a966f303256a67540095520bed7",
+ "arm": "uniform",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "math",
+ "checkpoint_sha256": "2b3be8e2f091312f5d95ce627afcde4846e9e63dfcfd73e8cebe263973367374",
+ "design_sha256": "31cdfe4f7d39821c60408e806a1f36c723e9e19920bf2cb5ec5d2d5dce35216e"
+}

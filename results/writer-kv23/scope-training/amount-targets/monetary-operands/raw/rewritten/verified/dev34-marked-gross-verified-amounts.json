@@ -1,0 +1,22 @@
+{
+ "id": "dev34-marked-gross-verified-amounts",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 1123,
+ "eos": true,
+ "text": "To find the total amount paid to purchase the whole original order, we need to break down the costs into the original purchase and the canceled allocation.\n\n**Step 1: Calculate the cost of the original order.**\nThe problem states that Amir ordered radios for 4 stations.\nEach station received an allocation of 4 crates holding 2 radios each.\nFirst, let's determine the number of radios in one allocation:\n$$4 \\text{ crates} \\times 2 \\text{ radios/crate} = 8 \\text{ radios}$$\n\nSince there are 4 stations:\n$$4 \\text{ stations} \\times 8 \\text{ radios/station} = 32 \\text{ radios}$$\n\nThe purchase price was $14 per item.\n$$32 \\text{ radios} \\times \\$14/\\text{radio} = \\$448$$\n\nThis matches the information given in the ledger (\"the entire inventory purchase cost $448\"). So, the cost of the original order is **$448**.\n\n**Step 2: Calculate the cost of the canceled allocation.**\nThe problem states that one allocation was canceled.\nWe know the total cost of the original order is $448.\nWe know the resale price was $1 per item.\nWe know the resale brought in $8.\n\nFirst, let's find out how many radios were in the canceled allocation.\nThe total number of radios in the original order is 32.\nThe number of radios sold (resale) is equal to the number of radios in the canceled allocation.\n$$\\text{Radios in canceled allocation} = \\text{Total radios} - \\text{Radios sold}$$\n$$\\text{Radios in canceled allocation} = 32 - 8 = 24 \\text{ radios}$$\n\nNow, calculate the cost of these 24 radios:\n$$24 \\text{ radios} \\times \\$14/\\text{radio} = \\$336$$\n\nAlternatively, we can calculate the cost of the canceled allocation by finding the difference between the total cost and the resale value:\n$$\\text{Cost of canceled allocation} = \\text{Total Cost} - \\text{Resale Value}$$\n$$\\text{Cost of canceled allocation} = \\$448 - \\$8 = \\$440$$\n\nLet's verify this with the number of radios:\nIf the resale value is $8 and the price per item is $1, then the number of items sold is 8.\nThe total cost of the original order is $448.\nThe cost of the canceled items is the total cost minus the cost of the sold items.\nCost of sold items = $8 \\times \\$14 = \\$112$.\nCost of canceled items = $448 - 112 = \\$336$.\n\nWait, let's re-read the resale value calculation.\n\"Resale price was $1 per item.\"\n\"Resale brought in $8\".\nThis implies 8 items were sold.\nTotal items = 32.\nItems canceled = $32 - 8 = 24$.\nCost of canceled items = $24 \\times \\$14 = \\$336$.\nTotal Cost = Cost of sold items + Cost of canceled items\n$448 = (8 \\times 14) + 336$\n$448 = 112 + 336$\n$448 = 448$. The math checks out.\n\nSo, the cost of the canceled allocation is **$336**.\n\n**Step 3: Calculate the total amount paid for the whole original order.**\nThe question asks: \"How many dollars were paid to purchase the whole original order?\"\nThis refers to the initial transaction where Amir bought the radios for the 4 stations.\nWe already calculated this in Step 1.\nTotal Cost = **$448**.\n\nThe resale transaction is a separate event where the company sold the remaining inventory, but the question specifically asks for the amount paid to *purchase* the whole original order.\n\nCalculation Summary:\n1.  **Total Items**: 4 stations $\\times$ 4 crates/station $\\times$ 2 radios/crate = 32 radios.\n2.  **Original Purchase Price**: 32 radios $\\times$ $14/radio = $448.\n3.  **Canceled Allocation Cost**: Total Cost ($448) - Resale Value ($8) = $440.\n    *   *Correction on logic*: The resale value is $8. The cost of the sold items is $8 \\times $14 = $112. The cost of the canceled items is $448 - $112 = $336.\n    *   The question asks for the cost of the *original order* (the 4 stations).\n    *   The original order cost is $448.\n\nThe resale information is provided to determine the cost of the canceled allocation, but the question asks for the cost of the *whole original order*.\n\nOriginal Order Cost = $448.\n\n#### 448",
+ "generated_ids_sha256": "5ce7cc757904406d3618f1cd01325d4b49b550e74743bae318bd2d8ac700b5d5",
+ "arm": "verified",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "rewritten",
+ "checkpoint_sha256": "67eb7fcc6fcbf4d39246c744ee80755c66be91fdf3e2163a94d492fd98e45e14",
+ "design_sha256": "0289b920f8c404347f12c15515fec52b3e573e3d2253592c94568b33018c09d8"
+}

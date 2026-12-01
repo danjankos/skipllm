@@ -1,0 +1,78 @@
+{
+  "format": "worked solution, last number after final #### or in response, EOS required",
+  "instruction": "Show your calculation briefly. End with #### followed by the final number.",
+  "max_new_tokens": 1024,
+  "questions": 4,
+  "prefill": "path",
+  "correct": {
+    "fixed": 1
+  },
+  "records": [
+    {
+      "id": "1054",
+      "gold": "2400",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Calculate the number of square feet of tiles needed:**\n    * Area of tiles needed = Total area of kitchen floor $\\times$ Number of square feet per tile\n    * Number of square feet of tiles needed = $200 \\text{ SqFt} \\times 1 \\text{ SqFt/tile} = 200 \\text{ SqFt}$\n\n2. **Calculate the total cost of the tiles:**\n    * Total cost = Number of square feet of tiles needed $\\times$ Cost per square foot\n    * Total cost = $200 \\text{ SqFt} \\times \\$12/\\text{SqFt} = \\$240$\n\n####240",
+          "steps": 156,
+          "short_steps": 156,
+          "eos": true,
+          "parsed": "240",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "86",
+      "gold": "22",
+      "modes": {
+        "fixed": {
+          "text": "The second time it rang for 3 times as long as the first time, so it rang for 4*3 = 12 times.\nThe third time it rang for half as long as the second time, so it rang for 12/2 = 6 times.\nIn all, the alarm rang for 4 + 12 + 6 = 20 times.\n#### 20",
+          "steps": 88,
+          "short_steps": 88,
+          "eos": true,
+          "parsed": "20",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "1233",
+      "gold": "81",
+      "modes": {
+        "fixed": {
+          "text": "Here is the step-by-step calculation:\n\n1. **Calculate the number of apples Walter ate:**\n   Walter ate 2/5 of the 60 apples.\n   Number of apples eaten = $\\frac{2}{5} \\times 60 = 24$ apples.\n\n2. **Calculate the remaining apples after eating:**\n   Remaining apples after eating = $60 - 24 = 36$ apples.\n\n3. **Calculate the number of apples Walter gave his sister:**\n   He gave his sister 25% of the remaining apples.\n   Percentage of apples given to his sister = 25\\% = 0.25$\n   Number of apples given to his sister = $0.25 \\times 36 = 9$ apples.\n\n4. **Calculate the remaining apples after giving his sister:**\n   Remaining apples after giving his sister = $36 - 9 = 27$ apples.\n\n5. **Calculate the money Walter received from his uncle:**\n   He sold the remaining apples at $3 each.\n   Money received = $27 \\times 3 = $81.\n\n####81",
+          "steps": 253,
+          "short_steps": 253,
+          "eos": true,
+          "parsed": "81",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "156",
+      "gold": "1400",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Calculate the total number of bananas needed for the monkeys:**\n   200 bananas/month * 2 months = 400 bananas\n2. **Calculate the total number of bananas needed for the gorillas:**\n   400 bananas/month * 2 months = 800 bananas\n3. **Calculate the total number of bananas needed for the baboons:**\n   100 bananas/month * 2 months = 200 bananas\n4. ** Calculate the total number of bananas needed:**\n   400 bananas + 800 bananas + 200 bananas = 1600 bananas\n\n####1600",
+          "steps": 149,
+          "short_steps": 149,
+          "eos": true,
+          "parsed": "1600",
+          "correct": false
+        }
+      }
+    }
+  ],
+  "execution": {
+    "device": "cuda:0",
+    "workers": 1,
+    "torch": "2.12.0a0+git78258b9",
+    "gpu": "AMD Instinct MI250X / MI250",
+    "hip": "7.14.60850"
+  },
+  "strict_final_correct": {
+    "fixed": 1
+  }
+}

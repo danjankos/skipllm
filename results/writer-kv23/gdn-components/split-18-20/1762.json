@@ -1,0 +1,22 @@
+{
+ "id": 1762,
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 512,
+ "eos": true,
+ "text": "To find the number of people who tried to park without paying, we need to calculate the total number of cars that did not have valid tickets or permanent passes.\n\n**Step 1: Calculate the number of cars with valid tickets.**\nThe problem states that 75% of the cars have valid tickets.\nTotal cars = 300\nPercentage with valid tickets = 75% = 0.75\n\n$$ \\text{Cars with valid tickets} = 300 \\times 0.75 = 225 $$\n\n**Step 2: Calculate the number of cars with permanent parking passes.**\nThe problem states that 1/5th of the cars with valid tickets have permanent parking passes.\nNumber of cars with valid tickets = 225\n\n$$ \\text{Cars with permanent passes} = 225 \\times \\frac{1}{5} = 225 \\div 5 = 45 $$\n\n**Step 3: Calculate the number of people who tried to park without paying.**\nThe people who tried to park without paying are those who did not have valid tickets and did not have permanent passes. We subtract the two groups from the total number of cars.\n\n$$ \\text{No payment} = \\text{Total cars} - (\\text{Cars with valid tickets} + \\text{Cars with permanent passes}) $$\n$$ \\text{No payment} = 300 - (225 + 45) $$\n$$ \\text{No payment} = 300 - 270 $$\n$$ \\text{No payment} = 30 $$\n\nAlternatively, we can calculate the percentage of people who paid directly:\nTotal percentage of people who paid = Percentage with valid tickets + Percentage with permanent passes\nTotal percentage of people who paid = $75\\% + (1/5 \\times 75\\%) = 75\\% + 15\\% = 90\\%$\n\nTherefore, the percentage of people who did not pay = $100\\% - 90\\% = 100\\% - 75\\% - 15\\% = 10\\%$.\nNumber of people without paying = $300 \\times 10\\% = 300 \\times 0.10 = 30$.\n\n#### 30",
+ "generated_ids_sha256": "27c554297e2184673e0b4927fce4d2fd26dff84c5ad26b501ba5fc08a7dec6c1",
+ "bank": 21,
+ "query_source": 18,
+ "state_source": 20,
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "projection": "split",
+ "arm": "split-18-20",
+ "depth": 24,
+ "site": "diamond"
+}

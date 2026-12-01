@@ -1,0 +1,16 @@
+{
+ "id": "test22-rest-count",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 423,
+ "eos": true,
+ "text": "To find the number of bottles that went to the resale buyer, we need to determine the total number of bottles in the order, subtract the bottles allocated to the highlighted outlet, and then calculate the remaining bottles based on the resale price.\n\n**Step 1: Calculate the total number of bottles in the order.**\nThe problem states that each of the 3 outlets was assigned 4 cases of 7 bottles each.\n$$ \\text{Total bottles} = 3 \\text{ outlets} \\times 4 \\text{ cases/outlet} \\times 7 \\text{ bottles/case} $$\n$$ \\text{Total bottles} = 12 \\times 7 = 84 \\text{ bottles} $$\n\n**Step 2: Calculate the number of bottles allocated to the highlighted outlet.**\nThe problem states that the highlighted outlet was assigned 4 cases of 7 bottles each.\n$$ \\text{Highlighted bottles} = 4 \\text{ cases} \\times 7 \\text{ bottles/case} = 28 \\text{ bottles} $$\n\n**Step 3: Calculate the number of bottles allocated to the resale buyer.**\nThe sale excluded the highlighted outlet's allocation and included everything else.\n$$ \\text{Resale bottles} = \\text{Total bottles} - \\text{Highlighted bottles} $$\n$$ \\text{Resale bottles} = 84 - 28 = 56 \\text{ bottles} $$\n\nAlternatively, we can calculate the number of bottles per outlet first:\n$$ \\text{Bottles per outlet} = 4 \\times 7 = 28 $$\n$$ \\text{Total bottles} = 3 \\times 28 = 84 $$\n$$ \\text{Resale bottles} = 84 - 28 = 56 $$\n\nThe resale price ($3 per item) is extra information not needed to determine the quantity of bottles, as the quantity is derived solely from the allocation logic.\n\n#### 56",
+ "generated_ids_sha256": "beac5311ae6ecfb50063d3340d7d9b15f27578a2c509f7dff3b65587c9b77d51",
+ "arm": "W0",
+ "depth": 24,
+ "mode": "own",
+ "sources": [],
+ "site": "diamond",
+ "panel": "binding",
+ "checkpoint_sha256": null,
+ "design_sha256": "d59d9dbf20a9edee44d14cd0d069e9c69c1cd7d5a13f2370cc98cbd9c1e57fc6"
+}

@@ -1,0 +1,22 @@
+{
+ "id": "train3-other-gross-verified-amounts",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 1100,
+ "eos": true,
+ "text": "To find the total amount paid to purchase the whole original order, we need to determine the total number of brushes purchased and then multiply that by the cost per item.\n\n**Step 1: Calculate the total number of brushes in the original order.**\n*   Number of schools: 8\n*   Brushes per school: 5\n*   Total brushes = $8 \\times 5 = 40$ brushes.\n\n**Step 2: Calculate the total number of brushes in the resale inventory.**\nThe problem states that \"All goods apart from those belonging to a single allocation went to another buyer.\"\n*   Total brushes purchased: 40\n*   Brushes in the single allocation: 2 packs $\\times$ 5 brushes/pack = 10 brushes.\n*   Brushes sold to other buyers = Total purchased - Brushes in single allocation\n*   Brushes sold = $40 - 10 = 30$ brushes.\n\n**Step 3: Calculate the total number of items sold.**\n*   Brushes sold to other buyers: 30\n*   Brushes in the single allocation (not sold): 10\n*   Total items sold = $30 + 10 = 40$ items.\n\n**Step 4: Calculate the total cost of the original order.**\n*   Total items sold: 40\n*   Purchase price per item: $5\n*   Total cost = $40 \\times 5 = 200$.\n\n**Verification using the ledger data:**\nThe ledger states the resale brought in $140.\n*   Resale price per item: $2\n*   Total resale revenue = $140\n*   Total items sold = $140 / 2 = 70$ items.\n\nLet's re-read the problem carefully to ensure the \"single allocation\" logic holds.\n\"All goods apart from those belonging to a single allocation went to another buyer.\"\nThis implies:\n1.  There is a group of 10 brushes (the single allocation).\n2.  The remaining brushes (Total - 10) went to another buyer.\n3.  The ledger says the resale brought in $140.\n4.  If the resale price is $2 per item, then the number of items sold in the resale transaction is $140 / 2 = 70$ items.\n\nLet's check the math on the number of items:\nTotal items = 40.\nItems in single allocation = 10.\nItems sold to other buyers = $40 - 10 = 30$.\nItems sold in resale = 30.\nTotal items in ledger = $30 + 10 = 40$.\n\nWait, there is a discrepancy in my initial calculation of the ledger items vs the total items.\nLet's re-evaluate the \"single allocation\" count.\n\"Each received an allocation of 2 packs holding 5 brushes each.\"\n$2 \\times 5 = 10$ brushes per school.\nTotal brushes = $8 \\times 10 = 80$ brushes.\n\nMy previous calculation in Step 1 was wrong. I multiplied 8 schools by 5 brushes, but the allocation is 2 packs of 5.\nCorrect Total Brushes = $8 \\times (2 \\times 5) = 8 \\times 10 = 80$ brushes.\n\nNow let's re-run the steps with the correct total.\n**Step 1: Total brushes purchased.**\n$8 \\text{ schools} \\times 10 \\text{ brushes/school} = 80$ brushes.\n\n**Step 2: Brushes in the single allocation.**\n$10 \\text{ brushes}$.\n\n**Step 3: Brushes sold to other buyers.**\n$80 - 10 = 70$ brushes.\n\n**Step 4: Total items sold (based on resale revenue).**\nResale revenue = $140.\nResale price = $2/item.\nTotal items sold = $140 / 2 = 70$ items.\n\nThis matches the number of brushes sold to other buyers (70).\nThe remaining 10 brushes are the single allocation.\nTotal items = $70 + 10 = 80$. This matches the total purchased.\n\n**Step 5: Calculate the total cost.**\nTotal items = 80.\nPurchase price per item = $5.\nTotal Cost = $80 \\times 5 = 400$.\n\nThe problem states the \"entire inventory purchase cost $400\".\n$400 / 5 = 80$ items.\nThis confirms our calculation of the total number of brushes is correct.\n\n**Final Calculation:**\nTotal Cost = Total Items $\\times$ Purchase Price per Item\nTotal Cost = $80 \\times 5 = 400$.\n\nThe question asks: \"How many dollars were paid to purchase the whole original order?\"\nThe ledger explicitly states the purchase cost was $400. The calculation confirms this.\n\n#### 400",
+ "generated_ids_sha256": "8bdfdcc6e8683220538317b75e41cf722e739ed7405de8180773e81519ec666c",
+ "arm": "verified",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "local",
+ "panel": "seen",
+ "checkpoint_sha256": "67eb7fcc6fcbf4d39246c744ee80755c66be91fdf3e2163a94d492fd98e45e14",
+ "design_sha256": "0289b920f8c404347f12c15515fec52b3e573e3d2253592c94568b33018c09d8"
+}

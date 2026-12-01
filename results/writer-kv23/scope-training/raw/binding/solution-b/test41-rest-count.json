@@ -1,0 +1,22 @@
+{
+ "id": "test41-rest-count",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 517,
+ "eos": true,
+ "text": "To find the number of gears that went to the resale buyer, we need to determine the total number of gears in the original order, subtract the gears allocated to the highlighted workshop, and then apply the resale price to the remaining quantity.\n\n**Step 1: Calculate the total number of gears in the original order.**\nThe problem states that each of the 4 workshops was assigned 7 bins of 5 gears each.\n*   Gears per workshop = $7 \\text{ bins} \\times 5 \\text{ gears/bin} = 35 \\text{ gears}$.\n*   Total workshops = 4.\n*   Total gears = $4 \\text{ workshops} \\times 35 \\text{ gears/workshop} = 140 \\text{ gears}$.\n\n**Step 2: Calculate the number of gears excluded from the resale.**\nThe problem states that one workshop was highlighted, and its allocation was excluded from the sale.\n*   Gears excluded = 35 gears (as calculated in Step 1).\n\n**Step 3: Calculate the number of gears available for resale.**\nThe resale buyer received everything except the highlighted workshop's allocation.\n*   Resale gears = Total gears - Excluded gears\n*   Resale gears = $140 - 35 = 105 \\text{ gears}$.\n\n**Step 4: Calculate the total resale price.**\nThe resale price is $14 per item.\n*   Total resale price = $105 \\text{ gears} \\times \\$14/\\text{gear}$.\n*   Calculation: $105 \\times 14 = 1470$.\n*   Total resale price = $1,470.\n\n**Step 5: Calculate the number of gears sold.**\nWe know the total resale price is $1,470 and the price per gear is $14.\n*   Number of gears sold = Total resale price / Price per gear\n*   Number of gears sold = $1,470 / 14$.\n*   Calculation: $1470 / 14 = 105$.\n\nAlternatively, since the price per gear is constant, the number of gears sold is exactly equal to the number of gears available for resale.\n\n**Conclusion:**\nThe number of gears that went to the resale buyer is 105.\n\n105",
+ "generated_ids_sha256": "fae4ae88d35e7824e72b131ef90d88f092c8a1de86a7d52b11a8844d30d1c625",
+ "arm": "solution-b",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "binding",
+ "checkpoint_sha256": "d9acbf8320e9fc2b2f60121175b38d71911122ea1d8c98985da5f3decf4d70bd",
+ "design_sha256": "d59d9dbf20a9edee44d14cd0d069e9c69c1cd7d5a13f2370cc98cbd9c1e57fc6"
+}

@@ -1,0 +1,22 @@
+{
+ "id": "train35-other-gross-verified-amounts",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 966,
+ "eos": true,
+ "text": "To find the total amount paid to purchase the whole original order, we need to determine the total number of brushes ordered and then multiply that by the cost per item.\n\n**Step 1: Calculate the total number of brushes in the original order.**\n*   Number of schools: 5\n*   Brushes per school: 7 packs\n*   Brushes per pack: 4\n*   Total brushes = $5 \\times 7 \\times 4$\n*   Total brushes = $35 \\times 4 = 140$ brushes\n\n**Step 2: Calculate the total cost of the original order.**\n*   The problem states the purchase price was $10 per item.\n*   Total cost = Total brushes $\\times$ Price per item\n*   Total cost = $140 \\times 10$\n*   Total cost = $1400$\n\n**Verification using the ledger data:**\nThe ledger states the entire inventory purchase cost $1400. This matches our calculation.\nThe ledger also states the resale brought in $224.\nLet's verify the resale calculation to ensure consistency:\n*   Total brushes sold: 140\n*   Resale price: $2 per item\n*   Total resale revenue = $140 \\times 2 = 280$\n*   The problem states the resale brought in $224.\n*   Difference: $280 - 224 = 56$.\n*   This difference represents the cost of goods sold (COGS) for the resale.\n*   COGS = Total Cost - Resale Revenue = $1400 - 224 = 1176$.\n*   This implies the remaining brushes (140 - 1176/2 = 140 - 588 = -448, which is impossible) or the interpretation of \"All goods apart from those belonging to a single allocation went to another buyer\" needs careful re-evaluation.\n\n*Re-evaluating the \"allocation\" logic:*\nLet $N$ be the number of schools.\nLet $P$ be the number of packs per school.\nLet $B$ be the number of brushes per pack.\nTotal brushes $T = N \\times P \\times B$.\nTotal Cost $C = T \\times 10$.\nTotal Resale $R = T \\times 2$.\nThe problem states: \"All goods apart from those belonging to a single allocation went to another buyer.\"\nThis implies that for the specific allocation of brushes belonging to one school, the price was different (likely the original price of $10, or perhaps the cost was different).\nHowever, the question asks: \"How many dollars were paid to purchase the whole original order?\"\nThe ledger explicitly states: \"the entire inventory purchase cost $1400\".\nThe question asks for the \"purchase price\" of the whole original order.\nBased on the text \"The purchase price was $10 per item\" and the ledger \"the entire inventory purchase cost $1400\", the total amount paid for the original order is simply the total cost.\n\nLet's re-read carefully to ensure \"purchase price\" doesn't refer to the *resale* price or something else.\n\"The purchase price was $10 per item.\" -> This is the cost to the original buyer.\n\"The ledger records that the entire inventory purchase cost $1400\".\nThe question asks: \"How many dollars were paid to purchase the whole original order?\"\nThis is asking for the total cost of the original transaction.\n\nCalculation:\nTotal brushes = $5 \\text{ schools} \\times 7 \\text{ packs/school} \\times 4 \\text{ brushes/pack} = 140 \\text{ brushes}$.\nTotal Cost = $140 \\text{ brushes} \\times \\$10/\\text{brush} = \\$1400$.\n\nThe ledger confirms the purchase cost is $1400. The resale information ($224) is extra data likely used to calculate the profit or loss, but the question specifically asks for the amount paid to purchase the original order.\n\nFinal Answer Calculation:\nTotal brushes = $5 \\times 7 \\times 4 = 140$\nTotal Cost = $140 \\times 10 = 1400$\n\nThe ledger confirms the purchase cost is $1400.\n\n#### 1400",
+ "generated_ids_sha256": "c4a90971f0bb0cf274d6c15d0b9d7e75ff871205b5b115797de80b0ea4aaab54",
+ "arm": "verified",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "seen",
+ "checkpoint_sha256": "67eb7fcc6fcbf4d39246c744ee80755c66be91fdf3e2163a94d492fd98e45e14",
+ "design_sha256": "0289b920f8c404347f12c15515fec52b3e573e3d2253592c94568b33018c09d8"
+}

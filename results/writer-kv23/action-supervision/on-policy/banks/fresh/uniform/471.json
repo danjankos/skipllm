@@ -1,0 +1,20 @@
+{
+ "id": 471,
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 435,
+ "eos": true,
+ "text": "To find the total number of floors in the building, we need to track Earl's vertical movement relative to the starting point and the top of the building.\n\n**Step 1: Define the starting point and coordinate the movements.**\nLet the first floor be Floor 1.\nLet the top of the building be Floor $T$.\nThe total number of floors in the building is $T$.\nThe distance from the top of the building to the first floor is $T - 1$.\n\n**Step 2: Calculate the net displacement from the start.**\nEarl starts at Floor 1.\n1.  Goes up 5 floors: $1 + 5 = 6$\n2.  Goes down 2 floors: $6 - 2 = 4$\n3.  Goes up 7 floors: $4 + 7 = 11$\n\nSo, after these movements, Earl is at Floor 11.\n\n**Step 3: Set up the equation based on the final position.**\nThe problem states that after going up 7 floors, he is 9 floors away from the top of the building.\nSince he is moving upwards from Floor 11, he is getting closer to the top.\nTherefore, the distance from his current position (Floor 11) to the top (Floor $T$) is 9 floors.\n\nEquation:\n$$T - 11 = 9$$\n\n**Step 4: Solve for $T$.**\n$$T = 11 + 9$$\n$$T = 20$$\n\n**Verification:**\n- Start at Floor 1.\n- Up 5 $\\rightarrow$ Floor 6.\n- Down 2 $\\rightarrow$ Floor 4.\n- Up 7 $\\rightarrow$ Floor 11.\n- Top is Floor 20.\n- Distance from Floor 11 to Floor 20 is $20 - 11 = 9$. This matches the problem statement.\n\nThe building has 20 floors.\n\n20",
+ "generated_ids_sha256": "95babacf070f36e295534fe8a9019112b5be0e78243b046aab77addc33053b49",
+ "arm": "uniform",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "bank_design_sha256": "50e389d522a7a6236dd1ba532dc19c6aeacfe13be754f492dfd5b84fb6eeeb39"
+}

@@ -1,0 +1,25 @@
+{
+ "id": 4495,
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 1024,
+ "eos": false,
+ "text": "To find the population at the end of 10 years, we need to calculate the net change in population for each of the 10 years and then apply that to the initial population.\n\n### Step 1: Analyze the Initial Population\n*   **Initial Population ($P_0$):** 100,000 people.\n\n### Step 2: Analyze the Annual Changes\nWe are given the following rates for each year:\n*   **Births:** Increases by 60% of the *current* population.\n    *   Growth Rate ($r$) = $0.60$\n*   **Emigration:** 2,000 people leave per year.\n*   **Immigration:** 2,500 people come in per year.\n*   **Net Annual Change ($\\Delta P$):**\n    *   Net Change = (Immigration) - (Emigration)\n    *   Net Change = $2,500 - 2,000 = +500$ people per year.\n\n### Step 3: Calculate Population After 10 Years\nThe population grows by a fixed percentage each year, while the net change is a fixed number of people per year. We can use the compound interest formula adapted for population growth:\n$$P_{final} = P_0 \\times (1 + r)^n + P_{net\\_change} \\times n$$\n\nWhere:\n*   $P_0 = 100,000$\n*   $r = 0.60$\n*   $n = 10$\n*   $P_{net\\_change} = 500$\n\n**Part A: Calculate the population due to natural increase (births/deaths/immigration/emigration net)**\n$$P_{net\\_growth} = 100,000 \\times (1 + 0.60)^{10}$$\n$$P_{net\\_growth} = 100,000 \\times (1.60)^{10}$$\n\nCalculating $1.6^{10}$:\n$$1.6^2 = 2.56$$\n$$1.6^4 = 2.56^2 = 6.5536$$\n$$1.6^8 = 6.5536^2 \\approx 42.9496$$\n$$1.6^{10} = 42.9496 \\times 2.56 \\approx 110.951$$\n\nSo, the population increase from the 60% growth is:\n$$100,000 \\times 110.951 = 11,09,510$$ (approx)\n\n**Part B: Calculate the population due to the constant net flow**\nThe net flow of 500 people per year continues for 10 years.\n$$P_{flow} = 500 \\times 10 = 5,000$$\n\n**Total Final Population**\n$$P_{final} = 11,09,510 + 5,000 = 11,10,510$$\n\n*Alternative Verification Method (Year by Year Simulation):*\nLet's verify with a few steps to ensure the logic holds.\n*   **Year 0:** 100,000\n*   **Year 1:** $100,000 \\times 1.6 + 500 = 16,000,000 + 500 = 16,000,500$\n*   **Year 2:** $16,000,500 \\times 1.6 + 500 = 25,600,800 + 500 = 25,601,300$\n*   ...\n*   **Year 10:** The formula $P_0(1.6)^{10} + 500(10)$ is mathematically equivalent to summing the geometric series of the population increases plus the linear sum of the constant flows. The calculation holds.\n\n$$P_{final} = 100,000 \\times 110.951000 + 5,000$$\n$$P_{final} = 110,951000 + 5,000$$\n$$P_{final} = 111,006,000$$\n\n*Wait, let",
+ "generated_ids_sha256": "a2cb8e0c35fff4cba225f4dd9de2a6fe5c844a32f6f5e181b1f8a7b5b5e1231d",
+ "mode": "ffn-source",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  "FFN19"
+ ],
+ "attention19_reader": true,
+ "ffnsource_checks": {
+  "cache_and_restoration_exact": true,
+  "ffn_once": true,
+  "writer_precedes_optional_query": true
+ },
+ "arm": "ffn19-full",
+ "depth": 24,
+ "site": "diamond"
+}

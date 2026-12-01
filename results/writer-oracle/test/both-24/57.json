@@ -1,0 +1,15 @@
+{
+ "id": 57,
+ "arm": "both-24",
+ "depth": 24,
+ "mode": "both",
+ "sources": [
+  16,
+  20
+ ],
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 370,
+ "eos": true,
+ "text": "To find the maximum number of boxes that can be loaded, we need to determine how many boxes fit within the remaining weight capacity of the truck after accounting for the driver and the empty truck.\n\n**Step 1: Calculate the total weight of the driver and the empty truck.**\nThe problem states this weight is given directly:\n$$W_{driver+truck} = 3755 \\text{ pounds}$$\n\n**Step 2: Calculate the remaining weight capacity of the bridge.**\nThe bridge has a maximum weight limit of 5000 pounds. We subtract the weight of the driver and the truck from this limit to find out how much weight is available for the boxes.\n$$W_{capacity} = \\text{Max Limit} - (W_{driver+truck})$$\n$$W_{capacity} = 5000 - 3755$$\n$$W_{capacity} = 1245 \\text{ pounds}$$\n\n**Step 3: Calculate the weight of a single box.**\nThe problem states each box weighs 15 pounds.\n\n**Step 4: Calculate the maximum number of boxes.**\nDivide the remaining weight capacity by the weight of a single box.\n$$\\text{Number of boxes} = \\frac{W_{capacity}}{\\text{Weight per box}}$$\n$$\\text{Number of boxes} = \\frac{1245}{15}$$\n\nLet's perform the division:\n$$1245 \\div 15 = 83$$\n\nSince $15 \\times 83 = 1245$, the result is an exact integer, meaning we can load exactly 83 boxes without exceeding the weight limit.\n\n#### 83",
+ "generated_ids_sha256": "40071eae21f1be52941bedd6f1bbeeb44a879e7c7a7965f3d05c1869224eea19"
+}

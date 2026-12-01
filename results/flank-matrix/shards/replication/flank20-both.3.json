@@ -1,0 +1,106 @@
+{
+  "format": "worked solution, last number after final #### or in response, EOS required",
+  "instruction": "Show your calculation briefly. End with #### followed by the final number.",
+  "max_new_tokens": 1024,
+  "questions": 6,
+  "prefill": "native",
+  "correct": {
+    "fixed": 4
+  },
+  "records": [
+    {
+      "id": "156",
+      "gold": "1400",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Calculate the total number of bananas the monkeys need for 2 months:**\n   Bananas needed for monkeys/baboons per month: 200 + 100 = 300\n   Total bananas needed for monkeys and baboons for 2 months: $300 \\times 2 = 600$\n\n2. **Calculate the total number of bananas the gorillas need for 2 months:**\n   Bananas needed for gorillas per month: 400\n   Total bananas needed for gorillas for 2 months: $400 \\times 2 = 800$\n\n3. **Calculate the total number of bananas the zoo needs for 2 months:**\n   Total bananas needed for the monkeys, gorillas, and baboons for 2 months: $600 + 800 = 1400$\n\n####1400",
+          "steps": 197,
+          "short_steps": 197,
+          "eos": true,
+          "parsed": "1400",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "398",
+      "gold": "168",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Spiders:** 90\n2. **Millipedes:** $\\frac{1}{3} \\times 90 = 30$\n3. **Stink Bugs:** $2 \\times 30 - 12 = 60 - 12 = 48$\n4. **Total:** $90 + 30 + 48 = 118$\n\n####118",
+          "steps": 101,
+          "short_steps": 101,
+          "eos": true,
+          "parsed": "118",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "9",
+      "gold": "460",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Calculate Eliza's regular hourly rate:**\n   $\\$10 / 40 \\text{ hours} = \\$0.25 \\text{ per hour}$\n\n2. **Calculate the overtime pay rate:**\n   $\\$0.25 \\times 1.2 = \\$3 \\text{ per hour}$\n\n3. **Calculate the overtime pay for the 45 hours worked:**\n   $45 \\text{ hours} - 40 \\text{ hours} = 5 \\text{ hours}$\n   $5 \\text{ hours} \\times \\$3 \\text{ per hour} = \\$15$\n\n4. **Calculate the regular pay for the first 40 hours:**\n   $\\$0.25 \\text{ per hour} \\times 40 \\text{ hours} = \\$100$\n\n5. **Calculate the total earnings:**\n   $\\$100 + \\$15 = \\$115$\n\n####115",
+          "steps": 218,
+          "short_steps": 218,
+          "eos": true,
+          "parsed": "115",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "908",
+      "gold": "14",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Marbles given to Jamie:** Dean gives 1/5 of 30 marbles to Jamie.\n   $1/5 \\times 30 = 6$ marbles\n2. **Marbles given to Donald:** Dean gives 10 marbles to Donald.\n   $10$ marbles\n3. **Total marbles given away:**\n   $6 + 10 = 16$ marbles\n4. **Marbles left for Dean:**\n   $30 - 16 = 14$ marbles\n\n####14",
+          "steps": 124,
+          "short_steps": 124,
+          "eos": true,
+          "parsed": "14",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "1152",
+      "gold": "12",
+      "modes": {
+        "fixed": {
+          "text": "The second lottery ticket is three times more likely to win than the first ticket.\nThe probability of winning the first ticket is 20% or 0.20.\nThe probability of winning the second ticket is 3 times more likely than the first ticket, so the probability of winning the second ticket is 3 * 0.20 = 0.60.\n\nThe probability of winning both tickets is the product of the probability of winning the first ticket and the probability of winning the second ticket.\nThe probability of winning both tickets is 0.20 * 0.60 = 0.12.\n\nTo express the probability as a percentage, we multiply the probability of winning both tickets by 100:\n0.12 * 100 = 12%.\n#### 12",
+          "steps": 176,
+          "short_steps": 176,
+          "eos": true,
+          "parsed": "12",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "254",
+      "gold": "84",
+      "modes": {
+        "fixed": {
+          "text": "Anne went down the slide 30% less than Mitchel, so she went down 30/100 * 30 = 9 times less than Mitchel.\nSo, Anne went down 30 - 9 = 21 times.\nRobert went down 4 times as much as Anne, so he went down 4 * 21 = 84 times.\n#### 84",
+          "steps": 90,
+          "short_steps": 90,
+          "eos": true,
+          "parsed": "84",
+          "correct": true
+        }
+      }
+    }
+  ],
+  "execution": {
+    "device": "cuda:0",
+    "workers": 1,
+    "torch": "2.12.0a0+git78258b9",
+    "gpu": "AMD Instinct MI250X / MI250",
+    "hip": "7.14.60850"
+  },
+  "strict_final_correct": {
+    "fixed": 4
+  }
+}

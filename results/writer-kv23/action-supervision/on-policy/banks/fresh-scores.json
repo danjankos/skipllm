@@ -1,0 +1,9338 @@
+{
+ "panel": "fresh",
+ "spec_sha256": "50e389d522a7a6236dd1ba532dc19c6aeacfe13be754f492dfd5b84fb6eeeb39",
+ "n": 384,
+ "correct": {
+  "uniform": 298,
+  "gdn-only": 308,
+  "kv-only": 299,
+  "verified": 303
+ },
+ "interaction": {
+  "delta": -0.015625,
+  "paired_bootstrap95": [
+   -0.052083333333333336,
+   0.0234375
+  ]
+ },
+ "pairs": {
+  "gdn-only vs uniform": {
+   "n": 384,
+   "left_correct": 308,
+   "right_correct": 298,
+   "wins": 22,
+   "losses": 12,
+   "delta": 0.026041666666666668,
+   "paired_bootstrap95": [
+    -0.0026041666666666665,
+    0.057291666666666664
+   ],
+   "mcnemar_exact_p": 0.12144948495551944
+  },
+  "kv-only vs uniform": {
+   "n": 384,
+   "left_correct": 299,
+   "right_correct": 298,
+   "wins": 14,
+   "losses": 13,
+   "delta": 0.0026041666666666665,
+   "paired_bootstrap95": [
+    -0.0234375,
+    0.028645833333333332
+   ],
+   "mcnemar_exact_p": 1.0
+  },
+  "kv-only vs gdn-only": {
+   "n": 384,
+   "left_correct": 299,
+   "right_correct": 308,
+   "wins": 13,
+   "losses": 22,
+   "delta": -0.0234375,
+   "paired_bootstrap95": [
+    -0.0546875,
+    0.005208333333333333
+   ],
+   "mcnemar_exact_p": 0.175465248990804
+  },
+  "verified vs uniform": {
+   "n": 384,
+   "left_correct": 303,
+   "right_correct": 298,
+   "wins": 25,
+   "losses": 20,
+   "delta": 0.013020833333333334,
+   "paired_bootstrap95": [
+    -0.020833333333333332,
+    0.046875
+   ],
+   "mcnemar_exact_p": 0.5514843298025198
+  },
+  "verified vs gdn-only": {
+   "n": 384,
+   "left_correct": 303,
+   "right_correct": 308,
+   "wins": 14,
+   "losses": 19,
+   "delta": -0.013020833333333334,
+   "paired_bootstrap95": [
+    -0.041666666666666664,
+    0.015625
+   ],
+   "mcnemar_exact_p": 0.48685024166479707
+  },
+  "verified vs kv-only": {
+   "n": 384,
+   "left_correct": 303,
+   "right_correct": 299,
+   "wins": 23,
+   "losses": 19,
+   "delta": 0.010416666666666666,
+   "paired_bootstrap95": [
+    -0.0234375,
+    0.044270833333333336
+   ],
+   "mcnemar_exact_p": 0.6439689563703723
+  }
+ },
+ "joint_by_single": {
+  "joint_gains": {
+   "gdn=False,kv=False": 8,
+   "gdn=False,kv=True": 1,
+   "gdn=True,kv=False": 8,
+   "gdn=True,kv=True": 8
+  },
+  "joint_losses": {
+   "gdn=False,kv=False": 3,
+   "gdn=False,kv=True": 4,
+   "gdn=True,kv=False": 3,
+   "gdn=True,kv=True": 10
+  }
+ },
+ "rows": {
+  "uniform": {
+   "721": {
+    "correct": true,
+    "answer": "2200",
+    "key": "5fa7c2e96164a2f6",
+    "eos": true
+   },
+   "5724": {
+    "correct": true,
+    "answer": "90",
+    "key": "51dc40776de9437b",
+    "eos": true
+   },
+   "1644": {
+    "correct": true,
+    "answer": "13140",
+    "key": "f925d31dec49617f",
+    "eos": true
+   },
+   "829": {
+    "correct": true,
+    "answer": "8",
+    "key": "d1158d09c87177d3",
+    "eos": true
+   },
+   "6425": {
+    "correct": true,
+    "answer": "14.00",
+    "key": "0784dfd7c4e618ed",
+    "eos": true
+   },
+   "147": {
+    "correct": true,
+    "answer": "9",
+    "key": "814f691e3f221446",
+    "eos": true
+   },
+   "3779": {
+    "correct": true,
+    "answer": "742",
+    "key": "3d15dcf0f3d80416",
+    "eos": true
+   },
+   "4473": {
+    "correct": false,
+    "answer": null,
+    "key": "680518ddff93f751",
+    "eos": false
+   },
+   "5655": {
+    "correct": true,
+    "answer": "30",
+    "key": "ddfa26a6c41d9044",
+    "eos": true
+   },
+   "1064": {
+    "correct": true,
+    "answer": "1140",
+    "key": "0bf51680af5069e5",
+    "eos": true
+   },
+   "1543": {
+    "correct": true,
+    "answer": "10",
+    "key": "e28a706b9e734fef",
+    "eos": true
+   },
+   "4606": {
+    "correct": true,
+    "answer": "320",
+    "key": "466b9ef2cd05d7b6",
+    "eos": true
+   },
+   "171": {
+    "correct": true,
+    "answer": "24",
+    "key": "c7cd811acededb26",
+    "eos": true
+   },
+   "2462": {
+    "correct": true,
+    "answer": "23",
+    "key": "9a5069eb2d76e2ed",
+    "eos": true
+   },
+   "7126": {
+    "correct": true,
+    "answer": "153",
+    "key": "0659c96dda0709dc",
+    "eos": true
+   },
+   "2534": {
+    "correct": true,
+    "answer": "5",
+    "key": "8c91fa5c4b282289",
+    "eos": true
+   },
+   "6888": {
+    "correct": true,
+    "answer": "2",
+    "key": "5b961cc3d8232ae0",
+    "eos": true
+   },
+   "7381": {
+    "correct": true,
+    "answer": "40",
+    "key": "885c7ac97973730f",
+    "eos": true
+   },
+   "5931": {
+    "correct": false,
+    "answer": "7.79",
+    "key": "fb974c7de3822833",
+    "eos": true
+   },
+   "4246": {
+    "correct": true,
+    "answer": "140",
+    "key": "10780eed088ac9a8",
+    "eos": true
+   },
+   "2190": {
+    "correct": true,
+    "answer": "45",
+    "key": "d40db1584830aaed",
+    "eos": true
+   },
+   "3269": {
+    "correct": true,
+    "answer": "40",
+    "key": "6c221765a7b1f40e",
+    "eos": true
+   },
+   "3698": {
+    "correct": false,
+    "answer": "250",
+    "key": "ae66476557b77b77",
+    "eos": true
+   },
+   "2679": {
+    "correct": true,
+    "answer": "106",
+    "key": "f5e3abb6eb51efba",
+    "eos": true
+   },
+   "2793": {
+    "correct": true,
+    "answer": "120",
+    "key": "042fe5a64f8b16be",
+    "eos": true
+   },
+   "3569": {
+    "correct": true,
+    "answer": "1550",
+    "key": "9a4c082e3b871e20",
+    "eos": true
+   },
+   "1809": {
+    "correct": true,
+    "answer": "91",
+    "key": "3c448f099cbb63f0",
+    "eos": true
+   },
+   "7460": {
+    "correct": true,
+    "answer": "1080",
+    "key": "17b46501b8a4b6be",
+    "eos": true
+   },
+   "5682": {
+    "correct": true,
+    "answer": "300.00",
+    "key": "2bf819f9229bf582",
+    "eos": true
+   },
+   "5454": {
+    "correct": true,
+    "answer": "48",
+    "key": "2a0415dd8f83f111",
+    "eos": true
+   },
+   "6731": {
+    "correct": true,
+    "answer": "32",
+    "key": "1ff5aeaf32903b1e",
+    "eos": true
+   },
+   "2523": {
+    "correct": false,
+    "answer": "15000",
+    "key": "3d91daf5ea25929f",
+    "eos": true
+   },
+   "6052": {
+    "correct": true,
+    "answer": "1800",
+    "key": "253e703438f4944c",
+    "eos": true
+   },
+   "3823": {
+    "correct": false,
+    "answer": "7000",
+    "key": "df608b5781a3ad9d",
+    "eos": false
+   },
+   "2086": {
+    "correct": true,
+    "answer": "183",
+    "key": "378a6e4df9fa449e",
+    "eos": true
+   },
+   "1078": {
+    "correct": true,
+    "answer": "65",
+    "key": "c36c497d8efe1dc0",
+    "eos": true
+   },
+   "6658": {
+    "correct": true,
+    "answer": "14",
+    "key": "226f34f459aa6106",
+    "eos": true
+   },
+   "715": {
+    "correct": true,
+    "answer": "50",
+    "key": "238cbcf16bfb7a6b",
+    "eos": true
+   },
+   "6394": {
+    "correct": true,
+    "answer": "48",
+    "key": "5bdc4826ee474346",
+    "eos": true
+   },
+   "27": {
+    "correct": false,
+    "answer": "256",
+    "key": "eb4e789bc82efa89",
+    "eos": true
+   },
+   "679": {
+    "correct": true,
+    "answer": "480",
+    "key": "4d1673f072683c92",
+    "eos": true
+   },
+   "2710": {
+    "correct": true,
+    "answer": "21",
+    "key": "32f93b170f3a9db5",
+    "eos": true
+   },
+   "1303": {
+    "correct": true,
+    "answer": "54",
+    "key": "0015bc6126e5b9e5",
+    "eos": true
+   },
+   "3419": {
+    "correct": true,
+    "answer": "5",
+    "key": "1edca214cfc64d66",
+    "eos": true
+   },
+   "654": {
+    "correct": true,
+    "answer": "96",
+    "key": "06afe425937001c6",
+    "eos": true
+   },
+   "7009": {
+    "correct": true,
+    "answer": "12",
+    "key": "b3e0deb8747c6e98",
+    "eos": true
+   },
+   "2573": {
+    "correct": true,
+    "answer": "30",
+    "key": "d24309438eacf62d",
+    "eos": true
+   },
+   "4967": {
+    "correct": false,
+    "answer": "90000",
+    "key": "c4f6b68914bef458",
+    "eos": true
+   },
+   "5901": {
+    "correct": true,
+    "answer": "47",
+    "key": "6e1ec05d4cbb6b3b",
+    "eos": true
+   },
+   "7297": {
+    "correct": true,
+    "answer": "3400",
+    "key": "b64200da8920983f",
+    "eos": true
+   },
+   "885": {
+    "correct": false,
+    "answer": "170",
+    "key": "f4052ed99fef6b5e",
+    "eos": true
+   },
+   "5138": {
+    "correct": true,
+    "answer": "60",
+    "key": "219a820e6d95ece8",
+    "eos": true
+   },
+   "672": {
+    "correct": true,
+    "answer": "146.00",
+    "key": "a2fd9257025220a0",
+    "eos": true
+   },
+   "1719": {
+    "correct": false,
+    "answer": "100.00",
+    "key": "be95bb22a7f66eca",
+    "eos": true
+   },
+   "1979": {
+    "correct": true,
+    "answer": "1600",
+    "key": "43d88d19989ce13f",
+    "eos": true
+   },
+   "4011": {
+    "correct": true,
+    "answer": "16",
+    "key": "1f468feb9a98116f",
+    "eos": true
+   },
+   "4997": {
+    "correct": true,
+    "answer": "20",
+    "key": "83668e5f7e801f49",
+    "eos": true
+   },
+   "5054": {
+    "correct": true,
+    "answer": "22",
+    "key": "940b742d9a490ebc",
+    "eos": true
+   },
+   "665": {
+    "correct": true,
+    "answer": "24",
+    "key": "790ba8c0f1596b89",
+    "eos": true
+   },
+   "4451": {
+    "correct": false,
+    "answer": "12",
+    "key": "26fef7b98ecc5c47",
+    "eos": true
+   },
+   "4452": {
+    "correct": true,
+    "answer": "60",
+    "key": "dc843418024d7c68",
+    "eos": true
+   },
+   "5909": {
+    "correct": false,
+    "answer": "19",
+    "key": "c25050e4fded2b97",
+    "eos": true
+   },
+   "3283": {
+    "correct": true,
+    "answer": "1040",
+    "key": "2ed536190e1b25eb",
+    "eos": true
+   },
+   "3291": {
+    "correct": true,
+    "answer": "35",
+    "key": "aafe20d61be65f0e",
+    "eos": true
+   },
+   "6121": {
+    "correct": true,
+    "answer": "90",
+    "key": "c461987e368ef911",
+    "eos": true
+   },
+   "4878": {
+    "correct": true,
+    "answer": "4",
+    "key": "9259f6b53a724ee1",
+    "eos": true
+   },
+   "1227": {
+    "correct": false,
+    "answer": null,
+    "key": "f341daaf863d3418",
+    "eos": false
+   },
+   "5598": {
+    "correct": false,
+    "answer": "576",
+    "key": "54dbec9eeb08bb73",
+    "eos": true
+   },
+   "4890": {
+    "correct": true,
+    "answer": "2928",
+    "key": "723209261055ba08",
+    "eos": true
+   },
+   "7308": {
+    "correct": true,
+    "answer": "450",
+    "key": "a0b478eb79095691",
+    "eos": true
+   },
+   "3846": {
+    "correct": true,
+    "answer": "150",
+    "key": "69a98f5ffa3b5103",
+    "eos": true
+   },
+   "1691": {
+    "correct": true,
+    "answer": "6",
+    "key": "598d1bc18f403333",
+    "eos": true
+   },
+   "2469": {
+    "correct": true,
+    "answer": "6",
+    "key": "faefafbe1d61db26",
+    "eos": true
+   },
+   "6060": {
+    "correct": true,
+    "answer": "80",
+    "key": "9b18c1add49e234b",
+    "eos": true
+   },
+   "6870": {
+    "correct": true,
+    "answer": "120",
+    "key": "3ba1958eba1d3750",
+    "eos": true
+   },
+   "4972": {
+    "correct": false,
+    "answer": "17",
+    "key": "73d2f6c7032a184d",
+    "eos": true
+   },
+   "3618": {
+    "correct": true,
+    "answer": "78",
+    "key": "99fbb8fac29bab22",
+    "eos": true
+   },
+   "5297": {
+    "correct": false,
+    "answer": "142",
+    "key": "cccdbfe2edfe7a16",
+    "eos": true
+   },
+   "4888": {
+    "correct": true,
+    "answer": "25",
+    "key": "ce87ac914528c983",
+    "eos": true
+   },
+   "6457": {
+    "correct": false,
+    "answer": "1404",
+    "key": "e69f2cf8001b2b74",
+    "eos": true
+   },
+   "3546": {
+    "correct": true,
+    "answer": "5",
+    "key": "42450a74cf1a80bd",
+    "eos": true
+   },
+   "622": {
+    "correct": true,
+    "answer": "6",
+    "key": "6687c8d494185132",
+    "eos": true
+   },
+   "6500": {
+    "correct": true,
+    "answer": "110",
+    "key": "8af2d339f8abb420",
+    "eos": true
+   },
+   "2107": {
+    "correct": true,
+    "answer": "1350",
+    "key": "ded67040fecdf7f7",
+    "eos": true
+   },
+   "6436": {
+    "correct": true,
+    "answer": "28",
+    "key": "1a1d7e3c16f2f5d2",
+    "eos": true
+   },
+   "3731": {
+    "correct": true,
+    "answer": "14",
+    "key": "7d58c54b11c994f7",
+    "eos": true
+   },
+   "3552": {
+    "correct": false,
+    "answer": "864",
+    "key": "9a6c474726d0c1bb",
+    "eos": false
+   },
+   "4620": {
+    "correct": true,
+    "answer": "60",
+    "key": "ba463b8f58b5bb8e",
+    "eos": true
+   },
+   "3064": {
+    "correct": false,
+    "answer": "24",
+    "key": "ff57f1d201912bc2",
+    "eos": true
+   },
+   "3340": {
+    "correct": true,
+    "answer": "55",
+    "key": "46558139c0645ef4",
+    "eos": true
+   },
+   "6560": {
+    "correct": true,
+    "answer": "6",
+    "key": "e376a82b116d1110",
+    "eos": true
+   },
+   "1822": {
+    "correct": true,
+    "answer": "810",
+    "key": "fa108adbfa6c0904",
+    "eos": true
+   },
+   "3347": {
+    "correct": true,
+    "answer": "45",
+    "key": "32875ae59c0df486",
+    "eos": true
+   },
+   "2458": {
+    "correct": true,
+    "answer": "2888",
+    "key": "8ae44e1c60679282",
+    "eos": true
+   },
+   "1467": {
+    "correct": true,
+    "answer": "8",
+    "key": "c9d249ceb7809eb9",
+    "eos": true
+   },
+   "3271": {
+    "correct": true,
+    "answer": "40",
+    "key": "2e50c0ac573add9d",
+    "eos": true
+   },
+   "6214": {
+    "correct": false,
+    "answer": null,
+    "key": "95ebf655d6f1fbd3",
+    "eos": false
+   },
+   "4965": {
+    "correct": true,
+    "answer": "24",
+    "key": "d32318516bf060d7",
+    "eos": true
+   },
+   "2698": {
+    "correct": true,
+    "answer": "8",
+    "key": "7ffafddd5e61a2ba",
+    "eos": true
+   },
+   "763": {
+    "correct": true,
+    "answer": "6",
+    "key": "633e39c8d6303637",
+    "eos": true
+   },
+   "4305": {
+    "correct": true,
+    "answer": "28",
+    "key": "2297cf741d4f929e",
+    "eos": true
+   },
+   "3936": {
+    "correct": false,
+    "answer": "100000",
+    "key": "4a2c6931a61bd4a9",
+    "eos": true
+   },
+   "5250": {
+    "correct": true,
+    "answer": "5",
+    "key": "07c2f23298318769",
+    "eos": true
+   },
+   "6321": {
+    "correct": true,
+    "answer": "22",
+    "key": "05fc56cf19dc2845",
+    "eos": true
+   },
+   "2482": {
+    "correct": true,
+    "answer": "6",
+    "key": "8c03588302ba4bb0",
+    "eos": true
+   },
+   "4063": {
+    "correct": true,
+    "answer": "57",
+    "key": "69b7c0005c4fe270",
+    "eos": true
+   },
+   "4237": {
+    "correct": true,
+    "answer": "16.0",
+    "key": "9e51f8808b880489",
+    "eos": true
+   },
+   "260": {
+    "correct": true,
+    "answer": "360",
+    "key": "cbcebfd2a3708dab",
+    "eos": true
+   },
+   "716": {
+    "correct": true,
+    "answer": "265",
+    "key": "fc5932b2208c4be7",
+    "eos": true
+   },
+   "3868": {
+    "correct": true,
+    "answer": "198",
+    "key": "036c7a65b7ba9868",
+    "eos": true
+   },
+   "7445": {
+    "correct": true,
+    "answer": "28",
+    "key": "71c6e99e4c26e746",
+    "eos": true
+   },
+   "633": {
+    "correct": true,
+    "answer": "21",
+    "key": "4faeddf890d59bfa",
+    "eos": true
+   },
+   "2942": {
+    "correct": true,
+    "answer": "9000.00",
+    "key": "17b126b48637a3c4",
+    "eos": true
+   },
+   "4962": {
+    "correct": false,
+    "answer": "8",
+    "key": "9e401774053d740b",
+    "eos": true
+   },
+   "3929": {
+    "correct": true,
+    "answer": "6",
+    "key": "0b0a2500b69b2b58",
+    "eos": true
+   },
+   "2665": {
+    "correct": true,
+    "answer": "30",
+    "key": "f8587be257d7efe9",
+    "eos": true
+   },
+   "7016": {
+    "correct": false,
+    "answer": "10.47",
+    "key": "90f05f0d51071401",
+    "eos": true
+   },
+   "3894": {
+    "correct": false,
+    "answer": "8",
+    "key": "f3b204eda60d60bc",
+    "eos": true
+   },
+   "5431": {
+    "correct": true,
+    "answer": "23",
+    "key": "c2f648abd3addf49",
+    "eos": true
+   },
+   "3479": {
+    "correct": true,
+    "answer": "200",
+    "key": "ef803e58e9a6798b",
+    "eos": true
+   },
+   "1468": {
+    "correct": true,
+    "answer": "230",
+    "key": "87f4c884c27d5ddc",
+    "eos": true
+   },
+   "1798": {
+    "correct": true,
+    "answer": "300",
+    "key": "9db90b524efa05de",
+    "eos": true
+   },
+   "5775": {
+    "correct": false,
+    "answer": "894",
+    "key": "b4407a7ca2f6d34a",
+    "eos": true
+   },
+   "186": {
+    "correct": true,
+    "answer": "50",
+    "key": "2848e5b6cd5c7ab5",
+    "eos": true
+   },
+   "1127": {
+    "correct": true,
+    "answer": "28",
+    "key": "b29aac7c50aa5c22",
+    "eos": true
+   },
+   "5463": {
+    "correct": true,
+    "answer": "232",
+    "key": "f4a5a38d6493a9ef",
+    "eos": true
+   },
+   "6109": {
+    "correct": true,
+    "answer": "6",
+    "key": "006c2fbd536f2417",
+    "eos": true
+   },
+   "6916": {
+    "correct": true,
+    "answer": "17",
+    "key": "497a2fea26440d4e",
+    "eos": true
+   },
+   "2695": {
+    "correct": false,
+    "answer": "1",
+    "key": "a75cd9434529a7f7",
+    "eos": true
+   },
+   "818": {
+    "correct": false,
+    "answer": "2.17",
+    "key": "47c6737abb765420",
+    "eos": true
+   },
+   "2253": {
+    "correct": true,
+    "answer": "14",
+    "key": "ee0349c56533bc83",
+    "eos": true
+   },
+   "5708": {
+    "correct": true,
+    "answer": "5",
+    "key": "6548f042667d23e0",
+    "eos": true
+   },
+   "5227": {
+    "correct": true,
+    "answer": "80",
+    "key": "40de02d3cfad0cdb",
+    "eos": true
+   },
+   "5445": {
+    "correct": true,
+    "answer": "2",
+    "key": "2ba75200258d4988",
+    "eos": true
+   },
+   "1313": {
+    "correct": false,
+    "answer": "195",
+    "key": "941ae7ed675cf28f",
+    "eos": false
+   },
+   "3240": {
+    "correct": false,
+    "answer": "80",
+    "key": "a44a8538d0e605f5",
+    "eos": true
+   },
+   "5885": {
+    "correct": true,
+    "answer": "15",
+    "key": "4171559bd6a3431a",
+    "eos": true
+   },
+   "2897": {
+    "correct": true,
+    "answer": "252.00",
+    "key": "7d5c986425a88eb5",
+    "eos": true
+   },
+   "3626": {
+    "correct": true,
+    "answer": "3",
+    "key": "ae42b7a59db5a4ec",
+    "eos": true
+   },
+   "3622": {
+    "correct": true,
+    "answer": "3",
+    "key": "c9b6c75c4bf2fdb2",
+    "eos": true
+   },
+   "4172": {
+    "correct": true,
+    "answer": "50",
+    "key": "3c75b9f04a7d511c",
+    "eos": true
+   },
+   "2610": {
+    "correct": false,
+    "answer": "54",
+    "key": "3d0cf06004dfd3c6",
+    "eos": true
+   },
+   "6147": {
+    "correct": true,
+    "answer": "28",
+    "key": "5210e3745db56a61",
+    "eos": true
+   },
+   "1455": {
+    "correct": true,
+    "answer": "20",
+    "key": "b20444fa598248b9",
+    "eos": true
+   },
+   "3486": {
+    "correct": true,
+    "answer": "3000",
+    "key": "68676012c768f197",
+    "eos": true
+   },
+   "471": {
+    "correct": true,
+    "answer": "20",
+    "key": "4a5ef4279886c71e",
+    "eos": true
+   },
+   "915": {
+    "correct": false,
+    "answer": "14.40",
+    "key": "f7ff5a124716b0b9",
+    "eos": true
+   },
+   "1017": {
+    "correct": true,
+    "answer": "32",
+    "key": "938175125bf1e68c",
+    "eos": true
+   },
+   "2705": {
+    "correct": true,
+    "answer": "78",
+    "key": "44350c9fe1ca0fbe",
+    "eos": true
+   },
+   "5": {
+    "correct": false,
+    "answer": "42",
+    "key": "4f8a342bff2d0973",
+    "eos": true
+   },
+   "4662": {
+    "correct": true,
+    "answer": "6",
+    "key": "e2f9be96813bb5c6",
+    "eos": true
+   },
+   "5003": {
+    "correct": true,
+    "answer": "336",
+    "key": "6c57e4a3a6135687",
+    "eos": true
+   },
+   "5593": {
+    "correct": true,
+    "answer": "97",
+    "key": "dd5af3d6e2d8022f",
+    "eos": false
+   },
+   "7136": {
+    "correct": true,
+    "answer": "168",
+    "key": "2e370bdc25cca51d",
+    "eos": true
+   },
+   "6654": {
+    "correct": true,
+    "answer": "360",
+    "key": "62dc6a17e03e85b9",
+    "eos": true
+   },
+   "5440": {
+    "correct": false,
+    "answer": "68",
+    "key": "1ff6ea84ed34bc96",
+    "eos": true
+   },
+   "5676": {
+    "correct": true,
+    "answer": "375",
+    "key": "3d412ae4f0ae6aea",
+    "eos": true
+   },
+   "5261": {
+    "correct": false,
+    "answer": "25",
+    "key": "99b11122dabb92b4",
+    "eos": true
+   },
+   "2813": {
+    "correct": true,
+    "answer": "450",
+    "key": "e15e56303e44ed82",
+    "eos": true
+   },
+   "1838": {
+    "correct": true,
+    "answer": "75",
+    "key": "ee5c588c8a0ac66e",
+    "eos": true
+   },
+   "4787": {
+    "correct": false,
+    "answer": "14",
+    "key": "06af444fb7e726eb",
+    "eos": true
+   },
+   "7387": {
+    "correct": true,
+    "answer": "400.00",
+    "key": "178f3bb37ddf81f3",
+    "eos": true
+   },
+   "6387": {
+    "correct": true,
+    "answer": "64",
+    "key": "ab7e27cc283b4912",
+    "eos": true
+   },
+   "7384": {
+    "correct": false,
+    "answer": "66",
+    "key": "b0518be8d33f094e",
+    "eos": true
+   },
+   "1178": {
+    "correct": true,
+    "answer": "2400",
+    "key": "8cd8b521f1390527",
+    "eos": true
+   },
+   "979": {
+    "correct": true,
+    "answer": "24",
+    "key": "e74ac3532f36d910",
+    "eos": true
+   },
+   "6402": {
+    "correct": true,
+    "answer": "5.00",
+    "key": "5d26f48e93860507",
+    "eos": true
+   },
+   "1802": {
+    "correct": false,
+    "answer": "63",
+    "key": "1c85e34533d49df8",
+    "eos": true
+   },
+   "7414": {
+    "correct": true,
+    "answer": "12",
+    "key": "ea0f341417c523a6",
+    "eos": true
+   },
+   "6185": {
+    "correct": true,
+    "answer": "11250",
+    "key": "0321b32202d119ea",
+    "eos": true
+   },
+   "5984": {
+    "correct": true,
+    "answer": "6000",
+    "key": "44f7a8f97bce9bdb",
+    "eos": true
+   },
+   "4772": {
+    "correct": true,
+    "answer": "706",
+    "key": "85a93a9682557ae1",
+    "eos": true
+   },
+   "5833": {
+    "correct": true,
+    "answer": "51",
+    "key": "e0243b3ad324e61c",
+    "eos": true
+   },
+   "5557": {
+    "correct": true,
+    "answer": "15",
+    "key": "b4b107445ef7079e",
+    "eos": true
+   },
+   "7373": {
+    "correct": false,
+    "answer": "630",
+    "key": "ae15efc65b3f5b66",
+    "eos": true
+   },
+   "5662": {
+    "correct": true,
+    "answer": "2",
+    "key": "6b6225cb8d185d96",
+    "eos": true
+   },
+   "5228": {
+    "correct": true,
+    "answer": "50",
+    "key": "edfa8e445b8cff87",
+    "eos": true
+   },
+   "499": {
+    "correct": true,
+    "answer": "2934",
+    "key": "ca8df5da70efb643",
+    "eos": true
+   },
+   "850": {
+    "correct": true,
+    "answer": "90",
+    "key": "834dd7c23a186826",
+    "eos": true
+   },
+   "1144": {
+    "correct": true,
+    "answer": "28",
+    "key": "8b049f38f6eeec5e",
+    "eos": true
+   },
+   "2867": {
+    "correct": false,
+    "answer": "40.5",
+    "key": "355f2a92b76f1ea0",
+    "eos": true
+   },
+   "5651": {
+    "correct": true,
+    "answer": "83",
+    "key": "aef589b7d85017a1",
+    "eos": true
+   },
+   "4200": {
+    "correct": true,
+    "answer": "75",
+    "key": "cd8e76493caf21b1",
+    "eos": true
+   },
+   "5373": {
+    "correct": true,
+    "answer": "740",
+    "key": "37ed23dd0e65f7c7",
+    "eos": true
+   },
+   "1970": {
+    "correct": true,
+    "answer": "4",
+    "key": "88bb2d121e5ac5c2",
+    "eos": true
+   },
+   "4731": {
+    "correct": false,
+    "answer": "4",
+    "key": "c8c8c8637b2783df",
+    "eos": true
+   },
+   "2876": {
+    "correct": false,
+    "answer": "110.00",
+    "key": "abfec3d9ad5df9ad",
+    "eos": true
+   },
+   "3758": {
+    "correct": true,
+    "answer": "1500",
+    "key": "aaa95ee8a68c809b",
+    "eos": true
+   },
+   "697": {
+    "correct": true,
+    "answer": "96",
+    "key": "07e725e1261f3957",
+    "eos": true
+   },
+   "1976": {
+    "correct": true,
+    "answer": "22",
+    "key": "743808d401bd9d73",
+    "eos": true
+   },
+   "117": {
+    "correct": true,
+    "answer": "16",
+    "key": "1499c9e5ed990fbb",
+    "eos": false
+   },
+   "6308": {
+    "correct": true,
+    "answer": "19",
+    "key": "5d87a4660a7137fa",
+    "eos": true
+   },
+   "5821": {
+    "correct": true,
+    "answer": "60",
+    "key": "3b1ec608a2ce31ff",
+    "eos": true
+   },
+   "6082": {
+    "correct": true,
+    "answer": "33",
+    "key": "7c9231aee46925eb",
+    "eos": true
+   },
+   "3889": {
+    "correct": true,
+    "answer": "8",
+    "key": "ed34e0fc7faa2dc2",
+    "eos": true
+   },
+   "5117": {
+    "correct": false,
+    "answer": "17",
+    "key": "7eff54d45b26a7c1",
+    "eos": true
+   },
+   "6324": {
+    "correct": false,
+    "answer": "14",
+    "key": "b9737b815d617b7a",
+    "eos": true
+   },
+   "3282": {
+    "correct": true,
+    "answer": "21",
+    "key": "85ceb54d2fc49589",
+    "eos": true
+   },
+   "4895": {
+    "correct": false,
+    "answer": "420",
+    "key": "1dabb331c8e9fc91",
+    "eos": true
+   },
+   "1105": {
+    "correct": true,
+    "answer": "170",
+    "key": "bc8ea47146d8f5ae",
+    "eos": true
+   },
+   "5041": {
+    "correct": false,
+    "answer": "31",
+    "key": "259afdf21b73458a",
+    "eos": true
+   },
+   "1897": {
+    "correct": false,
+    "answer": "19",
+    "key": "4712d6d79da53d29",
+    "eos": true
+   },
+   "2089": {
+    "correct": true,
+    "answer": "240",
+    "key": "34acc401a40c6f3b",
+    "eos": true
+   },
+   "4613": {
+    "correct": true,
+    "answer": "480",
+    "key": "c91f2db1c40b2c16",
+    "eos": true
+   },
+   "2690": {
+    "correct": true,
+    "answer": "10",
+    "key": "3c6a40c15295d1d6",
+    "eos": true
+   },
+   "2721": {
+    "correct": false,
+    "answer": "8",
+    "key": "03649bfd762ff12b",
+    "eos": true
+   },
+   "2521": {
+    "correct": true,
+    "answer": "211",
+    "key": "b2705fb24b355825",
+    "eos": true
+   },
+   "6826": {
+    "correct": true,
+    "answer": "26",
+    "key": "fc9de0bd2ac9b806",
+    "eos": true
+   },
+   "4852": {
+    "correct": true,
+    "answer": "96",
+    "key": "7fbcf497ebd971f5",
+    "eos": true
+   },
+   "1321": {
+    "correct": true,
+    "answer": "162",
+    "key": "f9e38dd31e6f4dba",
+    "eos": true
+   },
+   "7281": {
+    "correct": true,
+    "answer": "812",
+    "key": "ffc21d3847f8d275",
+    "eos": true
+   },
+   "3966": {
+    "correct": false,
+    "answer": null,
+    "key": "29953c2fa749491b",
+    "eos": false
+   },
+   "176": {
+    "correct": true,
+    "answer": "2",
+    "key": "e120361c867759c8",
+    "eos": true
+   },
+   "5834": {
+    "correct": false,
+    "answer": "19",
+    "key": "e05c6373d62e35aa",
+    "eos": true
+   },
+   "1288": {
+    "correct": true,
+    "answer": "12",
+    "key": "2cfdf7bcb21e99a5",
+    "eos": true
+   },
+   "5186": {
+    "correct": false,
+    "answer": "21",
+    "key": "f14984412a923b21",
+    "eos": true
+   },
+   "3255": {
+    "correct": false,
+    "answer": "160",
+    "key": "5b023c29d9eed442",
+    "eos": true
+   },
+   "2028": {
+    "correct": false,
+    "answer": "175",
+    "key": "7a339b16190512a0",
+    "eos": true
+   },
+   "5952": {
+    "correct": true,
+    "answer": "20",
+    "key": "3dda533bc9bcd3e5",
+    "eos": true
+   },
+   "5075": {
+    "correct": false,
+    "answer": "225",
+    "key": "bb97700ddc81ccdd",
+    "eos": true
+   },
+   "4549": {
+    "correct": true,
+    "answer": "70",
+    "key": "ba24f6c49b409c57",
+    "eos": true
+   },
+   "5836": {
+    "correct": true,
+    "answer": "2",
+    "key": "02ced00f84dcfb85",
+    "eos": true
+   },
+   "96": {
+    "correct": true,
+    "answer": "126",
+    "key": "28aa566fbb8d5613",
+    "eos": true
+   },
+   "221": {
+    "correct": true,
+    "answer": "50",
+    "key": "ec6494fee76325d4",
+    "eos": true
+   },
+   "3087": {
+    "correct": true,
+    "answer": "2",
+    "key": "0af45891fb28abea",
+    "eos": true
+   },
+   "6499": {
+    "correct": true,
+    "answer": "5",
+    "key": "1757a99296ea340c",
+    "eos": true
+   },
+   "6262": {
+    "correct": true,
+    "answer": "280",
+    "key": "168bc2bbb6007949",
+    "eos": true
+   },
+   "7059": {
+    "correct": true,
+    "answer": "67",
+    "key": "1bcd9e25c31c2a88",
+    "eos": true
+   },
+   "2448": {
+    "correct": false,
+    "answer": "450",
+    "key": "0adec3d98f38a351",
+    "eos": true
+   },
+   "2702": {
+    "correct": true,
+    "answer": "9",
+    "key": "a30c5bddf679f34e",
+    "eos": true
+   },
+   "6666": {
+    "correct": true,
+    "answer": "336",
+    "key": "63a3d7ffa5ec2bb5",
+    "eos": true
+   },
+   "5005": {
+    "correct": false,
+    "answer": "144",
+    "key": "5b7de682651e5e64",
+    "eos": true
+   },
+   "1950": {
+    "correct": true,
+    "answer": "3",
+    "key": "a92919864c42c489",
+    "eos": true
+   },
+   "143": {
+    "correct": false,
+    "answer": "11",
+    "key": "4eef2e6c0831a67a",
+    "eos": true
+   },
+   "2593": {
+    "correct": true,
+    "answer": "108",
+    "key": "103abb0fe67bc9d2",
+    "eos": true
+   },
+   "2324": {
+    "correct": false,
+    "answer": "105",
+    "key": "3bc6074cef569fc7",
+    "eos": true
+   },
+   "1050": {
+    "correct": true,
+    "answer": "38",
+    "key": "b12a67237c3ef79c",
+    "eos": true
+   },
+   "1025": {
+    "correct": true,
+    "answer": "640",
+    "key": "0598b6651995e603",
+    "eos": true
+   },
+   "39": {
+    "correct": true,
+    "answer": "15",
+    "key": "d952185993d65e51",
+    "eos": true
+   },
+   "7122": {
+    "correct": true,
+    "answer": "40",
+    "key": "36674313dc03311f",
+    "eos": true
+   },
+   "7349": {
+    "correct": true,
+    "answer": "28",
+    "key": "916a8818b771cc15",
+    "eos": true
+   },
+   "7060": {
+    "correct": true,
+    "answer": "2900",
+    "key": "09b5b56635afd2ab",
+    "eos": true
+   },
+   "6708": {
+    "correct": true,
+    "answer": "482000",
+    "key": "e078002cd848b358",
+    "eos": true
+   },
+   "4880": {
+    "correct": false,
+    "answer": "0",
+    "key": "b7d8d7eb05130380",
+    "eos": true
+   },
+   "4745": {
+    "correct": true,
+    "answer": "36",
+    "key": "11f2da85617f92e7",
+    "eos": true
+   },
+   "5668": {
+    "correct": true,
+    "answer": "6",
+    "key": "2dac91411f3a9fbd",
+    "eos": true
+   },
+   "6448": {
+    "correct": true,
+    "answer": "5",
+    "key": "5933fcf535e986b1",
+    "eos": true
+   },
+   "2221": {
+    "correct": true,
+    "answer": "1500",
+    "key": "9ba71e23091cfc25",
+    "eos": true
+   },
+   "1503": {
+    "correct": true,
+    "answer": "33",
+    "key": "abab50a4cc52f50b",
+    "eos": true
+   },
+   "404": {
+    "correct": false,
+    "answer": "-2727",
+    "key": "ce5d3e34f4230220",
+    "eos": true
+   },
+   "4679": {
+    "correct": true,
+    "answer": "28",
+    "key": "fd29b37f9386fd30",
+    "eos": true
+   },
+   "647": {
+    "correct": true,
+    "answer": "2",
+    "key": "df63663ff4930b2b",
+    "eos": true
+   },
+   "4408": {
+    "correct": false,
+    "answer": "2.10",
+    "key": "6c5adc6a0efd61ff",
+    "eos": true
+   },
+   "6641": {
+    "correct": false,
+    "answer": "40",
+    "key": "e0072f10358294e4",
+    "eos": true
+   },
+   "6429": {
+    "correct": true,
+    "answer": "86",
+    "key": "a828351b8e9f4345",
+    "eos": true
+   },
+   "4486": {
+    "correct": false,
+    "answer": "62",
+    "key": "70ddfb5714a8cb30",
+    "eos": true
+   },
+   "2977": {
+    "correct": true,
+    "answer": "6",
+    "key": "8f39fdb52299c4da",
+    "eos": true
+   },
+   "6890": {
+    "correct": true,
+    "answer": "23",
+    "key": "31142f0bbddfe637",
+    "eos": true
+   },
+   "5626": {
+    "correct": true,
+    "answer": "50",
+    "key": "1d221cd1dcea51ef",
+    "eos": true
+   },
+   "7110": {
+    "correct": false,
+    "answer": null,
+    "key": "fab7cba884696766",
+    "eos": false
+   },
+   "4194": {
+    "correct": true,
+    "answer": "3",
+    "key": "833c9ea6f02009dd",
+    "eos": true
+   },
+   "1736": {
+    "correct": true,
+    "answer": "8",
+    "key": "05b8067a4789d235",
+    "eos": true
+   },
+   "4264": {
+    "correct": true,
+    "answer": "50",
+    "key": "aeaaf8a662fa3432",
+    "eos": true
+   },
+   "3880": {
+    "correct": true,
+    "answer": "210",
+    "key": "2b1253753bf26901",
+    "eos": true
+   },
+   "1885": {
+    "correct": true,
+    "answer": "700",
+    "key": "307ac36327f4ea46",
+    "eos": true
+   },
+   "1174": {
+    "correct": true,
+    "answer": "4",
+    "key": "fefce8043c855fbf",
+    "eos": true
+   },
+   "993": {
+    "correct": false,
+    "answer": "-13",
+    "key": "c2d37ee944e6fbcb",
+    "eos": false
+   },
+   "4948": {
+    "correct": true,
+    "answer": "120",
+    "key": "febbd0dbd539090a",
+    "eos": true
+   },
+   "7309": {
+    "correct": true,
+    "answer": "82",
+    "key": "7b464855af368fd9",
+    "eos": true
+   },
+   "7189": {
+    "correct": true,
+    "answer": "52",
+    "key": "ac43e112ebd46414",
+    "eos": true
+   },
+   "257": {
+    "correct": true,
+    "answer": "79.00",
+    "key": "b88832987a8d880e",
+    "eos": true
+   },
+   "4975": {
+    "correct": true,
+    "answer": "12",
+    "key": "6c958fc4894010f2",
+    "eos": true
+   },
+   "1193": {
+    "correct": false,
+    "answer": "50.00",
+    "key": "fdea76fd09201ca6",
+    "eos": true
+   },
+   "1218": {
+    "correct": true,
+    "answer": "297",
+    "key": "bdbccc9ed70e08b6",
+    "eos": true
+   },
+   "5129": {
+    "correct": true,
+    "answer": "96",
+    "key": "ccc22a2db0439eba",
+    "eos": false
+   },
+   "5796": {
+    "correct": true,
+    "answer": "8800",
+    "key": "97d01e08bb2f2a1a",
+    "eos": true
+   },
+   "1039": {
+    "correct": true,
+    "answer": "30",
+    "key": "5a953bf677b70795",
+    "eos": true
+   },
+   "3778": {
+    "correct": false,
+    "answer": "450",
+    "key": "13cdd6caec303d76",
+    "eos": true
+   },
+   "3070": {
+    "correct": true,
+    "answer": "10",
+    "key": "6d30d5421259efc5",
+    "eos": true
+   },
+   "1844": {
+    "correct": true,
+    "answer": "15",
+    "key": "51835460e928925a",
+    "eos": true
+   },
+   "6434": {
+    "correct": true,
+    "answer": "4.00",
+    "key": "d9b5bfeca2f81b20",
+    "eos": true
+   },
+   "9": {
+    "correct": false,
+    "answer": "1890.00",
+    "key": "f78817593e270401",
+    "eos": true
+   },
+   "5126": {
+    "correct": true,
+    "answer": "360",
+    "key": "a805e3e6b8a55422",
+    "eos": true
+   },
+   "1395": {
+    "correct": false,
+    "answer": "9",
+    "key": "4c558842c27cb942",
+    "eos": true
+   },
+   "7336": {
+    "correct": true,
+    "answer": "75",
+    "key": "944fa2b9d1fba08c",
+    "eos": true
+   },
+   "6007": {
+    "correct": true,
+    "answer": "18.00",
+    "key": "0f65e034bc21493a",
+    "eos": true
+   },
+   "923": {
+    "correct": true,
+    "answer": "2240",
+    "key": "b1d4a243c96383d8",
+    "eos": true
+   },
+   "607": {
+    "correct": true,
+    "answer": "375000",
+    "key": "e899f8567688211a",
+    "eos": true
+   },
+   "3250": {
+    "correct": true,
+    "answer": "6.00",
+    "key": "4da67c57ec5b9edb",
+    "eos": true
+   },
+   "7184": {
+    "correct": true,
+    "answer": "26",
+    "key": "f7d3463567bfa86b",
+    "eos": true
+   },
+   "4580": {
+    "correct": true,
+    "answer": "30",
+    "key": "48a7bf187d8f13ff",
+    "eos": true
+   },
+   "1835": {
+    "correct": false,
+    "answer": "4000",
+    "key": "f116640e8e5ddc3e",
+    "eos": true
+   },
+   "4634": {
+    "correct": true,
+    "answer": "9724",
+    "key": "13acf3c837456ca2",
+    "eos": true
+   },
+   "111": {
+    "correct": true,
+    "answer": "6",
+    "key": "9b02e453a4c7d473",
+    "eos": true
+   },
+   "4400": {
+    "correct": true,
+    "answer": "130",
+    "key": "ea80b02317b75ca8",
+    "eos": true
+   },
+   "5826": {
+    "correct": false,
+    "answer": "36",
+    "key": "78f56843cf82d489",
+    "eos": true
+   },
+   "2849": {
+    "correct": true,
+    "answer": "4.00",
+    "key": "2962016b5804a1fb",
+    "eos": true
+   },
+   "1883": {
+    "correct": true,
+    "answer": "25",
+    "key": "f9eb7593dd2685b2",
+    "eos": true
+   },
+   "6662": {
+    "correct": true,
+    "answer": "770",
+    "key": "d1ba6bc4318f3c9d",
+    "eos": true
+   },
+   "3017": {
+    "correct": true,
+    "answer": "4",
+    "key": "c16a42df8e750e75",
+    "eos": true
+   },
+   "6037": {
+    "correct": true,
+    "answer": "135",
+    "key": "a60d9f678fbd8a16",
+    "eos": true
+   },
+   "1366": {
+    "correct": true,
+    "answer": "55",
+    "key": "ee4f620ef0e1e3e9",
+    "eos": true
+   },
+   "5814": {
+    "correct": true,
+    "answer": "16",
+    "key": "056ee590e1e7c74f",
+    "eos": true
+   },
+   "1460": {
+    "correct": true,
+    "answer": "2",
+    "key": "489994e4aea5b64f",
+    "eos": true
+   },
+   "4554": {
+    "correct": true,
+    "answer": "51.00",
+    "key": "e6735d5a48a83ba5",
+    "eos": true
+   },
+   "1813": {
+    "correct": true,
+    "answer": "725",
+    "key": "1fbe44b92b8d499d",
+    "eos": true
+   },
+   "6534": {
+    "correct": true,
+    "answer": "26",
+    "key": "b7ae9f1efefe40e2",
+    "eos": true
+   },
+   "6400": {
+    "correct": true,
+    "answer": "3.00",
+    "key": "2baae625ac68f0b2",
+    "eos": true
+   },
+   "973": {
+    "correct": true,
+    "answer": "48",
+    "key": "2892026a6f8c80e0",
+    "eos": true
+   },
+   "4829": {
+    "correct": true,
+    "answer": "88",
+    "key": "b61e77c76a7e62cf",
+    "eos": true
+   },
+   "1243": {
+    "correct": true,
+    "answer": "2900",
+    "key": "dfdc5f4d450bc3b1",
+    "eos": true
+   },
+   "612": {
+    "correct": true,
+    "answer": "60",
+    "key": "ab8dfca451bb8af6",
+    "eos": true
+   },
+   "2950": {
+    "correct": false,
+    "answer": "50",
+    "key": "f5489462fe8794fd",
+    "eos": true
+   },
+   "5504": {
+    "correct": true,
+    "answer": "75",
+    "key": "9152f4d00bf6a2df",
+    "eos": true
+   },
+   "1485": {
+    "correct": true,
+    "answer": "5",
+    "key": "49d9f39ef775e77a",
+    "eos": true
+   },
+   "1923": {
+    "correct": false,
+    "answer": "90.00",
+    "key": "b0315615115f9daf",
+    "eos": true
+   },
+   "3461": {
+    "correct": true,
+    "answer": "2",
+    "key": "224eee852e2f9d2a",
+    "eos": true
+   },
+   "1845": {
+    "correct": true,
+    "answer": "25",
+    "key": "c6f76c6deba70d08",
+    "eos": true
+   },
+   "3541": {
+    "correct": true,
+    "answer": "5",
+    "key": "da3da79fe460fc99",
+    "eos": true
+   },
+   "1895": {
+    "correct": true,
+    "answer": "180",
+    "key": "7758ba83aeafa0a1",
+    "eos": true
+   },
+   "3695": {
+    "correct": true,
+    "answer": "37",
+    "key": "4c1470eb138439b5",
+    "eos": true
+   },
+   "1988": {
+    "correct": true,
+    "answer": "1900",
+    "key": "8e7ab1d7a47f4602",
+    "eos": true
+   },
+   "3624": {
+    "correct": true,
+    "answer": "18",
+    "key": "67e71a48f4aad44e",
+    "eos": true
+   },
+   "4317": {
+    "correct": true,
+    "answer": "12",
+    "key": "d1166595278ab642",
+    "eos": true
+   },
+   "6744": {
+    "correct": true,
+    "answer": "250",
+    "key": "15b550810bdac747",
+    "eos": true
+   },
+   "3975": {
+    "correct": true,
+    "answer": "12",
+    "key": "a40ed8a1a71a4044",
+    "eos": true
+   },
+   "7438": {
+    "correct": true,
+    "answer": "10000",
+    "key": "d6bb07088bc671ee",
+    "eos": true
+   },
+   "6748": {
+    "correct": true,
+    "answer": "40",
+    "key": "92e23ef28f2567bc",
+    "eos": true
+   },
+   "118": {
+    "correct": false,
+    "answer": "35",
+    "key": "401c93b28190af56",
+    "eos": true
+   },
+   "3086": {
+    "correct": true,
+    "answer": "28000.00",
+    "key": "2fd830b3943e2ac8",
+    "eos": true
+   },
+   "5982": {
+    "correct": true,
+    "answer": "32",
+    "key": "5b4b163371ace56f",
+    "eos": true
+   },
+   "3349": {
+    "correct": true,
+    "answer": "450",
+    "key": "45f0e0b403813e51",
+    "eos": true
+   },
+   "3185": {
+    "correct": true,
+    "answer": "770",
+    "key": "bf4d742d0d899bf9",
+    "eos": true
+   },
+   "1385": {
+    "correct": false,
+    "answer": "100",
+    "key": "b21ea8b1e15d569f",
+    "eos": false
+   },
+   "1656": {
+    "correct": false,
+    "answer": "40.00",
+    "key": "63c22fe4bee0de34",
+    "eos": true
+   },
+   "2092": {
+    "correct": true,
+    "answer": "9",
+    "key": "32ee81bd813eb6b5",
+    "eos": true
+   },
+   "413": {
+    "correct": true,
+    "answer": "7",
+    "key": "f64d0fcd40822c47",
+    "eos": true
+   },
+   "2231": {
+    "correct": true,
+    "answer": "3",
+    "key": "de6091c6b81a5762",
+    "eos": true
+   },
+   "5285": {
+    "correct": false,
+    "answer": "320",
+    "key": "8235ca5dcf39398a",
+    "eos": true
+   },
+   "3194": {
+    "correct": true,
+    "answer": "100",
+    "key": "b9f8e5d508b32fb3",
+    "eos": true
+   },
+   "3738": {
+    "correct": true,
+    "answer": "109",
+    "key": "143701ba02a20787",
+    "eos": true
+   },
+   "1994": {
+    "correct": true,
+    "answer": "65",
+    "key": "1aabfa30cef58137",
+    "eos": true
+   },
+   "3980": {
+    "correct": true,
+    "answer": "18",
+    "key": "4d0e1b447c88c60f",
+    "eos": true
+   },
+   "906": {
+    "correct": true,
+    "answer": "11",
+    "key": "4701c842a28f2a85",
+    "eos": true
+   },
+   "2091": {
+    "correct": true,
+    "answer": "16",
+    "key": "99fe30b7c90ba0b8",
+    "eos": true
+   },
+   "3490": {
+    "correct": true,
+    "answer": "40",
+    "key": "b02e81fae56ff6ec",
+    "eos": true
+   },
+   "1265": {
+    "correct": true,
+    "answer": "28",
+    "key": "2e8cda694e3aeb92",
+    "eos": true
+   },
+   "6118": {
+    "correct": true,
+    "answer": "228",
+    "key": "0f2ac4aebfb7099a",
+    "eos": true
+   },
+   "2414": {
+    "correct": true,
+    "answer": "10",
+    "key": "7689a58d9e2c223e",
+    "eos": true
+   },
+   "3960": {
+    "correct": true,
+    "answer": "350",
+    "key": "75bb870c47a029af",
+    "eos": true
+   },
+   "4432": {
+    "correct": true,
+    "answer": "21",
+    "key": "6efc09c96f16c8f4",
+    "eos": true
+   },
+   "6618": {
+    "correct": false,
+    "answer": "5",
+    "key": "ce54debe87a415e8",
+    "eos": true
+   },
+   "933": {
+    "correct": true,
+    "answer": "45",
+    "key": "50b6b9c4eac7ae40",
+    "eos": true
+   },
+   "5020": {
+    "correct": true,
+    "answer": "29",
+    "key": "12b7d85b79c03eb3",
+    "eos": true
+   },
+   "2743": {
+    "correct": false,
+    "answer": "5000",
+    "key": "7fced773238ef6ed",
+    "eos": true
+   },
+   "3648": {
+    "correct": true,
+    "answer": "6",
+    "key": "fa2f1ee78c57cc4a",
+    "eos": true
+   },
+   "6901": {
+    "correct": true,
+    "answer": "2",
+    "key": "1f89f50563f6226d",
+    "eos": true
+   },
+   "3542": {
+    "correct": false,
+    "answer": "40",
+    "key": "87f19f047bc57005",
+    "eos": true
+   },
+   "5004": {
+    "correct": true,
+    "answer": "400",
+    "key": "2905f27ca40b18bb",
+    "eos": true
+   },
+   "4882": {
+    "correct": true,
+    "answer": "180",
+    "key": "541bef4d07085b4c",
+    "eos": true
+   },
+   "7246": {
+    "correct": false,
+    "answer": "60",
+    "key": "65057e64ae3f6df9",
+    "eos": true
+   },
+   "2944": {
+    "correct": true,
+    "answer": "25",
+    "key": "05445144a8d3a148",
+    "eos": true
+   },
+   "1865": {
+    "correct": false,
+    "answer": "40",
+    "key": "bbbd0b0bd1713692",
+    "eos": true
+   },
+   "6984": {
+    "correct": true,
+    "answer": "30",
+    "key": "41b101c30ee8bb5a",
+    "eos": true
+   },
+   "5438": {
+    "correct": true,
+    "answer": "63",
+    "key": "8fed58653077d7c2",
+    "eos": true
+   },
+   "1181": {
+    "correct": true,
+    "answer": "660",
+    "key": "ee2c6ede7ee30d44",
+    "eos": true
+   },
+   "5753": {
+    "correct": true,
+    "answer": "10",
+    "key": "7bf686ed18258dd3",
+    "eos": true
+   },
+   "3615": {
+    "correct": false,
+    "answer": "9.55",
+    "key": "daaee2fa5774f286",
+    "eos": true
+   },
+   "1190": {
+    "correct": true,
+    "answer": "26",
+    "key": "4b2f03d09d2518b8",
+    "eos": true
+   },
+   "4934": {
+    "correct": true,
+    "answer": "10",
+    "key": "bcac5b5ee98971ca",
+    "eos": true
+   },
+   "6945": {
+    "correct": true,
+    "answer": "6",
+    "key": "48e93a5d9d90671e",
+    "eos": true
+   },
+   "2540": {
+    "correct": true,
+    "answer": "8000",
+    "key": "6ed4bd085c7c5ea0",
+    "eos": true
+   },
+   "4821": {
+    "correct": true,
+    "answer": "482",
+    "key": "5c926039d09b94a1",
+    "eos": true
+   },
+   "3669": {
+    "correct": true,
+    "answer": "38",
+    "key": "ca96af066c47ae24",
+    "eos": true
+   },
+   "4968": {
+    "correct": true,
+    "answer": "85",
+    "key": "bf4fb72deef7f124",
+    "eos": true
+   },
+   "4843": {
+    "correct": true,
+    "answer": "9",
+    "key": "e7d889524248c822",
+    "eos": true
+   },
+   "1486": {
+    "correct": false,
+    "answer": "10",
+    "key": "8078b0c5eed31b40",
+    "eos": false
+   },
+   "6715": {
+    "correct": true,
+    "answer": "37",
+    "key": "187503b60a0c097d",
+    "eos": true
+   },
+   "4050": {
+    "correct": true,
+    "answer": "8",
+    "key": "01d44b7752668c6f",
+    "eos": true
+   },
+   "7240": {
+    "correct": false,
+    "answer": null,
+    "key": "19a493287732ff55",
+    "eos": false
+   },
+   "1475": {
+    "correct": false,
+    "answer": null,
+    "key": "20aa0db5eb61141f",
+    "eos": false
+   },
+   "6310": {
+    "correct": true,
+    "answer": "14",
+    "key": "2f5bff866f700b5e",
+    "eos": true
+   },
+   "250": {
+    "correct": false,
+    "answer": "36",
+    "key": "b88a2d4725b633ae",
+    "eos": true
+   },
+   "1452": {
+    "correct": false,
+    "answer": "300",
+    "key": "8ddf8354a7b1b879",
+    "eos": true
+   }
+  },
+  "gdn-only": {
+   "721": {
+    "correct": true,
+    "answer": "2200",
+    "key": "e057442a00d476f9",
+    "eos": true
+   },
+   "5724": {
+    "correct": false,
+    "answer": "60",
+    "key": "5e600f663cbcbaa0",
+    "eos": true
+   },
+   "1644": {
+    "correct": true,
+    "answer": "13140",
+    "key": "f81b804c94bb36b9",
+    "eos": true
+   },
+   "829": {
+    "correct": true,
+    "answer": "8",
+    "key": "e85a76bf46bbd2be",
+    "eos": true
+   },
+   "6425": {
+    "correct": true,
+    "answer": "14.00",
+    "key": "f6ff96be15b73a0c",
+    "eos": true
+   },
+   "147": {
+    "correct": true,
+    "answer": "9",
+    "key": "43eee758e92a5ed8",
+    "eos": true
+   },
+   "3779": {
+    "correct": true,
+    "answer": "742",
+    "key": "9568079d23cb8d89",
+    "eos": true
+   },
+   "4473": {
+    "correct": false,
+    "answer": "19",
+    "key": "794447c10c29132b",
+    "eos": true
+   },
+   "5655": {
+    "correct": true,
+    "answer": "30",
+    "key": "887068ab29a53e1d",
+    "eos": true
+   },
+   "1064": {
+    "correct": true,
+    "answer": "1140",
+    "key": "c2cc7ed8b05c3921",
+    "eos": true
+   },
+   "1543": {
+    "correct": true,
+    "answer": "10",
+    "key": "e28a706b9e734fef",
+    "eos": true
+   },
+   "4606": {
+    "correct": true,
+    "answer": "320",
+    "key": "fa0728f9f0e6aa7e",
+    "eos": true
+   },
+   "171": {
+    "correct": true,
+    "answer": "24",
+    "key": "a3d2e9047226bc47",
+    "eos": true
+   },
+   "2462": {
+    "correct": true,
+    "answer": "23",
+    "key": "12811d0aebcfa555",
+    "eos": true
+   },
+   "7126": {
+    "correct": true,
+    "answer": "153",
+    "key": "0d46afc91584ac96",
+    "eos": true
+   },
+   "2534": {
+    "correct": false,
+    "answer": "9",
+    "key": "366bf759241a53e0",
+    "eos": true
+   },
+   "6888": {
+    "correct": true,
+    "answer": "2",
+    "key": "1f3c93ea95e195e8",
+    "eos": true
+   },
+   "7381": {
+    "correct": false,
+    "answer": "110",
+    "key": "cdabdf52ca7e1641",
+    "eos": true
+   },
+   "5931": {
+    "correct": false,
+    "answer": "600/77",
+    "key": "c16ee7e2ddbea756",
+    "eos": true
+   },
+   "4246": {
+    "correct": true,
+    "answer": "140",
+    "key": "e2766c61b7666cf9",
+    "eos": true
+   },
+   "2190": {
+    "correct": false,
+    "answer": "270",
+    "key": "af6bf5310f578ca9",
+    "eos": false
+   },
+   "3269": {
+    "correct": true,
+    "answer": "40",
+    "key": "6c221765a7b1f40e",
+    "eos": true
+   },
+   "3698": {
+    "correct": false,
+    "answer": "250",
+    "key": "7cfab0cfa6e2c8af",
+    "eos": true
+   },
+   "2679": {
+    "correct": true,
+    "answer": "106",
+    "key": "60d99757a474a045",
+    "eos": true
+   },
+   "2793": {
+    "correct": true,
+    "answer": "120",
+    "key": "042fe5a64f8b16be",
+    "eos": true
+   },
+   "3569": {
+    "correct": true,
+    "answer": "1550",
+    "key": "9a4c082e3b871e20",
+    "eos": true
+   },
+   "1809": {
+    "correct": true,
+    "answer": "91",
+    "key": "6ddbe4d60428f7dc",
+    "eos": true
+   },
+   "7460": {
+    "correct": true,
+    "answer": "1080",
+    "key": "574f781976cac6c1",
+    "eos": true
+   },
+   "5682": {
+    "correct": false,
+    "answer": "150.00",
+    "key": "3dd12e63bd8a83cb",
+    "eos": true
+   },
+   "5454": {
+    "correct": true,
+    "answer": "48",
+    "key": "2a0415dd8f83f111",
+    "eos": true
+   },
+   "6731": {
+    "correct": true,
+    "answer": "32",
+    "key": "85d27af24dc5cd87",
+    "eos": true
+   },
+   "2523": {
+    "correct": false,
+    "answer": "5000",
+    "key": "439d9811e3a8a2d9",
+    "eos": true
+   },
+   "6052": {
+    "correct": true,
+    "answer": "1800",
+    "key": "4475b5679cdb2039",
+    "eos": true
+   },
+   "3823": {
+    "correct": false,
+    "answer": "1600",
+    "key": "e203ca40b314b573",
+    "eos": true
+   },
+   "2086": {
+    "correct": true,
+    "answer": "183",
+    "key": "131cf3424880f372",
+    "eos": true
+   },
+   "1078": {
+    "correct": true,
+    "answer": "65",
+    "key": "b4923cd89942791a",
+    "eos": true
+   },
+   "6658": {
+    "correct": true,
+    "answer": "14",
+    "key": "71bc530046115922",
+    "eos": true
+   },
+   "715": {
+    "correct": true,
+    "answer": "50",
+    "key": "2d0ec0985e3cd897",
+    "eos": true
+   },
+   "6394": {
+    "correct": true,
+    "answer": "48",
+    "key": "ba677a62d50fa726",
+    "eos": true
+   },
+   "27": {
+    "correct": true,
+    "answer": "400",
+    "key": "2b9d154c227f255f",
+    "eos": true
+   },
+   "679": {
+    "correct": true,
+    "answer": "480",
+    "key": "4d1673f072683c92",
+    "eos": true
+   },
+   "2710": {
+    "correct": true,
+    "answer": "21",
+    "key": "2f269c89be9164e1",
+    "eos": true
+   },
+   "1303": {
+    "correct": true,
+    "answer": "54",
+    "key": "19b5b585a5a657b7",
+    "eos": true
+   },
+   "3419": {
+    "correct": true,
+    "answer": "5",
+    "key": "74990649f93b486c",
+    "eos": true
+   },
+   "654": {
+    "correct": true,
+    "answer": "96",
+    "key": "48901c8abe2c9518",
+    "eos": true
+   },
+   "7009": {
+    "correct": true,
+    "answer": "12",
+    "key": "2dd100b63bce64a6",
+    "eos": true
+   },
+   "2573": {
+    "correct": true,
+    "answer": "30",
+    "key": "5b36d2a5ca15ccad",
+    "eos": true
+   },
+   "4967": {
+    "correct": false,
+    "answer": "90000",
+    "key": "5837ba29620d72ac",
+    "eos": true
+   },
+   "5901": {
+    "correct": true,
+    "answer": "47",
+    "key": "690ca7da0f434ef1",
+    "eos": true
+   },
+   "7297": {
+    "correct": true,
+    "answer": "3400",
+    "key": "8548c6c067f3890b",
+    "eos": true
+   },
+   "885": {
+    "correct": true,
+    "answer": "730",
+    "key": "59af11acd71896fd",
+    "eos": true
+   },
+   "5138": {
+    "correct": true,
+    "answer": "60",
+    "key": "219a820e6d95ece8",
+    "eos": true
+   },
+   "672": {
+    "correct": true,
+    "answer": "146.00",
+    "key": "a02cdc643cc24939",
+    "eos": true
+   },
+   "1719": {
+    "correct": true,
+    "answer": "120.00",
+    "key": "a1c39254bf4ca7fb",
+    "eos": true
+   },
+   "1979": {
+    "correct": true,
+    "answer": "1600",
+    "key": "43d88d19989ce13f",
+    "eos": true
+   },
+   "4011": {
+    "correct": true,
+    "answer": "16",
+    "key": "4dd7e29f763729f3",
+    "eos": true
+   },
+   "4997": {
+    "correct": true,
+    "answer": "20",
+    "key": "83668e5f7e801f49",
+    "eos": true
+   },
+   "5054": {
+    "correct": true,
+    "answer": "22",
+    "key": "2efd64ee94f44ddf",
+    "eos": true
+   },
+   "665": {
+    "correct": true,
+    "answer": "24",
+    "key": "c993d6b4c6b1c7ba",
+    "eos": true
+   },
+   "4451": {
+    "correct": false,
+    "answer": "12",
+    "key": "7c89e9458709c038",
+    "eos": true
+   },
+   "4452": {
+    "correct": true,
+    "answer": "60",
+    "key": "5cc3d3d8fc441228",
+    "eos": true
+   },
+   "5909": {
+    "correct": false,
+    "answer": "19",
+    "key": "c25050e4fded2b97",
+    "eos": true
+   },
+   "3283": {
+    "correct": true,
+    "answer": "1040",
+    "key": "fd31ddd1d3058e0f",
+    "eos": true
+   },
+   "3291": {
+    "correct": true,
+    "answer": "35",
+    "key": "e86c52694a54e407",
+    "eos": true
+   },
+   "6121": {
+    "correct": true,
+    "answer": "90",
+    "key": "c461987e368ef911",
+    "eos": true
+   },
+   "4878": {
+    "correct": true,
+    "answer": "4",
+    "key": "12be372b310df0a0",
+    "eos": true
+   },
+   "1227": {
+    "correct": false,
+    "answer": "8",
+    "key": "d19f0dd1e7b8b640",
+    "eos": true
+   },
+   "5598": {
+    "correct": false,
+    "answer": "576",
+    "key": "2f7e3e8a5639587f",
+    "eos": true
+   },
+   "4890": {
+    "correct": true,
+    "answer": "2928",
+    "key": "723209261055ba08",
+    "eos": true
+   },
+   "7308": {
+    "correct": true,
+    "answer": "450",
+    "key": "a0b478eb79095691",
+    "eos": true
+   },
+   "3846": {
+    "correct": true,
+    "answer": "150",
+    "key": "ee8b69b37d497bcc",
+    "eos": true
+   },
+   "1691": {
+    "correct": true,
+    "answer": "6",
+    "key": "4d55f2ca4366a96b",
+    "eos": true
+   },
+   "2469": {
+    "correct": true,
+    "answer": "6",
+    "key": "0e7286e33a9e4f39",
+    "eos": true
+   },
+   "6060": {
+    "correct": true,
+    "answer": "80",
+    "key": "0a9fb1edca115ff3",
+    "eos": true
+   },
+   "6870": {
+    "correct": true,
+    "answer": "120",
+    "key": "e56b21e8b4d463aa",
+    "eos": true
+   },
+   "4972": {
+    "correct": false,
+    "answer": "17",
+    "key": "1674ff80850089e2",
+    "eos": true
+   },
+   "3618": {
+    "correct": true,
+    "answer": "78",
+    "key": "026a54a5b4ecbd1b",
+    "eos": true
+   },
+   "5297": {
+    "correct": false,
+    "answer": "142",
+    "key": "7e620743c563d14d",
+    "eos": true
+   },
+   "4888": {
+    "correct": true,
+    "answer": "25",
+    "key": "012aa943f43240a7",
+    "eos": true
+   },
+   "6457": {
+    "correct": false,
+    "answer": "1404",
+    "key": "8134a31c01b0a97e",
+    "eos": true
+   },
+   "3546": {
+    "correct": true,
+    "answer": "5",
+    "key": "68c38890bf3c8e25",
+    "eos": true
+   },
+   "622": {
+    "correct": true,
+    "answer": "6",
+    "key": "6ea2cdbf768fe4b4",
+    "eos": true
+   },
+   "6500": {
+    "correct": true,
+    "answer": "110",
+    "key": "97facc8aa24f4346",
+    "eos": true
+   },
+   "2107": {
+    "correct": false,
+    "answer": "2700",
+    "key": "3350daf9ae306087",
+    "eos": true
+   },
+   "6436": {
+    "correct": true,
+    "answer": "28",
+    "key": "1a1d7e3c16f2f5d2",
+    "eos": true
+   },
+   "3731": {
+    "correct": true,
+    "answer": "14",
+    "key": "1faade419b927a89",
+    "eos": true
+   },
+   "3552": {
+    "correct": false,
+    "answer": null,
+    "key": "89572a9612477a4f",
+    "eos": false
+   },
+   "4620": {
+    "correct": true,
+    "answer": "60",
+    "key": "e01827216a739d58",
+    "eos": true
+   },
+   "3064": {
+    "correct": false,
+    "answer": "9",
+    "key": "75827378f6eb8ec7",
+    "eos": true
+   },
+   "3340": {
+    "correct": true,
+    "answer": "55",
+    "key": "ce5e261ed8daa148",
+    "eos": true
+   },
+   "6560": {
+    "correct": true,
+    "answer": "6",
+    "key": "81c754c2851cd615",
+    "eos": true
+   },
+   "1822": {
+    "correct": true,
+    "answer": "810",
+    "key": "4c6959863fb5ae04",
+    "eos": true
+   },
+   "3347": {
+    "correct": true,
+    "answer": "45.00",
+    "key": "e28a02eecaccbe3c",
+    "eos": true
+   },
+   "2458": {
+    "correct": true,
+    "answer": "2888",
+    "key": "2a33307964f278d1",
+    "eos": true
+   },
+   "1467": {
+    "correct": true,
+    "answer": "8",
+    "key": "47e1cfc125c35c81",
+    "eos": true
+   },
+   "3271": {
+    "correct": true,
+    "answer": "40",
+    "key": "7cbe3f6d74ad1c7d",
+    "eos": true
+   },
+   "6214": {
+    "correct": false,
+    "answer": "490.61",
+    "key": "31e94a9e7d10bcaa",
+    "eos": true
+   },
+   "4965": {
+    "correct": true,
+    "answer": "24",
+    "key": "d32318516bf060d7",
+    "eos": true
+   },
+   "2698": {
+    "correct": true,
+    "answer": "8",
+    "key": "7ffafddd5e61a2ba",
+    "eos": true
+   },
+   "763": {
+    "correct": true,
+    "answer": "6",
+    "key": "f3a7b3bcaca2764c",
+    "eos": true
+   },
+   "4305": {
+    "correct": true,
+    "answer": "28",
+    "key": "072c538a01074625",
+    "eos": true
+   },
+   "3936": {
+    "correct": false,
+    "answer": "100000",
+    "key": "4a2c6931a61bd4a9",
+    "eos": true
+   },
+   "5250": {
+    "correct": true,
+    "answer": "5",
+    "key": "46f3812c329363b2",
+    "eos": true
+   },
+   "6321": {
+    "correct": true,
+    "answer": "22",
+    "key": "ed060e618dea4112",
+    "eos": true
+   },
+   "2482": {
+    "correct": true,
+    "answer": "6",
+    "key": "8c03588302ba4bb0",
+    "eos": true
+   },
+   "4063": {
+    "correct": true,
+    "answer": "57",
+    "key": "69b7c0005c4fe270",
+    "eos": true
+   },
+   "4237": {
+    "correct": true,
+    "answer": "16.0",
+    "key": "9e51f8808b880489",
+    "eos": true
+   },
+   "260": {
+    "correct": true,
+    "answer": "360",
+    "key": "6e3faedbc8a9a9db",
+    "eos": true
+   },
+   "716": {
+    "correct": true,
+    "answer": "265",
+    "key": "833472384c6d35be",
+    "eos": true
+   },
+   "3868": {
+    "correct": true,
+    "answer": "198",
+    "key": "036c7a65b7ba9868",
+    "eos": true
+   },
+   "7445": {
+    "correct": true,
+    "answer": "28",
+    "key": "c139ae24dee52121",
+    "eos": true
+   },
+   "633": {
+    "correct": true,
+    "answer": "21",
+    "key": "0a5147259e27ad67",
+    "eos": true
+   },
+   "2942": {
+    "correct": true,
+    "answer": "9000.00",
+    "key": "1e38848ed7d081ed",
+    "eos": true
+   },
+   "4962": {
+    "correct": false,
+    "answer": "8",
+    "key": "95cbd145bb845021",
+    "eos": true
+   },
+   "3929": {
+    "correct": true,
+    "answer": "6",
+    "key": "486cb4706258e4ab",
+    "eos": true
+   },
+   "2665": {
+    "correct": true,
+    "answer": "30",
+    "key": "2a143ca3f5bc9ef9",
+    "eos": true
+   },
+   "7016": {
+    "correct": false,
+    "answer": "0.10468",
+    "key": "6bb4754cc6bb1c67",
+    "eos": true
+   },
+   "3894": {
+    "correct": false,
+    "answer": "160",
+    "key": "a63af2087a914e9b",
+    "eos": true
+   },
+   "5431": {
+    "correct": true,
+    "answer": "23",
+    "key": "56e2af684670322f",
+    "eos": true
+   },
+   "3479": {
+    "correct": true,
+    "answer": "200",
+    "key": "18aec5109d2f61c8",
+    "eos": true
+   },
+   "1468": {
+    "correct": true,
+    "answer": "230",
+    "key": "f4b59f1bb9a31cb6",
+    "eos": true
+   },
+   "1798": {
+    "correct": true,
+    "answer": "300",
+    "key": "3ab8da395a188fce",
+    "eos": true
+   },
+   "5775": {
+    "correct": false,
+    "answer": "894",
+    "key": "b4407a7ca2f6d34a",
+    "eos": true
+   },
+   "186": {
+    "correct": true,
+    "answer": "50",
+    "key": "cbd9149c0e2d0b9f",
+    "eos": true
+   },
+   "1127": {
+    "correct": true,
+    "answer": "28",
+    "key": "c956fd3b2982811d",
+    "eos": true
+   },
+   "5463": {
+    "correct": true,
+    "answer": "232",
+    "key": "484dcb27350c1759",
+    "eos": true
+   },
+   "6109": {
+    "correct": true,
+    "answer": "6",
+    "key": "006c2fbd536f2417",
+    "eos": true
+   },
+   "6916": {
+    "correct": true,
+    "answer": "17",
+    "key": "12220bed4fab48a8",
+    "eos": true
+   },
+   "2695": {
+    "correct": false,
+    "answer": "1",
+    "key": "1d61688363663167",
+    "eos": true
+   },
+   "818": {
+    "correct": false,
+    "answer": "1.33",
+    "key": "1d3bb833f55ee965",
+    "eos": true
+   },
+   "2253": {
+    "correct": true,
+    "answer": "14",
+    "key": "7d23918d2fe81f4c",
+    "eos": true
+   },
+   "5708": {
+    "correct": true,
+    "answer": "5",
+    "key": "6f640edb77ca8984",
+    "eos": true
+   },
+   "5227": {
+    "correct": true,
+    "answer": "80",
+    "key": "8f789db5990da3c5",
+    "eos": true
+   },
+   "5445": {
+    "correct": true,
+    "answer": "2",
+    "key": "0f3271ad7ebaa941",
+    "eos": true
+   },
+   "1313": {
+    "correct": false,
+    "answer": "195",
+    "key": "1a9de6c285fe88e7",
+    "eos": true
+   },
+   "3240": {
+    "correct": false,
+    "answer": "80",
+    "key": "d88070a12fe0864d",
+    "eos": true
+   },
+   "5885": {
+    "correct": true,
+    "answer": "15",
+    "key": "396db8cfeec82bb5",
+    "eos": true
+   },
+   "2897": {
+    "correct": true,
+    "answer": "252.00",
+    "key": "faf0043598206aad",
+    "eos": true
+   },
+   "3626": {
+    "correct": true,
+    "answer": "3",
+    "key": "b67854593d77aadb",
+    "eos": true
+   },
+   "3622": {
+    "correct": true,
+    "answer": "3",
+    "key": "bba5d15724f8a9cd",
+    "eos": true
+   },
+   "4172": {
+    "correct": true,
+    "answer": "50",
+    "key": "89387ed2a3ab0cd9",
+    "eos": true
+   },
+   "2610": {
+    "correct": true,
+    "answer": "552",
+    "key": "7cd3cfac6c6b38ed",
+    "eos": true
+   },
+   "6147": {
+    "correct": true,
+    "answer": "28",
+    "key": "2e450a19ffb01240",
+    "eos": true
+   },
+   "1455": {
+    "correct": true,
+    "answer": "20",
+    "key": "2f194689f8c800b5",
+    "eos": true
+   },
+   "3486": {
+    "correct": true,
+    "answer": "3000",
+    "key": "bb3fc228f874f469",
+    "eos": true
+   },
+   "471": {
+    "correct": true,
+    "answer": "20",
+    "key": "7956f1dcb5bc9b41",
+    "eos": true
+   },
+   "915": {
+    "correct": true,
+    "answer": "14400",
+    "key": "43860fdfd991c99f",
+    "eos": true
+   },
+   "1017": {
+    "correct": true,
+    "answer": "32",
+    "key": "938175125bf1e68c",
+    "eos": true
+   },
+   "2705": {
+    "correct": true,
+    "answer": "78",
+    "key": "f39380463c622478",
+    "eos": true
+   },
+   "5": {
+    "correct": false,
+    "answer": "42",
+    "key": "0bc0497e70c18824",
+    "eos": true
+   },
+   "4662": {
+    "correct": false,
+    "answer": "35",
+    "key": "c82cfaa2dedeef02",
+    "eos": true
+   },
+   "5003": {
+    "correct": true,
+    "answer": "336",
+    "key": "858291e919da1946",
+    "eos": true
+   },
+   "5593": {
+    "correct": true,
+    "answer": "97",
+    "key": "9f8ef0819eff300d",
+    "eos": true
+   },
+   "7136": {
+    "correct": true,
+    "answer": "168",
+    "key": "f16870bd6694db61",
+    "eos": true
+   },
+   "6654": {
+    "correct": true,
+    "answer": "360",
+    "key": "aa61bd82941c95fd",
+    "eos": true
+   },
+   "5440": {
+    "correct": true,
+    "answer": "5",
+    "key": "04ac40ef6eadf9a9",
+    "eos": false
+   },
+   "5676": {
+    "correct": true,
+    "answer": "375",
+    "key": "df5879cb8bbf545f",
+    "eos": true
+   },
+   "5261": {
+    "correct": false,
+    "answer": "25",
+    "key": "5a66c315cd0f93c1",
+    "eos": true
+   },
+   "2813": {
+    "correct": true,
+    "answer": "450",
+    "key": "1e899bcc8eaaa5ba",
+    "eos": true
+   },
+   "1838": {
+    "correct": true,
+    "answer": "75",
+    "key": "ee5c588c8a0ac66e",
+    "eos": true
+   },
+   "4787": {
+    "correct": false,
+    "answer": "11",
+    "key": "722407afe9af0889",
+    "eos": true
+   },
+   "7387": {
+    "correct": true,
+    "answer": "400.00",
+    "key": "178f3bb37ddf81f3",
+    "eos": true
+   },
+   "6387": {
+    "correct": true,
+    "answer": "64",
+    "key": "ab7e27cc283b4912",
+    "eos": true
+   },
+   "7384": {
+    "correct": true,
+    "answer": "26",
+    "key": "a02f547b27a067e2",
+    "eos": true
+   },
+   "1178": {
+    "correct": true,
+    "answer": "2400",
+    "key": "8cd8b521f1390527",
+    "eos": true
+   },
+   "979": {
+    "correct": true,
+    "answer": "24",
+    "key": "e74ac3532f36d910",
+    "eos": true
+   },
+   "6402": {
+    "correct": true,
+    "answer": "5.00",
+    "key": "342bfb31072d1e36",
+    "eos": true
+   },
+   "1802": {
+    "correct": false,
+    "answer": "63",
+    "key": "10de2daf984ebee2",
+    "eos": true
+   },
+   "7414": {
+    "correct": true,
+    "answer": "12",
+    "key": "459b22b341211840",
+    "eos": true
+   },
+   "6185": {
+    "correct": true,
+    "answer": "11250",
+    "key": "240861e2fbf1eda2",
+    "eos": true
+   },
+   "5984": {
+    "correct": true,
+    "answer": "6000",
+    "key": "b29f3fd94462d73a",
+    "eos": true
+   },
+   "4772": {
+    "correct": true,
+    "answer": "706",
+    "key": "85a93a9682557ae1",
+    "eos": true
+   },
+   "5833": {
+    "correct": true,
+    "answer": "51",
+    "key": "e0243b3ad324e61c",
+    "eos": true
+   },
+   "5557": {
+    "correct": true,
+    "answer": "15",
+    "key": "9d5ee3cdb8a00503",
+    "eos": true
+   },
+   "7373": {
+    "correct": false,
+    "answer": "270",
+    "key": "a080dba4a589bf38",
+    "eos": true
+   },
+   "5662": {
+    "correct": true,
+    "answer": "2",
+    "key": "29fce64f4a2329c3",
+    "eos": true
+   },
+   "5228": {
+    "correct": false,
+    "answer": "4",
+    "key": "9c9efadbbac76484",
+    "eos": true
+   },
+   "499": {
+    "correct": true,
+    "answer": "2934",
+    "key": "ca8df5da70efb643",
+    "eos": true
+   },
+   "850": {
+    "correct": true,
+    "answer": "90",
+    "key": "56777e0b2c3fa7c6",
+    "eos": true
+   },
+   "1144": {
+    "correct": true,
+    "answer": "28",
+    "key": "04622a23abb38ac7",
+    "eos": true
+   },
+   "2867": {
+    "correct": false,
+    "answer": "40.5",
+    "key": "40f63531b0896f73",
+    "eos": true
+   },
+   "5651": {
+    "correct": true,
+    "answer": "83",
+    "key": "1b31aab10c01a538",
+    "eos": true
+   },
+   "4200": {
+    "correct": true,
+    "answer": "75",
+    "key": "d3b42402d7a5c2db",
+    "eos": true
+   },
+   "5373": {
+    "correct": true,
+    "answer": "740",
+    "key": "f204e83dc99066d4",
+    "eos": true
+   },
+   "1970": {
+    "correct": true,
+    "answer": "4",
+    "key": "876f72efd384e91a",
+    "eos": true
+   },
+   "4731": {
+    "correct": true,
+    "answer": "9",
+    "key": "a5feacfab9081419",
+    "eos": true
+   },
+   "2876": {
+    "correct": true,
+    "answer": "1320.00",
+    "key": "3f02661ca335211a",
+    "eos": true
+   },
+   "3758": {
+    "correct": true,
+    "answer": "1500",
+    "key": "2006ec05957b0273",
+    "eos": true
+   },
+   "697": {
+    "correct": true,
+    "answer": "96",
+    "key": "8f273e87c83c95ca",
+    "eos": true
+   },
+   "1976": {
+    "correct": true,
+    "answer": "22",
+    "key": "743808d401bd9d73",
+    "eos": true
+   },
+   "117": {
+    "correct": false,
+    "answer": "24",
+    "key": "4ce120677b07e253",
+    "eos": false
+   },
+   "6308": {
+    "correct": true,
+    "answer": "19",
+    "key": "5d87a4660a7137fa",
+    "eos": true
+   },
+   "5821": {
+    "correct": true,
+    "answer": "60",
+    "key": "dcd783ef61774bd1",
+    "eos": true
+   },
+   "6082": {
+    "correct": true,
+    "answer": "33",
+    "key": "e099ff7ff967f3fb",
+    "eos": true
+   },
+   "3889": {
+    "correct": true,
+    "answer": "8",
+    "key": "84d39a5c30cc06ec",
+    "eos": true
+   },
+   "5117": {
+    "correct": false,
+    "answer": "17",
+    "key": "6bf5967dd7ef3767",
+    "eos": true
+   },
+   "6324": {
+    "correct": false,
+    "answer": "14",
+    "key": "5442fc14a7cfeefa",
+    "eos": true
+   },
+   "3282": {
+    "correct": true,
+    "answer": "21",
+    "key": "39ffef85d7912731",
+    "eos": true
+   },
+   "4895": {
+    "correct": false,
+    "answer": "240",
+    "key": "6750c6c613ce2a64",
+    "eos": true
+   },
+   "1105": {
+    "correct": true,
+    "answer": "170",
+    "key": "aebe417445bfdf90",
+    "eos": true
+   },
+   "5041": {
+    "correct": false,
+    "answer": "40",
+    "key": "86c8c32c8e0d7d31",
+    "eos": true
+   },
+   "1897": {
+    "correct": false,
+    "answer": "19",
+    "key": "45b73a559611f405",
+    "eos": true
+   },
+   "2089": {
+    "correct": true,
+    "answer": "240",
+    "key": "08addb008f7e8078",
+    "eos": true
+   },
+   "4613": {
+    "correct": false,
+    "answer": "6240",
+    "key": "08af1f83fa195c0b",
+    "eos": true
+   },
+   "2690": {
+    "correct": true,
+    "answer": "10",
+    "key": "c1c7b7d811302b81",
+    "eos": true
+   },
+   "2721": {
+    "correct": false,
+    "answer": "8",
+    "key": "03649bfd762ff12b",
+    "eos": true
+   },
+   "2521": {
+    "correct": true,
+    "answer": "211",
+    "key": "43c54fa1c5f6cdc0",
+    "eos": true
+   },
+   "6826": {
+    "correct": true,
+    "answer": "26",
+    "key": "c14c06fe7ac378c9",
+    "eos": true
+   },
+   "4852": {
+    "correct": true,
+    "answer": "96",
+    "key": "4578d718d0329687",
+    "eos": true
+   },
+   "1321": {
+    "correct": true,
+    "answer": "162",
+    "key": "0512145230678451",
+    "eos": true
+   },
+   "7281": {
+    "correct": true,
+    "answer": "812",
+    "key": "ffc21d3847f8d275",
+    "eos": true
+   },
+   "3966": {
+    "correct": true,
+    "answer": "2",
+    "key": "eb3ed6d4d8a36bf8",
+    "eos": true
+   },
+   "176": {
+    "correct": true,
+    "answer": "2",
+    "key": "e120361c867759c8",
+    "eos": true
+   },
+   "5834": {
+    "correct": false,
+    "answer": "19",
+    "key": "8f6390a4c1c44ca0",
+    "eos": true
+   },
+   "1288": {
+    "correct": true,
+    "answer": "12",
+    "key": "c0e49e054cd79aeb",
+    "eos": true
+   },
+   "5186": {
+    "correct": false,
+    "answer": "8",
+    "key": "3e65aa22fd4987ab",
+    "eos": true
+   },
+   "3255": {
+    "correct": false,
+    "answer": null,
+    "key": "7468a79b24c4a7d8",
+    "eos": false
+   },
+   "2028": {
+    "correct": true,
+    "answer": "225",
+    "key": "8815aa351a231bc9",
+    "eos": true
+   },
+   "5952": {
+    "correct": true,
+    "answer": "20",
+    "key": "3dda533bc9bcd3e5",
+    "eos": true
+   },
+   "5075": {
+    "correct": false,
+    "answer": "225",
+    "key": "623488756b833038",
+    "eos": true
+   },
+   "4549": {
+    "correct": true,
+    "answer": "70",
+    "key": "7a05839ca9705a18",
+    "eos": true
+   },
+   "5836": {
+    "correct": true,
+    "answer": "2",
+    "key": "02ced00f84dcfb85",
+    "eos": true
+   },
+   "96": {
+    "correct": true,
+    "answer": "126",
+    "key": "6a578378ae4f73c3",
+    "eos": true
+   },
+   "221": {
+    "correct": true,
+    "answer": "50",
+    "key": "ee78f4010c5a1c3e",
+    "eos": true
+   },
+   "3087": {
+    "correct": true,
+    "answer": "2",
+    "key": "4c12b0487e7cfc36",
+    "eos": true
+   },
+   "6499": {
+    "correct": true,
+    "answer": "5",
+    "key": "580c598f3c5b7256",
+    "eos": true
+   },
+   "6262": {
+    "correct": true,
+    "answer": "280",
+    "key": "19b18901890e3388",
+    "eos": true
+   },
+   "7059": {
+    "correct": true,
+    "answer": "67.00",
+    "key": "94429f01a9d48034",
+    "eos": true
+   },
+   "2448": {
+    "correct": true,
+    "answer": "4500",
+    "key": "cc96853c3504f79e",
+    "eos": true
+   },
+   "2702": {
+    "correct": true,
+    "answer": "9",
+    "key": "31a1c6b2c3e42d4d",
+    "eos": true
+   },
+   "6666": {
+    "correct": true,
+    "answer": "336",
+    "key": "8a789f828bd1fd07",
+    "eos": true
+   },
+   "5005": {
+    "correct": false,
+    "answer": "144",
+    "key": "5b7de682651e5e64",
+    "eos": true
+   },
+   "1950": {
+    "correct": true,
+    "answer": "3",
+    "key": "aaa4673d75403df5",
+    "eos": true
+   },
+   "143": {
+    "correct": false,
+    "answer": "15",
+    "key": "a37bcdfac9774965",
+    "eos": true
+   },
+   "2593": {
+    "correct": true,
+    "answer": "108",
+    "key": "7256a28cc73c435a",
+    "eos": true
+   },
+   "2324": {
+    "correct": true,
+    "answer": "1050",
+    "key": "c0fdda26a68a723b",
+    "eos": true
+   },
+   "1050": {
+    "correct": true,
+    "answer": "38",
+    "key": "f84fe2659b955a5e",
+    "eos": true
+   },
+   "1025": {
+    "correct": true,
+    "answer": "640",
+    "key": "ffe55ba105e68f1f",
+    "eos": true
+   },
+   "39": {
+    "correct": true,
+    "answer": "15",
+    "key": "d952185993d65e51",
+    "eos": true
+   },
+   "7122": {
+    "correct": true,
+    "answer": "40",
+    "key": "98de5b6a696db97b",
+    "eos": true
+   },
+   "7349": {
+    "correct": true,
+    "answer": "28",
+    "key": "d21df589b93e7d41",
+    "eos": true
+   },
+   "7060": {
+    "correct": true,
+    "answer": "2900",
+    "key": "aafbccf20a2f8d8d",
+    "eos": true
+   },
+   "6708": {
+    "correct": false,
+    "answer": "642000",
+    "key": "a49a8e1b66386ae8",
+    "eos": true
+   },
+   "4880": {
+    "correct": false,
+    "answer": "5",
+    "key": "4c755dfe1c7a635a",
+    "eos": false
+   },
+   "4745": {
+    "correct": true,
+    "answer": "36",
+    "key": "11f2da85617f92e7",
+    "eos": true
+   },
+   "5668": {
+    "correct": true,
+    "answer": "6",
+    "key": "2dac91411f3a9fbd",
+    "eos": true
+   },
+   "6448": {
+    "correct": true,
+    "answer": "5",
+    "key": "5933fcf535e986b1",
+    "eos": true
+   },
+   "2221": {
+    "correct": true,
+    "answer": "1500",
+    "key": "361c868cadd88ece",
+    "eos": true
+   },
+   "1503": {
+    "correct": true,
+    "answer": "33",
+    "key": "abab50a4cc52f50b",
+    "eos": true
+   },
+   "404": {
+    "correct": false,
+    "answer": "-2734",
+    "key": "f4cf369b284a27fe",
+    "eos": true
+   },
+   "4679": {
+    "correct": true,
+    "answer": "28",
+    "key": "fd29b37f9386fd30",
+    "eos": true
+   },
+   "647": {
+    "correct": true,
+    "answer": "2",
+    "key": "ca02ae0c747b4db5",
+    "eos": true
+   },
+   "4408": {
+    "correct": false,
+    "answer": "2.10",
+    "key": "bd657784c4800119",
+    "eos": true
+   },
+   "6641": {
+    "correct": false,
+    "answer": "1",
+    "key": "744620444d2a1f3e",
+    "eos": true
+   },
+   "6429": {
+    "correct": true,
+    "answer": "86",
+    "key": "ee51c33e5e935dac",
+    "eos": true
+   },
+   "4486": {
+    "correct": false,
+    "answer": "41",
+    "key": "0fc9de94d5af7117",
+    "eos": true
+   },
+   "2977": {
+    "correct": true,
+    "answer": "6",
+    "key": "8f39fdb52299c4da",
+    "eos": true
+   },
+   "6890": {
+    "correct": true,
+    "answer": "23",
+    "key": "97df0c3a160eba7e",
+    "eos": true
+   },
+   "5626": {
+    "correct": true,
+    "answer": "50",
+    "key": "019575c3635b5de7",
+    "eos": true
+   },
+   "7110": {
+    "correct": false,
+    "answer": null,
+    "key": "f55795418d95c834",
+    "eos": false
+   },
+   "4194": {
+    "correct": true,
+    "answer": "3",
+    "key": "d21507d6db1d03bb",
+    "eos": true
+   },
+   "1736": {
+    "correct": true,
+    "answer": "8",
+    "key": "45bfdcfe1f819143",
+    "eos": true
+   },
+   "4264": {
+    "correct": true,
+    "answer": "50",
+    "key": "374586b0c414e594",
+    "eos": true
+   },
+   "3880": {
+    "correct": true,
+    "answer": "210",
+    "key": "b4d711f1f598fc6b",
+    "eos": true
+   },
+   "1885": {
+    "correct": true,
+    "answer": "700",
+    "key": "98bed965dd7968ae",
+    "eos": true
+   },
+   "1174": {
+    "correct": true,
+    "answer": "4",
+    "key": "dd5222a6c83e310e",
+    "eos": true
+   },
+   "993": {
+    "correct": true,
+    "answer": "13",
+    "key": "95bae88bcfc6144d",
+    "eos": true
+   },
+   "4948": {
+    "correct": true,
+    "answer": "120",
+    "key": "febbd0dbd539090a",
+    "eos": true
+   },
+   "7309": {
+    "correct": true,
+    "answer": "82",
+    "key": "1dd10b8fcfd4af41",
+    "eos": true
+   },
+   "7189": {
+    "correct": true,
+    "answer": "52",
+    "key": "787b0801990259c4",
+    "eos": true
+   },
+   "257": {
+    "correct": true,
+    "answer": "79.00",
+    "key": "c5fdee98e3bb7467",
+    "eos": true
+   },
+   "4975": {
+    "correct": true,
+    "answer": "12",
+    "key": "6c958fc4894010f2",
+    "eos": true
+   },
+   "1193": {
+    "correct": false,
+    "answer": "104.00",
+    "key": "f7524eac7abcbf85",
+    "eos": true
+   },
+   "1218": {
+    "correct": true,
+    "answer": "297",
+    "key": "f17328cfcec7ac69",
+    "eos": true
+   },
+   "5129": {
+    "correct": true,
+    "answer": "96",
+    "key": "45e473f25224fe7c",
+    "eos": true
+   },
+   "5796": {
+    "correct": true,
+    "answer": "8800",
+    "key": "06ca22481c399b43",
+    "eos": true
+   },
+   "1039": {
+    "correct": true,
+    "answer": "30",
+    "key": "df8b72e6948581ff",
+    "eos": true
+   },
+   "3778": {
+    "correct": false,
+    "answer": "450",
+    "key": "13cdd6caec303d76",
+    "eos": true
+   },
+   "3070": {
+    "correct": true,
+    "answer": "10",
+    "key": "395709cdacc7f98e",
+    "eos": true
+   },
+   "1844": {
+    "correct": false,
+    "answer": "20",
+    "key": "eb8c6419a251d70f",
+    "eos": true
+   },
+   "6434": {
+    "correct": true,
+    "answer": "4.00",
+    "key": "e84492c7ce1da267",
+    "eos": true
+   },
+   "9": {
+    "correct": false,
+    "answer": "2034.00",
+    "key": "a54452b9f5143dcf",
+    "eos": true
+   },
+   "5126": {
+    "correct": true,
+    "answer": "360",
+    "key": "a805e3e6b8a55422",
+    "eos": true
+   },
+   "1395": {
+    "correct": false,
+    "answer": "19",
+    "key": "b0eba788c450013e",
+    "eos": true
+   },
+   "7336": {
+    "correct": true,
+    "answer": "75",
+    "key": "70249d99ae1416d6",
+    "eos": true
+   },
+   "6007": {
+    "correct": true,
+    "answer": "18.00",
+    "key": "ea738eae0c59007b",
+    "eos": true
+   },
+   "923": {
+    "correct": true,
+    "answer": "2240",
+    "key": "b1d4a243c96383d8",
+    "eos": true
+   },
+   "607": {
+    "correct": true,
+    "answer": "375000",
+    "key": "c8f90cf06299c992",
+    "eos": true
+   },
+   "3250": {
+    "correct": true,
+    "answer": "6.00",
+    "key": "7e0d4e73f11b1e5e",
+    "eos": true
+   },
+   "7184": {
+    "correct": true,
+    "answer": "26",
+    "key": "290904c7b6470559",
+    "eos": true
+   },
+   "4580": {
+    "correct": true,
+    "answer": "30",
+    "key": "04f22fc63e51a1f3",
+    "eos": true
+   },
+   "1835": {
+    "correct": true,
+    "answer": "40.00",
+    "key": "bdd8933369436248",
+    "eos": true
+   },
+   "4634": {
+    "correct": true,
+    "answer": "9724",
+    "key": "add313842b4641ec",
+    "eos": true
+   },
+   "111": {
+    "correct": true,
+    "answer": "6",
+    "key": "9b02e453a4c7d473",
+    "eos": true
+   },
+   "4400": {
+    "correct": true,
+    "answer": "130",
+    "key": "ea80b02317b75ca8",
+    "eos": true
+   },
+   "5826": {
+    "correct": false,
+    "answer": "36",
+    "key": "78f56843cf82d489",
+    "eos": true
+   },
+   "2849": {
+    "correct": true,
+    "answer": "4.00",
+    "key": "2962016b5804a1fb",
+    "eos": true
+   },
+   "1883": {
+    "correct": true,
+    "answer": "25",
+    "key": "f9eb7593dd2685b2",
+    "eos": true
+   },
+   "6662": {
+    "correct": true,
+    "answer": "770",
+    "key": "ac0a11b57d485051",
+    "eos": true
+   },
+   "3017": {
+    "correct": true,
+    "answer": "4",
+    "key": "c16a42df8e750e75",
+    "eos": true
+   },
+   "6037": {
+    "correct": true,
+    "answer": "135",
+    "key": "a60d9f678fbd8a16",
+    "eos": true
+   },
+   "1366": {
+    "correct": true,
+    "answer": "55",
+    "key": "b54b23b250d02794",
+    "eos": true
+   },
+   "5814": {
+    "correct": true,
+    "answer": "16",
+    "key": "056ee590e1e7c74f",
+    "eos": true
+   },
+   "1460": {
+    "correct": true,
+    "answer": "2",
+    "key": "d18075ec7b3d555d",
+    "eos": true
+   },
+   "4554": {
+    "correct": true,
+    "answer": "51.00",
+    "key": "000b057d8c1b0de2",
+    "eos": true
+   },
+   "1813": {
+    "correct": true,
+    "answer": "725",
+    "key": "25ba7386419bec7e",
+    "eos": true
+   },
+   "6534": {
+    "correct": true,
+    "answer": "26",
+    "key": "b7ae9f1efefe40e2",
+    "eos": true
+   },
+   "6400": {
+    "correct": true,
+    "answer": "3.00",
+    "key": "540176f613ab0321",
+    "eos": true
+   },
+   "973": {
+    "correct": true,
+    "answer": "48",
+    "key": "8278db6e2be1acb2",
+    "eos": true
+   },
+   "4829": {
+    "correct": true,
+    "answer": "88",
+    "key": "4becbeb75e9623f9",
+    "eos": true
+   },
+   "1243": {
+    "correct": true,
+    "answer": "2900",
+    "key": "bccdb3afe6f834f2",
+    "eos": true
+   },
+   "612": {
+    "correct": true,
+    "answer": "60",
+    "key": "ab8dfca451bb8af6",
+    "eos": true
+   },
+   "2950": {
+    "correct": true,
+    "answer": "46",
+    "key": "0c7c5c2f556866e8",
+    "eos": true
+   },
+   "5504": {
+    "correct": true,
+    "answer": "75",
+    "key": "670fb15cafd0bc62",
+    "eos": true
+   },
+   "1485": {
+    "correct": true,
+    "answer": "5",
+    "key": "3573da1c36d0563f",
+    "eos": true
+   },
+   "1923": {
+    "correct": false,
+    "answer": "90.00",
+    "key": "a723e2e57c7c279a",
+    "eos": true
+   },
+   "3461": {
+    "correct": true,
+    "answer": "2",
+    "key": "34e0dee8c58aef38",
+    "eos": true
+   },
+   "1845": {
+    "correct": true,
+    "answer": "25",
+    "key": "4ef61dac0191bb01",
+    "eos": true
+   },
+   "3541": {
+    "correct": true,
+    "answer": "5",
+    "key": "da3da79fe460fc99",
+    "eos": true
+   },
+   "1895": {
+    "correct": true,
+    "answer": "180",
+    "key": "478f40bcb2942717",
+    "eos": true
+   },
+   "3695": {
+    "correct": true,
+    "answer": "37",
+    "key": "e93ef102b2a5438b",
+    "eos": true
+   },
+   "1988": {
+    "correct": true,
+    "answer": "1900",
+    "key": "8e7ab1d7a47f4602",
+    "eos": true
+   },
+   "3624": {
+    "correct": true,
+    "answer": "18",
+    "key": "0402ab90a7d9b5ae",
+    "eos": true
+   },
+   "4317": {
+    "correct": true,
+    "answer": "12",
+    "key": "33434e610e518c75",
+    "eos": true
+   },
+   "6744": {
+    "correct": true,
+    "answer": "250",
+    "key": "a4d031ff4883c311",
+    "eos": true
+   },
+   "3975": {
+    "correct": true,
+    "answer": "12",
+    "key": "dd03bb3738cd1dd6",
+    "eos": true
+   },
+   "7438": {
+    "correct": true,
+    "answer": "10000",
+    "key": "b66e132abd8c1a92",
+    "eos": true
+   },
+   "6748": {
+    "correct": true,
+    "answer": "40",
+    "key": "92e23ef28f2567bc",
+    "eos": true
+   },
+   "118": {
+    "correct": false,
+    "answer": "11",
+    "key": "f5c8374aaf6ac5c9",
+    "eos": true
+   },
+   "3086": {
+    "correct": true,
+    "answer": "28000.00",
+    "key": "f76cdf598fc144be",
+    "eos": true
+   },
+   "5982": {
+    "correct": true,
+    "answer": "32",
+    "key": "d87906c291eca907",
+    "eos": true
+   },
+   "3349": {
+    "correct": true,
+    "answer": "450",
+    "key": "45f0e0b403813e51",
+    "eos": true
+   },
+   "3185": {
+    "correct": true,
+    "answer": "770",
+    "key": "bf4d742d0d899bf9",
+    "eos": true
+   },
+   "1385": {
+    "correct": true,
+    "answer": "72",
+    "key": "142e781150ed3f19",
+    "eos": true
+   },
+   "1656": {
+    "correct": false,
+    "answer": "40.00",
+    "key": "25e88491a50fb1df",
+    "eos": true
+   },
+   "2092": {
+    "correct": true,
+    "answer": "9",
+    "key": "32ee81bd813eb6b5",
+    "eos": true
+   },
+   "413": {
+    "correct": true,
+    "answer": "7",
+    "key": "3b3c39cf3d9959b9",
+    "eos": true
+   },
+   "2231": {
+    "correct": true,
+    "answer": "3",
+    "key": "81e3b864ff9b03d4",
+    "eos": true
+   },
+   "5285": {
+    "correct": false,
+    "answer": null,
+    "key": "cbf83e63baccdfef",
+    "eos": false
+   },
+   "3194": {
+    "correct": true,
+    "answer": "100",
+    "key": "a9a67c4b2cc5a6ec",
+    "eos": true
+   },
+   "3738": {
+    "correct": true,
+    "answer": "109",
+    "key": "143701ba02a20787",
+    "eos": true
+   },
+   "1994": {
+    "correct": true,
+    "answer": "65",
+    "key": "1690b5a72e43087a",
+    "eos": true
+   },
+   "3980": {
+    "correct": true,
+    "answer": "18",
+    "key": "e1319c5da7f1d145",
+    "eos": true
+   },
+   "906": {
+    "correct": true,
+    "answer": "11",
+    "key": "9bc5bff30c44f159",
+    "eos": true
+   },
+   "2091": {
+    "correct": true,
+    "answer": "16",
+    "key": "33875f82e264ca52",
+    "eos": true
+   },
+   "3490": {
+    "correct": true,
+    "answer": "40",
+    "key": "b02e81fae56ff6ec",
+    "eos": true
+   },
+   "1265": {
+    "correct": true,
+    "answer": "28",
+    "key": "2e8cda694e3aeb92",
+    "eos": true
+   },
+   "6118": {
+    "correct": true,
+    "answer": "228",
+    "key": "54a81560e1f6ef89",
+    "eos": true
+   },
+   "2414": {
+    "correct": true,
+    "answer": "10",
+    "key": "fbc547b4166fba14",
+    "eos": true
+   },
+   "3960": {
+    "correct": true,
+    "answer": "350",
+    "key": "3a92e245a99ba740",
+    "eos": true
+   },
+   "4432": {
+    "correct": true,
+    "answer": "21",
+    "key": "6efc09c96f16c8f4",
+    "eos": true
+   },
+   "6618": {
+    "correct": true,
+    "answer": "18",
+    "key": "c0cea4aa98ed0000",
+    "eos": true
+   },
+   "933": {
+    "correct": true,
+    "answer": "45",
+    "key": "50b6b9c4eac7ae40",
+    "eos": true
+   },
+   "5020": {
+    "correct": true,
+    "answer": "29",
+    "key": "873f2433328258b0",
+    "eos": true
+   },
+   "2743": {
+    "correct": true,
+    "answer": "3000",
+    "key": "981ff4247f0cdc16",
+    "eos": true
+   },
+   "3648": {
+    "correct": true,
+    "answer": "6",
+    "key": "b51e494e2986c314",
+    "eos": true
+   },
+   "6901": {
+    "correct": true,
+    "answer": "2",
+    "key": "1f89f50563f6226d",
+    "eos": true
+   },
+   "3542": {
+    "correct": true,
+    "answer": "41.00",
+    "key": "d61d04361e866199",
+    "eos": true
+   },
+   "5004": {
+    "correct": true,
+    "answer": "400",
+    "key": "2905f27ca40b18bb",
+    "eos": true
+   },
+   "4882": {
+    "correct": true,
+    "answer": "180",
+    "key": "7b1893b528697a10",
+    "eos": true
+   },
+   "7246": {
+    "correct": true,
+    "answer": "20",
+    "key": "2ced79d02ecbe1b6",
+    "eos": true
+   },
+   "2944": {
+    "correct": true,
+    "answer": "25",
+    "key": "ac81904b656e42fa",
+    "eos": true
+   },
+   "1865": {
+    "correct": true,
+    "answer": "35",
+    "key": "7ff95372f7fb3468",
+    "eos": true
+   },
+   "6984": {
+    "correct": true,
+    "answer": "30",
+    "key": "e22020c3c0774c2c",
+    "eos": true
+   },
+   "5438": {
+    "correct": true,
+    "answer": "63",
+    "key": "fadb4607526e92b2",
+    "eos": true
+   },
+   "1181": {
+    "correct": true,
+    "answer": "660",
+    "key": "24ed5a3ef3619a6f",
+    "eos": true
+   },
+   "5753": {
+    "correct": true,
+    "answer": "10",
+    "key": "0728361edfd1513e",
+    "eos": true
+   },
+   "3615": {
+    "correct": false,
+    "answer": "1.52",
+    "key": "b9b7115fa03e27cd",
+    "eos": true
+   },
+   "1190": {
+    "correct": true,
+    "answer": "26",
+    "key": "63786e4466271d8d",
+    "eos": true
+   },
+   "4934": {
+    "correct": true,
+    "answer": "10",
+    "key": "bcac5b5ee98971ca",
+    "eos": true
+   },
+   "6945": {
+    "correct": true,
+    "answer": "6",
+    "key": "477c18d1f34d8b78",
+    "eos": true
+   },
+   "2540": {
+    "correct": true,
+    "answer": "8000",
+    "key": "085de1532cd7f862",
+    "eos": true
+   },
+   "4821": {
+    "correct": true,
+    "answer": "482",
+    "key": "5c926039d09b94a1",
+    "eos": true
+   },
+   "3669": {
+    "correct": true,
+    "answer": "38",
+    "key": "450679e82a6e68eb",
+    "eos": true
+   },
+   "4968": {
+    "correct": true,
+    "answer": "85",
+    "key": "bf4fb72deef7f124",
+    "eos": true
+   },
+   "4843": {
+    "correct": true,
+    "answer": "9",
+    "key": "d4c4b5356f4148ad",
+    "eos": true
+   },
+   "1486": {
+    "correct": false,
+    "answer": "140",
+    "key": "875de27dcbdb7389",
+    "eos": true
+   },
+   "6715": {
+    "correct": true,
+    "answer": "37",
+    "key": "73e6051da1e85150",
+    "eos": true
+   },
+   "4050": {
+    "correct": true,
+    "answer": "8",
+    "key": "fae979d21fdb5d61",
+    "eos": true
+   },
+   "7240": {
+    "correct": false,
+    "answer": "1",
+    "key": "6f22decb7880f2e1",
+    "eos": true
+   },
+   "1475": {
+    "correct": false,
+    "answer": null,
+    "key": "7e5c84e94a4d9098",
+    "eos": false
+   },
+   "6310": {
+    "correct": true,
+    "answer": "14",
+    "key": "187be64d4abb93e2",
+    "eos": true
+   },
+   "250": {
+    "correct": false,
+    "answer": "36",
+    "key": "b88a2d4725b633ae",
+    "eos": true
+   },
+   "1452": {
+    "correct": false,
+    "answer": "300",
+    "key": "b7d59788c6954830",
+    "eos": true
+   }
+  },
+  "kv-only": {
+   "721": {
+    "correct": true,
+    "answer": "2200",
+    "key": "cf8bd97a48f7302e",
+    "eos": true
+   },
+   "5724": {
+    "correct": true,
+    "answer": "90",
+    "key": "c0ea05fe714f9011",
+    "eos": true
+   },
+   "1644": {
+    "correct": true,
+    "answer": "13140",
+    "key": "f925d31dec49617f",
+    "eos": true
+   },
+   "829": {
+    "correct": true,
+    "answer": "8",
+    "key": "9975bdae29e36159",
+    "eos": true
+   },
+   "6425": {
+    "correct": true,
+    "answer": "14.00",
+    "key": "3c97a8bc9ea7b0b9",
+    "eos": true
+   },
+   "147": {
+    "correct": true,
+    "answer": "9",
+    "key": "140812a3b99045ab",
+    "eos": true
+   },
+   "3779": {
+    "correct": true,
+    "answer": "742",
+    "key": "8cb314afabd59505",
+    "eos": true
+   },
+   "4473": {
+    "correct": false,
+    "answer": null,
+    "key": "d098b7b102fe4ec1",
+    "eos": false
+   },
+   "5655": {
+    "correct": true,
+    "answer": "30",
+    "key": "0f20ae1a0552f5c8",
+    "eos": true
+   },
+   "1064": {
+    "correct": true,
+    "answer": "1140",
+    "key": "a83a968839a8c25b",
+    "eos": true
+   },
+   "1543": {
+    "correct": true,
+    "answer": "10",
+    "key": "e28a706b9e734fef",
+    "eos": true
+   },
+   "4606": {
+    "correct": true,
+    "answer": "320",
+    "key": "e4f14cd32378b2f8",
+    "eos": true
+   },
+   "171": {
+    "correct": true,
+    "answer": "24",
+    "key": "c7cd811acededb26",
+    "eos": true
+   },
+   "2462": {
+    "correct": true,
+    "answer": "23",
+    "key": "9a5069eb2d76e2ed",
+    "eos": true
+   },
+   "7126": {
+    "correct": true,
+    "answer": "153",
+    "key": "1acf3e9913bc7707",
+    "eos": true
+   },
+   "2534": {
+    "correct": true,
+    "answer": "5",
+    "key": "cc52c0ae53ea6991",
+    "eos": true
+   },
+   "6888": {
+    "correct": false,
+    "answer": "6",
+    "key": "5353babd6809cdb4",
+    "eos": true
+   },
+   "7381": {
+    "correct": true,
+    "answer": "40",
+    "key": "885c7ac97973730f",
+    "eos": true
+   },
+   "5931": {
+    "correct": false,
+    "answer": "210/121",
+    "key": "7d101a9490c774ca",
+    "eos": false
+   },
+   "4246": {
+    "correct": true,
+    "answer": "140",
+    "key": "5d3d482e4bd0d6f9",
+    "eos": true
+   },
+   "2190": {
+    "correct": false,
+    "answer": "90",
+    "key": "682bafa30cc4c4f0",
+    "eos": true
+   },
+   "3269": {
+    "correct": true,
+    "answer": "40",
+    "key": "6c221765a7b1f40e",
+    "eos": true
+   },
+   "3698": {
+    "correct": false,
+    "answer": "250",
+    "key": "5109682308404d15",
+    "eos": true
+   },
+   "2679": {
+    "correct": true,
+    "answer": "106",
+    "key": "f5e3abb6eb51efba",
+    "eos": true
+   },
+   "2793": {
+    "correct": true,
+    "answer": "120",
+    "key": "042fe5a64f8b16be",
+    "eos": true
+   },
+   "3569": {
+    "correct": true,
+    "answer": "1550",
+    "key": "9a4c082e3b871e20",
+    "eos": true
+   },
+   "1809": {
+    "correct": true,
+    "answer": "91",
+    "key": "6ddbe4d60428f7dc",
+    "eos": true
+   },
+   "7460": {
+    "correct": true,
+    "answer": "1080",
+    "key": "17b46501b8a4b6be",
+    "eos": true
+   },
+   "5682": {
+    "correct": true,
+    "answer": "300.00",
+    "key": "2bf819f9229bf582",
+    "eos": true
+   },
+   "5454": {
+    "correct": true,
+    "answer": "48",
+    "key": "2a0415dd8f83f111",
+    "eos": true
+   },
+   "6731": {
+    "correct": true,
+    "answer": "32",
+    "key": "a1978c2bd6dc4da8",
+    "eos": true
+   },
+   "2523": {
+    "correct": false,
+    "answer": "15000",
+    "key": "d327031e8b509e44",
+    "eos": true
+   },
+   "6052": {
+    "correct": true,
+    "answer": "1800",
+    "key": "4475b5679cdb2039",
+    "eos": true
+   },
+   "3823": {
+    "correct": false,
+    "answer": "1200",
+    "key": "0b6a551a48240de8",
+    "eos": true
+   },
+   "2086": {
+    "correct": true,
+    "answer": "183",
+    "key": "378a6e4df9fa449e",
+    "eos": true
+   },
+   "1078": {
+    "correct": true,
+    "answer": "65",
+    "key": "b9386675ae1f5e5e",
+    "eos": true
+   },
+   "6658": {
+    "correct": true,
+    "answer": "14",
+    "key": "226f34f459aa6106",
+    "eos": true
+   },
+   "715": {
+    "correct": true,
+    "answer": "50",
+    "key": "ba6aeb339f47ebbf",
+    "eos": true
+   },
+   "6394": {
+    "correct": true,
+    "answer": "48",
+    "key": "bcf4c8d354d1e8e6",
+    "eos": true
+   },
+   "27": {
+    "correct": true,
+    "answer": "400",
+    "key": "2caafa15da1bbafe",
+    "eos": true
+   },
+   "679": {
+    "correct": true,
+    "answer": "480",
+    "key": "4d1673f072683c92",
+    "eos": true
+   },
+   "2710": {
+    "correct": true,
+    "answer": "21",
+    "key": "63f2c1155da2eb4b",
+    "eos": true
+   },
+   "1303": {
+    "correct": true,
+    "answer": "54",
+    "key": "ad306842e452fdd4",
+    "eos": true
+   },
+   "3419": {
+    "correct": true,
+    "answer": "5",
+    "key": "179f6ecd3ff954fe",
+    "eos": true
+   },
+   "654": {
+    "correct": true,
+    "answer": "96",
+    "key": "fc724843484502eb",
+    "eos": true
+   },
+   "7009": {
+    "correct": true,
+    "answer": "12",
+    "key": "6e050c2261764451",
+    "eos": true
+   },
+   "2573": {
+    "correct": true,
+    "answer": "30",
+    "key": "b4c5ec95bdb8d27f",
+    "eos": true
+   },
+   "4967": {
+    "correct": false,
+    "answer": "90000",
+    "key": "0d06296849e96753",
+    "eos": true
+   },
+   "5901": {
+    "correct": true,
+    "answer": "47",
+    "key": "690ca7da0f434ef1",
+    "eos": true
+   },
+   "7297": {
+    "correct": true,
+    "answer": "3400",
+    "key": "eba80d77ae0907fa",
+    "eos": true
+   },
+   "885": {
+    "correct": true,
+    "answer": "730",
+    "key": "1530d7272ce4e021",
+    "eos": true
+   },
+   "5138": {
+    "correct": false,
+    "answer": "180",
+    "key": "4062129cc9f287c2",
+    "eos": true
+   },
+   "672": {
+    "correct": true,
+    "answer": "146.00",
+    "key": "6a77c1c9e06b5ba0",
+    "eos": true
+   },
+   "1719": {
+    "correct": false,
+    "answer": "130.00",
+    "key": "87b8e334980a714b",
+    "eos": true
+   },
+   "1979": {
+    "correct": true,
+    "answer": "1600",
+    "key": "2fcd9e589a936aa3",
+    "eos": true
+   },
+   "4011": {
+    "correct": true,
+    "answer": "16",
+    "key": "3e5658e600cacf04",
+    "eos": true
+   },
+   "4997": {
+    "correct": true,
+    "answer": "20",
+    "key": "83668e5f7e801f49",
+    "eos": true
+   },
+   "5054": {
+    "correct": true,
+    "answer": "22",
+    "key": "12c7b0ebd311a1d2",
+    "eos": true
+   },
+   "665": {
+    "correct": false,
+    "answer": "21",
+    "key": "afc5120de6b8d5cc",
+    "eos": true
+   },
+   "4451": {
+    "correct": false,
+    "answer": "12",
+    "key": "72033e366c803b0c",
+    "eos": true
+   },
+   "4452": {
+    "correct": true,
+    "answer": "60",
+    "key": "5cc3d3d8fc441228",
+    "eos": true
+   },
+   "5909": {
+    "correct": false,
+    "answer": "19",
+    "key": "c25050e4fded2b97",
+    "eos": true
+   },
+   "3283": {
+    "correct": true,
+    "answer": "1040",
+    "key": "705ea9950344a1ca",
+    "eos": true
+   },
+   "3291": {
+    "correct": true,
+    "answer": "35",
+    "key": "16154f162d8ab059",
+    "eos": true
+   },
+   "6121": {
+    "correct": false,
+    "answer": "170",
+    "key": "12a6081e92cfc119",
+    "eos": true
+   },
+   "4878": {
+    "correct": true,
+    "answer": "4",
+    "key": "580fb9349163c7b2",
+    "eos": true
+   },
+   "1227": {
+    "correct": true,
+    "answer": "2",
+    "key": "78c2591e041c94ec",
+    "eos": false
+   },
+   "5598": {
+    "correct": false,
+    "answer": "576",
+    "key": "54dbec9eeb08bb73",
+    "eos": true
+   },
+   "4890": {
+    "correct": true,
+    "answer": "2928",
+    "key": "e64d0dcbe414fbed",
+    "eos": true
+   },
+   "7308": {
+    "correct": true,
+    "answer": "450",
+    "key": "fd4e082d3b7b77ba",
+    "eos": true
+   },
+   "3846": {
+    "correct": true,
+    "answer": "150",
+    "key": "05757991702c7108",
+    "eos": true
+   },
+   "1691": {
+    "correct": true,
+    "answer": "6",
+    "key": "01aceb04cf65dfed",
+    "eos": true
+   },
+   "2469": {
+    "correct": true,
+    "answer": "6",
+    "key": "faefafbe1d61db26",
+    "eos": true
+   },
+   "6060": {
+    "correct": true,
+    "answer": "80",
+    "key": "8701afe0c8e64c40",
+    "eos": true
+   },
+   "6870": {
+    "correct": true,
+    "answer": "120",
+    "key": "753e11c6bad2a8e3",
+    "eos": true
+   },
+   "4972": {
+    "correct": false,
+    "answer": "17",
+    "key": "97e82e58a6aa07a8",
+    "eos": true
+   },
+   "3618": {
+    "correct": true,
+    "answer": "78",
+    "key": "026a54a5b4ecbd1b",
+    "eos": true
+   },
+   "5297": {
+    "correct": true,
+    "answer": "30",
+    "key": "4ae5b9506984b11c",
+    "eos": true
+   },
+   "4888": {
+    "correct": true,
+    "answer": "25",
+    "key": "5d0752b58aeb2624",
+    "eos": true
+   },
+   "6457": {
+    "correct": false,
+    "answer": "1734",
+    "key": "fa8866063d7b542e",
+    "eos": true
+   },
+   "3546": {
+    "correct": true,
+    "answer": "5",
+    "key": "42450a74cf1a80bd",
+    "eos": true
+   },
+   "622": {
+    "correct": true,
+    "answer": "6",
+    "key": "6ea2cdbf768fe4b4",
+    "eos": true
+   },
+   "6500": {
+    "correct": true,
+    "answer": "110",
+    "key": "8af2d339f8abb420",
+    "eos": true
+   },
+   "2107": {
+    "correct": false,
+    "answer": "2700",
+    "key": "787854f077376b5d",
+    "eos": true
+   },
+   "6436": {
+    "correct": true,
+    "answer": "28",
+    "key": "c006891eac333e91",
+    "eos": true
+   },
+   "3731": {
+    "correct": true,
+    "answer": "14",
+    "key": "7d58c54b11c994f7",
+    "eos": true
+   },
+   "3552": {
+    "correct": true,
+    "answer": "8640",
+    "key": "45d3181bd181a1b6",
+    "eos": true
+   },
+   "4620": {
+    "correct": true,
+    "answer": "60",
+    "key": "e97ffe24766e436c",
+    "eos": true
+   },
+   "3064": {
+    "correct": false,
+    "answer": "24",
+    "key": "9063255123ec6c65",
+    "eos": true
+   },
+   "3340": {
+    "correct": true,
+    "answer": "55",
+    "key": "46558139c0645ef4",
+    "eos": true
+   },
+   "6560": {
+    "correct": true,
+    "answer": "6",
+    "key": "c951a2f9a167b747",
+    "eos": true
+   },
+   "1822": {
+    "correct": true,
+    "answer": "810",
+    "key": "26f90bc34742a3bb",
+    "eos": true
+   },
+   "3347": {
+    "correct": true,
+    "answer": "45",
+    "key": "32875ae59c0df486",
+    "eos": true
+   },
+   "2458": {
+    "correct": true,
+    "answer": "2888",
+    "key": "7256099af36adcc2",
+    "eos": true
+   },
+   "1467": {
+    "correct": true,
+    "answer": "8",
+    "key": "c9d249ceb7809eb9",
+    "eos": true
+   },
+   "3271": {
+    "correct": true,
+    "answer": "40",
+    "key": "38bea9dbeee20a81",
+    "eos": true
+   },
+   "6214": {
+    "correct": false,
+    "answer": "468000/937",
+    "key": "ddfdd230865a1fcc",
+    "eos": false
+   },
+   "4965": {
+    "correct": true,
+    "answer": "24",
+    "key": "d32318516bf060d7",
+    "eos": true
+   },
+   "2698": {
+    "correct": true,
+    "answer": "8",
+    "key": "7ffafddd5e61a2ba",
+    "eos": true
+   },
+   "763": {
+    "correct": true,
+    "answer": "6",
+    "key": "caab5507d4e4941f",
+    "eos": true
+   },
+   "4305": {
+    "correct": true,
+    "answer": "28",
+    "key": "6fca3910920d341b",
+    "eos": true
+   },
+   "3936": {
+    "correct": false,
+    "answer": "100000",
+    "key": "4a2c6931a61bd4a9",
+    "eos": true
+   },
+   "5250": {
+    "correct": true,
+    "answer": "5",
+    "key": "051525e85745c048",
+    "eos": true
+   },
+   "6321": {
+    "correct": true,
+    "answer": "22",
+    "key": "1b1b6d23f08f7053",
+    "eos": true
+   },
+   "2482": {
+    "correct": true,
+    "answer": "6",
+    "key": "8c03588302ba4bb0",
+    "eos": true
+   },
+   "4063": {
+    "correct": true,
+    "answer": "57",
+    "key": "69b7c0005c4fe270",
+    "eos": true
+   },
+   "4237": {
+    "correct": true,
+    "answer": "16.0",
+    "key": "9e51f8808b880489",
+    "eos": true
+   },
+   "260": {
+    "correct": true,
+    "answer": "360",
+    "key": "9eea9688ec0dfbca",
+    "eos": true
+   },
+   "716": {
+    "correct": true,
+    "answer": "265",
+    "key": "4b430aa3065ec3ef",
+    "eos": true
+   },
+   "3868": {
+    "correct": true,
+    "answer": "198",
+    "key": "96f1c9cf8f152d0c",
+    "eos": true
+   },
+   "7445": {
+    "correct": true,
+    "answer": "28",
+    "key": "86f81926dd4a437d",
+    "eos": true
+   },
+   "633": {
+    "correct": true,
+    "answer": "21",
+    "key": "73ce3082a712757a",
+    "eos": true
+   },
+   "2942": {
+    "correct": true,
+    "answer": "9000.00",
+    "key": "17b126b48637a3c4",
+    "eos": true
+   },
+   "4962": {
+    "correct": false,
+    "answer": "8",
+    "key": "90a10b364349a4d1",
+    "eos": true
+   },
+   "3929": {
+    "correct": true,
+    "answer": "6",
+    "key": "6a41761312877113",
+    "eos": true
+   },
+   "2665": {
+    "correct": true,
+    "answer": "30",
+    "key": "00b7db9e1ebf23bb",
+    "eos": true
+   },
+   "7016": {
+    "correct": false,
+    "answer": "0.12246",
+    "key": "b1110c4ba1b54438",
+    "eos": true
+   },
+   "3894": {
+    "correct": false,
+    "answer": "8",
+    "key": "308cf99e0b47e265",
+    "eos": true
+   },
+   "5431": {
+    "correct": true,
+    "answer": "23",
+    "key": "c2f648abd3addf49",
+    "eos": true
+   },
+   "3479": {
+    "correct": true,
+    "answer": "200",
+    "key": "e19d3830986ef0b5",
+    "eos": true
+   },
+   "1468": {
+    "correct": true,
+    "answer": "230",
+    "key": "5074aff07c1d6c6d",
+    "eos": true
+   },
+   "1798": {
+    "correct": true,
+    "answer": "300",
+    "key": "f1024fac4ebaf38a",
+    "eos": true
+   },
+   "5775": {
+    "correct": false,
+    "answer": "894",
+    "key": "b4407a7ca2f6d34a",
+    "eos": true
+   },
+   "186": {
+    "correct": true,
+    "answer": "50",
+    "key": "13911dc479029826",
+    "eos": true
+   },
+   "1127": {
+    "correct": true,
+    "answer": "28",
+    "key": "617c40adff74c264",
+    "eos": true
+   },
+   "5463": {
+    "correct": true,
+    "answer": "232",
+    "key": "484dcb27350c1759",
+    "eos": true
+   },
+   "6109": {
+    "correct": true,
+    "answer": "6",
+    "key": "006c2fbd536f2417",
+    "eos": true
+   },
+   "6916": {
+    "correct": true,
+    "answer": "17",
+    "key": "2de59d2eec089de9",
+    "eos": true
+   },
+   "2695": {
+    "correct": false,
+    "answer": "1",
+    "key": "a75cd9434529a7f7",
+    "eos": true
+   },
+   "818": {
+    "correct": false,
+    "answer": "2.17",
+    "key": "47c6737abb765420",
+    "eos": true
+   },
+   "2253": {
+    "correct": true,
+    "answer": "14",
+    "key": "9fa5ddbc206a8d92",
+    "eos": true
+   },
+   "5708": {
+    "correct": true,
+    "answer": "5",
+    "key": "c3734ace17df97f7",
+    "eos": true
+   },
+   "5227": {
+    "correct": true,
+    "answer": "80",
+    "key": "40de02d3cfad0cdb",
+    "eos": true
+   },
+   "5445": {
+    "correct": true,
+    "answer": "2",
+    "key": "4c37c9d69d277197",
+    "eos": true
+   },
+   "1313": {
+    "correct": true,
+    "answer": "55",
+    "key": "71a5c8f1d8147cfe",
+    "eos": false
+   },
+   "3240": {
+    "correct": false,
+    "answer": "80",
+    "key": "2bcb30a33727ae6c",
+    "eos": true
+   },
+   "5885": {
+    "correct": true,
+    "answer": "15",
+    "key": "4171559bd6a3431a",
+    "eos": true
+   },
+   "2897": {
+    "correct": true,
+    "answer": "252.00",
+    "key": "5172fb74f6e5cc24",
+    "eos": true
+   },
+   "3626": {
+    "correct": true,
+    "answer": "3",
+    "key": "aed8d332dacb22f5",
+    "eos": true
+   },
+   "3622": {
+    "correct": true,
+    "answer": "3",
+    "key": "d9976722ff9e976b",
+    "eos": true
+   },
+   "4172": {
+    "correct": true,
+    "answer": "50",
+    "key": "ae2b8f545061c1ba",
+    "eos": true
+   },
+   "2610": {
+    "correct": false,
+    "answer": "54",
+    "key": "406fb4065145f30c",
+    "eos": true
+   },
+   "6147": {
+    "correct": true,
+    "answer": "28",
+    "key": "2e450a19ffb01240",
+    "eos": true
+   },
+   "1455": {
+    "correct": true,
+    "answer": "20",
+    "key": "b20444fa598248b9",
+    "eos": true
+   },
+   "3486": {
+    "correct": true,
+    "answer": "3000",
+    "key": "f0af6fabd8d75bf6",
+    "eos": true
+   },
+   "471": {
+    "correct": true,
+    "answer": "20",
+    "key": "d8817bf597595367",
+    "eos": true
+   },
+   "915": {
+    "correct": true,
+    "answer": "14400",
+    "key": "cea17241f0287437",
+    "eos": true
+   },
+   "1017": {
+    "correct": true,
+    "answer": "32",
+    "key": "ca053b7f1f9128df",
+    "eos": true
+   },
+   "2705": {
+    "correct": true,
+    "answer": "78",
+    "key": "1d8bb28fd9850049",
+    "eos": true
+   },
+   "5": {
+    "correct": false,
+    "answer": "42",
+    "key": "4f8a342bff2d0973",
+    "eos": true
+   },
+   "4662": {
+    "correct": false,
+    "answer": "71",
+    "key": "721e3e20824a82c6",
+    "eos": true
+   },
+   "5003": {
+    "correct": true,
+    "answer": "336",
+    "key": "36d796a9e72dc6e6",
+    "eos": true
+   },
+   "5593": {
+    "correct": true,
+    "answer": "97",
+    "key": "6d9c46939af7f7bc",
+    "eos": true
+   },
+   "7136": {
+    "correct": true,
+    "answer": "168",
+    "key": "6d2b14674c93df5a",
+    "eos": true
+   },
+   "6654": {
+    "correct": true,
+    "answer": "360",
+    "key": "504388cfc4884fc8",
+    "eos": true
+   },
+   "5440": {
+    "correct": false,
+    "answer": "67.5",
+    "key": "80240416ce6f7b88",
+    "eos": true
+   },
+   "5676": {
+    "correct": true,
+    "answer": "375",
+    "key": "ca3a1914d8307a4e",
+    "eos": true
+   },
+   "5261": {
+    "correct": false,
+    "answer": "25",
+    "key": "8e11dc8311699d4e",
+    "eos": true
+   },
+   "2813": {
+    "correct": true,
+    "answer": "450",
+    "key": "e15e56303e44ed82",
+    "eos": true
+   },
+   "1838": {
+    "correct": true,
+    "answer": "75",
+    "key": "ee5c588c8a0ac66e",
+    "eos": true
+   },
+   "4787": {
+    "correct": false,
+    "answer": "54",
+    "key": "55c30a99e7e2736e",
+    "eos": true
+   },
+   "7387": {
+    "correct": true,
+    "answer": "400.00",
+    "key": "8ed128eb589f8cd6",
+    "eos": true
+   },
+   "6387": {
+    "correct": true,
+    "answer": "64",
+    "key": "9b61854da97c84a1",
+    "eos": true
+   },
+   "7384": {
+    "correct": false,
+    "answer": "66",
+    "key": "7bd79f220b0b8289",
+    "eos": true
+   },
+   "1178": {
+    "correct": true,
+    "answer": "2400",
+    "key": "8cd8b521f1390527",
+    "eos": true
+   },
+   "979": {
+    "correct": true,
+    "answer": "24",
+    "key": "960ae1c9ac1ba882",
+    "eos": true
+   },
+   "6402": {
+    "correct": true,
+    "answer": "5.00",
+    "key": "8add9861797ba5eb",
+    "eos": true
+   },
+   "1802": {
+    "correct": false,
+    "answer": "63",
+    "key": "437ba4f1628d25f6",
+    "eos": true
+   },
+   "7414": {
+    "correct": true,
+    "answer": "12",
+    "key": "1036bf5439718532",
+    "eos": true
+   },
+   "6185": {
+    "correct": true,
+    "answer": "11250",
+    "key": "df9504f6c92ed444",
+    "eos": true
+   },
+   "5984": {
+    "correct": true,
+    "answer": "6000",
+    "key": "8285536fbdf6e7ef",
+    "eos": true
+   },
+   "4772": {
+    "correct": true,
+    "answer": "706",
+    "key": "85a93a9682557ae1",
+    "eos": true
+   },
+   "5833": {
+    "correct": true,
+    "answer": "51",
+    "key": "54cb285c831abeaa",
+    "eos": true
+   },
+   "5557": {
+    "correct": true,
+    "answer": "15",
+    "key": "6d82da3c55858a05",
+    "eos": true
+   },
+   "7373": {
+    "correct": false,
+    "answer": "630",
+    "key": "117b383ef96ad0ba",
+    "eos": true
+   },
+   "5662": {
+    "correct": true,
+    "answer": "2",
+    "key": "6b6225cb8d185d96",
+    "eos": true
+   },
+   "5228": {
+    "correct": true,
+    "answer": "50",
+    "key": "edfa8e445b8cff87",
+    "eos": true
+   },
+   "499": {
+    "correct": true,
+    "answer": "2934",
+    "key": "ca8df5da70efb643",
+    "eos": true
+   },
+   "850": {
+    "correct": true,
+    "answer": "90",
+    "key": "56777e0b2c3fa7c6",
+    "eos": true
+   },
+   "1144": {
+    "correct": true,
+    "answer": "28",
+    "key": "5901b36aa1360fd2",
+    "eos": true
+   },
+   "2867": {
+    "correct": false,
+    "answer": "40.5",
+    "key": "46992f5a39bda1bf",
+    "eos": true
+   },
+   "5651": {
+    "correct": true,
+    "answer": "83",
+    "key": "aef589b7d85017a1",
+    "eos": true
+   },
+   "4200": {
+    "correct": true,
+    "answer": "75",
+    "key": "ca08950a8bf4b488",
+    "eos": true
+   },
+   "5373": {
+    "correct": true,
+    "answer": "740",
+    "key": "c98c14567ec3764d",
+    "eos": true
+   },
+   "1970": {
+    "correct": true,
+    "answer": "4",
+    "key": "88bb2d121e5ac5c2",
+    "eos": true
+   },
+   "4731": {
+    "correct": false,
+    "answer": "4",
+    "key": "c8c8c8637b2783df",
+    "eos": true
+   },
+   "2876": {
+    "correct": false,
+    "answer": "110.00",
+    "key": "7e88d1609c75dc23",
+    "eos": true
+   },
+   "3758": {
+    "correct": true,
+    "answer": "1500",
+    "key": "aaa95ee8a68c809b",
+    "eos": true
+   },
+   "697": {
+    "correct": true,
+    "answer": "96",
+    "key": "1500d9d71069aee9",
+    "eos": true
+   },
+   "1976": {
+    "correct": true,
+    "answer": "22",
+    "key": "743808d401bd9d73",
+    "eos": true
+   },
+   "117": {
+    "correct": true,
+    "answer": "16",
+    "key": "2d702b645ad25540",
+    "eos": true
+   },
+   "6308": {
+    "correct": false,
+    "answer": "32",
+    "key": "c4dbc821840648c8",
+    "eos": true
+   },
+   "5821": {
+    "correct": true,
+    "answer": "60",
+    "key": "30587e3a1a45ffd7",
+    "eos": true
+   },
+   "6082": {
+    "correct": true,
+    "answer": "33",
+    "key": "7c9231aee46925eb",
+    "eos": true
+   },
+   "3889": {
+    "correct": true,
+    "answer": "8",
+    "key": "fc036a00ec1426a4",
+    "eos": true
+   },
+   "5117": {
+    "correct": false,
+    "answer": "17",
+    "key": "d419872f1f13e092",
+    "eos": true
+   },
+   "6324": {
+    "correct": false,
+    "answer": "14",
+    "key": "9d1bc108621d60b2",
+    "eos": true
+   },
+   "3282": {
+    "correct": true,
+    "answer": "21",
+    "key": "06377590e52752de",
+    "eos": true
+   },
+   "4895": {
+    "correct": false,
+    "answer": "420",
+    "key": "1dabb331c8e9fc91",
+    "eos": true
+   },
+   "1105": {
+    "correct": true,
+    "answer": "170",
+    "key": "11086f54ee381b04",
+    "eos": true
+   },
+   "5041": {
+    "correct": false,
+    "answer": "31",
+    "key": "450ffe033a6f8a83",
+    "eos": true
+   },
+   "1897": {
+    "correct": false,
+    "answer": "19",
+    "key": "45b73a559611f405",
+    "eos": true
+   },
+   "2089": {
+    "correct": true,
+    "answer": "240",
+    "key": "510ee4fbe04461de",
+    "eos": true
+   },
+   "4613": {
+    "correct": true,
+    "answer": "480",
+    "key": "fa66d00834cdba64",
+    "eos": true
+   },
+   "2690": {
+    "correct": true,
+    "answer": "10",
+    "key": "a35c73c24d53b820",
+    "eos": true
+   },
+   "2721": {
+    "correct": true,
+    "answer": "80",
+    "key": "b092ca3e8e40dfd0",
+    "eos": true
+   },
+   "2521": {
+    "correct": true,
+    "answer": "211",
+    "key": "03dda73084313a3d",
+    "eos": true
+   },
+   "6826": {
+    "correct": true,
+    "answer": "26",
+    "key": "e5aa26da9aeb700b",
+    "eos": true
+   },
+   "4852": {
+    "correct": true,
+    "answer": "96",
+    "key": "1dc3eff6642b2ae8",
+    "eos": true
+   },
+   "1321": {
+    "correct": true,
+    "answer": "162",
+    "key": "342f282b086a1d26",
+    "eos": true
+   },
+   "7281": {
+    "correct": true,
+    "answer": "812",
+    "key": "ffc21d3847f8d275",
+    "eos": true
+   },
+   "3966": {
+    "correct": true,
+    "answer": "2",
+    "key": "68f5709d9d19230c",
+    "eos": true
+   },
+   "176": {
+    "correct": true,
+    "answer": "2",
+    "key": "e120361c867759c8",
+    "eos": true
+   },
+   "5834": {
+    "correct": false,
+    "answer": "19",
+    "key": "2ff3280ff0b8bd39",
+    "eos": true
+   },
+   "1288": {
+    "correct": true,
+    "answer": "12",
+    "key": "2cfdf7bcb21e99a5",
+    "eos": true
+   },
+   "5186": {
+    "correct": false,
+    "answer": "13",
+    "key": "1823578e43d0794f",
+    "eos": true
+   },
+   "3255": {
+    "correct": false,
+    "answer": null,
+    "key": "3e1cca083d1cc631",
+    "eos": false
+   },
+   "2028": {
+    "correct": true,
+    "answer": "225",
+    "key": "ae13bfb5abf33df3",
+    "eos": true
+   },
+   "5952": {
+    "correct": true,
+    "answer": "20",
+    "key": "26b9ddde363109ec",
+    "eos": true
+   },
+   "5075": {
+    "correct": false,
+    "answer": "225",
+    "key": "c86c64a343f6d55e",
+    "eos": true
+   },
+   "4549": {
+    "correct": true,
+    "answer": "70",
+    "key": "74fda29fc919b199",
+    "eos": true
+   },
+   "5836": {
+    "correct": true,
+    "answer": "2",
+    "key": "59b5fccec5724e02",
+    "eos": true
+   },
+   "96": {
+    "correct": true,
+    "answer": "126",
+    "key": "129a9efe37c54a87",
+    "eos": true
+   },
+   "221": {
+    "correct": true,
+    "answer": "50",
+    "key": "ffc0c66163cd4b1f",
+    "eos": true
+   },
+   "3087": {
+    "correct": true,
+    "answer": "2",
+    "key": "e1e4bb2c162ce70b",
+    "eos": true
+   },
+   "6499": {
+    "correct": true,
+    "answer": "5",
+    "key": "b009683fc6b0a4c9",
+    "eos": true
+   },
+   "6262": {
+    "correct": true,
+    "answer": "280",
+    "key": "168bc2bbb6007949",
+    "eos": true
+   },
+   "7059": {
+    "correct": true,
+    "answer": "67",
+    "key": "01e1d631b938a600",
+    "eos": true
+   },
+   "2448": {
+    "correct": false,
+    "answer": "450",
+    "key": "0adec3d98f38a351",
+    "eos": true
+   },
+   "2702": {
+    "correct": true,
+    "answer": "9",
+    "key": "b1203aa9f429ae35",
+    "eos": true
+   },
+   "6666": {
+    "correct": true,
+    "answer": "336",
+    "key": "3f604acf2ea2eac3",
+    "eos": true
+   },
+   "5005": {
+    "correct": false,
+    "answer": "144",
+    "key": "5b7de682651e5e64",
+    "eos": true
+   },
+   "1950": {
+    "correct": true,
+    "answer": "3",
+    "key": "a7c3e76482be6787",
+    "eos": true
+   },
+   "143": {
+    "correct": false,
+    "answer": "11",
+    "key": "4eef2e6c0831a67a",
+    "eos": true
+   },
+   "2593": {
+    "correct": true,
+    "answer": "108",
+    "key": "7256a28cc73c435a",
+    "eos": true
+   },
+   "2324": {
+    "correct": true,
+    "answer": "1050",
+    "key": "8cf25c70b6cbbad1",
+    "eos": true
+   },
+   "1050": {
+    "correct": true,
+    "answer": "38",
+    "key": "9874e3e5c6ae67b0",
+    "eos": true
+   },
+   "1025": {
+    "correct": true,
+    "answer": "640",
+    "key": "0598b6651995e603",
+    "eos": true
+   },
+   "39": {
+    "correct": true,
+    "answer": "15",
+    "key": "981e77de2f2040d2",
+    "eos": true
+   },
+   "7122": {
+    "correct": true,
+    "answer": "40",
+    "key": "f8a76b2d8fee023f",
+    "eos": true
+   },
+   "7349": {
+    "correct": true,
+    "answer": "28",
+    "key": "5f72405ffa123239",
+    "eos": true
+   },
+   "7060": {
+    "correct": true,
+    "answer": "2900",
+    "key": "cea001c19dc85805",
+    "eos": true
+   },
+   "6708": {
+    "correct": true,
+    "answer": "482000",
+    "key": "9b2aec032b04b831",
+    "eos": true
+   },
+   "4880": {
+    "correct": false,
+    "answer": "0",
+    "key": "8f97ae384c5aeed5",
+    "eos": true
+   },
+   "4745": {
+    "correct": true,
+    "answer": "36",
+    "key": "11f2da85617f92e7",
+    "eos": true
+   },
+   "5668": {
+    "correct": true,
+    "answer": "6",
+    "key": "2dac91411f3a9fbd",
+    "eos": true
+   },
+   "6448": {
+    "correct": true,
+    "answer": "5",
+    "key": "5933fcf535e986b1",
+    "eos": true
+   },
+   "2221": {
+    "correct": true,
+    "answer": "1500",
+    "key": "42068a92af17e778",
+    "eos": true
+   },
+   "1503": {
+    "correct": true,
+    "answer": "33",
+    "key": "5f44895f85e97ef3",
+    "eos": true
+   },
+   "404": {
+    "correct": false,
+    "answer": "-2727",
+    "key": "09bac57be353b291",
+    "eos": true
+   },
+   "4679": {
+    "correct": true,
+    "answer": "28",
+    "key": "24b46776a23ec46b",
+    "eos": true
+   },
+   "647": {
+    "correct": true,
+    "answer": "2",
+    "key": "42791ae459948506",
+    "eos": true
+   },
+   "4408": {
+    "correct": false,
+    "answer": "2.10",
+    "key": "27a5acc9a681a728",
+    "eos": true
+   },
+   "6641": {
+    "correct": false,
+    "answer": "1",
+    "key": "744620444d2a1f3e",
+    "eos": true
+   },
+   "6429": {
+    "correct": true,
+    "answer": "86",
+    "key": "10e5f1dde24a5ff3",
+    "eos": true
+   },
+   "4486": {
+    "correct": false,
+    "answer": "41",
+    "key": "24f92122aeecabe5",
+    "eos": true
+   },
+   "2977": {
+    "correct": true,
+    "answer": "6",
+    "key": "184f04a424e5e957",
+    "eos": true
+   },
+   "6890": {
+    "correct": true,
+    "answer": "23",
+    "key": "af2efb28a86db0ac",
+    "eos": true
+   },
+   "5626": {
+    "correct": true,
+    "answer": "50",
+    "key": "52e78d570effdfdd",
+    "eos": true
+   },
+   "7110": {
+    "correct": false,
+    "answer": "2",
+    "key": "5fd88383be8b0312",
+    "eos": false
+   },
+   "4194": {
+    "correct": true,
+    "answer": "3",
+    "key": "d21507d6db1d03bb",
+    "eos": true
+   },
+   "1736": {
+    "correct": true,
+    "answer": "8",
+    "key": "05b8067a4789d235",
+    "eos": true
+   },
+   "4264": {
+    "correct": true,
+    "answer": "50",
+    "key": "fe99011d237fd9c3",
+    "eos": true
+   },
+   "3880": {
+    "correct": true,
+    "answer": "210",
+    "key": "2b1253753bf26901",
+    "eos": true
+   },
+   "1885": {
+    "correct": true,
+    "answer": "700",
+    "key": "a9152f8dd5644308",
+    "eos": true
+   },
+   "1174": {
+    "correct": true,
+    "answer": "4",
+    "key": "c2865c78e8cd6841",
+    "eos": true
+   },
+   "993": {
+    "correct": false,
+    "answer": null,
+    "key": "6a18318787801a4b",
+    "eos": false
+   },
+   "4948": {
+    "correct": true,
+    "answer": "120",
+    "key": "febbd0dbd539090a",
+    "eos": true
+   },
+   "7309": {
+    "correct": true,
+    "answer": "82",
+    "key": "1dd10b8fcfd4af41",
+    "eos": true
+   },
+   "7189": {
+    "correct": true,
+    "answer": "52",
+    "key": "9151fb88ffedc69e",
+    "eos": true
+   },
+   "257": {
+    "correct": true,
+    "answer": "79.00",
+    "key": "c7a9502164c33a97",
+    "eos": true
+   },
+   "4975": {
+    "correct": true,
+    "answer": "12",
+    "key": "6c958fc4894010f2",
+    "eos": true
+   },
+   "1193": {
+    "correct": false,
+    "answer": "50.00",
+    "key": "0b791ac7b0e910a6",
+    "eos": true
+   },
+   "1218": {
+    "correct": true,
+    "answer": "297",
+    "key": "15a8856fb9587121",
+    "eos": true
+   },
+   "5129": {
+    "correct": true,
+    "answer": "96",
+    "key": "788658b47c5573c1",
+    "eos": false
+   },
+   "5796": {
+    "correct": true,
+    "answer": "8800",
+    "key": "f7cdf50b64efc442",
+    "eos": true
+   },
+   "1039": {
+    "correct": true,
+    "answer": "30",
+    "key": "b6a4709e21d4179a",
+    "eos": true
+   },
+   "3778": {
+    "correct": false,
+    "answer": "450",
+    "key": "13cdd6caec303d76",
+    "eos": true
+   },
+   "3070": {
+    "correct": true,
+    "answer": "10",
+    "key": "34c732a5866943d1",
+    "eos": true
+   },
+   "1844": {
+    "correct": false,
+    "answer": "20",
+    "key": "dd05bbada2e52051",
+    "eos": true
+   },
+   "6434": {
+    "correct": true,
+    "answer": "4.00",
+    "key": "5a16dfe1b7fe8e10",
+    "eos": true
+   },
+   "9": {
+    "correct": false,
+    "answer": "72.00",
+    "key": "05dd9e07cf6f56a7",
+    "eos": true
+   },
+   "5126": {
+    "correct": true,
+    "answer": "360",
+    "key": "a805e3e6b8a55422",
+    "eos": true
+   },
+   "1395": {
+    "correct": false,
+    "answer": "19",
+    "key": "3695c1e3d3c9949d",
+    "eos": true
+   },
+   "7336": {
+    "correct": true,
+    "answer": "75",
+    "key": "51fa6c9dd224a0e3",
+    "eos": true
+   },
+   "6007": {
+    "correct": true,
+    "answer": "18.00",
+    "key": "0f65e034bc21493a",
+    "eos": true
+   },
+   "923": {
+    "correct": true,
+    "answer": "2240",
+    "key": "1928738715ef78d4",
+    "eos": true
+   },
+   "607": {
+    "correct": true,
+    "answer": "375000",
+    "key": "ca6f01864c943fc0",
+    "eos": true
+   },
+   "3250": {
+    "correct": true,
+    "answer": "6.00",
+    "key": "4da67c57ec5b9edb",
+    "eos": true
+   },
+   "7184": {
+    "correct": true,
+    "answer": "26",
+    "key": "9bf6f1b0ff9dc133",
+    "eos": true
+   },
+   "4580": {
+    "correct": true,
+    "answer": "30",
+    "key": "1707a91d622cb7e9",
+    "eos": true
+   },
+   "1835": {
+    "correct": true,
+    "answer": "40.00",
+    "key": "3d71189f03c00053",
+    "eos": true
+   },
+   "4634": {
+    "correct": true,
+    "answer": "9724",
+    "key": "ba2c57662b8748d5",
+    "eos": true
+   },
+   "111": {
+    "correct": true,
+    "answer": "6",
+    "key": "9b02e453a4c7d473",
+    "eos": true
+   },
+   "4400": {
+    "correct": true,
+    "answer": "130",
+    "key": "a3af81af7c59fc51",
+    "eos": true
+   },
+   "5826": {
+    "correct": false,
+    "answer": "36",
+    "key": "78f56843cf82d489",
+    "eos": true
+   },
+   "2849": {
+    "correct": true,
+    "answer": "4.00",
+    "key": "3d0d1fd32adbbca2",
+    "eos": true
+   },
+   "1883": {
+    "correct": true,
+    "answer": "25",
+    "key": "f9eb7593dd2685b2",
+    "eos": true
+   },
+   "6662": {
+    "correct": false,
+    "answer": "850",
+    "key": "e6ab52c9e6fabf15",
+    "eos": true
+   },
+   "3017": {
+    "correct": true,
+    "answer": "4",
+    "key": "acede0cab0e98788",
+    "eos": true
+   },
+   "6037": {
+    "correct": true,
+    "answer": "135",
+    "key": "a60d9f678fbd8a16",
+    "eos": true
+   },
+   "1366": {
+    "correct": true,
+    "answer": "55",
+    "key": "ee4f620ef0e1e3e9",
+    "eos": true
+   },
+   "5814": {
+    "correct": true,
+    "answer": "16",
+    "key": "056ee590e1e7c74f",
+    "eos": true
+   },
+   "1460": {
+    "correct": true,
+    "answer": "2",
+    "key": "2459127bc9bf639b",
+    "eos": true
+   },
+   "4554": {
+    "correct": true,
+    "answer": "51.00",
+    "key": "912ae1876813ebb6",
+    "eos": true
+   },
+   "1813": {
+    "correct": true,
+    "answer": "725",
+    "key": "4f58b38906672e32",
+    "eos": true
+   },
+   "6534": {
+    "correct": true,
+    "answer": "26",
+    "key": "b7ae9f1efefe40e2",
+    "eos": true
+   },
+   "6400": {
+    "correct": true,
+    "answer": "3.00",
+    "key": "4510d33536e30c01",
+    "eos": true
+   },
+   "973": {
+    "correct": true,
+    "answer": "48",
+    "key": "2892026a6f8c80e0",
+    "eos": true
+   },
+   "4829": {
+    "correct": false,
+    "answer": "108",
+    "key": "007ab065c04da3db",
+    "eos": true
+   },
+   "1243": {
+    "correct": true,
+    "answer": "2900",
+    "key": "dfdc5f4d450bc3b1",
+    "eos": true
+   },
+   "612": {
+    "correct": true,
+    "answer": "60",
+    "key": "77357ed064a3c005",
+    "eos": true
+   },
+   "2950": {
+    "correct": false,
+    "answer": "50",
+    "key": "f5489462fe8794fd",
+    "eos": true
+   },
+   "5504": {
+    "correct": true,
+    "answer": "75",
+    "key": "9152f4d00bf6a2df",
+    "eos": true
+   },
+   "1485": {
+    "correct": true,
+    "answer": "5",
+    "key": "69b04b1b1caa7cba",
+    "eos": true
+   },
+   "1923": {
+    "correct": false,
+    "answer": "90.00",
+    "key": "a723e2e57c7c279a",
+    "eos": true
+   },
+   "3461": {
+    "correct": true,
+    "answer": "2",
+    "key": "224eee852e2f9d2a",
+    "eos": true
+   },
+   "1845": {
+    "correct": true,
+    "answer": "25",
+    "key": "c6f76c6deba70d08",
+    "eos": true
+   },
+   "3541": {
+    "correct": true,
+    "answer": "5",
+    "key": "da3da79fe460fc99",
+    "eos": true
+   },
+   "1895": {
+    "correct": true,
+    "answer": "180",
+    "key": "7758ba83aeafa0a1",
+    "eos": true
+   },
+   "3695": {
+    "correct": true,
+    "answer": "37",
+    "key": "523d0c277757d8e0",
+    "eos": true
+   },
+   "1988": {
+    "correct": true,
+    "answer": "1900",
+    "key": "e058cdf5d68034e3",
+    "eos": true
+   },
+   "3624": {
+    "correct": true,
+    "answer": "18",
+    "key": "440121ff2747156b",
+    "eos": true
+   },
+   "4317": {
+    "correct": true,
+    "answer": "12",
+    "key": "56dee9186c14c621",
+    "eos": true
+   },
+   "6744": {
+    "correct": true,
+    "answer": "250",
+    "key": "15b550810bdac747",
+    "eos": true
+   },
+   "3975": {
+    "correct": true,
+    "answer": "12",
+    "key": "fc001a621f186e36",
+    "eos": true
+   },
+   "7438": {
+    "correct": true,
+    "answer": "10000",
+    "key": "4feb146a2a07e355",
+    "eos": true
+   },
+   "6748": {
+    "correct": true,
+    "answer": "40",
+    "key": "92e23ef28f2567bc",
+    "eos": true
+   },
+   "118": {
+    "correct": false,
+    "answer": "35",
+    "key": "e79b2dee708428ed",
+    "eos": true
+   },
+   "3086": {
+    "correct": true,
+    "answer": "28000.00",
+    "key": "cd38a9e9606a840d",
+    "eos": true
+   },
+   "5982": {
+    "correct": true,
+    "answer": "32",
+    "key": "beb7f2a9f6a24392",
+    "eos": true
+   },
+   "3349": {
+    "correct": true,
+    "answer": "450",
+    "key": "a75306035b156f1a",
+    "eos": true
+   },
+   "3185": {
+    "correct": true,
+    "answer": "770",
+    "key": "43497c67ef5d8a5a",
+    "eos": true
+   },
+   "1385": {
+    "correct": false,
+    "answer": null,
+    "key": "15bba897c0de87a0",
+    "eos": false
+   },
+   "1656": {
+    "correct": false,
+    "answer": "40.00",
+    "key": "63c22fe4bee0de34",
+    "eos": true
+   },
+   "2092": {
+    "correct": true,
+    "answer": "9",
+    "key": "32ee81bd813eb6b5",
+    "eos": true
+   },
+   "413": {
+    "correct": true,
+    "answer": "7",
+    "key": "1a040381a9af2641",
+    "eos": true
+   },
+   "2231": {
+    "correct": true,
+    "answer": "3",
+    "key": "eacdad3487056560",
+    "eos": true
+   },
+   "5285": {
+    "correct": false,
+    "answer": "320",
+    "key": "d1c13d336d933ea0",
+    "eos": true
+   },
+   "3194": {
+    "correct": true,
+    "answer": "100",
+    "key": "97b6613c12b4d0b0",
+    "eos": true
+   },
+   "3738": {
+    "correct": true,
+    "answer": "109",
+    "key": "143701ba02a20787",
+    "eos": true
+   },
+   "1994": {
+    "correct": true,
+    "answer": "65",
+    "key": "c4fe79ba240a8734",
+    "eos": true
+   },
+   "3980": {
+    "correct": true,
+    "answer": "18",
+    "key": "4d0e1b447c88c60f",
+    "eos": true
+   },
+   "906": {
+    "correct": true,
+    "answer": "11",
+    "key": "4701c842a28f2a85",
+    "eos": true
+   },
+   "2091": {
+    "correct": true,
+    "answer": "16",
+    "key": "99fe30b7c90ba0b8",
+    "eos": true
+   },
+   "3490": {
+    "correct": true,
+    "answer": "40",
+    "key": "e295ba2aa5b66901",
+    "eos": true
+   },
+   "1265": {
+    "correct": true,
+    "answer": "28",
+    "key": "2ec0f5558f6ddcb5",
+    "eos": true
+   },
+   "6118": {
+    "correct": true,
+    "answer": "228",
+    "key": "54a81560e1f6ef89",
+    "eos": true
+   },
+   "2414": {
+    "correct": true,
+    "answer": "10",
+    "key": "7689a58d9e2c223e",
+    "eos": true
+   },
+   "3960": {
+    "correct": true,
+    "answer": "350",
+    "key": "095642f00634544e",
+    "eos": true
+   },
+   "4432": {
+    "correct": true,
+    "answer": "21",
+    "key": "389f54dfef0aa562",
+    "eos": true
+   },
+   "6618": {
+    "correct": false,
+    "answer": "5",
+    "key": "4f14c0e58c4e48f4",
+    "eos": true
+   },
+   "933": {
+    "correct": true,
+    "answer": "45",
+    "key": "50b6b9c4eac7ae40",
+    "eos": true
+   },
+   "5020": {
+    "correct": true,
+    "answer": "29",
+    "key": "3776a192f8deb78d",
+    "eos": true
+   },
+   "2743": {
+    "correct": true,
+    "answer": "3000",
+    "key": "9e0460bb4a605cdb",
+    "eos": true
+   },
+   "3648": {
+    "correct": true,
+    "answer": "6",
+    "key": "848745242711c0c1",
+    "eos": true
+   },
+   "6901": {
+    "correct": true,
+    "answer": "2",
+    "key": "1f89f50563f6226d",
+    "eos": true
+   },
+   "3542": {
+    "correct": true,
+    "answer": "41",
+    "key": "466772c2d1deff58",
+    "eos": true
+   },
+   "5004": {
+    "correct": true,
+    "answer": "400",
+    "key": "edf622833b234957",
+    "eos": true
+   },
+   "4882": {
+    "correct": true,
+    "answer": "180",
+    "key": "bc63e9adb8472b95",
+    "eos": true
+   },
+   "7246": {
+    "correct": false,
+    "answer": "40",
+    "key": "a31cef3ac6a4d732",
+    "eos": true
+   },
+   "2944": {
+    "correct": true,
+    "answer": "25",
+    "key": "c9915ba25da37da8",
+    "eos": true
+   },
+   "1865": {
+    "correct": false,
+    "answer": "40",
+    "key": "b06177471465cd5d",
+    "eos": true
+   },
+   "6984": {
+    "correct": false,
+    "answer": "330",
+    "key": "9b830832404bc38d",
+    "eos": true
+   },
+   "5438": {
+    "correct": true,
+    "answer": "63",
+    "key": "8fed58653077d7c2",
+    "eos": true
+   },
+   "1181": {
+    "correct": true,
+    "answer": "660",
+    "key": "24ed5a3ef3619a6f",
+    "eos": true
+   },
+   "5753": {
+    "correct": true,
+    "answer": "10",
+    "key": "00c17e84e6103aca",
+    "eos": true
+   },
+   "3615": {
+    "correct": false,
+    "answer": "26.82",
+    "key": "74486ba63da7edf1",
+    "eos": true
+   },
+   "1190": {
+    "correct": true,
+    "answer": "26",
+    "key": "4b2f03d09d2518b8",
+    "eos": true
+   },
+   "4934": {
+    "correct": true,
+    "answer": "10",
+    "key": "743bf548fb0b282c",
+    "eos": true
+   },
+   "6945": {
+    "correct": true,
+    "answer": "6",
+    "key": "477c18d1f34d8b78",
+    "eos": true
+   },
+   "2540": {
+    "correct": true,
+    "answer": "8000",
+    "key": "d0737c2c8b3b13e1",
+    "eos": true
+   },
+   "4821": {
+    "correct": true,
+    "answer": "482",
+    "key": "2f1888aca967de0b",
+    "eos": true
+   },
+   "3669": {
+    "correct": true,
+    "answer": "38",
+    "key": "35cdfa057b109073",
+    "eos": true
+   },
+   "4968": {
+    "correct": false,
+    "answer": "1785",
+    "key": "f61cb08d2250632d",
+    "eos": true
+   },
+   "4843": {
+    "correct": true,
+    "answer": "9",
+    "key": "745b50ff2379bc15",
+    "eos": true
+   },
+   "1486": {
+    "correct": false,
+    "answer": "19",
+    "key": "f6927850b22b7e5d",
+    "eos": false
+   },
+   "6715": {
+    "correct": true,
+    "answer": "37",
+    "key": "bd7e9f8dcfbeef6f",
+    "eos": true
+   },
+   "4050": {
+    "correct": true,
+    "answer": "8",
+    "key": "01d44b7752668c6f",
+    "eos": true
+   },
+   "7240": {
+    "correct": false,
+    "answer": null,
+    "key": "b421d4067ed2c653",
+    "eos": false
+   },
+   "1475": {
+    "correct": false,
+    "answer": null,
+    "key": "dcc3a5958b50f58a",
+    "eos": false
+   },
+   "6310": {
+    "correct": true,
+    "answer": "14",
+    "key": "4b16d86710fb0451",
+    "eos": true
+   },
+   "250": {
+    "correct": false,
+    "answer": "36",
+    "key": "b88a2d4725b633ae",
+    "eos": true
+   },
+   "1452": {
+    "correct": false,
+    "answer": "300",
+    "key": "c67afc37005d021f",
+    "eos": true
+   }
+  },
+  "verified": {
+   "721": {
+    "correct": true,
+    "answer": "2200",
+    "key": "72b9382a9c88c131",
+    "eos": true
+   },
+   "5724": {
+    "correct": false,
+    "answer": "60",
+    "key": "db4808a0bf4ebbb7",
+    "eos": true
+   },
+   "1644": {
+    "correct": true,
+    "answer": "13140",
+    "key": "f81b804c94bb36b9",
+    "eos": true
+   },
+   "829": {
+    "correct": true,
+    "answer": "8",
+    "key": "e85a76bf46bbd2be",
+    "eos": true
+   },
+   "6425": {
+    "correct": true,
+    "answer": "14.00",
+    "key": "63128034b1e47e72",
+    "eos": true
+   },
+   "147": {
+    "correct": true,
+    "answer": "9",
+    "key": "814f691e3f221446",
+    "eos": true
+   },
+   "3779": {
+    "correct": true,
+    "answer": "742",
+    "key": "73dbd409a20218cb",
+    "eos": true
+   },
+   "4473": {
+    "correct": false,
+    "answer": null,
+    "key": "73e70dc328077768",
+    "eos": false
+   },
+   "5655": {
+    "correct": false,
+    "answer": "18",
+    "key": "3730ef0bbd08a4ff",
+    "eos": true
+   },
+   "1064": {
+    "correct": true,
+    "answer": "1140",
+    "key": "c2cc7ed8b05c3921",
+    "eos": true
+   },
+   "1543": {
+    "correct": true,
+    "answer": "10",
+    "key": "febd4f19fdf33a12",
+    "eos": true
+   },
+   "4606": {
+    "correct": true,
+    "answer": "320",
+    "key": "73d38ddd814680f7",
+    "eos": true
+   },
+   "171": {
+    "correct": true,
+    "answer": "24",
+    "key": "fc37056cd720c57d",
+    "eos": true
+   },
+   "2462": {
+    "correct": true,
+    "answer": "23",
+    "key": "9a5069eb2d76e2ed",
+    "eos": true
+   },
+   "7126": {
+    "correct": true,
+    "answer": "153",
+    "key": "0d46afc91584ac96",
+    "eos": true
+   },
+   "2534": {
+    "correct": false,
+    "answer": "9",
+    "key": "9adcd38850777415",
+    "eos": true
+   },
+   "6888": {
+    "correct": false,
+    "answer": "108",
+    "key": "00f7fa39db5a8a59",
+    "eos": true
+   },
+   "7381": {
+    "correct": true,
+    "answer": "40",
+    "key": "f09bb0b7491c3c21",
+    "eos": true
+   },
+   "5931": {
+    "correct": false,
+    "answer": "600/77",
+    "key": "c16ee7e2ddbea756",
+    "eos": true
+   },
+   "4246": {
+    "correct": true,
+    "answer": "140",
+    "key": "77507118a13048a5",
+    "eos": true
+   },
+   "2190": {
+    "correct": true,
+    "answer": "45",
+    "key": "23b2cd25b768b2b0",
+    "eos": true
+   },
+   "3269": {
+    "correct": true,
+    "answer": "40",
+    "key": "6c221765a7b1f40e",
+    "eos": true
+   },
+   "3698": {
+    "correct": false,
+    "answer": "250",
+    "key": "8a85c5bf286be421",
+    "eos": true
+   },
+   "2679": {
+    "correct": true,
+    "answer": "106",
+    "key": "f5e3abb6eb51efba",
+    "eos": true
+   },
+   "2793": {
+    "correct": true,
+    "answer": "120",
+    "key": "72253697855d9757",
+    "eos": true
+   },
+   "3569": {
+    "correct": true,
+    "answer": "1550",
+    "key": "9a4c082e3b871e20",
+    "eos": true
+   },
+   "1809": {
+    "correct": true,
+    "answer": "91",
+    "key": "8a97bb4fcb9f965e",
+    "eos": true
+   },
+   "7460": {
+    "correct": true,
+    "answer": "1080",
+    "key": "574f781976cac6c1",
+    "eos": true
+   },
+   "5682": {
+    "correct": false,
+    "answer": "150.00",
+    "key": "3dd12e63bd8a83cb",
+    "eos": true
+   },
+   "5454": {
+    "correct": true,
+    "answer": "48",
+    "key": "2a0415dd8f83f111",
+    "eos": true
+   },
+   "6731": {
+    "correct": true,
+    "answer": "32",
+    "key": "a1978c2bd6dc4da8",
+    "eos": true
+   },
+   "2523": {
+    "correct": false,
+    "answer": "0",
+    "key": "e1c585a3eb7a3461",
+    "eos": true
+   },
+   "6052": {
+    "correct": true,
+    "answer": "1800",
+    "key": "4475b5679cdb2039",
+    "eos": true
+   },
+   "3823": {
+    "correct": false,
+    "answer": "3000",
+    "key": "ab000564ae1f671e",
+    "eos": false
+   },
+   "2086": {
+    "correct": true,
+    "answer": "183",
+    "key": "1bbaa6f8e7dd156c",
+    "eos": true
+   },
+   "1078": {
+    "correct": true,
+    "answer": "65",
+    "key": "b4923cd89942791a",
+    "eos": true
+   },
+   "6658": {
+    "correct": true,
+    "answer": "14",
+    "key": "71bc530046115922",
+    "eos": true
+   },
+   "715": {
+    "correct": true,
+    "answer": "50",
+    "key": "d32b43ef752a8622",
+    "eos": true
+   },
+   "6394": {
+    "correct": true,
+    "answer": "48",
+    "key": "bcf4c8d354d1e8e6",
+    "eos": true
+   },
+   "27": {
+    "correct": true,
+    "answer": "400",
+    "key": "2b9d154c227f255f",
+    "eos": true
+   },
+   "679": {
+    "correct": true,
+    "answer": "480",
+    "key": "4d1673f072683c92",
+    "eos": true
+   },
+   "2710": {
+    "correct": true,
+    "answer": "21",
+    "key": "63f2c1155da2eb4b",
+    "eos": true
+   },
+   "1303": {
+    "correct": false,
+    "answer": "60",
+    "key": "5f20957a4906431b",
+    "eos": true
+   },
+   "3419": {
+    "correct": true,
+    "answer": "5",
+    "key": "74990649f93b486c",
+    "eos": true
+   },
+   "654": {
+    "correct": true,
+    "answer": "96",
+    "key": "8d39ddd056f76fd3",
+    "eos": true
+   },
+   "7009": {
+    "correct": true,
+    "answer": "12",
+    "key": "f662dd3966714ce2",
+    "eos": true
+   },
+   "2573": {
+    "correct": true,
+    "answer": "30",
+    "key": "f597fb65916dc86f",
+    "eos": true
+   },
+   "4967": {
+    "correct": false,
+    "answer": "90000",
+    "key": "5837ba29620d72ac",
+    "eos": true
+   },
+   "5901": {
+    "correct": true,
+    "answer": "47",
+    "key": "c287a179031b07eb",
+    "eos": true
+   },
+   "7297": {
+    "correct": true,
+    "answer": "3400",
+    "key": "eba80d77ae0907fa",
+    "eos": true
+   },
+   "885": {
+    "correct": true,
+    "answer": "730",
+    "key": "d59795a3204c06e7",
+    "eos": true
+   },
+   "5138": {
+    "correct": true,
+    "answer": "60",
+    "key": "219a820e6d95ece8",
+    "eos": true
+   },
+   "672": {
+    "correct": true,
+    "answer": "146.00",
+    "key": "46f96b153531f871",
+    "eos": true
+   },
+   "1719": {
+    "correct": false,
+    "answer": "130.00",
+    "key": "5f64b7b50aed847b",
+    "eos": true
+   },
+   "1979": {
+    "correct": true,
+    "answer": "1600",
+    "key": "fdc2e369ff49f5a9",
+    "eos": true
+   },
+   "4011": {
+    "correct": true,
+    "answer": "16",
+    "key": "4dd7e29f763729f3",
+    "eos": true
+   },
+   "4997": {
+    "correct": true,
+    "answer": "20",
+    "key": "b0a6c886755edce0",
+    "eos": true
+   },
+   "5054": {
+    "correct": true,
+    "answer": "22",
+    "key": "2efd64ee94f44ddf",
+    "eos": true
+   },
+   "665": {
+    "correct": false,
+    "answer": "21",
+    "key": "868c1301685bc60f",
+    "eos": true
+   },
+   "4451": {
+    "correct": false,
+    "answer": "12",
+    "key": "8f71fa9b2d6a362e",
+    "eos": true
+   },
+   "4452": {
+    "correct": true,
+    "answer": "60",
+    "key": "5cc3d3d8fc441228",
+    "eos": true
+   },
+   "5909": {
+    "correct": false,
+    "answer": "19",
+    "key": "c25050e4fded2b97",
+    "eos": true
+   },
+   "3283": {
+    "correct": true,
+    "answer": "1040",
+    "key": "2ef7ad860604885d",
+    "eos": true
+   },
+   "3291": {
+    "correct": true,
+    "answer": "35",
+    "key": "63786efa0419645f",
+    "eos": true
+   },
+   "6121": {
+    "correct": true,
+    "answer": "90",
+    "key": "b6f6f71041e5b671",
+    "eos": true
+   },
+   "4878": {
+    "correct": true,
+    "answer": "4",
+    "key": "12be372b310df0a0",
+    "eos": true
+   },
+   "1227": {
+    "correct": false,
+    "answer": "3",
+    "key": "f2b75a84dbcf60d1",
+    "eos": true
+   },
+   "5598": {
+    "correct": false,
+    "answer": "576",
+    "key": "b3da2b5112a276c4",
+    "eos": true
+   },
+   "4890": {
+    "correct": true,
+    "answer": "2928",
+    "key": "e64d0dcbe414fbed",
+    "eos": true
+   },
+   "7308": {
+    "correct": true,
+    "answer": "450",
+    "key": "11cf983eb48e5883",
+    "eos": true
+   },
+   "3846": {
+    "correct": true,
+    "answer": "150",
+    "key": "8255d19cce02e4b0",
+    "eos": true
+   },
+   "1691": {
+    "correct": false,
+    "answer": null,
+    "key": "944fda40f2461109",
+    "eos": false
+   },
+   "2469": {
+    "correct": true,
+    "answer": "6",
+    "key": "4b2df3cc2ba71226",
+    "eos": true
+   },
+   "6060": {
+    "correct": true,
+    "answer": "80",
+    "key": "0a9fb1edca115ff3",
+    "eos": true
+   },
+   "6870": {
+    "correct": true,
+    "answer": "120",
+    "key": "f6b945393e2ed270",
+    "eos": true
+   },
+   "4972": {
+    "correct": true,
+    "answer": "22",
+    "key": "911842cb24643fb1",
+    "eos": true
+   },
+   "3618": {
+    "correct": true,
+    "answer": "78",
+    "key": "026a54a5b4ecbd1b",
+    "eos": true
+   },
+   "5297": {
+    "correct": true,
+    "answer": "30",
+    "key": "1768f0e4906a600c",
+    "eos": true
+   },
+   "4888": {
+    "correct": true,
+    "answer": "25",
+    "key": "012aa943f43240a7",
+    "eos": true
+   },
+   "6457": {
+    "correct": false,
+    "answer": "1734",
+    "key": "fa8866063d7b542e",
+    "eos": true
+   },
+   "3546": {
+    "correct": true,
+    "answer": "5",
+    "key": "42450a74cf1a80bd",
+    "eos": true
+   },
+   "622": {
+    "correct": true,
+    "answer": "6",
+    "key": "6ea2cdbf768fe4b4",
+    "eos": true
+   },
+   "6500": {
+    "correct": true,
+    "answer": "110",
+    "key": "97facc8aa24f4346",
+    "eos": true
+   },
+   "2107": {
+    "correct": false,
+    "answer": "2700",
+    "key": "c45b3bc96dac17fa",
+    "eos": true
+   },
+   "6436": {
+    "correct": true,
+    "answer": "28",
+    "key": "76e0926e95e52757",
+    "eos": true
+   },
+   "3731": {
+    "correct": true,
+    "answer": "14",
+    "key": "d11a76d12ef79931",
+    "eos": true
+   },
+   "3552": {
+    "correct": false,
+    "answer": null,
+    "key": "0d5c3e63a93e9bc8",
+    "eos": false
+   },
+   "4620": {
+    "correct": true,
+    "answer": "60",
+    "key": "e97ffe24766e436c",
+    "eos": true
+   },
+   "3064": {
+    "correct": false,
+    "answer": "9",
+    "key": "75827378f6eb8ec7",
+    "eos": true
+   },
+   "3340": {
+    "correct": true,
+    "answer": "55",
+    "key": "333d3891c0fe6454",
+    "eos": true
+   },
+   "6560": {
+    "correct": true,
+    "answer": "6",
+    "key": "b7bd860bd427e7be",
+    "eos": true
+   },
+   "1822": {
+    "correct": true,
+    "answer": "810",
+    "key": "93d0a01dcf6db946",
+    "eos": true
+   },
+   "3347": {
+    "correct": true,
+    "answer": "45.00",
+    "key": "e28a02eecaccbe3c",
+    "eos": true
+   },
+   "2458": {
+    "correct": true,
+    "answer": "2888",
+    "key": "2a33307964f278d1",
+    "eos": true
+   },
+   "1467": {
+    "correct": true,
+    "answer": "8",
+    "key": "47e1cfc125c35c81",
+    "eos": true
+   },
+   "3271": {
+    "correct": true,
+    "answer": "40",
+    "key": "014a8340044a9db8",
+    "eos": true
+   },
+   "6214": {
+    "correct": false,
+    "answer": null,
+    "key": "6b418d97daed1b71",
+    "eos": false
+   },
+   "4965": {
+    "correct": true,
+    "answer": "24",
+    "key": "99888754975ca1cd",
+    "eos": true
+   },
+   "2698": {
+    "correct": true,
+    "answer": "8",
+    "key": "c2130c5995b352cc",
+    "eos": true
+   },
+   "763": {
+    "correct": true,
+    "answer": "6",
+    "key": "58155fbdf28a1401",
+    "eos": true
+   },
+   "4305": {
+    "correct": true,
+    "answer": "28",
+    "key": "a008a182938104f6",
+    "eos": true
+   },
+   "3936": {
+    "correct": false,
+    "answer": "100000",
+    "key": "4a2c6931a61bd4a9",
+    "eos": true
+   },
+   "5250": {
+    "correct": true,
+    "answer": "5",
+    "key": "46f3812c329363b2",
+    "eos": true
+   },
+   "6321": {
+    "correct": true,
+    "answer": "22",
+    "key": "79138b6306684285",
+    "eos": true
+   },
+   "2482": {
+    "correct": true,
+    "answer": "6",
+    "key": "8c03588302ba4bb0",
+    "eos": true
+   },
+   "4063": {
+    "correct": true,
+    "answer": "57",
+    "key": "69b7c0005c4fe270",
+    "eos": true
+   },
+   "4237": {
+    "correct": true,
+    "answer": "16.0",
+    "key": "0f41da33c2c21171",
+    "eos": true
+   },
+   "260": {
+    "correct": true,
+    "answer": "360",
+    "key": "39d5c90314a67245",
+    "eos": true
+   },
+   "716": {
+    "correct": true,
+    "answer": "265",
+    "key": "833472384c6d35be",
+    "eos": true
+   },
+   "3868": {
+    "correct": true,
+    "answer": "198",
+    "key": "1c608a813aed5408",
+    "eos": true
+   },
+   "7445": {
+    "correct": true,
+    "answer": "28",
+    "key": "c139ae24dee52121",
+    "eos": true
+   },
+   "633": {
+    "correct": true,
+    "answer": "21",
+    "key": "0a5147259e27ad67",
+    "eos": true
+   },
+   "2942": {
+    "correct": true,
+    "answer": "9000",
+    "key": "5f3779717595464a",
+    "eos": true
+   },
+   "4962": {
+    "correct": false,
+    "answer": "8",
+    "key": "1868891c9c889957",
+    "eos": true
+   },
+   "3929": {
+    "correct": true,
+    "answer": "6",
+    "key": "5ff2fa9b5b08971e",
+    "eos": true
+   },
+   "2665": {
+    "correct": true,
+    "answer": "30",
+    "key": "2a143ca3f5bc9ef9",
+    "eos": true
+   },
+   "7016": {
+    "correct": false,
+    "answer": "0.12246",
+    "key": "9d692647947e3a6d",
+    "eos": true
+   },
+   "3894": {
+    "correct": false,
+    "answer": "160",
+    "key": "d891da79a5c8f5eb",
+    "eos": true
+   },
+   "5431": {
+    "correct": true,
+    "answer": "23",
+    "key": "5efc58c30c83bf83",
+    "eos": true
+   },
+   "3479": {
+    "correct": true,
+    "answer": "200",
+    "key": "5ae5447d7d6a737d",
+    "eos": true
+   },
+   "1468": {
+    "correct": true,
+    "answer": "230",
+    "key": "f4b59f1bb9a31cb6",
+    "eos": true
+   },
+   "1798": {
+    "correct": true,
+    "answer": "300",
+    "key": "b788c7a0b327194f",
+    "eos": true
+   },
+   "5775": {
+    "correct": false,
+    "answer": "894",
+    "key": "b4407a7ca2f6d34a",
+    "eos": true
+   },
+   "186": {
+    "correct": true,
+    "answer": "50",
+    "key": "cbd9149c0e2d0b9f",
+    "eos": true
+   },
+   "1127": {
+    "correct": true,
+    "answer": "28",
+    "key": "97c3e43da1c332bb",
+    "eos": true
+   },
+   "5463": {
+    "correct": true,
+    "answer": "232",
+    "key": "5f85bb1fe52139f5",
+    "eos": true
+   },
+   "6109": {
+    "correct": true,
+    "answer": "6",
+    "key": "006c2fbd536f2417",
+    "eos": true
+   },
+   "6916": {
+    "correct": true,
+    "answer": "17",
+    "key": "8689b13c0dd76bad",
+    "eos": true
+   },
+   "2695": {
+    "correct": false,
+    "answer": "1",
+    "key": "1376582d75d1d5fe",
+    "eos": true
+   },
+   "818": {
+    "correct": false,
+    "answer": "1.33",
+    "key": "9ade0ddbf8b6ae52",
+    "eos": true
+   },
+   "2253": {
+    "correct": true,
+    "answer": "14",
+    "key": "7d23918d2fe81f4c",
+    "eos": true
+   },
+   "5708": {
+    "correct": true,
+    "answer": "5",
+    "key": "6f640edb77ca8984",
+    "eos": true
+   },
+   "5227": {
+    "correct": true,
+    "answer": "80",
+    "key": "570a305b4893b3fe",
+    "eos": true
+   },
+   "5445": {
+    "correct": true,
+    "answer": "2",
+    "key": "983299b5e4e0d01a",
+    "eos": true
+   },
+   "1313": {
+    "correct": false,
+    "answer": "195",
+    "key": "81672f9f96ae4cf9",
+    "eos": false
+   },
+   "3240": {
+    "correct": false,
+    "answer": "80",
+    "key": "12632a3dd58ded96",
+    "eos": true
+   },
+   "5885": {
+    "correct": true,
+    "answer": "15",
+    "key": "d772c9c7015dd61b",
+    "eos": true
+   },
+   "2897": {
+    "correct": true,
+    "answer": "252.00",
+    "key": "172252852a68d4b2",
+    "eos": true
+   },
+   "3626": {
+    "correct": true,
+    "answer": "3",
+    "key": "90919d9d4181fd23",
+    "eos": true
+   },
+   "3622": {
+    "correct": true,
+    "answer": "3",
+    "key": "a15899b32dfca821",
+    "eos": true
+   },
+   "4172": {
+    "correct": true,
+    "answer": "50",
+    "key": "7c34232961f271b4",
+    "eos": true
+   },
+   "2610": {
+    "correct": true,
+    "answer": "552",
+    "key": "268bec0eae167fb4",
+    "eos": true
+   },
+   "6147": {
+    "correct": true,
+    "answer": "28",
+    "key": "2e450a19ffb01240",
+    "eos": true
+   },
+   "1455": {
+    "correct": true,
+    "answer": "20",
+    "key": "2f194689f8c800b5",
+    "eos": true
+   },
+   "3486": {
+    "correct": true,
+    "answer": "3000",
+    "key": "554e62b70eba1e1a",
+    "eos": true
+   },
+   "471": {
+    "correct": true,
+    "answer": "20",
+    "key": "7956f1dcb5bc9b41",
+    "eos": true
+   },
+   "915": {
+    "correct": false,
+    "answer": "14.40",
+    "key": "5a487d6efc3228e1",
+    "eos": true
+   },
+   "1017": {
+    "correct": true,
+    "answer": "32",
+    "key": "c059ec7626864e3f",
+    "eos": true
+   },
+   "2705": {
+    "correct": true,
+    "answer": "78",
+    "key": "44350c9fe1ca0fbe",
+    "eos": true
+   },
+   "5": {
+    "correct": false,
+    "answer": "42",
+    "key": "58acde0e8c2e6abf",
+    "eos": true
+   },
+   "4662": {
+    "correct": false,
+    "answer": "71",
+    "key": "41cdfc83879a710e",
+    "eos": true
+   },
+   "5003": {
+    "correct": true,
+    "answer": "336",
+    "key": "858291e919da1946",
+    "eos": true
+   },
+   "5593": {
+    "correct": true,
+    "answer": "97",
+    "key": "288343d8f2571bd4",
+    "eos": true
+   },
+   "7136": {
+    "correct": true,
+    "answer": "168",
+    "key": "6611f10a2644619c",
+    "eos": true
+   },
+   "6654": {
+    "correct": true,
+    "answer": "360",
+    "key": "be6dcc168bba9e86",
+    "eos": true
+   },
+   "5440": {
+    "correct": false,
+    "answer": "67.5",
+    "key": "ab9af775493714b3",
+    "eos": true
+   },
+   "5676": {
+    "correct": true,
+    "answer": "375",
+    "key": "548dd35c4fb828a1",
+    "eos": true
+   },
+   "5261": {
+    "correct": false,
+    "answer": "25",
+    "key": "0b39c8e8d16f63d9",
+    "eos": true
+   },
+   "2813": {
+    "correct": true,
+    "answer": "450",
+    "key": "33fdc94af73df02d",
+    "eos": true
+   },
+   "1838": {
+    "correct": true,
+    "answer": "75",
+    "key": "ee5c588c8a0ac66e",
+    "eos": true
+   },
+   "4787": {
+    "correct": false,
+    "answer": "54",
+    "key": "6e59512e954f3d4d",
+    "eos": true
+   },
+   "7387": {
+    "correct": true,
+    "answer": "400.00",
+    "key": "b4c72644ffbe14e7",
+    "eos": true
+   },
+   "6387": {
+    "correct": true,
+    "answer": "64",
+    "key": "57a835ff0d3dd7ab",
+    "eos": true
+   },
+   "7384": {
+    "correct": false,
+    "answer": "66",
+    "key": "32192081009c3547",
+    "eos": true
+   },
+   "1178": {
+    "correct": true,
+    "answer": "2400",
+    "key": "8cd8b521f1390527",
+    "eos": true
+   },
+   "979": {
+    "correct": true,
+    "answer": "24",
+    "key": "5b78233a6505afe8",
+    "eos": true
+   },
+   "6402": {
+    "correct": true,
+    "answer": "5.00",
+    "key": "a4e457bcdb3389da",
+    "eos": true
+   },
+   "1802": {
+    "correct": false,
+    "answer": "63",
+    "key": "67edfb8ccc00c401",
+    "eos": true
+   },
+   "7414": {
+    "correct": true,
+    "answer": "12",
+    "key": "1036bf5439718532",
+    "eos": true
+   },
+   "6185": {
+    "correct": true,
+    "answer": "11250",
+    "key": "4834f87bc447de60",
+    "eos": true
+   },
+   "5984": {
+    "correct": true,
+    "answer": "6000",
+    "key": "68955030071cd711",
+    "eos": true
+   },
+   "4772": {
+    "correct": true,
+    "answer": "706",
+    "key": "ed0473d93f8df102",
+    "eos": true
+   },
+   "5833": {
+    "correct": true,
+    "answer": "51",
+    "key": "54cb285c831abeaa",
+    "eos": true
+   },
+   "5557": {
+    "correct": true,
+    "answer": "15",
+    "key": "33ce6e2627b8afac",
+    "eos": true
+   },
+   "7373": {
+    "correct": false,
+    "answer": "270",
+    "key": "50130e2b6da77159",
+    "eos": true
+   },
+   "5662": {
+    "correct": true,
+    "answer": "2",
+    "key": "c1f144109537e423",
+    "eos": true
+   },
+   "5228": {
+    "correct": false,
+    "answer": "4",
+    "key": "b542eb4b52d2364e",
+    "eos": true
+   },
+   "499": {
+    "correct": true,
+    "answer": "2934",
+    "key": "bb0d855468d44ec9",
+    "eos": true
+   },
+   "850": {
+    "correct": true,
+    "answer": "90",
+    "key": "56777e0b2c3fa7c6",
+    "eos": true
+   },
+   "1144": {
+    "correct": true,
+    "answer": "28",
+    "key": "04622a23abb38ac7",
+    "eos": true
+   },
+   "2867": {
+    "correct": false,
+    "answer": "40.5",
+    "key": "51e6422a59f8e424",
+    "eos": true
+   },
+   "5651": {
+    "correct": true,
+    "answer": "83",
+    "key": "1b31aab10c01a538",
+    "eos": true
+   },
+   "4200": {
+    "correct": true,
+    "answer": "75",
+    "key": "53651d3867919780",
+    "eos": true
+   },
+   "5373": {
+    "correct": true,
+    "answer": "740",
+    "key": "f204e83dc99066d4",
+    "eos": true
+   },
+   "1970": {
+    "correct": true,
+    "answer": "4",
+    "key": "876f72efd384e91a",
+    "eos": true
+   },
+   "4731": {
+    "correct": true,
+    "answer": "9",
+    "key": "a5feacfab9081419",
+    "eos": true
+   },
+   "2876": {
+    "correct": true,
+    "answer": "1320.00",
+    "key": "3f02661ca335211a",
+    "eos": true
+   },
+   "3758": {
+    "correct": true,
+    "answer": "1500",
+    "key": "2006ec05957b0273",
+    "eos": true
+   },
+   "697": {
+    "correct": true,
+    "answer": "96",
+    "key": "1500d9d71069aee9",
+    "eos": true
+   },
+   "1976": {
+    "correct": true,
+    "answer": "22",
+    "key": "743808d401bd9d73",
+    "eos": true
+   },
+   "117": {
+    "correct": true,
+    "answer": "16",
+    "key": "dd80fddf5200921d",
+    "eos": true
+   },
+   "6308": {
+    "correct": true,
+    "answer": "19",
+    "key": "9c97825bd8de85d0",
+    "eos": true
+   },
+   "5821": {
+    "correct": true,
+    "answer": "60",
+    "key": "dcd783ef61774bd1",
+    "eos": true
+   },
+   "6082": {
+    "correct": true,
+    "answer": "33",
+    "key": "e099ff7ff967f3fb",
+    "eos": true
+   },
+   "3889": {
+    "correct": true,
+    "answer": "8",
+    "key": "a3c0fe3bcf2324dd",
+    "eos": true
+   },
+   "5117": {
+    "correct": false,
+    "answer": "17",
+    "key": "6bf5967dd7ef3767",
+    "eos": true
+   },
+   "6324": {
+    "correct": true,
+    "answer": "140",
+    "key": "bba15e6dc5f04ba9",
+    "eos": true
+   },
+   "3282": {
+    "correct": true,
+    "answer": "21",
+    "key": "39ffef85d7912731",
+    "eos": true
+   },
+   "4895": {
+    "correct": false,
+    "answer": "240",
+    "key": "6750c6c613ce2a64",
+    "eos": true
+   },
+   "1105": {
+    "correct": true,
+    "answer": "170",
+    "key": "7b617ce10f3891fe",
+    "eos": true
+   },
+   "5041": {
+    "correct": true,
+    "answer": "9",
+    "key": "9d0efa037156cb50",
+    "eos": true
+   },
+   "1897": {
+    "correct": false,
+    "answer": "19",
+    "key": "45b73a559611f405",
+    "eos": true
+   },
+   "2089": {
+    "correct": true,
+    "answer": "240",
+    "key": "9afe5cdb9ad4fc11",
+    "eos": true
+   },
+   "4613": {
+    "correct": true,
+    "answer": "480",
+    "key": "a80e28ffcfa55a19",
+    "eos": true
+   },
+   "2690": {
+    "correct": true,
+    "answer": "10",
+    "key": "c8d1431c1c4e9972",
+    "eos": true
+   },
+   "2721": {
+    "correct": false,
+    "answer": "8",
+    "key": "3bef5bc29dde925a",
+    "eos": true
+   },
+   "2521": {
+    "correct": true,
+    "answer": "211",
+    "key": "43c54fa1c5f6cdc0",
+    "eos": true
+   },
+   "6826": {
+    "correct": true,
+    "answer": "26",
+    "key": "e5aa26da9aeb700b",
+    "eos": true
+   },
+   "4852": {
+    "correct": true,
+    "answer": "96",
+    "key": "4578d718d0329687",
+    "eos": true
+   },
+   "1321": {
+    "correct": true,
+    "answer": "162",
+    "key": "0512145230678451",
+    "eos": true
+   },
+   "7281": {
+    "correct": true,
+    "answer": "812",
+    "key": "ffc21d3847f8d275",
+    "eos": true
+   },
+   "3966": {
+    "correct": true,
+    "answer": "2",
+    "key": "b5899b0601fee38e",
+    "eos": false
+   },
+   "176": {
+    "correct": true,
+    "answer": "2",
+    "key": "e120361c867759c8",
+    "eos": true
+   },
+   "5834": {
+    "correct": true,
+    "answer": "32",
+    "key": "31149e4a9574623a",
+    "eos": true
+   },
+   "1288": {
+    "correct": true,
+    "answer": "12",
+    "key": "4e3c70a0f9c795f9",
+    "eos": true
+   },
+   "5186": {
+    "correct": false,
+    "answer": "8",
+    "key": "3e65aa22fd4987ab",
+    "eos": true
+   },
+   "3255": {
+    "correct": false,
+    "answer": "120",
+    "key": "12a2843c041a09e8",
+    "eos": true
+   },
+   "2028": {
+    "correct": true,
+    "answer": "225",
+    "key": "2f0e487aa1947efb",
+    "eos": true
+   },
+   "5952": {
+    "correct": true,
+    "answer": "20",
+    "key": "3dda533bc9bcd3e5",
+    "eos": true
+   },
+   "5075": {
+    "correct": false,
+    "answer": "225",
+    "key": "025474c556170ae4",
+    "eos": true
+   },
+   "4549": {
+    "correct": true,
+    "answer": "70",
+    "key": "5401e8051df11f9e",
+    "eos": true
+   },
+   "5836": {
+    "correct": true,
+    "answer": "2",
+    "key": "59b5fccec5724e02",
+    "eos": true
+   },
+   "96": {
+    "correct": true,
+    "answer": "126",
+    "key": "6a578378ae4f73c3",
+    "eos": true
+   },
+   "221": {
+    "correct": true,
+    "answer": "50",
+    "key": "ffc0c66163cd4b1f",
+    "eos": true
+   },
+   "3087": {
+    "correct": false,
+    "answer": "14",
+    "key": "a43f8560e8d6781d",
+    "eos": true
+   },
+   "6499": {
+    "correct": true,
+    "answer": "5",
+    "key": "3a91ae0cf6e72936",
+    "eos": true
+   },
+   "6262": {
+    "correct": true,
+    "answer": "280",
+    "key": "804d321df5beaebd",
+    "eos": true
+   },
+   "7059": {
+    "correct": true,
+    "answer": "67.00",
+    "key": "94429f01a9d48034",
+    "eos": true
+   },
+   "2448": {
+    "correct": true,
+    "answer": "4500",
+    "key": "76de02dfdd06b882",
+    "eos": true
+   },
+   "2702": {
+    "correct": true,
+    "answer": "9",
+    "key": "0740b8563403c3ea",
+    "eos": true
+   },
+   "6666": {
+    "correct": true,
+    "answer": "336",
+    "key": "3a5d3c7e7d807b23",
+    "eos": true
+   },
+   "5005": {
+    "correct": false,
+    "answer": "144",
+    "key": "5b7de682651e5e64",
+    "eos": true
+   },
+   "1950": {
+    "correct": true,
+    "answer": "3",
+    "key": "82a5882d8dd4804d",
+    "eos": true
+   },
+   "143": {
+    "correct": true,
+    "answer": "45",
+    "key": "5f18169f9f4c330e",
+    "eos": true
+   },
+   "2593": {
+    "correct": true,
+    "answer": "108",
+    "key": "cf1124de8a8a1e0a",
+    "eos": true
+   },
+   "2324": {
+    "correct": true,
+    "answer": "1050",
+    "key": "d85e28b4caa2725f",
+    "eos": true
+   },
+   "1050": {
+    "correct": true,
+    "answer": "38",
+    "key": "65ad7988ac894f95",
+    "eos": true
+   },
+   "1025": {
+    "correct": true,
+    "answer": "640",
+    "key": "988c42a10f1204cf",
+    "eos": true
+   },
+   "39": {
+    "correct": true,
+    "answer": "15",
+    "key": "981e77de2f2040d2",
+    "eos": true
+   },
+   "7122": {
+    "correct": true,
+    "answer": "40",
+    "key": "6a84c0c3429bc3e0",
+    "eos": true
+   },
+   "7349": {
+    "correct": false,
+    "answer": "333.33",
+    "key": "1599af17005cc346",
+    "eos": true
+   },
+   "7060": {
+    "correct": true,
+    "answer": "2900",
+    "key": "3dfcb4c8fc63b14f",
+    "eos": true
+   },
+   "6708": {
+    "correct": true,
+    "answer": "482000",
+    "key": "e078002cd848b358",
+    "eos": true
+   },
+   "4880": {
+    "correct": false,
+    "answer": "0",
+    "key": "8f97ae384c5aeed5",
+    "eos": true
+   },
+   "4745": {
+    "correct": true,
+    "answer": "36",
+    "key": "824c415d45f77a06",
+    "eos": true
+   },
+   "5668": {
+    "correct": true,
+    "answer": "6",
+    "key": "c92f252eb100728a",
+    "eos": true
+   },
+   "6448": {
+    "correct": true,
+    "answer": "5",
+    "key": "5933fcf535e986b1",
+    "eos": true
+   },
+   "2221": {
+    "correct": true,
+    "answer": "1500",
+    "key": "07381a79c63f8591",
+    "eos": true
+   },
+   "1503": {
+    "correct": true,
+    "answer": "33",
+    "key": "5f44895f85e97ef3",
+    "eos": true
+   },
+   "404": {
+    "correct": false,
+    "answer": "-2510",
+    "key": "7c6b4242b406ccf5",
+    "eos": true
+   },
+   "4679": {
+    "correct": true,
+    "answer": "28",
+    "key": "fd29b37f9386fd30",
+    "eos": true
+   },
+   "647": {
+    "correct": true,
+    "answer": "2",
+    "key": "b7ec1b4027879682",
+    "eos": true
+   },
+   "4408": {
+    "correct": true,
+    "answer": "2",
+    "key": "68b09e4c68db56ea",
+    "eos": false
+   },
+   "6641": {
+    "correct": false,
+    "answer": "32",
+    "key": "b4bdee8675b6ebe5",
+    "eos": true
+   },
+   "6429": {
+    "correct": true,
+    "answer": "86",
+    "key": "6853cc773188b78f",
+    "eos": true
+   },
+   "4486": {
+    "correct": false,
+    "answer": "41",
+    "key": "9591119f7bd10944",
+    "eos": true
+   },
+   "2977": {
+    "correct": true,
+    "answer": "6",
+    "key": "8f39fdb52299c4da",
+    "eos": true
+   },
+   "6890": {
+    "correct": true,
+    "answer": "23",
+    "key": "dc3bc1e80fbd1b6c",
+    "eos": true
+   },
+   "5626": {
+    "correct": true,
+    "answer": "50",
+    "key": "31cd11e63b8390e2",
+    "eos": true
+   },
+   "7110": {
+    "correct": false,
+    "answer": "6",
+    "key": "c708fb7299b64e05",
+    "eos": false
+   },
+   "4194": {
+    "correct": false,
+    "answer": "21",
+    "key": "fd41668bd4b8b539",
+    "eos": true
+   },
+   "1736": {
+    "correct": true,
+    "answer": "8",
+    "key": "fee51f080ba2389f",
+    "eos": true
+   },
+   "4264": {
+    "correct": true,
+    "answer": "50",
+    "key": "374586b0c414e594",
+    "eos": true
+   },
+   "3880": {
+    "correct": true,
+    "answer": "210",
+    "key": "cb94c973cd70e6e3",
+    "eos": true
+   },
+   "1885": {
+    "correct": true,
+    "answer": "700",
+    "key": "023ac2b21afcde96",
+    "eos": true
+   },
+   "1174": {
+    "correct": true,
+    "answer": "4",
+    "key": "92ac450e1e790b31",
+    "eos": true
+   },
+   "993": {
+    "correct": true,
+    "answer": "13",
+    "key": "f4fee89d73f04f13",
+    "eos": true
+   },
+   "4948": {
+    "correct": true,
+    "answer": "120",
+    "key": "3fb51b5c24b88e10",
+    "eos": true
+   },
+   "7309": {
+    "correct": true,
+    "answer": "82",
+    "key": "4f790bf38adcf699",
+    "eos": true
+   },
+   "7189": {
+    "correct": true,
+    "answer": "52",
+    "key": "d9ab3bbd55fe95e7",
+    "eos": true
+   },
+   "257": {
+    "correct": true,
+    "answer": "79.00",
+    "key": "9b86ae1e01a37a75",
+    "eos": true
+   },
+   "4975": {
+    "correct": true,
+    "answer": "12",
+    "key": "6c958fc4894010f2",
+    "eos": true
+   },
+   "1193": {
+    "correct": true,
+    "answer": "68.00",
+    "key": "cc1e0a58040253cc",
+    "eos": true
+   },
+   "1218": {
+    "correct": true,
+    "answer": "297",
+    "key": "fc6ea2cad61c928b",
+    "eos": true
+   },
+   "5129": {
+    "correct": false,
+    "answer": "84",
+    "key": "7b017fbc34ce0504",
+    "eos": true
+   },
+   "5796": {
+    "correct": true,
+    "answer": "8800",
+    "key": "9e3f1b72a4fc96f5",
+    "eos": true
+   },
+   "1039": {
+    "correct": true,
+    "answer": "30",
+    "key": "7510f8e136832a84",
+    "eos": true
+   },
+   "3778": {
+    "correct": false,
+    "answer": "450",
+    "key": "13cdd6caec303d76",
+    "eos": true
+   },
+   "3070": {
+    "correct": true,
+    "answer": "10",
+    "key": "395709cdacc7f98e",
+    "eos": true
+   },
+   "1844": {
+    "correct": false,
+    "answer": "20",
+    "key": "eb8c6419a251d70f",
+    "eos": true
+   },
+   "6434": {
+    "correct": true,
+    "answer": "4.00",
+    "key": "d9b5bfeca2f81b20",
+    "eos": true
+   },
+   "9": {
+    "correct": false,
+    "answer": "720.00",
+    "key": "ad0a3f09d4f861e7",
+    "eos": true
+   },
+   "5126": {
+    "correct": true,
+    "answer": "360",
+    "key": "a805e3e6b8a55422",
+    "eos": true
+   },
+   "1395": {
+    "correct": false,
+    "answer": "19",
+    "key": "b0eba788c450013e",
+    "eos": true
+   },
+   "7336": {
+    "correct": false,
+    "answer": "525",
+    "key": "11cc1efcc9cbc354",
+    "eos": true
+   },
+   "6007": {
+    "correct": true,
+    "answer": "18.00",
+    "key": "e2274b6b7962bab2",
+    "eos": true
+   },
+   "923": {
+    "correct": true,
+    "answer": "2240",
+    "key": "1928738715ef78d4",
+    "eos": true
+   },
+   "607": {
+    "correct": true,
+    "answer": "375000",
+    "key": "ef3b5f711246c052",
+    "eos": true
+   },
+   "3250": {
+    "correct": true,
+    "answer": "6.00",
+    "key": "8e7c57bc3eb322fe",
+    "eos": true
+   },
+   "7184": {
+    "correct": true,
+    "answer": "26",
+    "key": "7fe3e4e5c8560724",
+    "eos": true
+   },
+   "4580": {
+    "correct": true,
+    "answer": "30",
+    "key": "e61db416db986ec5",
+    "eos": true
+   },
+   "1835": {
+    "correct": true,
+    "answer": "40.00",
+    "key": "bdd8933369436248",
+    "eos": true
+   },
+   "4634": {
+    "correct": true,
+    "answer": "9724",
+    "key": "09489f4a69869d7c",
+    "eos": true
+   },
+   "111": {
+    "correct": true,
+    "answer": "6",
+    "key": "9b02e453a4c7d473",
+    "eos": true
+   },
+   "4400": {
+    "correct": true,
+    "answer": "130",
+    "key": "a3af81af7c59fc51",
+    "eos": true
+   },
+   "5826": {
+    "correct": false,
+    "answer": "36",
+    "key": "78f56843cf82d489",
+    "eos": true
+   },
+   "2849": {
+    "correct": true,
+    "answer": "4.00",
+    "key": "3f05fa8a7186bcee",
+    "eos": true
+   },
+   "1883": {
+    "correct": true,
+    "answer": "25",
+    "key": "f9eb7593dd2685b2",
+    "eos": true
+   },
+   "6662": {
+    "correct": true,
+    "answer": "770",
+    "key": "ac0a11b57d485051",
+    "eos": true
+   },
+   "3017": {
+    "correct": true,
+    "answer": "4",
+    "key": "c16a42df8e750e75",
+    "eos": true
+   },
+   "6037": {
+    "correct": true,
+    "answer": "135",
+    "key": "1c28eabd948203e2",
+    "eos": true
+   },
+   "1366": {
+    "correct": true,
+    "answer": "55",
+    "key": "fcea1f155d4b4d15",
+    "eos": true
+   },
+   "5814": {
+    "correct": true,
+    "answer": "16",
+    "key": "056ee590e1e7c74f",
+    "eos": true
+   },
+   "1460": {
+    "correct": true,
+    "answer": "2",
+    "key": "d18075ec7b3d555d",
+    "eos": true
+   },
+   "4554": {
+    "correct": true,
+    "answer": "51.00",
+    "key": "000b057d8c1b0de2",
+    "eos": true
+   },
+   "1813": {
+    "correct": true,
+    "answer": "725",
+    "key": "25ba7386419bec7e",
+    "eos": true
+   },
+   "6534": {
+    "correct": true,
+    "answer": "26",
+    "key": "b7ae9f1efefe40e2",
+    "eos": true
+   },
+   "6400": {
+    "correct": true,
+    "answer": "3.00",
+    "key": "89f435b641b73966",
+    "eos": true
+   },
+   "973": {
+    "correct": true,
+    "answer": "48",
+    "key": "56aad9d02999685e",
+    "eos": true
+   },
+   "4829": {
+    "correct": false,
+    "answer": "108",
+    "key": "007ab065c04da3db",
+    "eos": true
+   },
+   "1243": {
+    "correct": true,
+    "answer": "2900",
+    "key": "d0197924689a9076",
+    "eos": true
+   },
+   "612": {
+    "correct": true,
+    "answer": "60",
+    "key": "0d55de6706816253",
+    "eos": true
+   },
+   "2950": {
+    "correct": true,
+    "answer": "46",
+    "key": "0c7c5c2f556866e8",
+    "eos": true
+   },
+   "5504": {
+    "correct": true,
+    "answer": "75",
+    "key": "99ecd545fb0b5834",
+    "eos": true
+   },
+   "1485": {
+    "correct": true,
+    "answer": "5",
+    "key": "3573da1c36d0563f",
+    "eos": true
+   },
+   "1923": {
+    "correct": false,
+    "answer": "90.00",
+    "key": "d2a9502aa8a9c58f",
+    "eos": true
+   },
+   "3461": {
+    "correct": true,
+    "answer": "2",
+    "key": "34e0dee8c58aef38",
+    "eos": true
+   },
+   "1845": {
+    "correct": true,
+    "answer": "25",
+    "key": "c6f76c6deba70d08",
+    "eos": true
+   },
+   "3541": {
+    "correct": true,
+    "answer": "5",
+    "key": "da3da79fe460fc99",
+    "eos": true
+   },
+   "1895": {
+    "correct": true,
+    "answer": "180",
+    "key": "478f40bcb2942717",
+    "eos": true
+   },
+   "3695": {
+    "correct": true,
+    "answer": "37",
+    "key": "e93ef102b2a5438b",
+    "eos": true
+   },
+   "1988": {
+    "correct": true,
+    "answer": "1900",
+    "key": "1b7ea35e5f0d28ae",
+    "eos": true
+   },
+   "3624": {
+    "correct": true,
+    "answer": "18",
+    "key": "4de23f3eec06e0fa",
+    "eos": true
+   },
+   "4317": {
+    "correct": true,
+    "answer": "12",
+    "key": "33434e610e518c75",
+    "eos": true
+   },
+   "6744": {
+    "correct": false,
+    "answer": "25",
+    "key": "c6eb38a5c94d9edc",
+    "eos": true
+   },
+   "3975": {
+    "correct": true,
+    "answer": "12",
+    "key": "c468e670d8140186",
+    "eos": true
+   },
+   "7438": {
+    "correct": true,
+    "answer": "10000",
+    "key": "98cc06148e0d77af",
+    "eos": true
+   },
+   "6748": {
+    "correct": true,
+    "answer": "40",
+    "key": "42eac3423d502901",
+    "eos": true
+   },
+   "118": {
+    "correct": false,
+    "answer": "35",
+    "key": "e274886cf5369b11",
+    "eos": true
+   },
+   "3086": {
+    "correct": true,
+    "answer": "28000.00",
+    "key": "cd38a9e9606a840d",
+    "eos": true
+   },
+   "5982": {
+    "correct": true,
+    "answer": "32",
+    "key": "d87906c291eca907",
+    "eos": true
+   },
+   "3349": {
+    "correct": true,
+    "answer": "450",
+    "key": "45f0e0b403813e51",
+    "eos": true
+   },
+   "3185": {
+    "correct": true,
+    "answer": "770",
+    "key": "43497c67ef5d8a5a",
+    "eos": true
+   },
+   "1385": {
+    "correct": false,
+    "answer": "63",
+    "key": "e582d7e12a69c052",
+    "eos": false
+   },
+   "1656": {
+    "correct": false,
+    "answer": "40.00",
+    "key": "63c22fe4bee0de34",
+    "eos": true
+   },
+   "2092": {
+    "correct": true,
+    "answer": "9",
+    "key": "4f2d74dd743ecca2",
+    "eos": true
+   },
+   "413": {
+    "correct": true,
+    "answer": "7",
+    "key": "f64d0fcd40822c47",
+    "eos": true
+   },
+   "2231": {
+    "correct": true,
+    "answer": "3",
+    "key": "81e3b864ff9b03d4",
+    "eos": true
+   },
+   "5285": {
+    "correct": true,
+    "answer": "400",
+    "key": "d6fcc6df0ad97e93",
+    "eos": true
+   },
+   "3194": {
+    "correct": true,
+    "answer": "100",
+    "key": "97dcf2c2bbcf086e",
+    "eos": true
+   },
+   "3738": {
+    "correct": true,
+    "answer": "109",
+    "key": "143701ba02a20787",
+    "eos": true
+   },
+   "1994": {
+    "correct": true,
+    "answer": "65",
+    "key": "c4fe79ba240a8734",
+    "eos": true
+   },
+   "3980": {
+    "correct": true,
+    "answer": "18",
+    "key": "e1319c5da7f1d145",
+    "eos": true
+   },
+   "906": {
+    "correct": true,
+    "answer": "11",
+    "key": "4b44f6f8f899240a",
+    "eos": true
+   },
+   "2091": {
+    "correct": true,
+    "answer": "16",
+    "key": "6e8436d143871ed0",
+    "eos": true
+   },
+   "3490": {
+    "correct": true,
+    "answer": "40",
+    "key": "b02e81fae56ff6ec",
+    "eos": true
+   },
+   "1265": {
+    "correct": true,
+    "answer": "28",
+    "key": "2e8cda694e3aeb92",
+    "eos": true
+   },
+   "6118": {
+    "correct": true,
+    "answer": "228",
+    "key": "54a81560e1f6ef89",
+    "eos": true
+   },
+   "2414": {
+    "correct": true,
+    "answer": "10",
+    "key": "2beb1b9f0bd6efbb",
+    "eos": true
+   },
+   "3960": {
+    "correct": true,
+    "answer": "350",
+    "key": "0f460b6203836c7b",
+    "eos": true
+   },
+   "4432": {
+    "correct": true,
+    "answer": "21",
+    "key": "aff21859606368f4",
+    "eos": true
+   },
+   "6618": {
+    "correct": true,
+    "answer": "18",
+    "key": "580370f55051fc49",
+    "eos": true
+   },
+   "933": {
+    "correct": true,
+    "answer": "45",
+    "key": "50b6b9c4eac7ae40",
+    "eos": true
+   },
+   "5020": {
+    "correct": true,
+    "answer": "29",
+    "key": "873f2433328258b0",
+    "eos": true
+   },
+   "2743": {
+    "correct": true,
+    "answer": "3000",
+    "key": "43b6f18e08893f61",
+    "eos": true
+   },
+   "3648": {
+    "correct": true,
+    "answer": "6",
+    "key": "b5e33c49effd0748",
+    "eos": true
+   },
+   "6901": {
+    "correct": false,
+    "answer": "3",
+    "key": "38c76d13edddfeb5",
+    "eos": true
+   },
+   "3542": {
+    "correct": true,
+    "answer": "41.00",
+    "key": "f1d84f1e3df0b474",
+    "eos": true
+   },
+   "5004": {
+    "correct": true,
+    "answer": "400",
+    "key": "c5cfd22af54537b6",
+    "eos": true
+   },
+   "4882": {
+    "correct": true,
+    "answer": "180",
+    "key": "dfbddb47dda46c60",
+    "eos": true
+   },
+   "7246": {
+    "correct": false,
+    "answer": "40",
+    "key": "4d88442c055328f3",
+    "eos": true
+   },
+   "2944": {
+    "correct": true,
+    "answer": "25",
+    "key": "ac81904b656e42fa",
+    "eos": true
+   },
+   "1865": {
+    "correct": true,
+    "answer": "35",
+    "key": "b50c46394c0ae83b",
+    "eos": true
+   },
+   "6984": {
+    "correct": true,
+    "answer": "30",
+    "key": "e22020c3c0774c2c",
+    "eos": true
+   },
+   "5438": {
+    "correct": true,
+    "answer": "63",
+    "key": "fadb4607526e92b2",
+    "eos": true
+   },
+   "1181": {
+    "correct": true,
+    "answer": "660",
+    "key": "4482e6ee7ebcd099",
+    "eos": true
+   },
+   "5753": {
+    "correct": true,
+    "answer": "10",
+    "key": "0728361edfd1513e",
+    "eos": true
+   },
+   "3615": {
+    "correct": false,
+    "answer": "1.59",
+    "key": "261c314c7e6cacfb",
+    "eos": true
+   },
+   "1190": {
+    "correct": true,
+    "answer": "26",
+    "key": "2f2afcee84b10b00",
+    "eos": true
+   },
+   "4934": {
+    "correct": true,
+    "answer": "10",
+    "key": "743bf548fb0b282c",
+    "eos": true
+   },
+   "6945": {
+    "correct": true,
+    "answer": "6",
+    "key": "477c18d1f34d8b78",
+    "eos": true
+   },
+   "2540": {
+    "correct": true,
+    "answer": "8000",
+    "key": "498d42d68e6de2fb",
+    "eos": true
+   },
+   "4821": {
+    "correct": true,
+    "answer": "482",
+    "key": "cebf28f07d9b48f5",
+    "eos": true
+   },
+   "3669": {
+    "correct": true,
+    "answer": "38",
+    "key": "450679e82a6e68eb",
+    "eos": true
+   },
+   "4968": {
+    "correct": true,
+    "answer": "85",
+    "key": "1300b23a580913eb",
+    "eos": true
+   },
+   "4843": {
+    "correct": true,
+    "answer": "9",
+    "key": "43c8b91ff94d83f3",
+    "eos": true
+   },
+   "1486": {
+    "correct": false,
+    "answer": "140",
+    "key": "f54b545779e3ba01",
+    "eos": true
+   },
+   "6715": {
+    "correct": true,
+    "answer": "37",
+    "key": "bd7e9f8dcfbeef6f",
+    "eos": true
+   },
+   "4050": {
+    "correct": true,
+    "answer": "8",
+    "key": "fae979d21fdb5d61",
+    "eos": true
+   },
+   "7240": {
+    "correct": false,
+    "answer": null,
+    "key": "7203c896b472dd46",
+    "eos": false
+   },
+   "1475": {
+    "correct": false,
+    "answer": "8",
+    "key": "8264b0f994bce4b7",
+    "eos": true
+   },
+   "6310": {
+    "correct": true,
+    "answer": "14",
+    "key": "4b16d86710fb0451",
+    "eos": true
+   },
+   "250": {
+    "correct": false,
+    "answer": "36",
+    "key": "b88a2d4725b633ae",
+    "eos": true
+   },
+   "1452": {
+    "correct": false,
+    "answer": "225",
+    "key": "3764c0af7a66b768",
+    "eos": true
+   }
+  }
+ }
+}

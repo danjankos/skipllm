@@ -1,0 +1,30 @@
+{
+ "id": 6282,
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 843,
+ "eos": true,
+ "text": "To find the minimum amount of rain on the fourth day, we need to calculate the total accumulated water volume and subtract the total drainage capacity over the three days. The remaining volume must be the amount of water that overflowed on the fourth day.\n\n### Step 1: Calculate the total rainfall volume\nFirst, we determine the depth of rain for each of the first three days and convert them to a common unit (feet) to match the area's capacity.\n\n*   **Area Capacity:** 6 feet of rain.\n*   **Drainage Rate:** 3 inches per day.\n    *   Convert drainage rate to feet: $3 \\text{ inches} = \\frac{3}{12} \\text{ feet} = 0.25 \\text{ feet}$.\n\n**Day 1:**\n*   Rain: 10 inches.\n*   Convert to feet: $10 \\div 12 = \\frac{5}{6} \\approx 0.833$ feet.\n\n**Day 2:**\n*   Rain: Twice Day 1 ($2 \\times 10 = 20$ inches).\n*   Convert to feet: $20 \\div 12 = \\frac{5}{3} \\approx 1.667$ feet.\n\n**Day 3:**\n*   Rain: 50% more than Day 2.\n*   Calculation: $20 + (0.50 \\times 20) = 30$ inches.\n*   Convert to feet: $30 \\div 12 = 2.5$ feet.\n\n**Total Accumulated Volume (Days 1-3):**\n$$ \\text{Total} = \\frac{5}{6} + \\frac{5}{3} + 2.5 $$\nTo add these easily, convert everything to tenths of a foot (or decimals):\n*   $\\frac{5}{6} \\approx 0.8333$\n*   $\\frac{5}{3} \\approx 1.6667$\n*   $2.5 = 2.5$\n\nSum: $0.8333 + 1.6667 + 2.5 = 5.0$ feet.\n*(Exact fraction check: $\\frac{5}{6} + \\frac{10}{6} + \\frac{15}{6} = \\frac{30}{6} = 5$ feet)*.\n\nSo, the total water collected in the first three days is exactly **5.0 feet**.\n\n### Step 2: Calculate the total drainage volume\nThe area drains water at a rate of 0.25 feet per day for 3 days.\n$$ \\text{Total Drainage} = 0.25 \\text{ feet/day} \\times 3 \\text{ days} = 0.75 \\text{ feet} $$\n\n### Step 3: Determine the overflow amount\nThe problem states the area can hold 6 feet of rain. We subtract the total drained water from the total accumulated water to find the remaining water that caused the overflow.\n\n$$ \\text{Overflow} = \\text{Total Accumulated} - \\text{Total Drainage} $$\n$$ \\text{Overflow} = 5.0 \\text{ feet} - 0.75 \\text{ feet} $$\n$$ \\text{Overflow} = 4.25 \\text{ feet} $$\n\n### Step 4: Convert overflow back to inches\nThe question asks for the minimum amount of rain on the fourth day. We convert the calculated overflow from feet back to inches.\n$$ 4.25 \\text{ feet} \\times 12 \\text{ inches/foot} = 51 \\text{ inches} $$\n\nThe minimum amount of rain on the fourth day is 51 inches.\n\n51",
+ "generated_ids_sha256": "13286ef0365372c62193b04ff6d7b2b5f20d0f79485551ebe21766beecd00dde",
+ "bank_sources": {
+  "16": 16,
+  "17": 17,
+  "18": 18,
+  "19": 19,
+  "20": 20,
+  "21": 21,
+  "22": 22,
+  "23": 20
+ },
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22
+ ],
+ "arm": "own-gdn",
+ "depth": 24,
+ "site": "diamond"
+}

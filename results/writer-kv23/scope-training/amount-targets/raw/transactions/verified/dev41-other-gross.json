@@ -1,0 +1,22 @@
+{
+ "id": "dev41-other-gross",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 390,
+ "eos": true,
+ "text": "To find the total cost of the entire shipment, we need to determine the total number of tiles and the cost per tile.\n\n**Step 1: Calculate the total number of tiles in the order.**\n*   Number of crews: 6\n*   Tiles per pallet per crew: 4\n*   Pallets per crew: 4\n*   Tiles per pallet: 4\n\nFirst, find the number of tiles per crew:\n$$4 \\text{ pallets/crew} \\times 4 \\text{ tiles/pallet} = 16 \\text{ tiles/crew}$$\n\nNext, find the total number of tiles for all 6 crews:\n$$16 \\text{ tiles/crew} \\times 6 \\text{ crews} = 96 \\text{ tiles}$$\n\n**Step 2: Calculate the total cost of the shipment.**\n*   Total number of tiles: 96\n*   Cost per item (invoice price): $13\n\nTotal Cost = Total Tiles $\\times$ Cost per Item\n$$96 \\times 13 = 1248$$\n\n**Step 3: Verify the information about resale.**\nThe problem states that \"All the remaining stock was resold\" and asks for the cost \"before anything was resold.\" The resale price ($9) and the fact that one allocation was starred (stayed in storage) are irrelevant to the *total cost* of the shipment. The cost is determined by the original invoice price applied to the total quantity.\n\nCalculation check:\n$96 \\times 10 = 960$\n$96 \\times 3 = 288$\n$960 + 288 = 1248$\n\nThe entire shipment cost $1248.\n\n1248",
+ "generated_ids_sha256": "c9188a9f2777d7e6f15eb3f93b0a5ee130ea6df7b6c6a056bb832ebe6186eeb9",
+ "arm": "verified",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "transactions",
+ "checkpoint_sha256": "67eb7fcc6fcbf4d39246c744ee80755c66be91fdf3e2163a94d492fd98e45e14",
+ "design_sha256": "54840514bb4a335c6874bfc9513a81a0399d195b23d4e89d0a031e3a02e8e46a"
+}

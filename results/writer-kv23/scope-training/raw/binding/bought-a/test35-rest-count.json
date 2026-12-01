@@ -1,0 +1,22 @@
+{
+ "id": "test35-rest-count",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 625,
+ "eos": true,
+ "text": "To find the number of gears that went to the resale buyer, we need to determine the total number of gears ordered, subtract the gears kept by the highlighted workshop, and then calculate the remaining amount.\n\n**Step 1: Calculate the total number of gears ordered.**\nThe problem states that each of the 8 workshops was assigned 6 bins of 3 gears each.\n*   Gears per workshop = $6 \\text{ bins} \\times 3 \\text{ gears/bin} = 18 \\text{ gears}$.\n*   Total workshops = 8.\n*   Total gears ordered = $8 \\text{ workshops} \\times 18 \\text{ gears/workshop} = 144 \\text{ gears}$.\n\n**Step 2: Calculate the number of gears kept by the highlighted workshop.**\nThe highlighted workshop kept its stock.\n*   Gears kept = 18 gears.\n\n**Step 3: Calculate the number of gears supplied to the resale buyer.**\nThe buyer received the total order minus the gears kept by the highlighted workshop.\n*   Resale gears = Total gears - Gears kept\n*   Resale gears = $144 - 18 = 126$.\n\nAlternatively, you can calculate the number of gears per workshop for the resale buyer and multiply by the number of workshops:\n*   Gears per workshop for resale = $18 - 18 = 0$.\n*   Wait, this logic is flawed. The highlighted workshop kept *all* its stock. The other 7 workshops supplied the buyer.\n*   Let's re-read carefully: \"One workshop was highlighted on the dispatch sheet. The highlighted workshop kept its stock, and all other workshops supplied the buyer.\"\n*   This implies the highlighted workshop did *not* supply the buyer. The buyer only received the gears from the remaining 7 workshops.\n*   Gears per workshop supplied = 18.\n*   Number of suppliers = 7.\n*   Total gears to buyer = $7 \\times 18 = 126$.\n\nLet's double-check the calculation:\nTotal gears = $8 \\times (6 \\times 3) = 144$.\nGears kept = 18.\nGears to buyer = $144 - 18 = 126$.\n\nThe resale price ($4 per item) is extra information not needed to find the quantity, but it confirms the items are distinct units.\n\n**Calculation Summary:**\n1.  **Gears per workshop**: $6 \\times 3 = 18$.\n2.  **Total gears ordered**: $8 \\times 18 = 144$.\n3.  **Gears kept by highlighted workshop**: 18.\n4.  **Gears supplied to buyer**: $144 - 18 = 126$.\n\n#### 126",
+ "generated_ids_sha256": "5c23936be6ea022ce339f485b5776a51a886b73431097632946db0da00cdac98",
+ "arm": "bought-a",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "local",
+ "panel": "binding",
+ "checkpoint_sha256": "dceef33110ebbe77803983f3851e19ed96bfdac09ed01f31264d1967bc2fb63f",
+ "design_sha256": "d59d9dbf20a9edee44d14cd0d069e9c69c1cd7d5a13f2370cc98cbd9c1e57fc6"
+}

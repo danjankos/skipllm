@@ -1,0 +1,106 @@
+{
+  "format": "worked solution, last number after final #### or in response, EOS required",
+  "instruction": "Show your calculation briefly. End with #### followed by the final number.",
+  "max_new_tokens": 1024,
+  "questions": 6,
+  "prefill": "native",
+  "correct": {
+    "fixed": 1
+  },
+  "records": [
+    {
+      "id": "1229",
+      "gold": "36",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Increase in December:** The price increased by 80/100 of the original price of $40.\n   Increase = $40 \\times 0.80 = $32\n   New price in December = $40 + $32 = $72\n\n2. **Decrease in January:** The price decreased by 50/100 of the price in December.\n   Decrease = $72 \\times 0.50 = $36\n   New price in January = $72 - $36 = $36\n\nAlternatively, using the final price in January:\n   New price in January = $72 - $36 = $36\n\n####36",
+          "steps": 163,
+          "short_steps": 163,
+          "eos": true,
+          "parsed": "36",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "924",
+      "gold": "12",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Calculate the total time the sloth spends eating:**\n   The sloth spends 4 hours making the trip down and up, and he wants to collect 24 berries in 8 hours.\n   Total time spent eating = 8 hours - 4 hours = 4 hours.\n\n2. **Calculate the number of berries the sloth can pick up per hour:**\n   Total berries collected = 24 berries / 4 hours = 6 berries per hour.\n\n3. **Calculate the number of berries the sloth can pick up per hour per trip:**\n   The sloth spends 4 hours making the trip down and up, and he wants to collect 6 berries per hour.\n   Berries per trip = 6 berries / 4 hours = 1.5 berries per hour.\n\n4. **Calculate the number of berries the sloth can pick up per trip:**\n   Since the sloth picks up 1.5 berries per hour, the number of berries he can pick up per trip is 1.5 berries/hour * 4 hours = 6 berries.\n\n####6",
+          "steps": 235,
+          "short_steps": 235,
+          "eos": true,
+          "parsed": "6",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "30",
+      "gold": "109",
+      "modes": {
+        "fixed": {
+          "text": "Let $x$ be Allen's age.\nThe ratio of their ages is 7:11, so the other age is $7x/11$.\nThe total age is $x + 7x/11 = 162$.\n$11x/11 + 7x/11 = 162$\n$2x/11 = 162$\n$2x = 162 \\times 11$\n$2x = 1732$\n$x = 1732 / 2$\n$x = 866$\n\nAllen's age now is $866$.\nAllen's age 10 years from now is $866 + 10 = 966$.\n#### 966",
+          "steps": 182,
+          "short_steps": 182,
+          "eos": true,
+          "parsed": "966",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "801",
+      "gold": "1240",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Calculate the number of students in the school:**\n   40 classes $\\times$ 25 students/class = 1000 students\n\n2. **Calculate the number of trees planted by the students:**\n   1000 students $\\times$ 1 tree/student = 1000 trees\n\n3. **Calculate the number of trees planted by the teachers:**\n   40 classes $\\times$ 3 teachers/class $\\times$ 2 trees/teacher = 1200 trees\n\n4. **Calculate the total number of trees planted:**\n   1000 trees + 1200 trees = 2200 trees\n\n####2200",
+          "steps": 157,
+          "short_steps": 157,
+          "eos": true,
+          "parsed": "2200",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "297",
+      "gold": "55",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Calculate the total crates sold from Monday to Thursday:**\n   Tuesday + Wednesday + Thursday = 15 + 12 + 18 = 41 crates\n\n2. **Calculate the total crates sold from Monday to Friday:**\n   Tuesday + Wednesday + Thursday + Friday (Monday + Friday = 0) = 41 crates\n\n3. **Calculate the total crates sold from Monday to Friday (including the weekend):**\n   Total crates sold = (Total crates sold from Monday to Thursday) + (Total crates sold from Monday to Friday) + (Total crates sold from Monday to Friday)\n\n   * **Total crates sold from Monday to Friday:** 41 + 20 = 61 crates\n\n4. **Calculate the difference between the target and the actual sales:**\n   Target = 120 crates\n   Actual sales = 61 crates\n   Difference = Target - Actual sales = 120 - 61 = 59 crates\n\n####59",
+          "steps": 217,
+          "short_steps": 217,
+          "eos": true,
+          "parsed": "59",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "878",
+      "gold": "5",
+      "modes": {
+        "fixed": {
+          "text": "Micah sold 14 glasses because the boys sold an equal number of glasses.\nJulie sold 14 glasses.\nThe boys sold 14 glasses because they sold an equal number.\nJulie sold 14 glasses - Micah sold 14 glasses = 0 glasses more than Micah.\n#### 0",
+          "steps": 67,
+          "short_steps": 67,
+          "eos": true,
+          "parsed": "0",
+          "correct": false
+        }
+      }
+    }
+  ],
+  "execution": {
+    "device": "cuda:0",
+    "workers": 1,
+    "torch": "2.12.0a0+git78258b9",
+    "gpu": "AMD Instinct MI250X / MI250",
+    "hip": "7.14.60850"
+  },
+  "strict_final_correct": {
+    "fixed": 1
+  }
+}

@@ -1,0 +1,22 @@
+{
+ "id": "direct-trade-07-trigger-isolated",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 608,
+ "eos": true,
+ "text": "To find the value of $204 - 88$, we can break down the subtraction step by step:\n\n1.  **Align the numbers vertically:**\n    $$\n    \\begin{array}{r}\n    204 \\\\\n    - \\phantom{0}88 \\\\\n    \\hline\n    \\end{array}\n    $$\n\n2.  **Subtract the ones place:**\n    We need to borrow from the tens place. Since the top digit is 0, we borrow from the hundreds place.\n    -   The hundreds digit (2) becomes 1.\n    -   The tens digit (0) becomes 10, then we borrow 1 for the ones place, making it 9.\n    -   Now, $9 - 8 = 1$.\n    The result for the ones place is **1**.\n\n3.  **Subtract the tens place:**\n    -   The top digit is now 9 (after borrowing).\n    -   The bottom digit is 8.\n    -   $9 - 8 = 1$.\n    The result for the tens place is **1**.\n\n4.  **Subtract the hundreds place:**\n    -   The top digit is now 1 (after borrowing).\n    -   The bottom digit is 0.\n    -   $1 - 0 = 1$.\n    The result for the hundreds place is **1**.\n\nCombining these digits gives us 111.\n\n$$\n\\begin{array}{r}\n  204 \\\\\n- \\phantom{0}88 \\\\\n\\hline\n  116\n\\end{array}\n$$\n\nWait, let me re-calculate carefully.\n$204 - 88$:\n-   $204 - 80 = 124$\n-   $124 - 8 = 116$\n\nLet's re-verify the column subtraction logic in step 2.\nTop number: 204. Bottom number: 88.\nOnes column: $4 - 8$. Cannot do directly. Borrow from tens.\nTens column is 0, so borrow from hundreds.\nHundreds (2) -> 1.\nTens (0) -> 10.\nTens (10) -> 9 (gives 1 to ones).\nOnes column: $9 - 8 = 1$. Correct.\n\nTens column: We have 9. Bottom is 8.\n$9 - 8 = 1$. Correct.\n\nHundreds column: We have 1. Bottom is 0.\n$1 - 0 = 1$. Correct.\n\nThe result is indeed 116.\n\n116",
+ "generated_ids_sha256": "60a632c3c9bc14e6437189382c7ecd790953b9a7ff18f4665b7a25e55420bcb3",
+ "arm": "W8",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "hints",
+ "checkpoint_sha256": null,
+ "design_sha256": "a7d9e90c1ea2f5592593491485f61384e04186c691aa2c9da560aa49ac7d77fb"
+}

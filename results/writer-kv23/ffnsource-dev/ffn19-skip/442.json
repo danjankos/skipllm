@@ -1,0 +1,25 @@
+{
+ "id": 442,
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 505,
+ "eos": true,
+ "text": "To find the final temperature of the house, we need to calculate the total temperature change caused by the oven and the window, then apply that change to the initial temperature Marcus wakes up in.\n\n**Step 1: Calculate the temperature increase from the oven.**\n*   **Initial Temperature ($T_{start}$):** $40^\\circ\\text{C}$\n*   **Duration ($t_1$):** $3$ hours\n*   **Rate of heating ($r_1$):** $5^\\circ\\text{C}$ per hour\n\nFirst, let's convert the cooking time into minutes to match the window's time unit, or we can just calculate the total degrees directly.\nTotal time in hours = $3$ hours.\nTotal temperature rise = $3 \\text{ hours} \\times 5^\\circ\\text{C/hour} = 15^\\circ\\text{C}$.\n\n**Step 2: Calculate the temperature change from the window.**\n*   **Duration ($t_2$):** $30$ minutes\n*   **Rate of cooling ($r_2$):** The problem states the house cools down **2 degrees for every 10 minutes** the window is open.\n\nFirst, let's find the total temperature drop for the given 30-minute interval.\nSince $10$ minutes cause a drop of $2^\\circ\\text{C}$, we can set up a proportion or simply divide the total time by the interval.\nNumber of $10$-minute intervals in $30$ minutes = $30 / 10 = 3$.\nTotal temperature drop = $3 \\times 2^\\circ\\text{C} = 6^\\circ\\text{C}$.\n\n**Step 3: Calculate the final temperature.**\nThe net change in temperature is the total gain from the oven minus the total loss from the window.\n*   **Net Change ($\\Delta T$):** $+15^\\circ\\text{C} - 6^\\circ\\text{C} = +9^\\circ\\text{C}$.\n\nNow, add the net change to the initial temperature:\n*   **Final Temperature ($T_{end}$):** $40^\\circ\\text{C} + 9^\\text{C} = 49^\\circ\\text{C}$.\n\n#### 49",
+ "generated_ids_sha256": "511cc15211fad9b3a6b415a4fee0c4672c8a99e2e7dce9631f352e6834164fbc",
+ "mode": "ffn-source",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  "FFN19"
+ ],
+ "attention19_reader": false,
+ "ffnsource_checks": {
+  "cache_and_restoration_exact": true,
+  "ffn_once": true,
+  "writer_precedes_optional_query": true
+ },
+ "arm": "ffn19-skip",
+ "depth": 24,
+ "site": "diamond"
+}

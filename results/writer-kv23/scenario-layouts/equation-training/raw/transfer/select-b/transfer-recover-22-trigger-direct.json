@@ -1,0 +1,22 @@
+{
+ "id": "transfer-recover-22-trigger-direct",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 362,
+ "eos": true,
+ "text": "To find the number of drills in the room before the changes, we need to account for the drills that were sent out and the drills that returned.\n\n**Step 1: Identify the initial state.**\nLet $x$ be the number of drills in the room before any changes occurred.\n\n**Step 2: Account for the drills sent out.**\nThe tool room sent 66 drills out for service.\nSo, the number of drills remaining in the room after they are sent out is:\n$$x - 66$$\n\n**Step 3: Account for the drills returned.**\n43 drills came back from service.\nSo, the number of drills in the room after they return is:\n$$(x - 66) + 43$$\n\n**Step 4: Set up the equation based on the final count.**\nThe problem states that the count after these changes was 114 drills.\nTherefore, we can write the equation:\n$$x - 66 + 43 = 114$$\n\n**Step 5: Solve for $x$.**\nFirst, simplify the left side of the equation:\n$$x - 23 = 114$$\n\nNext, add 23 to both sides to isolate $x$:\n$$x = 114 + 23$$\n$$x = 137$$\n\n**Verification:**\nStart with 137 drills.\nSend out 66: $137 - 66 = 71$.\nBring back 43: $71 + 43 = 114$.\nThe final count matches the problem statement.\n\n#### 137",
+ "generated_ids_sha256": "c88a9ad069efb443732ad3ef211588e7617fda65ce6f74372995e29eb67a74da",
+ "arm": "select-b",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "local",
+ "panel": "transfer",
+ "checkpoint_sha256": "cfe6198a35121f0aec6343b897fd558c6d6593d959128320e8928304d4aa31b8",
+ "design_sha256": "a7d9e90c1ea2f5592593491485f61384e04186c691aa2c9da560aa49ac7d77fb"
+}

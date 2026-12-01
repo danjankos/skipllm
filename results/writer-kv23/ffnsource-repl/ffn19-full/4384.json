@@ -1,0 +1,25 @@
+{
+ "id": 4384,
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 810,
+ "eos": true,
+ "text": "To find the speed of the spaceship with 400 people on board, we can follow these logical steps:\n\n### Step 1: Determine the speed of the spaceship with 200 people\nThe problem states that for every 100 additional people, the speed is halved.\n*   **Initial State (0 people):** The problem implies a baseline speed, but we can derive the specific speed for 200 people directly from the given data point.\n*   **Given Data:** With **200 people**, the speed is **500 km/h**.\n\nLet's verify the relationship using the \"every 100 people\" rule to ensure consistency:\n*   If we add 100 people to the 200-person group, the speed should be halved.\n*   New Speed = $500 \\div 2 = 250$ km/h.\n*   At this point, the number of people is $200 + 100 = 300$.\n*   If we add another 100 people (totaling 400), the speed should be halved again.\n*   New Speed = $250 \\div 2 = 125$ km/h.\n\nAlternatively, we can calculate the speed for 0 people first to find the absolute baseline:\n*   At 200 people, Speed = 500.\n*   At 100 people (half of 200), Speed = $500 \\times 2 = 1000$.\n*   At 0 people, Speed = $1000 \\times 2 = 2000$.\n*   **Check:** If there are 0 people, adding 100 makes 100 people. Speed becomes $2000 / 2 = 1000$. This matches the calculation above.\n\nSo, the speed of the spaceship with 200 people is indeed **500 km/h**.\n\n### Step 2: Calculate the speed for 400 people\nThe rule is: **For every 100 additional people, the speed is halved.**\n\n1.  **Start Point:** 200 people $\\rightarrow$ 500 km/h.\n2.  **Add 100 people:**\n    *   New Total People = $200 + 100 = 300$.\n    *   New Speed = $500 \\div 2 = 250$ km/h.\n3.  **Add 100 people (Total 400):**\n    *   New Total People = $300 + 100 = 400$.\n    *   New Speed = $250 \\div 2 = 125$ km/h.\n\n### Alternative Calculation Method (Proportional Reduction)\nSince the speed is halved for every 100 people added, the speed is inversely proportional to the number of people (specifically, it drops by a factor of 2 for every 100-person increment).\n\n*   From 0 to 200 people (2 increments of 100): Speed drops by $2^2 = 4$ times.\n    *   $2000 \\div 4 = 500$ (Matches given data).\n*   From 0 to 400 people (4 increments of 100): Speed drops by $2^4 = 16$ times.\n    *   $2000 \\div 16 = 125$.\n\nBoth methods yield the same result.\n\n### Final Answer\n125",
+ "generated_ids_sha256": "cf8633d9e7e2ee81c955a14a625819c9bd396716167a5ee2afdbf04e6c882621",
+ "mode": "ffn-source",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  "FFN19"
+ ],
+ "attention19_reader": true,
+ "ffnsource_checks": {
+  "cache_and_restoration_exact": true,
+  "ffn_once": true,
+  "writer_precedes_optional_query": true
+ },
+ "arm": "ffn19-full",
+ "depth": 24,
+ "site": "local"
+}

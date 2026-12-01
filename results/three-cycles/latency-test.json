@@ -1,0 +1,783 @@
+{
+  "gpu": "AMD Instinct MI250X / MI250",
+  "seed": 92732,
+  "summary": {
+    "full35": {
+      "total_steps": 3196,
+      "total_seconds": 160.7081186400028,
+      "median_ms_per_token": 49.051175031808214,
+      "median_paired_question_speedup": 1.0
+    },
+    "fixed20": {
+      "total_steps": 10558,
+      "total_seconds": 342.5694310569961,
+      "median_ms_per_token": 31.405867782233088,
+      "median_paired_question_speedup": 0.4023009679077688
+    },
+    "selector7": {
+      "total_steps": 3213,
+      "total_seconds": 153.61187429701386,
+      "median_ms_per_token": 47.06315498070768,
+      "median_paired_question_speedup": 1.100362433356804
+    },
+    "periodic7": {
+      "total_steps": 3631,
+      "total_seconds": 175.0492570050119,
+      "median_ms_per_token": 46.82322173518858,
+      "median_paired_question_speedup": 1.039346274686716
+    },
+    "selector4": {
+      "total_steps": 4284,
+      "total_seconds": 177.05567544401856,
+      "median_ms_per_token": 40.172166033204746,
+      "median_paired_question_speedup": 0.9263630778146936
+    },
+    "periodic4": {
+      "total_steps": 5330,
+      "total_seconds": 222.0317168040201,
+      "median_ms_per_token": 40.152299686581244,
+      "median_paired_question_speedup": 1.0307901220823426
+    },
+    "confidence": {
+      "total_steps": 3210,
+      "total_seconds": 159.08330613900034,
+      "median_ms_per_token": 48.020875228768446,
+      "median_paired_question_speedup": 1.0215174923135715
+    }
+  },
+  "description": "Native prefill plus free greedy decode through EOS or 1024, B1, warm model, one 16-step warmup per arm",
+  "records": [
+    {
+      "id": 172,
+      "modes": {
+        "fixed20": {
+          "text": "Here is the step-by-step calculation:\n\n1. **Find Sally 32:**\n   Sally 32 is 8 years old.\n    Sally 32 is 8 years old + Sally Thirty Two = Sally Thirty Two\n    Sally Thirty Two is 8 years old + Sally Thirty Two = Sally Thirty Two\n    Sally Thirty Two is 8 years old + Sally Thirty Two = Sally Thirty Two\n    Sally Thirty Two is 8 years old + Sally Thirty Two = Sally Thirty Two\n    Sally Thirty Two is 8 years old + Sally Thirty Two = Sally Thirty Two\n    Sally Thirty Two is 8 years old + Sally Thirty Two = Sally Thirty Two\n    Sally Sally Thirty Two = Sally Thirty Two\n    Sally Thirty Two = Sally Thirty Two\n    Sally Thirty Two = Sally Thirty Two\n    Sally Thirty Two = Sally Thirty Two\n    Sally Thirty Two = Sally Thirty Two\n    Sally Thirty Two = Sally Thirty Two\n    Sally Thirty Two = Sally Thirty Two\n    Sally Thirty Two = Sally ...\n    Sally Thirty Two = Sally Thirty Two\n    Sally Thirty Two = Sally Thirty Two\n    Sally Thirty Two = Sally Thirty Two\n    Sally Thirty Two = Sally Thirty Two\n    Sally Thirty Two = Sally ...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n",
+          "response_id": "21cd925512d19d7a",
+          "steps": 1024,
+          "eos": false,
+          "total_seconds": 32.089835286999005,
+          "decode_ms_per_step": 31.28606432422032
+        },
+        "periodic4": {
+          "text": "Here is the step-by-step calculation to find the total age of the caboose:\n\n1. **Find Sally Thirty Two's age:**\n   Sally Thirtytwo is 8 years old.\n    Sally Thirty Two = 8 years\n\n2. **Find Granny Red's age:**\n    Granny Red is two times as old as Sally Four, and Sally Four is the same age as Sally Thirtytwo, so Sally Four is also 8 years old.\n   Granny Red = $8 \\text{ years} \\times 2 = 16$ years\n\n3. **Sally Two's age:**\n    Sally Two is three years older than Granny Red.\n    Sally Two = $16 \\text{ years} + 3 \\text{ years} = 19$ years\n\n4. **Sally Thirtytwo's age (4th age):\n    Sally Four is the same age as Sally Thirtytwo, so Sally Four is 8 years old.\n    Sally Four = 8 years\n\n5. **Total Age of the caboose:**\n   Total age = $ \\text{Total} \\text{ Age} = $ Sally Two + Granny Red + Sally Thirtytwo + Sally Four\n   Total age = $19 + 16 + 8 + 8$\n   Total age = $19 + 16 + 8 + $ 8\n   Total age = $33 + $ 8 + $ 8\n   Total age = $40 + $ 8\n   Total age = $48$ years\n\n####48",
+          "response_id": "b737c43f3d21331d",
+          "steps": 336,
+          "eos": true,
+          "total_seconds": 13.460002444990096,
+          "decode_ms_per_step": 39.90156731249174
+        },
+        "selector7": {
+          "text": "Here is the step-by-step calculation to find the age of each bird and the total age.\n\n1. **Find the age of Sally Thirty Two:**\n   Sally Thirtytwo is 8 years old.\n\n2. **Find the age of Sally Four:**\n   Sally Four is the same age as Sally Thirtytwo.\n   Sally Thirtytwo = 8 years.\n   Therefore, Sally Four = 8 years.\n\n3. **Find the age of Granny Red:**\n   Granny Red is two times as old as Sally Four.\n   Granny Red = $2 \\times \\text{ Sally Four} = 2 \\times 8 = 16$ years.\n\n4. **Find the age of Sally Two:**\n   Sally Two is three years older than Granny Red.\n   Sally Two = Granny Red + 3 = $16 + 3 = 19$ years.\n\n5. **Calculate the total age:**\n   The ages are:\n   * Sally Two: 19 years\n   * Granny Red: 16 years\n   * Sally Four: 8 years\n   * Sally Thirtytwo: 8 years\n\n   Total Age = $19 + 16 + 8 + 8 = 51$ years.\n\n####51",
+          "response_id": "b0776e647fb446de",
+          "steps": 275,
+          "eos": true,
+          "total_seconds": 13.008585251009208,
+          "decode_ms_per_step": 47.11988469093657
+        },
+        "selector4": {
+          "text": "Here is the step-by-step calculation to find the total age of the caboose birds:\n\n1. **Find the age of Granny Red:**\n   Sally Four is 8 years old (since Sally Thirty Two is 8 years old and Sally Four is 8 years old).\n   Granny Red is two times as old as Sally Four: $2 \\text{ years} \\times 8 \\text{ years} = 16 \\text{ years}$\n\n2. **Find the age of Sally Two:**\n   Sally Two is three years older than Granny Red: $16 \\text{ years} + 3 \\text{ years} = 19 \\text{ years}$\n\n3. **Find the age of Sally Four:**\n   Sally Four is the same age as Sally Thirty Two: $8 \\text{ years} \\times 2 = 16 \\text{ years}$ (Wait, the problem states Sally Thirty Two is 8 years old, and Sally Four is the same age as Sally Thirty Two. Let Sally Four = Sally Thirty Two = 8 years old).\n\n   *Revisarying the age of Sally Four based on the age of Sally Thirty Two:*\n   Sally Thirty Two is 8 years old.\n   Sally Four is the same age as Sally Thirty Two: $8 \\text{ years} = 8 \\text{ years}$.\n\n4. **Find the age of Sally Thirty Two:**\n   Given: Sally Thirty Two is 8 years old.\n\n5. **Calculate the total age:**\n   *Sally Two:* 19 years\n    Granny Red: 16 years\n   Sally Four: 8 years\n   Sally Thirty Two: 8 years\n\n   Total Age: $16 + 19 + 16 + 8 = 59$ years\n\n####59",
+          "response_id": "5743af3263b724dd",
+          "steps": 390,
+          "eos": true,
+          "total_seconds": 15.775665213004686,
+          "decode_ms_per_step": 40.31729866412486
+        },
+        "full35": {
+          "text": "Here is the step-by-step calculation to find the age of each bird and the total age.\n\n1. **Find the age of Sally Thirtytwo:**\n   Sally Thirtytwo is 8 years old.\n\n2. **Find the age of Sally Four:**\n   Sally Four is the same age as Sally Thirtytwo.\n   Sally Four = 8 years old.\n\n3. **Find the age of Granny Red:**\n   Granny Red is two times as old as Sally Four.\n   Granny Red = $2 \\times 8 = 16$ years old.\n\n4. **Find the age of Sally Two:**\n   Sally Two is three years older than Granny Red.\n   Sally Two = $16 + 3 = 19$ years old.\n\n5. **Calculate the total age:**\n   The four birds are Sally Two, Granny Red, Sally Four, and Sally Thirtytwo.\n   Total Age = (Sally Two) + (Granny Red) + (Sally Four) + (Sally Thirtytwo)\n   Total Age = $19 + 16 + 8 + 8$\n   Total Age = $35 + 16$\n   Total Age = $51$\n\n####51",
+          "response_id": "903825ac5930fac3",
+          "steps": 266,
+          "eos": true,
+          "total_seconds": 14.018722170003457,
+          "decode_ms_per_step": 52.49488784586293
+        },
+        "periodic7": {
+          "text": "Here is the step-by-step calculation to find the total age of the four birds:\n\n1. **Find the age of Sally Granny Red:**\n   We are given: Sally Thirtytwo is 8 years old.\n   We are told: Granny Red is two times as old as Sally Four.\n   We are told: Sally Four is the same age as Sally Thirtytwo.\n   Therefore, Sally Four = 8 years old.\n   Granny Red = $2 \\times \\text{Sally Four} = 2 \\times 8 = 16$ years old.\n\n2. **Find the age of Sally Granny Red:**\n   We are told: Sally Two is three years older than Granny Red.\n   Sally Two = $16 + 3 = 19$ years old.\n\n3. **Determine the ages of the four birds:**\n   * Sally Two: $19$\n   * Granny Red: $16$\n   * Sally Four: $8$\n   * Sally Thirtytwo: $8$\n\n4. **Calculate the total age:**\n   Total Age = Sally Two + Granny Red + Sally Four + Sally Thirtytwo\n   Total Age = $19 + 16 + 8 + 8$\n   Total Age = $35 + 8 + 8$\n   Total age = $43 + 8$\n   Total age = $55$\n\n####55",
+          "response_id": "de5ac1d1f94f1f2d",
+          "steps": 307,
+          "eos": true,
+          "total_seconds": 15.941187493008329,
+          "decode_ms_per_step": 51.740628055379126
+        },
+        "confidence": {
+          "text": "Here is the step-by-step calculation to find the age of each bird and the total age.\n\n1. **Find the age of Sally Thirtytwo:**\n   Sally Thirtytwo is 8 years old.\n\n2. **Find the age of Sally Four:**\n   Sally Four is the same age as Sally Thirtytwo.\n   Sally Four = 8 years old.\n\n3. **Find the age of Granny Red:**\n   Granny Red is two times as old as Sally Four.\n   Granny Red = $2 \\times 8 = 16$ years old.\n\n4. **Find the age of Sally Two:**\n   Sally Two is three years older than Granny Red.\n   Sally Two = $16 + 3 = 19$ years old.\n\n5. **Calculate the total age:**\n   The four birds are Sally Two, Granny Red, Sally Four, and Sally Thirtytwo.\n   Total Age = (Sally Two) + (Granny Red) + (Sally Four) + (Sally Thirtytwo)\n   Total Age = $19 + 16 + 8 + 8$\n   Total Age = $35 + 16$\n   Total Age = $51$\n\n####51",
+          "response_id": "903825ac5930fac3",
+          "steps": 266,
+          "eos": true,
+          "total_seconds": 13.967740769992815,
+          "decode_ms_per_step": 52.2963844586113
+        }
+      }
+    },
+    {
+      "id": 78,
+      "modes": {
+        "periodic7": {
+          "text": "Here's the breakdown of the costs for buying 18 flowers at each option:\n\n**Option 1: Packages of 3 for \\$2.50 each**\nTo buy 18 flowers, Vincent needs $18 \\text{ flowers} / 3 \\text{ flowers/package} = 6$ packages.\nCost for Option 1: $6 \\text{ packages} \\times \\$2.50/\\text{package} = \\$7.50$\n\n**Option 2: Packages of 2 for $1.00 each**\nTo buy 18 flowers, Vincent needs $18 \\text{ flowers} / 2 \\text{ flowers/package} = 9$ packages.\nCost for Option 2: $9 \\text{ packages} \\times \\$1.00/\\text{package} = \\$9.00$\n\n**Comparison and Savings:**\nThe better price is Option 1, costing \\$7.50.\nSavings = Cost of Option 2 - Cost of Option 1\nSavings = $\\$9.00 - \\$7.50 = \\$1.50$\n\n####1.50",
+          "response_id": "29fc5b7d246aaae6",
+          "steps": 252,
+          "eos": true,
+          "total_seconds": 13.139085987000726,
+          "decode_ms_per_step": 51.90904944446095
+        },
+        "periodic4": {
+          "text": "Here's the calculation to find the better price of buying 18 flowers:\n\n1. **Option of buying flowers in packages of 3: **\n   * To buy 18 flowers, we need 18 / 3 = 6 packages.\n   * Total cost of packages of 3: $2.50 per package * 6 packages = $15.00\n   * Total cost for 18 flowers: $15.00\n\n2. **Option of buying flowers in package of 2: **\n   * To buy 18 flowers, we need 18 / 2 = 9 packages.\n   * Total cost of packages of 2: $10.00 per package * 9 packages = $10.00\n   * Total cost of 18 flowers: $10.00\n\n3. **Option of buying flowers in packages of 2 (18 - 16 = 2 remaining flowers):\n   * If the price of 2 flowers is $1, the cost of 2 flowers is $1.00.\n   * The remaining flowers (2) are bought at the price of 2 flowers for 1.\n   * Total cost of 18 flowers: $10.00\n\n4. **Option of buying flowers in packages of 1 (18 - 18 = 18 - not 2-packs of 18 - this means we need to buy 18 - 16 = 1 more flowers, so we need to buy one more package of 1 or one more more package of 2).\n   * Since the only two options of packaging of 2 are 2-for-1, we need 18 - 16 = 1 more more flowers. If the only two options of packaging of 2 are 2-for-1, we need 18 - 16 = 1 more more flowers.\n   * Total cost of 18 flowers using the 2-pack option: 16 - 2 = 8 more flowers. 16 - 2 = 8 more flowers. 8 / 2 = 8 packages. $1 * 8 = $10.00.\n   * Wait, 18 - 16 = 1.\n   * To buy 18 flowers using the 2-pack option: 18 - 16 = 1 flower. We need to buy one more package of 1 (1 flower). Since the deal is \" 2-for-1, $1\", the cost of 1 flower is not $1.\n   * If we bought 17 flowers: 8 - 1 = 7 more flowers. 17 - 16 = 1 flower.\n   * The most efficient way to get 18 flowers is to buy 16 - 2 = 16 flowers. 16 - 2 = 16 flowers. 16 - 2 = 16 flowers. 16 - 2 = 16 flowers. 16 - 2 = 16 flowers. 16 - 2 = 16 flowers. 16 - 2 = 16 flowers. 16 - 2 = 16 flowers. 16 - 2 = 16 flowers. 16 - 2 = 16 flowers. 16 - 2 = 16 flowers. 16 - 2 = 16 flowers. 16 - 2 = 16 flowers. 16 - 2 = 16 flowers. 16 - 2 = 16 flowers. 16 - 2 = 16 flowers. 16 - 2 = 16 flowers. 16 - 2 = 16 flowers. 16 - 2 = 16 flowers. 16 - 2 = 16 flowers. 16 - 2 = 16 flowers. 16 - 2 = 16 flowers. 16 - 2 = 16 flowers. 16 - 2 = 16 flowers. 16 - 2 = 16 flowers. 16 - 2 = 16 flowers. 16 - 2 = 16 flowers. 16 - 2 = 16 flowers. 16 - 16 = 16 flowers.\n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   ",
+          "response_id": "343f0d68b8363881",
+          "steps": 1024,
+          "eos": false,
+          "total_seconds": 46.545255378005095,
+          "decode_ms_per_step": 45.398187112297705
+        },
+        "selector7": {
+          "text": "Here's the breakdown of the calculation:\n\n**Option 1: the package of 3**\nTo buy 18 flowers, Vincent needs 18 / 3 = 6 packages.\nCost: $2.50 per package * 6 packages = $15.00\n\n**Option 2: the package of 2**\nTo buy 18 flowers, Vincent needs 18 / 2 = 9 packages.\nCost: $1.00 per package * 9 packages = $9.00\n\n**Savings**\nSavings = Cost (Option 1) - Cost (Option 2)\nSavings = $15.00 - $9.00 = $6.00\n\n####6.00",
+          "response_id": "80331879b646b3be",
+          "steps": 164,
+          "eos": true,
+          "total_seconds": 8.649804366010358,
+          "decode_ms_per_step": 52.386851853686785
+        },
+        "selector4": {
+          "text": "Here is the step-by-step calculation:\n\n**Option 1: Buying in packages of 3 for $2.50**\nTo buy 18 flowers, Vincent can buy $18 \\ /$ $2 = 9$ packages of $3$ flowers.\nThe total cost of 9 packages is $9 \\ \\times \\$2.50 = \\$22.50$.\n\n**Option 2: Buying in packages of 2 for $1.00**\nTo buy 18 flowers, Vincent can buy $18 \\ / 2 = 9$ packages of $2$ flowers.\nThe total cost of $9$ packages is $9 \\ \\times \\$1.00 = \\$9.00$.\n\n**Determine the better price for 18 flowers:**\nComparing the costs:\nOption 1 is $22.50.\nOption 2 is $9.00.\nThe better price is $9.00.\n\n**Calculate the savings:**\nSavings = $9.00 - $22.50$ (Wait, $9.00$ is cheaper than $9.00$ is $9.00$ is cheaper than $9.00$ is $9.00$ is $9.00$ is $9.00$ and $22.50$ is more expensive.\nSo, the savings is the $9.00$ price minus the $22.50$ price.\n$22.50 - 9.00 = $13.50$.\n\n####13.50",
+          "response_id": "fa4af4cca9b19e4f",
+          "steps": 355,
+          "eos": true,
+          "total_seconds": 15.945226315001491,
+          "decode_ms_per_step": 44.75302578874005
+        },
+        "confidence": {
+          "text": "Here's the breakdown of the costs for buying 18 flowers at each option:\n\n**Option 1: Packages of 3 for \\$2.50**\nTo buy 18 flowers, Vincent needs $18 \\div 3 = 6$ packages.\nCost = $6 \\times \\$2.50 = \\$15.00$\n\n**Option 2. Packages of 2 for \\$1.00**\nTo buy 18 flowers, Vincent needs $18 \\div 2 = 9$ packages.\nCost = $9 \\times \\$1.00 = \\$9.00$\n\n**Comparison and Savings:**\nThe better price is Option 2, costing \\$9.00.\nSavings = Cost of Option 1 - Cost of Option 2\nSavings = $\\$15.00 - \\$9.00 = \\$6.00$\n\n####6.00",
+          "response_id": "195f4fac3d6b8bb8",
+          "steps": 202,
+          "eos": true,
+          "total_seconds": 10.699239835012122,
+          "decode_ms_per_step": 52.68000803471746
+        },
+        "fixed20": {
+          "text": "Here is the calculation:\n\n1. **Calculate the total number of flowers in the package of 3:**\n    $3 \\text{ flowers} \\times 2 \\text{ packages/package} = 4 \\text{ flowers in the package of 3.\n    $4 \\text{ flowers} \\times 3 \\text{ packages/package = 4 flowers per package.\n    $4 \\ \\text{ packages/package = 4 packages.\n    $4 \\ \\text{ packages/package = 4 packages.\n    $4 \\ \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext \\texttexttexttext",
+          "response_id": "0b89a55e3a2a3150",
+          "steps": 1024,
+          "eos": false,
+          "total_seconds": 36.22723402400152,
+          "decode_ms_per_step": 35.32125261328645
+        },
+        "full35": {
+          "text": "Here's the breakdown of the costs for buying 18 flowers at each option:\n\n**Option 1: Packages of 3 for \\$2.50**\nTo buy 18 flowers, Vincent needs $18 \\div 3 = 6$ packages.\nCost = $6 \\times \\$2.50 = \\$15.00$\n\n**Option 2: Packages of 2 for \\$1.00**\nTo buy 18 flowers, Vincent needs $18 \\div 2 = 9$ packages.\nCost = $9 \\times \\$1.00 = \\$9.00$\n\n**Savings Calculation**\nSavings = Cost of Option 1 - Cost of Option 2\nSavings = $\\$15.00 - \\$9.00 = \\$6.00$\n\n####6.00",
+          "response_id": "3f09ae9996a94c06",
+          "steps": 185,
+          "eos": true,
+          "total_seconds": 10.079669988001115,
+          "decode_ms_per_step": 54.16522284865857
+        }
+      }
+    },
+    {
+      "id": 305,
+      "modes": {
+        "confidence": {
+          "text": "Here's the calculation:\n\n1. **Calculate the percentage of people John beat:** $20 \\text{ people} \\times 80\\% = 20 \\times 0.80 = 16 \\text{ people}$\n2. **Calculate the number of people he lost to:** $20 \\text{ total people} - 16 \\text{ people beaten} = 4 \\text{ people}$\n\n####4",
+          "response_id": "87397a0f4c7733b6",
+          "steps": 96,
+          "eos": true,
+          "total_seconds": 5.213079167995602,
+          "decode_ms_per_step": 53.68347741659818
+        },
+        "periodic7": {
+          "text": "Here's the calculation:\n\n1. **Calculate the percentage of people he lost to:** If he beats 80%, he lost to $100\\% - 80\\% = 20\\%$.\n2. **Calculate the number of people he lost to:** Find 20% of the 20 people he wrestled.\n   $0.20 \\times 20 = 4$\n\n####4",
+          "response_id": "c2d6f7456ea7fa63",
+          "steps": 92,
+          "eos": true,
+          "total_seconds": 4.815973760007182,
+          "decode_ms_per_step": 51.72736364139659
+        },
+        "selector4": {
+          "text": "Here is the calculation:\n\n1. **Calculate the percentage of people he lost to:** If he beats 80% of the people, he lost to $100\\% - 80\\% = 20\\%$ of the people.\n2. **Calculate the number of people he lost to:** Multiply the total number of people by the percentage he lost to (the number of people he lost to is $20\\%$ of 20 people.\n2. **Calculation:** $20 \\times 20\\% = 20 \\times 0.20 = 4 people$\n\n####4",
+          "response_id": "cb665a992befa962",
+          "steps": 130,
+          "eos": true,
+          "total_seconds": 5.840636961002019,
+          "decode_ms_per_step": 44.493207923145604
+        },
+        "periodic4": {
+          "text": "Here is the calculation:\n\n1. **Calculate the total number of people who lost to John: **\n   Total people who lost = $20 \\times 80\\%$\n   Total people who lost = $20 \\times 0.80$\n   Total people who lost = $16$\n\n2. **Calculate the total number of people lost to John:**\n   Total people lost = $20 - 16$\n   Total people lost = $4$\n\n####4",
+          "response_id": "e1c5b6e0757e8840",
+          "steps": 108,
+          "eos": true,
+          "total_seconds": 4.8384805859968765,
+          "decode_ms_per_step": 44.25711134253005
+        },
+        "fixed20": {
+          "text": "Here is the calculation:\n\n1. **Calculate the total number of people who lost to John:\n    * John beats 80% of the people.\n    * Total number of people who lost to John = $0.80 \\times 20$\n    * John lost to $20 \\times 0.80 = 16 people.\n    * John lost to $16 people.\n    * **John lost to $16 people.\n    * **John lost to $16 people.\n    ** John lost to $16 people.\n    ** John lost to $16 people.\n    ** John lost to $16 people.\n    ** John lost to $16 people.\n    ** John lost to $16 people.\n    ** John lost to $16 people.\n    ** John lost to $16 people.\n    ** John lost to $16 people.\n    ** John lost to $16 people.\n    ** John lost to $16 people.\n    ** John lost to $16 people.\n    ** John lost to $16 people.\n    ** John lost to $16 people.\n    ** John lost to $16 people.\n    ** John lost to $16 people.\n    ** John lost to $16 people.\n    ** John lost to $16 people.\n    ** John lost to $16 people.\n    ** John lost to $16 people.\n    ** John lost to $16 people.\n    ** John lost to $16 people.\n    ** John lost to $16 people.\n    ** John lost to $60 people.\n    ** John lost to $16 people.\n    ** John lost to $16 people.\n    ** John lost to $16 people.\n    ** John lost to $16 people.\n    ** John lost to $16 people.\n    ** John lost to $16 people.\n    ** John lost to $16 people.\n    ** John lost to $16 people.\n    ** John lost to $16 people.\n    ** John lost to $16 people.\n    ** John lost to $16 people.\n    ** John lost to $16 people.\n    ** John lost to $16 people.\n    ** John lost to $16 people.\n    ** John lost to $16 people.\n    ** John lost to $16 people.\n    ** John lost to $16 people.\n    ** John lost to $16 people.\n    ** John lost to $16 people.\n    ** John lost to $16 people.\n    ** John lost to $16 people.\n    ** John lost to $16 people.\n    ** John lost to $16 people.\n    ** John lost to $16 people.\n    ** John lost to $16 people.\n    ** John lost to $16 people.\n    ** John lost to $16 people.\n    ** John lost to $16 people.\n    ** John lost to $16 people.\n    ** John lost to $16 people.\n    ** John lost to $16 people.\n    ** John lost to $16 people.\n    ** John lost to $16 people.\n    ** John lost to $16 people.\n    ** John lost to $16 people.\n    ** John lost to $16 people.\n    ** John lost to $16 people.\n    ** John lost to $16 people.\n    ** John lost to $16 people.\n    ** John lost to $16 people.\n    ** John lost to $16 people.\n    ** John lost to $16 people.\n    ** John lost to $16 people.\n    ** John lost to $16 people.\n    ** John lost to $16 people.\n    ** John lost to $16 people.\n    ** John lost to $16 people.\n    ** John lost to $16 people.\n    ** John lost to $16 people.\n    ** John lost to $16 people.\n    ** John lost to $16 people.\n    ** John lost to $16 people.\n    ** John lost to $16 people.\n    ** John lost to $16 people.\n    ** John lost to $16 people.\n    ** John lost to $16 people.\n    ** John lost to $16 people.\n    ** John lost to $16 people.\n    ** John lost to $16 people.\n    ** John lost to $16",
+          "response_id": "0b791687f624480d",
+          "steps": 1024,
+          "eos": false,
+          "total_seconds": 35.908424089997425,
+          "decode_ms_per_step": 35.01140832617011
+        },
+        "selector7": {
+          "text": "Here's the calculation:\n\n1. **Calculate the percentage of people he lost to:** If he beats 80%, he lost to $100\\% - 80\\% = 20\\%$.\n2. **Calculate the number of people he lost to:** Find 20% of the 20 people he wrestled.\n   $0.20 \\times 20 = 4$\n\n####4",
+          "response_id": "c2d6f7456ea7fa63",
+          "steps": 92,
+          "eos": true,
+          "total_seconds": 4.82507148500008,
+          "decode_ms_per_step": 51.81906714136383
+        },
+        "full35": {
+          "text": "Here's the calculation:\n\n1. **Calculate the percentage of people John beat:** $20 \\text{ people} \\times 80\\% = 20 \\times 0.80 = 16 \\text{ people}$\n2. **Calculate the number of people he lost to:** $20 \\text{ total people} - 16 \\text{ people beaten} = 4 \\text{ people}$\n\n####4",
+          "response_id": "87397a0f4c7733b6",
+          "steps": 96,
+          "eos": true,
+          "total_seconds": 5.2041737269901205,
+          "decode_ms_per_step": 53.62243489571483
+        }
+      }
+    },
+    {
+      "id": 448,
+      "modes": {
+        "periodic4": {
+          "text": "Here is the step-by-step calculation of the salesman's profit:\n\n1.  **Calculate the cost of the sneakers:**\n    $\\$576 \\text{ (cost)}$\n    $\\$576 \\text{ (cost)}$\n\n2.  **Calculate the revenue of the sale on Monday:**\n    $\\$20 \\text{ (price)}$ $\\times 17 \\text{ ( revenue)}$ = $\\$850$\n    $\\$20 \\text{ revenue} \\times 17 = \\$340$\n\n3.  **Calculate the total number of sneakers sold:**\n    Total sneakers = 48 sneakers\n    Sneman sold = 17 sneakers\n    Sneman remaining = $48 \\text{ - 17} = 31$ sneakers\n    Total sold from the remaining batch = 31 sneakers\n\n4.  **Calculate the revenue from the remaining sales:**\n    Remaining sneakers sold for $25 each = $31 \\times \\$25$\n    $31 \\text{} \\times 25 = \\$775$\n\n5.  **Calculate the total revenue:**\n    Total revenue = Revenue of Monday sale + revenue from the rest of the week\n    Total revenue = $340 \\text{ ( revenue)} + \\$775 \\text{ ( revenue)} = \\$1115$\n\n6.  **Calculate the profit:**\n    Profit = Total revenue - Cost\n    Profit = $\\$1115 \\text{ - Cost of the case of 48 sneakers}$\n    Profit = $1115 - $576$\n    Profit = $\\$1029$\n\n####1029",
+          "response_id": "ed68762c6f9f28b5",
+          "steps": 368,
+          "eos": true,
+          "total_seconds": 16.289715094986605,
+          "decode_ms_per_step": 44.10908433965233
+        },
+        "periodic7": {
+          "text": "Here is the step-by-step calculation of the salesman's profit:\n\n1.  **Calculate the cost of the sneakers:**\n    The salesman bought 48 sneakers for $\\$576$.\n    Cost per sneaker = $\\$576 / 48 = \\$12$ per sneaker.\n\n2.  **Calculate the cost of the sneakers sold on Monday:**\n    He sold 17 sneakers for $\\$20$ each.\n    Revenue from Monday sales = $17 \\times \\$20 = \\$850$.\n    *Wait, this revenue is higher than the cost of those 17 sneakers ($12 \\times 17 = \\$174$). We need to calculate the total revenue and total cost.*\n\n2.  **Calculate the revenue from the remaining sales:**\n    Number of sneakers remaining = $48 - 17 = 31$ sneakers.\n    These were sold to the department store for $\\$25$ each.\n    Revenue from remaining sales = $31 \\times \\$25 = \\$775$.\n\n3.  **Calculate the total revenue:**\n    Total Revenue = Revenue from Monday sales + Revenue from remaining sales\n    Total Revenue = $\\$850 + \\$775 = \\$1625$.\n\n4.  **Calculate the profit:**\n    Profit = Cost of goods - Total Cost (Wait, the question asks for *profit*, if the selling price is higher than the cost, the profit is the difference between the total revenue and the total cost).\n    Total Cost = $\\$576$.\n    Profit = Total Revenue + Cost of goods - Total Cost ()\n    Profit = Total Revenue - Cost of goods\n    Profit = $\\$1625 - \\$576 = \\$1049$.\n\n####1049",
+          "response_id": "b8feaa68ba7e13c6",
+          "steps": 391,
+          "eos": true,
+          "total_seconds": 20.142769247002434,
+          "decode_ms_per_step": 51.372010503848536
+        },
+        "selector7": {
+          "text": "Here is the step-by-step calculation of the salesman's profit:\n\n1.  **Calculate the total cost:**\n    The salesman bought a case of 48 sneakers for $\\$576$.\n    Cost per sneaker = $\\$576 / 48 = \\$12$\n\n2.  **Calculate the revenue from the flash sale (Monday):**\n    He sold 17 sneakers for $\\$20$ each.\n    Revenue from Monday sales = $17 \\times \\$20 = \\$340$\n\n3.  **Calculate the number of remaining sneakers:**\n    Total sneakers - Sneakers sold on Monday = $48 - 17 = 31$ sneakers\n\n4.  **Calculate the revenue from the remaining sales:**\n    The remaining 31 sneakers were sold for $\\$25$ each.\n    Revenue from remaining sales = $31 \\times \\$25 = \\$775$\n\n5.  **Calculate the total revenue:**\n    Total Revenue = Revenue from Monday + Revenue from remaining sales\n    Total Revenue = $\\$340 + \\$775 = \\$1115$\n\n6.  **Calculate the profit:**\n    Profit = Total Revenue - Total Cost\n    Profit = $\\$1115 - \\$576 = \\$539$\n\n####539",
+          "response_id": "6a5620d1a10d722f",
+          "steps": 289,
+          "eos": true,
+          "total_seconds": 14.929275159011013,
+          "decode_ms_per_step": 51.461912394512545
+        },
+        "fixed20": {
+          "text": "Here is the calculation:\n\n1. **Calculate the total number of sneakers sold:**\n   The sales of the department store is 17 sneakers (17 * 25)\n   The total number of sneakers sold is 48 - 17 = 35\n   The total number of sneakers sold is 48 - 35 = 25\n   The total number of sneakers sold is 48 - 25 = 20\n   The sales of the department store is 20 - 25 = 20\n   The sales of the department store is 20 - 20 = 20\n   \nThe salesman's profit is the sales of the department store and the sales of the sales on Monday.\nThe sales of the department store is 20 - 20 = 20\nThe sales of the department store is 20 - 20 = \nThe sales of the sales on Monday is \n \nThe sales of the department store is \n \nThe sales of the sales on Monday is \n \nThe sales of the department store is \n \nThe sales of the sales on week week is \n \nThe sales of the department store is \n \nThe sales of the sales on Monday is \n \nThe sales of the sales on week week is \n \nThe sales of the sales on week week is \n \nThe sales of the sales on week week is \n \nThe sales of the sales on week week is \n \nThe sales of the sales on week week is \n \nThe sales of the sales on week week is \n \nThe sales of the sales on week week is \n \nThe sales of the sales on week week is \n \nThe sales of the sales on week week is \n \nThe sales of the sales on week week is \n \nThe sales of the sales on week week is \n \nThe sales of the sales on week week is \n \nThe sales of the sales on week week is \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+          "response_id": "81c10f9c78ed52d5",
+          "steps": 1024,
+          "eos": false,
+          "total_seconds": 36.05428905399458,
+          "decode_ms_per_step": 35.154763139644274
+        },
+        "selector4": {
+          "text": "Here is the step-by-step calculation:\n\n1.  **Calculate the cost per sneaker:**\n    Cost per sneaker = Total cost and $576 / 48 sneakers = $12 per sneaker.\n2.  **Calculate the revenue from the flash sale (Monday):**\n    Revenue from flash sale = $20/sneaker * 17 sneakers = $340.\n3.  **Calculate the number of remaining sneakers:**\n    Remaining sneakers = $48 - 17 = 35 sneakers.\n4.  **Calculate the revenue from the remaining sales:**\n    Revenue from remaining sales = $25/Sneaker * 35 sneakers = $875.\n5.  **Calculate the total revenue:**\n    Total revenue = Revenue from flash sale + Revenue from remaining sales = $340 + $875 = $1215.\n5.  **Calculate the profit:**\n    Profit = Total revenue - Total cost (Cost per sneaker * Total number of sneakers)\n    Total cost = $576\n    Profit = $1215 - $1215 (Wait, this calculation is a total of $1215 revenue, and the cost was $576. Profit = $1215 - $576)\n    Profit = $1215 - $576 = $639.\n\nAlternatively, calculate the cost per sneaker and profit per sneaker:\nProfit = (Revenue from 17) + (Revenue from 35) = $340 + $875 = $1215 (Total Revenue)\nProfit = $1215 - $576 (Total Cost)\nProfit = $639\n\n####639",
+          "response_id": "6c72eb581e216ddd",
+          "steps": 385,
+          "eos": true,
+          "total_seconds": 17.2784645990032,
+          "decode_ms_per_step": 44.72519286493196
+        },
+        "confidence": {
+          "text": "Here is the step-by-step calculation of the salesman's profit:\n\n1.  **Calculate the cost per sneaker:**\n    The salesman bought 48 sneakers for $\\$576$.\n    Cost per sneaker = Total Cost / Number of sneakers\n    Cost per sneaker = $\\$576 / 48 = \\$12$\n\n2.  **Calculate the revenue from the flash sale (Monday):**\n    He sold 17 sneakers for $\\$20$ each.\n    Revenue from Monday = $17 \\times \\$20 = \\$340$\n\n3.  **Calculate the number of remaining sneakers:**\n    Remaining sneakers = Total sneakers - Sneakers sold on Monday\n    Remaining sneakers = $48 - 17 = \\$31$\n\n4.  **Calculate the revenue from the remaining sales:**\n    The rest (31 sneakers) were sold for $\\$25$ each.\n    Revenue from remaining sales = $31 \\times \\$25 = \\$775$\n\n5.  **Calculate the total revenue:**\n    Total Revenue = Revenue from Monday + Revenue from remaining sales\n    Total Revenue = $\\$340 + \\$775 = \\$1115$\n\n6.  **Calculate the total profit:**\n    Profit = Total Revenue - Total Cost\n    Profit = $\\$1115 - \\$576 = \\$539$\n\n####539",
+          "response_id": "9a1f20c6927bb897",
+          "steps": 306,
+          "eos": true,
+          "total_seconds": 15.892188821992022,
+          "decode_ms_per_step": 51.749919535949054
+        },
+        "full35": {
+          "text": "Here is the step-by-step calculation of the salesman's profit:\n\n1.  **Calculate the cost per sneaker:**\n    The salesman bought 48 sneakers for $\\$576$.\n    Cost per sneaker = Total Cost / Number of sneakers\n    Cost per sneaker = $\\$576 / 48 = \\$12$\n\n2.  **Calculate the revenue from the flash sale (Monday):**\n    He sold 17 sneakers for $\\$20$ each.\n    Revenue from Monday = $17 \\times \\$20 = \\$340$\n\n3.  **Calculate the number of remaining sneakers:**\n    Remaining sneakers = Total sneakers - Sneakers sold on Monday\n    Remaining sneakers = $48 - 17 = 31$\n\n4.  **Calculate the revenue from the remaining sales:**\n    The remaining 31 sneakers were sold for $\\$25$ each.\n    Revenue from remaining sales = $31 \\times \\$25 = \\$775$\n\n5.  **Calculate the total revenue:**\n    Total Revenue = Revenue from Monday + Revenue from remaining sales\n    Total Revenue = $\\$340 + \\$775 = \\$1115$\n\n6.  **Calculate the profit:**\n    Profit = Total Revenue - Total Cost\n    Profit = $\\$1115 - \\$576 = \\$539$\n\n####539",
+          "response_id": "0d4f8943a89a365e",
+          "steps": 304,
+          "eos": true,
+          "total_seconds": 16.616659677005373,
+          "decode_ms_per_step": 54.47386102629312
+        }
+      }
+    },
+    {
+      "id": 1140,
+      "modes": {
+        "periodic4": {
+          "text": "Here is the step-by-step calculation:\n\n1. **Calculate how many scoops of mashed potatoes Gomer ate:**\n   Gomer ate 5 less than 23 scoops of mashed potatoes.\n   Gomer ate = 23 - 5 = 18 scoops.\n\n2. **Calculate the total number of potatoes Gomer ate:**\n   The problem stated that Gomer ate 18 - 3 scoops of mashed potatoes (1 less than 3 scoops).\n   Potatoes eaten = 18 - 3 = 15 potatoes.\n\n####15",
+          "response_id": "3fb0934b1358f072",
+          "steps": 124,
+          "eos": true,
+          "total_seconds": 5.5713402750116074,
+          "decode_ms_per_step": 44.45552731457639
+        },
+        "confidence": {
+          "text": "Here is the step-by-step calculation:\n\n1. **Find the number of scoops Gomer ate:**\n   Gomer ate 5 less than 23 scoops of mashed potatoes.\n   $23 - 5 = 18$ scoops.\n\n2. **Analyze the second piece of information (This information is extra and not needed to answer the question about Gomer):**\n   The problem states: \"If it takes 3 less than 6 potatoes to make 1 less than 3 scoops of mashed potatoes...\"\n   *   \"1 less than 3 scoops\" is $3 - 1 = 2$ scoops.\n   *   \"3 less than 6 potatoes\" is $6 - 3 = 3$ potatoes.\n   *   This statement means 3 potatoes make 2 scoops. This information is irrelevant to how many potatoes Gomer ate.\n\n3. **Determine the final answer:**\n   The question asks how many potatoes Gomer ate. The first sentence directly provides this information in terms of scoops, but the question asks for the number of *potatoes* Gomer ate. Assuming the question intends to ask how many *scoops* Gomer ate (since the first sentence is about scoops), the answer is 18. If the question implies that the number of scoops is equal to the number of potatoes eaten, then Gomer ate 18 potatoes.\n\nBased on the phrasing \"Gomer ate 5 less than 23 scoops of mashed potatoes,\" the quantity mentioned is scoops. We will assume the question is asking for the number of scoops.\n\nCalculation: $23 - 5 = 18$\n\n####18",
+          "response_id": "35d7e77fa2a121b7",
+          "steps": 353,
+          "eos": true,
+          "total_seconds": 19.06132426401018,
+          "decode_ms_per_step": 53.83666995470049
+        },
+        "selector4": {
+          "text": "Here is the step-by-step calculation:\n\n1. **Calculate the number of scoops Gomer ate:**\n   Gomer ate 23 - 5 = 18 scoops of mashed potatoes.\n\n2. **Determine the relationship between the mashed potatoes and the potatoes needed for the mashed potatoes:\n   The problem states: \"M mashed potatoes\" is 3 less than 6 potatoes.\n   The mashed potatoes Gomer ate is 18 - 3 = 15 potatoes (This interpretation seems to fit the problem. Let's re-\uc148.\n   The problem states: \"M mashed potatoes\" is 1 less than 3 scoops.\n   The mashed potatoes Gomer ate is 15 scoops.\n\n3. **Re calculation: Focus on the direct relationship:\n   Gomer ate 5 less than 23 scoops: $23 - 5 = 18$ scoops.\n\n4. **Calculate the number of potatoes needed based on the mashed potatoes:**\n   The problem states: \"it takes 3 less than 6 potatoes\" to make 1 less than 3 scoops of mashed potatoes.\n   *   First, calculate the number of \"1 less than 3 scoops\": $3 - 1 = 2$ scoops.\n   *   Next, calculate the number of potatoes needed for 2 scoops: $2 \\times 6 = 12$ (This interpretation is the number of potatoes needed for 6 potatoes needed to make 3 scoops, which is 12 potatoes for 3 scoops.\n   *   The phrase of the mashed potatoes is: \"it takes 1 less than3 scoops of mashed potatoes.\"\n   *   The phrase of the potatoes is: \"it takes 3 less than 6 potatoes.\"\n\n4. **Interpreting the mashed potatoes relationship:**\n   The mashed potatoes is \"1 less than 3 scoops\" $\\rightarrow 3 - 1 = 2$ scoops.\n   The potatoes needed for 15 mashed potatoes (from step 2) is 3 less than 2.\n   Potatoes needed = 15 potatoes.\n\n5. **Final calculation: Gomer ate 18 scoops - 5 = 18.** (The second part of the mashed potatoes is likely extraneous information designed to make the mashed potato amount confusing, except only only 18 is directly needed.\n\n#### 18",
+          "response_id": "82ee68bec4ad60df",
+          "steps": 508,
+          "eos": true,
+          "total_seconds": 21.533860105002532,
+          "decode_ms_per_step": 42.27351386811723
+        },
+        "full35": {
+          "text": "Here is the step-by-step calculation:\n\n1. **Find the number of scoops Gomer ate:**\n   Gomer ate 5 less than 23 scoops of mashed potatoes.\n   $23 - 5 = 18$ scoops.\n\n2. **Analyze the second piece of information (This information is extra and not needed to answer the question about Gomer):**\n   The problem states: \"If it takes 3 less than 6 potatoes to make 1 less than 3 scoops of mashed potatoes...\"\n   *   \"1 less than 3 scoops\" is $3 - 1 = 2$ scoops.\n   *   \"3 less than 6 potatoes\" is $6 - 3 = 3$ potatoes.\n   *   This statement means 3 potatoes make 2 scoops. This information is irrelevant to how many potatoes Gomer ate.\n\n3. **Determine the final answer:**\n   The question asks how many potatoes Gomer ate. The first sentence directly provides this information in terms of scoops, but the question asks for the number of *potatoes* Gomer ate. Assuming the question intends to ask how many *scoops* Gomer ate (since the first sentence is about scoops), the answer is 18. If the question implies that the number of scoops is equal to the number of potatoes eaten, then Gomer ate 18 potatoes.\n\nBased on the phrasing \"Gomer ate 5 less than 23 scoops of mashed potatoes,\" the quantity mentioned is scoops. We will assume the question is asking for the number of scoops.\n\nCalculation: $23 - 5 = 18$\n\n####18",
+          "response_id": "35d7e77fa2a121b7",
+          "steps": 353,
+          "eos": true,
+          "total_seconds": 17.49088441200729,
+          "decode_ms_per_step": 49.40099232578149
+        },
+        "periodic7": {
+          "text": "Here is the step-by-step calculation:\n\n1. **Find the number of scoops Gomer ate:**\n   Gomer ate 5 less than 23 scoops of mashed potatoes.\n   $23 - 5 = 18$ scoops.\n\n2. **Analyze the second piece of information (This information take is extra and not needed to answer the specific question about Gomer):**\n   The problem states: \"If it takes 3 less than 6 potatoes to make 1 less than 3 scoops of mashed potatoes...\"\n   \n   *   \"1 less than 3 scoops\" is $3 - 1 = 2$ scoops.\n   *   \"3 less than 6 potatoes\" is $6 - 3 = 3$ potatoes.\n   *   This statement means 3 potatoes make 2 scoops. (\n   *   This information is irrelevant.\n\n3. **Determine the final number:**\n   The question asks how Gomer ate.\n\n#### 18",
+          "response_id": "2c2138a241b1bd11",
+          "steps": 214,
+          "eos": true,
+          "total_seconds": 10.07332840601157,
+          "decode_ms_per_step": 46.83336559347166
+        },
+        "fixed20": {
+          "text": "Here is the calculation:\n\n1. **Calculate the total mashed potatoes:\n   Gomer ate 23 - 5 = 18 mashed potatoes.\n   \n2. **Calculate the total mashed potatoes:\n   Gomer ate 18 - 3 = 15 mashed potatoes.\n   \n3. **Calculate the total mashed potatoes:\n   Gomer ate 15 - 3 = 12 mashed potatoes.\n   \n4. **Calculate the total mashed potatoes:\n   Gomer ate 12 + 1 = 16 mashed potatoes.\n   \n#### 16",
+          "response_id": "216fb31ce1c078e1",
+          "steps": 131,
+          "eos": true,
+          "total_seconds": 4.221686201999546,
+          "decode_ms_per_step": 31.820040610743302
+        },
+        "selector7": {
+          "text": "Here is the step-by-step calculation:\n\n1. **Find the number of scoops Gomer ate:**\n   Gomer ate 5 less than 23 scoops of mashed potatoes.\n   $23 - 5 = 18$ scoops.\n\n2. **Analyze the second piece of information (This information is extra and only serves as a distractor):**\n   \"If it takes 3 less than 6 potatoes to make 3 less than 3 scoops of mashed potatoes...\"\n   *   \"3 less than 6 potatoes\" is $3 - 3 = 0$ potatoes.\n   *   \"3 less than 3 scoops\" is $3 - 3 = 0$ scoops.\n   *   This statement is irrelevant to finding out how many potatoes Gomer ate.\n\nGomer ate 18 scoops of mashed potatoes.\n\n#### 18",
+          "response_id": "8012568eff540bb3",
+          "steps": 189,
+          "eos": true,
+          "total_seconds": 9.086590532999253,
+          "decode_ms_per_step": 47.77650019576189
+        }
+      }
+    },
+    {
+      "id": 1155,
+      "modes": {
+        "confidence": {
+          "text": "Here is the calculation:\n\n1. **Time of the first song:** 5 minutes\n2. **Calculate the extra time for the second song:** $60\\%$ of 5 minutes\n   $0.60 \\times 5 \\text{ minutes} = 3 \\text{ minutes}$\n3. **Time of the second song:** $5 \\text{ minutes} + 3 \\text{ minutes} = 8 \\text{ minutes}$\n4. **Total time of the cassette:** $5 \\text{ minutes} + 8 \\text{ minutes} = 13 \\text{ minutes}$\n\nAlternatively, calculate the length of the second song directly:\n1. **Time of the first song:** 5 minutes\n2. **Calculate the time of the second song:** $5 \\text{ minutes} \\times (1 + 0.60) = 5 \\times 1.60 = 8 \\text{ minutes}$\n3. **Total time:** $5 \\text{ minutes} + 8 \\text{ minutes} = 13 \\text{ minutes}$\n\n####13",
+          "response_id": "fb07d5a359ab3742",
+          "steps": 239,
+          "eos": true,
+          "total_seconds": 11.281540087991743,
+          "decode_ms_per_step": 46.984716589919636
+        },
+        "selector4": {
+          "text": "Here is the calculation:\n\n1. **Time of the first song:** 5 minutes.\n2. **Calculate the extra time for the second song:** $60\\%$ of the second song's duration.\n2. **Calculate the duration of the second song:** The problem states the second song is 60% *longer* than the first song (5 minutes).\n2. **Calculate the increase in time:** $5 \\text{ minutes} \\times 0.60 = 3 \\text{ minutes}$.\n3. **Calculate the duration of the second song:** $5 \\text{ minutes} + 3 \\text{ minutes} = 8 \\text{ minutes.}$\n4. **Calculate the total time:** $8 \\text{ minutes (Song 2)} + 5 \\text{ minutes (Song 1)} = 13 \\text{ minutes.\n    *(Alternatively, using the calculated times):\n    **Total Time** = $13 \\text{ minutes}$\n\n#### 13",
+          "response_id": "afedaec7c859687f",
+          "steps": 218,
+          "eos": true,
+          "total_seconds": 8.738358107002568,
+          "decode_ms_per_step": 39.85147163761329
+        },
+        "full35": {
+          "text": "Here is the calculation:\n\n1. **Time of the first song:** 5 minutes\n2. **Calculate the extra time for the second song:** $60\\%$ of 5 minutes\n   $0.60 \\times 5 \\text{ minutes} = 3 \\text{ minutes}$\n3. **Time of the second song:** $5 \\text{ minutes} + 3 \\text{ minutes} = 8 \\text{ minutes}$\n4. **Total time of the cassette:** $5 \\text{ minutes} + 8 \\text{ minutes} = 13 \\text{ minutes}$\n\nAlternatively, calculate the length of the second song directly:\n1. **Time of the first song:** 5 minutes\n2. **Calculate the time of the second song:** $5 \\text{ minutes} \\times (1 + 0.60) = 5 \\times 1.60 = 8 \\text{ minutes}$\n3. **Total time:** $5 \\text{ minutes} + 8 \\text{ minutes} = 13 \\text{ minutes}$\n\n####13",
+          "response_id": "fb07d5a359ab3742",
+          "steps": 239,
+          "eos": true,
+          "total_seconds": 11.697940309997648,
+          "decode_ms_per_step": 48.733742719686155
+        },
+        "fixed20": {
+          "text": "Here is the calculation:\n\n1. **Calculate the time of the first song:**\n   The first song is 5 minutes.\n   \n2. **Calculate the time of the second song:**\n    the second song is 60% longer than the first song.\n   \n   The time of the second song is 60% * 5 minutes = 30 minutes.\n   \n   \n2 * 30 = 60 minutes\n60 minutes = 60 minutes + 5 minutes = 15 minutes\n5 minutes + 30 minutes = 15 minutes\n60 minutes - 15 minutes = 15 minutes\n4 * 15 minutes = 15 minutes\n4 * 60 minutes = 150 minutes\n60 minutes + 15 minutes = 150 minutes\n4 * 15 minutes = 150 minutes\n4 * 15 minutes = 150 minutes\n4 * 150 minutes = 1500 minutes\n4 * 150 minutes = 1500 minutes\n4 * 150 minutes = 1500 minutes\n4 * 150 minutes = 1500 minutes\n150 minutes = 150 minutes\n150 minutes = 150 minutes\n150 minutes = 150 minutes\n150 minutes = 150 minutes\n150 minutes = 150 minutes\n150 minutes = 150 minutes\n150 minutes = 150 minutes\n150 minutes = 150 minutes\n150 minutes = 150 minutes\n150 minutes = 150 minutes\n150 minutes = 150 minutes\n150 minutes = 150 minutes\n150 minutes = 150 minutes\n150 minutes = 150 minutes\n150 minutes = 150 minutes\n150 minutes = 150 minutes\n150 minutes = 150 minutes\n150 minutes = 150 minutes\n150 minutes = 150 minutes\n150 minutes = 150 minutes\n150 minutes = 150 minutes\n150 minutes = 150 minutes\n150 minutes = 150 minutes\n150 minutes = 150 minutes\n150 minutes = 150 minutes\n150 minutes = 150 minutes\n150 minutes = 150 minutes\n150 minutes = 150 minutes\n150 minutes = 150 minutes\n150 minutes = 150 minutes\n150 minutes = 150 minutes\n150 minutes = 150 minutes\n150 minutes = 150 minutes\n150 minutes = 150 minutes\n150 minutes = 150 minutes\n150 minutes = 150 minutes\n150 minutes = 150 minutes\n150 minutes = 150 minutes\n150 minutes = 150 minutes\n150 minutes = 150 minutes\n150 minutes = 150 minutes\n150 minutes = 150 minutes\n150 minutes = 150 minutes\n150 minutes = 150 minutes\n150 minutes = 150 minutes\n150 minutes = 150 minutes\n150 minutes = 150 minutes\n150 minutes = 150 minutes\n150 minutes = 150 minutes\n150 minutes = 150 minutes\n150 minutes = 150 minutes\n150 minutes = 150 minutes\n150 minutes = 150 minutes\n150 minutes = 150 minutes\n150 minutes = 150 minutes\n150 minutes = 150 minutes\n150 minutes = 150 minutes\n150 minutes = 150 minutes\n150 minutes = 150 minutes\n150 minutes = 150 minutes\n150 minutes = 150 minutes\n150 minutes = 150 minutes\n150 minutes = 150 minutes\n150 minutes = 150 minutes\n150 minutes = 150 minutes\n150 minutes = 150 minutes\n150 minutes = 150 minutes\n150 minutes = 150 minutes\n150 minutes = 1",
+          "response_id": "17b4853ef558d6fe",
+          "steps": 1024,
+          "eos": false,
+          "total_seconds": 31.81007188599324,
+          "decode_ms_per_step": 31.016798878894747
+        },
+        "selector7": {
+          "text": "Here is the calculation:\n\n1. **Time of the first song:** 5 minutes\n2. **Calculate the extra time for the second song:** 60% of 5 minutes = $0.60 \\times 5 = 3$ minutes\n3. **Time of the second song:** 5 minutes + 3 minutes = 8 minutes\n4. **Total time:** Time of first song + Time of second song = $5 \\text{ minutes} + 8 \\text{ minutes} = 13 \\text{ minutes}$\n\n#### 13",
+          "response_id": "07cc234df459aed6",
+          "steps": 122,
+          "eos": true,
+          "total_seconds": 5.79087974599679,
+          "decode_ms_per_step": 47.03711996727612
+        },
+        "periodic4": {
+          "text": "Here is the calculation:\n\n1. **Calculate the time of the second song:**\n   The first song is 5 minutes.\n   The second song is 60% longer than the first.\n   Increase the time by 5 minutes * 0.10 = 5 * 0.6 = 3 minutes.\n   Time of the second song: $5 \\text{ minutes} + 3 \\text{ minutes} = 8 \\text{ minutes}$.\n   The alternative time calculation: $5 \\text{ minutes} + (60\\% \\text{ longer than the first} = 5 \\times 0.6 \\times 5 \\text{ minutes} = 3 minutes) = 8 \\ minutes$.\n   $5 \\times 100 \\times 0.6 = 30 \\text minutes$.\nThe second song is 60% longer than the first, so the length of the first song is $5$ minutes.\nIncrease the time by $5 \\text{ minutes} + (5 \\text{ minutes} \\times 0.6) = $ $5 + 3 \\text{ minutes = } 8 minutes$.\nAlternatively, $80 \\text{ percent of } 5 \\text{ minutes = } 4 \\text{ minutes. } \\text{ So the second song is $5 \\text{ minutes} + $ $4 \\text{ minutes} = 5 \\ \\text{minutes}$.\nThe second song is $1 \\text{00\\% \\text{ of the first $\\text{time = } $ } 5 \\text minutes.\n$5 \\ \\text{minutes} \\times 60 \\text{ percent = } 30 \\ minutes$.\nTime of the second song: $30 \\text{ minutes} + $ $5 \\ minutes = $ $35 \\ minutes.\n####35",
+          "response_id": "729e19c339fae944",
+          "steps": 407,
+          "eos": true,
+          "total_seconds": 16.36683660300332,
+          "decode_ms_per_step": 40.08783993859122
+        },
+        "periodic7": {
+          "text": "Here is the calculation:\n\n1. **Time of the first song:** 5 minutes\n2. **Calculate the extra time for the second song:** $60\\%$ of 5 minutes\n   $0.60 \\times 5 \\text{ minutes} = 3 \\text{ minutes}$\n3. **Time of the second song:** $5 \\text{ minutes} + 3 \\text{ minutes} = 8 \\text{ minutes}$\n4. **Total time of the cassette:** $5 \\text{ minutes} + 8 \\text{ minutes} = 13 \\text{ minutes}$\n\nAlternatively, the second song is $100\\% + 60\\% = 160\\%$ of the first song.\nTime of the second song: $1.60 \\times 5 \\text{ minutes} = 8 \\text{ minutes}$\nTotal time: $5 \\text{ minutes} + 8 \\text{ minutes} = 13 \\text{ minutes}$\n\n####13",
+          "response_id": "70f9a5003fd93ff8",
+          "steps": 220,
+          "eos": true,
+          "total_seconds": 10.216732367000077,
+          "decode_ms_per_step": 46.209647240902996
+        }
+      }
+    },
+    {
+      "id": 1073,
+      "modes": {
+        "periodic4": {
+          "text": "Here is the calculation:\n\n1. **Calculate the total bananas eaten by the first monkey per day:**\n   The first monkey eats 10 bananas/day * 3 monkeys = 30 bananas/day (a preliminary calculation, so we must use the total bananas available. Let's find the total daily bananas consumed by the second monkey and the third monkey.\n\n2. **Calculate the bananas eaten by the first monkey per day:**\n   The first monkey eats 10 bananas/day * 3 monkeys = 30 bananas/day.\n   The problem gives the total bananas per week, so the daily consumption must be calculated by dividing the total bananas by the number of days.\n\n3. **Calculate the total daily banana consumption:**\n   The total bananas are 315 bananas for a week, which is 315 / 7 = 255 bananas per day.\n\n4. **Calculate the bananas eaten by the first monkey per day:**\n   The first monkey eats 10 bananas/day * 3 monkeys = 30 bananas/day.\n   The problem's daily consumption of the second monkey and the third monkey is based on the total daily consumption of the 3 monkeys.\n\n4. **Calculate the bananas eaten by the second monkey per day:**\n   The second monkey eats 4 more than the first, so the second monkey eats 10 + 4 = 14 bananas/day.\n   The total daily consumption of the second and third monkey is $315 \\text{ bananas/day} - (3 \\0 \\ \\text{banons/day for the first monkey})$.\n\n   The problem's daily consumption of the second monkey and the third monkey is: $255 \\text{ (daily total) } - 30 \\text{ (daily for the first monkey)} = 225$ bananas.\n   The second monkey eats 14 bananas/day.\n\n4. **Calculate the bananas eaten by the third monkey per day:**\n   The third monkey eats 225 - 14 = 195 bananas per day.\n\n####195",
+          "response_id": "e99045abe8cf78b1",
+          "steps": 454,
+          "eos": true,
+          "total_seconds": 18.04897933000757,
+          "decode_ms_per_step": 39.64160824670725
+        },
+        "fixed20": {
+          "text": "Here is the calculation:\n\n1. **Calculate the total number of bananas the third monkey eats per day:**\n   The total number of bananas the second monkey eats is 4 more than the first, so the second monkey eats 10 + 4 = 14 bananas.\n   The total number of bananas the third monkey eats per day is the total number of bananas the first and the second monkeys eat:\n   14 bananas (the second monkey eats 10 bananas and the first monkey eats 10 bananas)\n   10 bananas ( the first monkey eats 10 bananas)\n   14 + 10 = 24 bananas\n   The total number of bananas the third monkey eats per day is 315 - 24 = 296 bananas.\n   The third monkey eats 296 bananas per day.\n#### 296",
+          "response_id": "321980ef28c3170b",
+          "steps": 187,
+          "eos": true,
+          "total_seconds": 5.815632391007966,
+          "decode_ms_per_step": 30.823557411804845
+        },
+        "full35": {
+          "text": "Here is the step-by-step calculation:\n\n1.  **Calculate the total bananas eaten by the first two monkeys in one day:**\n    *   Monkey 1 eats: 10 bananas/day\n    *   Monkey 2 eats: $10 + 4 = 14$ bananas/day\n    *   Total eaten by Monkey 1 and Monkey 2: $10 + 14 = 24$ bananas/day\n\n2.  **Calculate the total number of bananas eaten by the first two monkeys over a week (7 days):**\n    *   Total eaten by Monkey 1 and 2 in a week: $24 \\text{ bananas/day} \\times 7 \\text{ days} = 168$ bananas\n\n3.  **Calculate the number of bananas eaten by the third monkey over the week:**\n    *   Total bananas bought: 315\n    *   Bananas eaten by Monkey 3 in a week: $315 - 168 = 147$ bananas\n\n4.  **Calculate how many bananas the third monkey eats each day:**\n    *   Bananas eaten by Monkey 3 per day: $147 \\text{ bananas} / 7 \\text{ days} = 21$ bananas/day\n\n#### 21",
+          "response_id": "2198e80065bda294",
+          "steps": 288,
+          "eos": true,
+          "total_seconds": 13.908877871988807,
+          "decode_ms_per_step": 48.12198740622383
+        },
+        "confidence": {
+          "text": "Here is the step-by-step calculation:\n\n1.  **Calculate the total bananas eaten by the first two monkeys in one day:**\n    *   Monkey 1 eats: 10 bananas/day\n    *   Monkey 2 eats: $10 + 4 = 14$ bananas/day\n    *   Total eaten by Monkey 1 and Monkey 2: $10 + 14 = 24$ bananas/day\n\n2.  **Calculate the total number of bananas eaten by the first two monkeys over a week (7 days):\n    *   Total eaten by Monkey 1 and 2 in a week: $24 \\text{ bananas/day} \\times 7 \\text{ days} = 168$ bananas\n\n3.  **Calculate the number of bananas eaten by the third monkey over the week:**\n    *   Total bananas bought: 315\n    *   Bananas remaining for the third monkey: $315 - 168 = 147$ bananas\n\n4.  **Calculate how many bananas the third monkey eats each day:**\n    *   Bananas eaten by Monkey 3 per day: $147 \\text{ bananas} / 7 \\text{ days} = 21$ bananas/day\n\n####21",
+          "response_id": "f109ff8e826a0ef2",
+          "steps": 283,
+          "eos": true,
+          "total_seconds": 13.444020719005493,
+          "decode_ms_per_step": 47.325300947010646
+        },
+        "selector7": {
+          "text": "Here is the step-by-step calculation:\n\n1.  **Calculate the total bananas eaten by the first monkey in a day:**\n    Monkey 1 eats 10 bananas/day.\n\n2.  **Calculate the total bananas eaten by the second monkey in a day:**\n    Monkey 2 eats $10 + 4 = 14$ bananas/day.\n\n3.  **Calculate the total bananas eaten by the first two monkeys in a day:**\n    $10 \\text{ (Monkey 1)} + 14 \\text{ (Monkey 2)} = 24$ bananas/day.\n\n4.  **Calculate the amount of bananas the third monkey eats in a day:**\n    The total number of bananas available for the three monkeys each day is 315.\n    Bananas eaten by Monkey 3 = Total bananas eaten per day - Bananas eaten by the first two monkeys\n    $315 - 24 = 291$ bananas/day.\n\n####291",
+          "response_id": "72b5eb3d93f8c887",
+          "steps": 221,
+          "eos": true,
+          "total_seconds": 10.064565073989797,
+          "decode_ms_per_step": 45.312236049749814
+        },
+        "selector4": {
+          "text": "Here is the step-by-step calculation:\n\n1.  **Calculate the total bananas eaten per day:**\n   *   Monkey 1: 10 bananas/day\n   *   Monkey 2: $10 + 4 = 14$ bananas/day\n   *   Total eaten by Monkey 1 + Monkey 2: $10 + 14 = 24$ bananas/day\n\n2.  **Calculate the amount eaten by the third monkey:**\n   *   Total bananas available per day: 315 bananas / 7 days = 42 bananas/day (This is the total eaten per day, as the third monkey eats 0 bananas on the day (10+14) is 42. Wait, the problem's day calculation is flawed.\n\n*   The problem states: \"The third monkey eats the rest of the day's day's bananas.\"\n   *   Total bananas available for day (1) = 315 bananas/day (This interpretation seems as many of the numbers suggest, but the day's total is usually calculated by the day's consumption).\n   *The problem states: \"Mr. Robles buys 315 bananas, which is enough to feed his three monkeys for a week.\"*\n   *The day's total consumption is 315 bananas / 7 days = 25 bananas per day.\n*   Let's re'sown the daily total: $25 \\text{ bananas/day} \\times 7 \\text{ days = 25 bananas/day}$.\n*   Total eaten by Monkey 1 + Monkey 2: $10 + 14 = 24$ bananas/day.\n   *The third monkey eats the rest of the day's bananas:* $25 - 24$ bananas/day.\n   *   Third monkey eats 25 - 24 = 1 banana/day.\n\n####1",
+          "response_id": "54f3a0fe924c6a97",
+          "steps": 424,
+          "eos": true,
+          "total_seconds": 17.042380314989714,
+          "decode_ms_per_step": 40.076014153285385
+        },
+        "periodic7": {
+          "text": "Here is the step-by-step calculation:\n\n1.  **Calculate the total bananas eaten by the first monkey in a day:**\n    Monkey 1 eats 10 bananas/day.\n\n2.  **Calculate the total bananas eaten by the second monkey in a day:**\n    Monkey 2 eats $10 + 4 = 14$ bananas/day.\n\n3.  **Calculate the total bananas eaten by the first two monkeys in a day:**\n    $10 \\text{ (Monkey 1)} + 14 \\text{ (Monkey 2)} = 28$ bananas/day.\n\n4.  **Calculate the amount of bananas eaten by the third monkey in a day:**\n    The total bananas available for the three monkeys per day is 315 bananas (since the problem states the total purchase is enough for a week, we must assume the daily consumption is 315 bananas, or that the 315 bananas are consumed 3 times over the week, which 7 days). *Correction: The total purchase is 315 bananas, which is enough to feed the three monkeys for a week (7 days).*\n    Total daily consumption = $315 \\text{ bananas} / 7 \\text{ days} = 45$ bananas/day.\n\n    Bananas eaten by Monkey 1 and Monkey 2 combined per day: 28 bananas.\n\n    Total eaten by Monkey 3 per day: $45 \\text{ (Total daily)} - 28 \\text{ (Monkeys 1 &Monkey 2)} = 17$ bananas/day.\n\n#### 17",
+          "response_id": "c4a6a841803b1b4a",
+          "steps": 354,
+          "eos": true,
+          "total_seconds": 16.168930649990216,
+          "decode_ms_per_step": 45.53253130505018
+        }
+      }
+    },
+    {
+      "id": 254,
+      "modes": {
+        "selector7": {
+          "text": "Here is the step-by-by calculation:\n\n1. **Mitchel's rides:** Mitchel went down the slide 30 times.\n2. **Anne's rides:** Anne went down 30% less than Mitchel.\n   *Miles reduction: $30 \\times 0.30 = 9$ times\n   *Anne's rides: $30 - 9 = 21$ times. (Alternatively: $30 \\times (1 - 0.30) = 30 \\times 0.70 = 21$)\n3. **Robert's rides:** Robert went down 4 times as much as Anne.\n   *Robert's rides: $21 \\times 4 = 84$ times.\n\n#### 84",
+          "response_id": "5cf1b8456a86d6f9",
+          "steps": 175,
+          "eos": true,
+          "total_seconds": 8.110540248002508,
+          "decode_ms_per_step": 46.062506439962554
+        },
+        "periodic7": {
+          "text": "Here is the step-by-step calculation:\n\n1. **Mitchel's time:** Mitchel went down the slide 30 times.\n2. **Anne's time:** Anne went down 30% less than Mitchel.\n   * Calculate 30% of Mitchel's times: $30 \\times 0.30 = 9$ times.\n   * Anne's times: $30 - 9 = 21$ times. (Alternatively, $30 \\times (1/100 - 0.30/100) = 30 \\times 0.30 = 21$)\n2. **Robert's time:** Robert went down 4 times as much as Anne.\n   * Robert's times: $21 \\times 4 = 84$ times.\n\n#### 84",
+          "response_id": "d88c54367b2dd434",
+          "steps": 193,
+          "eos": true,
+          "total_seconds": 8.838750907001668,
+          "decode_ms_per_step": 45.535207243586186
+        },
+        "selector4": {
+          "text": "Here is the step-by-step calculation:\n\n1. **Mitchel's rides:** Mitchel went down the slide 30% less than Anne.\n   So, the number of times Mitchel went is 30% less than Anne, so the number of times Anne went is 30% more than Mitchel.\n   Alternatively, if Mitchel went down $M$ times, the number of times Anne went is $M + 0.30M = 0.70M$.\n   So, Mitchel went 30 times ($M = 0.70 \\times \\text{Anne).\n   $30 = 0.70 \\times \\text{ Anne}$\n   $\\text{ Anne = } 30 \\times 0.70 = 21$ times.\n\n2. **Robert's rides:** Robert went down 4 times as much as Anne.\n   $\\text{ Robert = } 21 \\times 4 = 84$ times.\n\n#### 84",
+          "response_id": "a28b4205f17a139a",
+          "steps": 226,
+          "eos": true,
+          "total_seconds": 8.840129221003735,
+          "decode_ms_per_step": 38.890434898252174
+        },
+        "fixed20": {
+          "text": "Here is the calculation:\n\n1. **Mitchel went down the water slide 30% less than Mitchel's original number of days.\n    * Miles went down the water slide 30% less than Mitchel's original number of days.\n    * Miles went down the water slide 30% less than the original number of days.\n    * **Mitchel went down the water slide 30% less than the original number of days.\n    * **Mitchel went down the water's way down the water park.\n    * ** Mitchel went down the water's way down the water park.\n    * ** Mitchel went down the water's way down the water park.\n    * ** Mitchel went down the water's way down the water park.\n    * ** Mitchel went down the water's way down the water park.\n    * ** Mitchel went down the water's way down the water park.\n    * ** Mitchel went down the water's way down the water park.\n    * ** Mitchel went down the water's way down the water park.\n    * ** Mitchel went down the water's way down the water park.\n    **mitchel went down the water's way down the water park.\n    ** Mitchel went down the water's way down the water park.\n    ** Mitchel went down the water's way down the water park.\n    ** Mitchel went down the water's way down the water park.\n    ** Mitchel went down the water's way down the water park.\n    ** Mitchel went down the water's way down the water park.\n    ** Mitchel went down the water's way down the water park.\n    ** Mitchel went down the water's way down the the water park.\n    ** Mitchel went down the water's way down the water park.\n    ** Mitchel went down the water's way down the the water park.\n    ** Mitchel went down the water's way down the the water park.\n    ** Mitchel went down the water's way down the the water park.\n    ** Mitchel went down the water's way down the the water park.\n    ** Mitchel went down the water's way down the the water park.\n    ** Mitchel went down the the water's way down the the water park.\n    ** Mitchel went down the water's way down the the water park.\n    ** Mitchel went down the the water's way down the the water park.\n    ** Mitchel went down the the water's way down the the water park.\n    ** Mitchel went down the the water's way down the the water park.\n    ** Mitchel went down the the water's way down the the water park.\n    ** Mitchel went down the the water's way down the the water park.\n    ** Mitchel went down the the water's way down the the water park.\n    ** Mitchel went down the the water's way down the the water park.\n    ** Mitchel went down the the water's way down the the water park.\n    ** Mitchel went down the the water's way down the the water park.\n    ** Mitchel went down the the water's way down the the water park.\n    ** Mitchel went down the the water's way down the the water park.\n    ** Mitchel went down the the water's way down the the water park.\n    ** Mitchel went down the the water's way down the the water park.\n    ** Mitchel went down the the water's way down the the water park.\n    ** Mitchel went down the the water's way down the the water park.\n    ** Mitchel went down the the water's way down the the water park.\n    ** Mitchel went down the the water's way down the the water park.\n    ** Mitchel went down the the water's way down the the water park.\n    ** Mitchel went down the the water's way down the the water park.\n    ** Mitchel went down the the water's way down the the water park.\n    ** Mitchel went down the the water's way down the the water park.\n    ** Mitchel went down the the water's way down the the water park.\n    ** Mitchel went down the the water's way down the the water park.\n    ** Mitchel went down the the water's way down the the water park.\n    ** Mitchel went down the the water's way down the the water park.\n    ** Mitchel went down",
+          "response_id": "a8e4fc0835699089",
+          "steps": 1024,
+          "eos": false,
+          "total_seconds": 32.384237239995855,
+          "decode_ms_per_step": 31.576103965818447
+        },
+        "periodic4": {
+          "text": "Here is the step-by-step calculation:\n\n1. **Mitchel went down the slide 30 times. (\n   **Mitchel = 30**\n2. **Anne went down the slide 30% less than Mitchel.**\n   So, the reduction of 30% is $30 \\times 0.30 = 9$\n   So, the number of times Robert went down is $30 - 9 = 21$\n   **Anne = 21**\n3. **Robert went down 4 times as much as Anne.**\n   Robert's total is $4 \\times 21 = 84$\n   ####84",
+          "response_id": "22eb2cda942f4fe8",
+          "steps": 152,
+          "eos": true,
+          "total_seconds": 6.047259208004107,
+          "decode_ms_per_step": 39.4377672697661
+        },
+        "confidence": {
+          "text": "Here is the step-by-step calculation:\n\n1. **Mitchel's rides:** Mitchel went down the slide 30 times.\n2. **Anne's rides:** Anne went down 30% less than Mitchel.\n   * Calculate the reduction: $30 \\times 0.30 = 9$ times.\n   * Calculate Anne's rides: $30 - 9 = 21$ times.\n   * (Alternatively: $30 \\times (1 - 0.30) = 30 \\times 0.70 = 21$ times)\n3. **Robert's rides:** Robert went down 4 times as much as Anne.\n   * Calculate Robert's rides: $21 \\times 4 = 84$ times.\n\n#### 84",
+          "response_id": "24783c26cd168f39",
+          "steps": 184,
+          "eos": true,
+          "total_seconds": 8.761855964999995,
+          "decode_ms_per_step": 47.343807016343064
+        },
+        "full35": {
+          "text": "Here is the step-by-step calculation:\n\n1. **Mitchel's rides:** Mitchel went down the slide 30 times.\n2. **Anne's rides:** Anne went down 30% less than Mitchel.\n   * Calculate the reduction: $30 \\times 0.30 = 9$ times.\n   * Calculate Anne's rides: $30 - 9 = 21$ times.\n   * (Alternatively: $30 \\times (1 - 0.30) = 30 \\times 0.70 = 21$ times)\n3. **Robert's rides:** Robert went down 4 times as much as Anne.\n   * Calculate Robert's rides: $21 \\times 4 = 84$ times.\n\n#### 84",
+          "response_id": "24783c26cd168f39",
+          "steps": 184,
+          "eos": true,
+          "total_seconds": 8.821831812005257,
+          "decode_ms_per_step": 47.671183586989294
+        }
+      }
+    },
+    {
+      "id": 430,
+      "modes": {
+        "full35": {
+          "text": "Here is the calculation for Charlotte's order:\n\n1. **Calculate the cost of the utensils:**\n   $5 \\text{ utensils} \\times \\$5.00/\\text{utensil} = \\$25.00$\n\n2. **Calculate the total original cost:**\n   $\\$120.00 \\text{ (pots and pans)} + \\$20.00 \\text{ (mixing bowls)} + \\$25.00 \\text{ (utensils)} = \\$165.00$\n\n3. **Calculate the discount amount (20% of the total):**\n   $0.20 \\times \\$165.00 = \\$33.00$\n\n4. **Calculate the final price after the discount:**\n   $\\$165.00 - \\$33.00 = \\$132.00$\n\n#### 132.00",
+          "response_id": "cd82971407ffe609",
+          "steps": 205,
+          "eos": true,
+          "total_seconds": 10.01759441300237,
+          "decode_ms_per_step": 48.613374570750906
+        },
+        "periodic7": {
+          "text": "Here is the calculation for Charlotte's order:\n\n1. **Calculate the cost of the utensils:**\n   $5 \\times \\$5.00 = \\$25.00$\n\n2. **Calculate the total cost before the checkout discount:**\n   $\\$120.00 \\text{ (for pots and pans)} + \\$20.00 \\text{ ( for mixing bowls)} + \\$25.00 \\text{ (for utensils)} = \\$165.00$\n\n3. **Calculate the discount amount (20% of the total):**\n   $0.20 \\times \\$165.00 = \\$33.00$\n\n4. **Calculate the final order total:**\n   $\\$165.00 - \\$33.00 = \\$132.00$\n\n#### 132.00",
+          "response_id": "73229eb4e12070e6",
+          "steps": 195,
+          "eos": true,
+          "total_seconds": 9.179691154000466,
+          "decode_ms_per_step": 46.8130778769055
+        },
+        "fixed20": {
+          "text": "Here is the calculation:\n\n1. **Calculate the total cost of the pot and pans:**\n   $120.00 \\times 20% = \\$24.00\n   $20 \\text{ - 24 = $16.00\n   \n2. **Calculate the total cost of the mixing bowls:**\n   $20 \\text{ - 16 = $4.00\n   \n3. **Calculate the total cost of the utensils:**\n   $5 \\text{ - 5 = $10.00\n   \n4. **Calculate the total cost of the items:**\n   $16.00 + 4.00 + $10.00 = $26.00\n   \n4. **Calculate the total cost of the items (20% off per item):\n   $26.00 \\times 20% = $5.00\n   \n4. **Calculate the total cost of the items ( final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final and final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final",
+          "response_id": "03840ced81432b33",
+          "steps": 1024,
+          "eos": false,
+          "total_seconds": 32.333181795009295,
+          "decode_ms_per_step": 31.525671240245856
+        },
+        "periodic4": {
+          "text": "Here is the calculation:\n\n1. **Calculate the cost of the pot and pans:**\n   $120.00\n\n2. **Calculate the cost of the mixing bowls:**\n   $20.00\n\n3. **Calculate the cost of the utensils:**\n    $5.00 \\times 5 = $25.00\n\n4. **Calculate the total original cost:**\n    $120.00 + $20.00 + $25.00 = $175.00\n\n4. **Calculate the discount:**\n   $175.00 \\times 0.20 = $35.00\n\n5. **Calculate the final price:**\n   $175.00 - $35.00 = $140.00\n\n#### 140.00",
+          "response_id": "0550cefe72fdc1b1",
+          "steps": 191,
+          "eos": true,
+          "total_seconds": 7.645197956007905,
+          "decode_ms_per_step": 39.75224263352922
+        },
+        "confidence": {
+          "text": "Here is the calculation for Charlotte's order:\n\n1. **Calculate the cost of the utensils:**\n   $5 \\text{ utensils} \\times \\$5.00/\\text{utensil} = \\$25.00$\n\n2. **Calculate the total original cost:**\n   $\\$120.00 \\text{ (pots and pans)} + \\$20.00 \\text{ (mixing bowls)} + \\$25.00 \\text{ (utensils)} = \\$165.00$\n\n3. **Calculate the discount amount (20% of the total):**\n   $0.20 \\times \\$165.00 = \\$33.00$\n\n4. **Calculate the final price after the discount:**\n   $\\$165.00 - \\$33.00 = \\$132.00$\n\n#### 132.00",
+          "response_id": "cd82971407ffe609",
+          "steps": 205,
+          "eos": true,
+          "total_seconds": 9.229093519010348,
+          "decode_ms_per_step": 44.77043280487301
+        },
+        "selector4": {
+          "text": "Here is the calculation:\n\n1. **Calculate the cost of the pot and pans:** $\\$120.00$\n2. **Calculate the cost of the mixing bowls:** $\\$20.00$\n3. **Calculate the cost of the utensils:** $5 \\times \\$5.00 = \\$25.00$\n4. **Calculate the total original cost:** $\\$20.00 + \\$120.00 + \\$25.00 = \\$165.00$\n2. **Calculate the cost of the discount (0.20 or 20%):\n20\\% \\text{ * 165.00} = 0.20 \\times 165.00 = \\$33.00$\n20. **Calculate the final cost:** $165.00 - 33.00 = \\$137.00$\n\n#### 137.00",
+          "response_id": "d02838d64b08b404",
+          "steps": 216,
+          "eos": true,
+          "total_seconds": 8.46880905200669,
+          "decode_ms_per_step": 38.980136814845736
+        },
+        "selector7": {
+          "text": "Here is the calculation for Charlotte's order:\n\n1. **Calculate the cost of the utensils:**\n   5 utensils * $\\$5.00/\\text{utensil} = \\$25.00$\n\n2. **Calculate the total cost before discount:**\n   Pot and pans: $\\$120.00$\n   Mixing bowls: $\\$20.00$\n   Utensils: $\\$25.00$\n   Total before discount: $\\$120.00 + \\$25.00 + \\$20.00 = \\$165.00$\n\n3. **Calculate the discount amount (20% of the total):**\n   Discount: $\\$165.00 * 0.20 = \\$33.00$\n\n4. **Calculate the final order total:**\n   Total after discount: $\\$165.00 - \\$33.00 = \\$132.00$\n\n#### 132.00",
+          "response_id": "33b8f15a66f10864",
+          "steps": 223,
+          "eos": true,
+          "total_seconds": 10.323797441000352,
+          "decode_ms_per_step": 46.07480501795486
+        }
+      }
+    },
+    {
+      "id": 850,
+      "modes": {
+        "selector4": {
+          "text": "Here is the calculation:\n\n**Farm X:**\nStarting 55 goats - 10 goats sold = 45 goats left\n\n**Farm Y:**\nGoats sold from farm X = 10\nGoats sold from farm Y = $2 \\times 10$ (twice as many)\nGoats sold from farm Y = 20\nStarting 45 goats - 20 goats sold = 15 goats left\n\n**Total goats left:**\nTotal goats left = Goats left in Farm X + Goal left in Farm Y\nTotal goats left = $45 + 15$\nTotal goats left = 60\n\n####60",
+          "response_id": "cac4e4dbee8352b8",
+          "steps": 143,
+          "eos": true,
+          "total_seconds": 5.691046216990799,
+          "decode_ms_per_step": 39.437740524437835
+        },
+        "full35": {
+          "text": "Here is the calculation:\n\n**Farm X:**\nStarting goats: 55\nGoats sold: 10\nGoats left in Farm X: $55 - 10 = 45$\n\n**Farm Y:**\nStarting goats: 45\nGoats sold: $2 \\times 10 = 20$\nGoats left in Farm Y: $45 - 20 = 25$\n\n**Total goats left:**\nTotal: $45 \\text{ (Farm X)} + 25 \\text{ (Farm Y)} = 70$\n\n####70",
+          "response_id": "bb176bc7194e157e",
+          "steps": 134,
+          "eos": true,
+          "total_seconds": 6.564671100000851,
+          "decode_ms_per_step": 48.62130035825661
+        },
+        "confidence": {
+          "text": "Here is the calculation:\n\n**Farm X:**\nStarting goats: 55\nGoats sold: 10\nGoats left in Farm X: $55 - 10 = 45$\n\n**Farm Y:**\nStarting goats: 45\nGoats sold: $2 \\times 10 = 20$\nGoats left in Farm Y: $45 - 20 = 25$\n\n**Total goats left:**\nTotal: $45 \\text{ (Farm X)} + 25 \\text{ (Farm Y)} = 70$\n\n####70",
+          "response_id": "bb176bc7194e157e",
+          "steps": 134,
+          "eos": true,
+          "total_seconds": 6.023412580994773,
+          "decode_ms_per_step": 44.58601991042196
+        },
+        "periodic4": {
+          "text": "Here is the calculation:\n\n1. **Go goats sold from Farm X:** 10\n2. **Go goats sold from Farm Y:** $2 \\times 10 = 20$\n3. **Go goats left in Farm X:** $55 - 10 = 45$\n4. **Go goats left in Farm Y:** $45 - 20 = 25$\n5. **Total goats left:** $45 + 25 = 100$\n\n####100",
+          "response_id": "ae5e512effd9f4b2",
+          "steps": 118,
+          "eos": true,
+          "total_seconds": 4.572368664012174,
+          "decode_ms_per_step": 38.33634638135278
+        },
+        "periodic7": {
+          "text": "Here is the calculation:\n\n1. **Goats sold from Farm X:** 10\n2. **Goats remaining in Farm X:** $55 - 10 = 45$\n3. **Goats sold from Farm Y:** $2 \\times 10 = 20$\n4. **Goats remaining in Farm Y:** $45 - 20 = 25$\n5. **Total goats remaining:** $45 + 25 = 70$\n\n####70",
+          "response_id": "7f613869bdaee175",
+          "steps": 113,
+          "eos": true,
+          "total_seconds": 5.208954877991346,
+          "decode_ms_per_step": 45.62960328306051
+        },
+        "selector7": {
+          "text": "Here is the calculation:\n\n**1. Calculate goats sold from Farm X:**\nGoats sold from Farm X: 10\n\n**2. Calculate goats sold from Farm Y:**\nGoats sold from Farm Y: $2 \\times 10 = 20$\n\n**3. Calculate remaining goats in Farm X:**\nGoats left in Farm X: $55 - 10 = 45$\n\n**4. Calculate remaining goats in Farm Y:**\nGoats left in Farm Y: $45 - 20 = 25$\n\n**5. Calculate total remaining goats:**\nTotal goats left: $45 + 25 = 70$\n\n####70",
+          "response_id": "2fb4b6c8257eabe0",
+          "steps": 151,
+          "eos": true,
+          "total_seconds": 7.102410138992127,
+          "decode_ms_per_step": 46.692199668818496
+        },
+        "fixed20": {
+          "text": "Here is the calculation:\n\n1. **Start with the number of goats in Farm X:**\n   $55 \\text{ goats} \\leftially$\n2. **Sold 10 goats from Farm X:**\n   $55 \\text{ goats} \\leftially$\n2. **Sold twice as many goats from Farm X ($55 \\ \\times$ 2):\n    $110 \\ \\times$ 2 = $220 \\ \\times$ 110 = $220 \\ \\times 110 = $220 \\ \\times 110 = $220 \\ \\times 110 = $220 \\ \\times 110 = $220 \\ \\times 110 = $220 \\ \\times $220 = $220 \\ \\times $220 = $220 \\ \\times $220 = $220 \\ \\times $220 = $220 \\ \\times $220 = $220 \\ \\times $220 = $220 \\ \\times $220 = $220 \\ \\times $220 = $220 \\ \\times $220 = $220 \\ \\times $220 = $220 \\ \\times $220 = $220 \\ \\times $220 = $220 \\ \\times $220 = $220 \\ \\times $220 = $220 \\ \\times $220 = $220 \\ \\times $220 = $220 \\ \\times $220 = $220 \\ \\times $220 = $220 \\ \\times $220 = $220 \\ \\times $220 = $220 \\ \\times $220 = $220 \\ \\times $220 = $220 \\ \\times $220 = $220 \\ \\times $220 = $220 \\ \\times $220 = $220 \\ \\times $220 = $220 \\ \\times $220 = $220 \\ \\times $220 = $220 \\ \\times $220 = $220 \\ \\times $220 = $220 \\ \\times $220 = $220 \\ \\times $220 = $220 \\ \\times $220 = $220 \\ \\times $220 = $220 \\ \\times $220 = $220 \\ \\times $220 = $220 \\ \\times $220 = $220 \\ \\times $220 = $220 \\ \\times $220 = $220 \\ \\times $220 = $220 \\ \\times $220 = $220 \\ \\times $220 = $220 \\ \\times $220 = $220 \\ \\times $220 = $220 \\ \\times $220 = $220 \\ \\times $220 = $220 \\ \\times $220 = $220 \\ \\times $220 = $220 \\ \\times $220 = $220 \\ \\times $220 = $220 \\ \\times $220 = $220 \\ \\times $220 = $220 \\ \\times $220 = $220 \\ \\times $220 = $220 \\ \\times $220 = $220 \\ \\times $220 = $220 \\ \\times $220 = $220 \\ \\times $220 = $220 \\ \\times $220 = $220 \\ \\times $220 = $220 \\ \\times $220 = $220 \\ \\times $220 = $220 \\ \\times $220 = $220 \\ \\times $220 = $220 \\ \\times $220 = $220 \\ \\times $220 = $220 \\ \\times $220 = $220 \\ \\times $220 = $220 \\ \\times $220 = $220 \\ \\times $220 = $220 \\ \\times $220 = $220",
+          "response_id": "bed3b954472e5323",
+          "steps": 1024,
+          "eos": false,
+          "total_seconds": 31.82462757299072,
+          "decode_ms_per_step": 31.02892385936684
+        }
+      }
+    },
+    {
+      "id": 984,
+      "modes": {
+        "confidence": {
+          "text": "Here is the step-by-step calculation:\n\n1.  **Convert the flower bed length to inches:**\n    Length in feet: 111 feet\n    Since 1 foot = 12 inches:\n    Length in inches = $111 \\times 12 = 1332$ inches.\n\n2.  **Determine the space required per plant (including spacing):**\n    The width of one plant is 12 inches.\n    The space between plants is 1.5 feet. Convert this to inches: $1.5 \\times 12 = 18$ inches.\n    The total space occupied by one plant and the gap following it is: $12 \\text{ inches (plant)} + 18 \\text{ inches (gap)} = 30$ inches.\n\n3.  **Calculate the maximum number of plant/gap units that fit:**\n    If we assume the pattern is Plant - Gap - Plant - Gap..., the repeating unit is 30 inches.\n    Number of units = $\\frac{\\text{Total length}}{\\text{Space per unit}} = \\frac{1332 \\text{ inches}}{30 \\text{ inches/unit}} = 44.4$\n\n    Since you cannot have a fraction of a plant, we can fit 44 full units (44 plants and 44 gaps).\n    Total space used by 44 plants and 44 gaps: $44 \\times 30 = 1320$ inches.\n    Remaining space: $1332 - 1320 = 12$ inches.\n\n    Since the remaining space (12 inches) is exactly the width of one plant, Pat can fit one more plant in the remaining space.\n    Total number of plants that can fit = $44 + 1 = 45$ plants.\n\n    *(Alternatively, using the formula for $N$ items with spacing: $N \\times (\\text{Plant Width}) + (N-1) \\times (\\text{Gap Size}) \\le \\text{Total Length}$.\n    $N(12) + (N-1)(18) \\le 1332$\n    $12N + 18N - 18 \\le 1332$\n    $30N \\le 1350$\n    $N \\le 45$. So, 45 plants fit.)*\n\n4.  **Calculate the number of additional plants needed:**\n    Total plants needed = 45\n    Plants Pat already owns = 17\n    Additional plants needed = $45 - 17 = 28$ plants.\n\n5.  **Calculate the cost of the additional plants:**\n    Cost per plant = $6\n    Total cost = $28 \\times \\$6 = \\$168$.\n\n#### 168",
+          "response_id": "1a1b960ac4ad9d4d",
+          "steps": 634,
+          "eos": true,
+          "total_seconds": 30.82716255998821,
+          "decode_ms_per_step": 48.539086509459615
+        },
+        "periodic7": {
+          "text": "Here is the step-by-step calculation:\n\n1.  **Convert the flower bed length to inches:**\n    Length in feet: 111 feet\n    Since 1 foot is 12 inches: $111 \\text{ feet} \\times 12 \\text{ inches/foot} = 1332 \\text{ inches}$\n\n2.  **Determine the space required per flower (plant + gap):**\n    Flower width: 12 inches\n    Space between plants: 1.5 feet. Convert this to inches: $1.5 \\text{ inches/foot} \\times 12 \\text{ inches/foot} = 18 \\text{ inches}$\n    Total space per plant unit: $12 \\text{ inches} (\\text{plant}) + 18 \\text{ inches} (\\text{gap}) = 30 \\text{ inches}$\n\n3.  **Calculate the maximum number of plant plants that can fit:**\n    If the plants are placed along the length, the pattern is: Plant, Gap, 12 inches, Gap, 12 inches, ...\n    The total space occupied by $N$ plants is: $N \\times (\\text{Plant Width}) + (N-1) \\times (\\text{Gap) (if we assume the last plant is followed by a gap, or we need to account for the total length.)\n    A simpler approach for packing problems: The space required for $N$ plants and the gaps between them is $12N + 1.5 \\times (N-1)$.\n\n    Let $N$ be the number of plants. The total space used must be less than or equal to the total space available (1332 inches):\n    $12N + 1.5(N - 1) \\le 1332$\n    $12N + 1.5N - 1.5 \\le 1332$\n    $1332N \\le 1333.5$\n    $N \\le \\frac{1333.5}{1332} \\approx 1.001$\n\n    *Self-space check:* If we use the pattern of (Plant + Gap) = 30 inches, we can fit $1332 / 30 = 44.4$ units. This suggests 44 full units, which means 44 plants and 44 gaps, totaling $44 \\times 30 = 44 \\times 30 = 1320$ inches used. This leaves 12 inches remaining.\n    If we use 44 plants: $44 \\times \\text{Plant Width} + 133$ gaps $\\times 1.5 \\text{ ft} = 44 \\times 1332/12 + 133 \\times 1.5 = 44 \\times 111 + 1993.5$ (This is getting to be overly complex due to mixed units. Let's stick to the simpler fit based on the required spacing.)\n\n*Revisiting the spacing based on the 1.5 ft gap:*\nTotal length in feet: 111 ft.\nLet $N = \\text{number of plants}$.\nTotal space used = $N \\text{ (plant width)} + (N-1) \\text{ ( gaps)} \\times 1.5 \\text{ ft}$\n$1332 \\text{ inches} = (N \\times 1 \\text{ ft}) + (N-1) \\times 1.5 \\text{ ft}$\n$1332 = N + 1332 - 1.5 \\implies 1332 = 2.5N + 1332$ (This is incorrect. We must use consistent units.)\n\n*Using Feet for Calculation:*\nFlower $\\text{width} = 12 \\text{ inches} = 1 \\text{ foot}$.\nGap $\\text{width} = 1.5 \\text{ feet}$.\nNumber of plants ($N$): $1 \\text{ ft} + (N-1) \\times 1.5 \\text{ ft} \\ = 111 \\text{ ft}$\n$1 + 1332 - 1.5 = 111$\n$1 + 1.5N - 1.5 = 111$\n$1.5N = 111 + 0.5$\n$1.5N = 111.5\nN = 111.",
+          "response_id": "137a638c9328b91d",
+          "steps": 1024,
+          "eos": false,
+          "total_seconds": 48.408786551997764,
+          "decode_ms_per_step": 47.22446766797361
+        },
+        "periodic4": {
+          "text": "Here is the step-by-step calculation:\n\n1.  **Convert the flower bed length to inches:**\n    Length = 111 feet\n    Convert to inches: 111 feet $\\times$ 12 inches/foot = 1320 inches.\n    Length of the flower bed = 1320 inches.\n\n2.  **Calculate the total space for one flower and the space for the plants/ flower spacing:**\n    The flower width is 12 inches.\n    The space for the plants/ space between every plant = 1.5 feet.\n    Convert the spacing space to inches: 1.5 feet $\\times$ 12 inches/foot = 18 inches.\n\n    The repeating space unit is: (Flower space) + ( space between the next flower) = $12 \\text{ inches} + 18 \\text{ inches} = 20 \\text{ inches. }$\n\n3.  **Determine the number of plant space units:**\n    If the plants are placed in a place where the spacing is consistent, we need to calculate how long the space required per plant is.\n    *   The first flower takes 12 inches.\n    *   Every plant after the first takes an additional 18 inches of space (1.5 feet).\n\n    Let the number of plants = $17 \\text{ (17 flowers already) } \\rightarrow 17 \\ flowers \\ = 17 \\text flowers to fill the flower bed.\n    The total space for $17 \\text{ plants} = $ (17 flowers $\\) + (17 -1 \\) spaces)\n    Total space needed = $(17 \\times 17 \\text{ flowers}) + (16 \\times 17 \\text{ spaces})$\n    Total space = $17 \\times 17 \\text{ flowers} + 16 \\times 17 \\text{ spaces}$\n    Total space = $17 \\times 17 \\text{ flowers} + 16 \\times 17 \\text{ spaces}$\n    *Correction: The flowers themselves are 12 inches wide. The space * are 1.5 feet. We are calculating the total space occupied space.*\n\n    *   **Space for 17 flowers:** $17 \\times 12 \\text{ inches} = $ 172 inches.\n    *   **Space between the 17 flowers:** $17 - 17 = 17 - 16 = 17$ flowers means the number of gaps = $17 \\text{ flowers} - 1 \\text{ gap} = $ 16 spaces.\n    *   **Space for gaps:** $16 \\times 18 \\text{ spaces} = $ 252 inches.\n    *   Total space = $172 \\text{ inches} + 252 \\text{ spaces} = 222 \\text{ inches.}$\n    *   **Convert $222 inches$ to feet: $222 / 172 \\approx 17.56 \\text{ feet. }$\n    **This is not the correct space calculation. We are filling the 111 ft space.**\n\n4.  **Recive the space required for $17 \\text{ plants} + $ the space between the plants. (17 flowers)**\n    **Total space required = (17 flowers $\\) + $ (16 spaces))\n    Total space = $17 \\text{ flowers} + 16 \\text{ spaces} = $ 175 units.\n    Space = $(17 \\times 17 \\text{ flowers}) + (16 \\times 17 \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\",
+          "response_id": "564f096edd60bf0e",
+          "steps": 1024,
+          "eos": false,
+          "total_seconds": 41.41318404399499,
+          "decode_ms_per_step": 40.39259799023398
+        },
+        "selector4": {
+          "text": "Here is the step-by-step calculation:\n\n1.  **Calculate the usable width for the flowers:**\n    First, convert the width of the flowers from inches to inches or or the length to feet to inches.\n*   Flower width: 12 inches\n*   Spacing between every plant: 1.5 inches (since the total length is in inches)\n*   Flower bed length: 111 feet\n\n    Convert the length in inches to feet: 111 feet * 12 inches/foot = 1200 inches.\n\n2.  **Determine the space required per plant (12 inches/plant + 1.5 inches/space):**\n    The space required for one plant and the space for the next one is $12 \\text{ inches} + 1.5 \\text{ inches} = 13.5$ inches.\n    *Note: This space required for the last plant doesn's space for the next one, so the space required for $N$ plants is $13.5 \\times (N \\text{ plants}) - 1.5 \\text{ inches (space for the last gap)}$. A total space required for $N$ plants is $13.5 \\times (N \\text{ plants}) - 13.5 \\text{ gaps.\n    A simpler approach is 13.5 inches per plant, so $1200 / 13.5 \\approx 88.5$. Since you can be able to fit 88 plants with the space for the 89 plants, the total number of plants is $\\frac{1200}{13.5} \\approx 88.51$. We can fit 88 plants.*\n\n    **Total number of plants that can fit: 88**\n\n3.  **Calculate the number of additional plants needed:**\n    *   Total plants = Total number of spots - Plants already occupied\n    *   Additional plants needed = $13.5 \\times (\\text{ plants that fit}) - 13.5 \\times (\\text{ plants that already exist})$ - $13.5$ (This is a total of 88 spots, so the total number of plants is 88. We need to find the total number of plants that can fit, or the total number of spots.)\n\n    **Pat needs to fill the entire flower bed with plants, meaning we need to fill the 111 feet / 1200 inches space.\n    Number of plants that can fit: 1200 inches / 13.5 inches/plant $\\times$ (to account the space of the last plant)\n    **Pat needs 88 plants to fill the bed.**\n\n    *   **Add the existing flowers:** $88 \\text{ (total needed)} - 17 \\text{ (already owned)} = $ 71 additional plants.\n\n    *   **Total plants: 71** (This assumes the 17 existing flowers are already already placed and we are filling the bed with the remaining required plants.\n\n* **Re-evaluating the space of the existing flowers:** If Pat already owns 17 flowers, we must have already accounted for the space of the existing flowers.\n    Space of the existing flowers: $17 \\text{ plants} \\times 12 \\text{ inches/plant} \\times 1.5 \\text{ inches/gap} \\approx 13.5 \\text{ inches/plant.}$\n    Space of the existing flowers: $17 plants $\\times 13.5 \\text{ inches/plant} = 17 \\times 13.5 = 229.5$ inches.\n\n    *   **Total remaining space:** $111 \\text{ feet} \\times 1200 \\text{ inches/foot} \\times 12 \\00 \\text{ inches/1200 inches} = 17160$ inches.\n    *   **Remaining space:** 88 plants $\\times 13.5 \\text{ inches/plant} = 1188 \\text{ inches}$ (This is the remaining space if we only consider the existing plants. This calculation is too fit.\n\n* **Simplest interpretation: Pat needs to buy enough plants so the total total total space is filled.**\n    Pat needs 88 plants total.\n    Plants to buy: $71 \\text{ (total needed) / 17 (already existing))}$\n    **Plants to buy: 17** (If Pat already already already already 17 flowers, the total number of plants needed is 88. She needs to buy 88",
+          "response_id": "94cc32c1f930b808",
+          "steps": 1024,
+          "eos": false,
+          "total_seconds": 41.21146776400565,
+          "decode_ms_per_step": 40.196079677727425
+        },
+        "fixed20": {
+          "text": "Here is the calculation:\n\n1. **Calculate the length of the long long long in the long long long: 111 feet.\n2. **Calculate the length of the long long long in the long long long: 12 feet.\n3. **Calculate the length of the long long long in the long long long: 12 feet/1.5 feet/1.5 feet/1.5 feet = 36 feet.\n4. **Calculate the length of the long long long in the long long long: 111 feet - 36 feet = 87 feet.\n2. **Calculate the length of the long long long in the long long long: 87 feet/12 feet/1.5 feet/ 36 feet = 87 feet/12 feet/ 36 feet/ 87 feet = 111 feet/36 feet/ 36 feet/ 87 feet = 111 feet/36 feet/ 36 feet/ 87 feet = 17 flowers.\n2. **Calculate the length of the long long long in the long long long: 17 flowers = 17 flowers * 111 feet/36 feet = 1776 feet.\n2. **Calculate the length of the long long long in the long long long: 17 flowers = 17 flowers * 111 feet/36 feet = 1776 feet.\n2. **Calculate the length of the long long long in the long long long: 17 flowers = 17 flowers * 111 feet/36 feet = 1776 feet.\n2. **Calculate the length of the long long long in the long long long: 1776 feet = 1776 feet/111 feet/ 36 feet = 1776 feet/36 feet = 17 flowers.\n2. **Calculate the length of the long long long in the long long long: 1776 feet = 1776 feet/1776 feet = 17 flowers.\n2. ** Calculate the long long long in the long long long: 1776 feet = 1776 feet/1776 feet = 17 flowers.\n2. ** Calculate the long long long in the long long long: 1776 feet = 1776 feet/1776 feet = 17 flowers.\n2. ** Calculate the long long long in the long long long: 1776 feet = 1776 feet/1776 feet = 17 flowers.\n2. ** Calculate the long long long in the long long long: 1776 feet = 1776 feet/1776 feet = 17 flowers.\n1. ** Calculate the long long long in the long long long: 1776 feet = 1776 feet/1776 feet = 17 flowers.\n2. ** Calculate the long long long in the long long long: 1776 feet = 1776 feet/1776 feet = 17.\n2. ** Calculate the long long long in the long long long: 1776 feet = 1776 feet/1776 feet = 17.\n2. ** Calculate the long long long in the long long long: 1776 feet = 1776 feet/1776 feet = 17.\n2. ** Calculate the long long long in the long long long: 1776 feet = 1776 feet/1776 feet = 17.\n2. ** Calculate the long long long in the long long long: 1776 feet = 1776 feet/1776 feet = 17.\n2. ** Calculate the long long long in the long long long: 1776 feet = 1776 feet/1776 feet = 17.\n2. ** Calculate the long long long in the long long long: 1776 feet = 1776 feet/1776 feet = 17.\n2. ** Calculate the long long long in the long long long: 1776 feet = 1776 feet/1776 feet = 17.\n2. ** Calculate the long long long in the long long long: 1776 feet = 1776 feet/1776 feet = 17.\n2. ** Calculate the long",
+          "response_id": "38f272371a96b248",
+          "steps": 1024,
+          "eos": false,
+          "total_seconds": 31.887957117010956,
+          "decode_ms_per_step": 31.08799039746657
+        },
+        "selector7": {
+          "text": "Here is the step-by-step calculation:\n\n1.  **Calculate the usable width for planting:**\n    *   First, convert the flower bed length to inches to work with the length of the plant growth, or convert the plant growth to feet. It's easier to work in feet.\n    *   Flower bed length: 111 feet.\n    *   Plant width: 12 inches/foot = 1 foot.\n    *   Space between plants: 1.5 feet.\n\n2.  **Determine the space required per plant:**\n    *   The space occupied by one plant and the gap following it is: Plant width + Gap = $1 \\text{ foot} + 1.5 \\text{ feet} = 2.5 \\text{ feet}$.\n\n3.  **Calculate the maximum number of plants that can fit:**\n    *   If we assume the pattern is Plant - Gap - Plant, the total space needed for $N \\text{ plants}$ is $(N \\times \\text{Plant Width}) + ((N-1) \\times \\text{Gap})$.\n    *   A simpler approach for a long row of items with spacing is to consider the total space needed for $N$ items (where the last item doesn't need a trailing gap):\n        *   Total space needed for $N$ plants: $(N \\times 1 \\text{ ft}) + ((N-1) \\times 1.5 \\text{ ft}) \\le 111 \\text{ ft}$\n        *   $N + N(1.5) - 1.5 \\le 111$\n        *   $25N - 1.5 \\le 111$\n        *   $25N \\le 112.5$\n    *   $N \\le \\frac{112.5}{25}$\n    *   $N \\le 4.5$\n    *   Since Pat cannot plant plants that don't fit, the total number of plants that can fit along the 111-foot length is 4.\n\n    *(Selfware check: 4 plants take $1 \\times 4 + 3 \\times 1.5 = 4 + 4.5 = 8.5$ feet. This is the space needed for the plants and gaps. If we use 5 plants: $5 \\times 1 + 1 \\times 1.5 = 6.5$ feet. Wait, the calculation above is flawed. Let's re-evaluate the spacing based the problem context.)*\n\n    *a more standard interpretation for filling a length of $L$ with items of size $W$ separated by gap $G):$ The number of items $N is $\\lfloor \\frac{L + 0.5G}{W + 0.5G} \\rfloor$ or simpler: $N = \\frac{L}{W+G}$, adjusted for the end condition.*\n\n*Let's use the simpler, correct method for this type of problem: $N = \\lfloor \\frac{\\N \\times \\text{Plant Size} + (\\N-1) \\ \\text{Gap Size}}{\\text{plant size} + \\text{gap} \\text{ (if we assume it repeats)} } \\rfloor$*\n*If we treat the plant and gap as a unit of $1 + 1.5 = 2.5$ feet, and the last plant is just the plant size:*\n*a) If we use 4 plants: $4 \\times 1 \\text{ ft} + 3 \\text{ gaps} \\times 1.5 \\text{ ft} = $ $4 + 4.5 = $ $8.5 \\text{ feet}$. (Fits easily)\n*b) If we use 5 plants: $5 \\times 1 \\text{ ft} + 4 \\text{ gaps} \\times 1.5 \\text{ ft} = $ $5 + 6 = $ $11 \\text{ feet}$ (Fits easily)\n*c. If we use 10 plants: $10 \\times 1 \\text{ ft} + 9 \\text{ gaps} \\times 1.5 \\text{ ft} = $ $10 + 19.5 = $ $295 \\text{ feet}$ (Too much)\n\n*Let $N$ is the number of plants. $N = 111$ (if the gap was 0). Since the plants take up 1 ft and the gap takes up 1.5 ft, the repeating unit is $2.5$ ft.*\n*If we use $N$ plants, we need $",
+          "response_id": "0fde8e5a3283f4af",
+          "steps": 1024,
+          "eos": false,
+          "total_seconds": 48.27027410399751,
+          "decode_ms_per_step": 47.08918999413925
+        },
+        "full35": {
+          "text": "Here is the step-by-step calculation:\n\n1.  **Convert the flower bed length to inches:**\n    Length in feet: 111 feet\n    Since 1 foot = 12 inches:\n    Length in inches = $111 \\times 12 = 1332$ inches.\n\n2.  **Determine the space required per plant (including spacing):**\n    The width of one plant is 12 inches.\n    The space between plants is 1.5 feet. Convert this to inches: $1.5 \\times 12 = 18$ inches.\n    The total space occupied by one plant and the gap following it is: $12 \\text{ inches (plant)} + 18 \\text{ inches (gap)} = 30$ inches.\n\n3.  **Calculate the maximum number of plant/gap units that fit:**\n    If we assume the pattern is Plant - Gap - Plant - Gap..., the repeating unit is 30 inches.\n    Number of units = $\\frac{\\text{Total length}}{\\text{Space per unit}} = \\frac{1332 \\text{ inches}}{30 \\text{ inches/unit}} = 44.4$\n\n    Since you cannot have a fraction of a plant, we can fit 44 full units (44 plants and 44 gaps).\n    Total space used by 44 plants and 44 gaps: $44 \\times 30 = 1320$ inches.\n    Remaining space: $1332 - 1320 = 12$ inches.\n\n    Since the remaining space (12 inches) is exactly the width of one plant, Pat can fit one more plant in the remaining space.\n    Total number of plants that can fit = $44 + 1 = 45$ plants.\n\n    *(Alternatively, using the formula for $N$ items with spacing: $N \\times (\\text{Plant Width}) + (N-1) \\times (\\text{Gap Size}) \\le \\text{Total Length}$.\n    $N(12) + (N-1)(18) \\le 1332$\n    $12N + 18N - 18 \\le 1332$\n    $30N \\le 1350$\n    $N \\le 45$. So, 45 plants fit.)*\n\n4.  **Calculate the number of additional plants needed:**\n    Total plants needed = 45\n    Plants Pat already owns = 17\n    Additional plants needed = $45 - 17 = 28$ plants.\n\n5.  **Calculate the cost of the additional plants:**\n    Cost per plant = $6\n    Total cost = $28 \\times \\$6 = \\$168$.\n\n#### 168",
+          "response_id": "1a1b960ac4ad9d4d",
+          "steps": 634,
+          "eos": true,
+          "total_seconds": 31.104825835005613,
+          "decode_ms_per_step": 48.97944204416438
+        }
+      }
+    },
+    {
+      "id": 242,
+      "modes": {
+        "periodic7": {
+          "text": "Here's the step-by-step calculation:\n\n1. **Determine the number of pen pals he responds to:** Mike was penpals with 5 people and stopped with 2, so he is now penpals with $5 - 2 = 3$ people.\n2. **Determine the total number of letters he responds to per week:** Each of the 3 pen pals sends 2 letters a week, so he receives $3 \\times 2 = 6$ letters per week.\n3. **Determine the total number of pages he writes per week:** Each letter is 5 pages long, so he writes $6 \\text{ letters} \\times 5 \\text{ pages/letter} = 30$ pages per week.\n4. **Calculate the time spent writing one page:** He can write a page every 6 minutes.\n4. **Calculate the total time spent writing in minutes:** $30 \\text{ pages} \\times 6 \\text{ minutes/page} = 180$ minutes.\n5. **Convert the total time from minutes to hours:** There are 60 minutes in an hour.\n   $180 \\text{ minutes} / 60 \\text{ minutes/hour} = 3$ hours.\n\n####3",
+          "response_id": "a95d7579bbc6524f",
+          "steps": 276,
+          "eos": true,
+          "total_seconds": 12.91506560400012,
+          "decode_ms_per_step": 46.60305779343353
+        },
+        "fixed20": {
+          "text": "Here is the calculation:\n\n1. **Calculate the total number of letters per week:**\n   Each letter is 5 pages long, so the total number of letters is 5*2 = 10 pages.\n   Each letter is 5 pages long, so the total number of letters is 5*10 = 50 pages.\n   He responds in in in 50 pages, so he responds in 50 pages * 6 minutes/page = 300 minutes.\n   He responds in 300 minutes * 6 minutes/minute = 450 minutes.\n   He responds in 450 minutes * 6 minutes/minute = 2700 minutes.\n   He responds in 2700 minutes / 6 minutes/minute = 1500 minutes.\n    he responds in 1500 minutes / 6 minutes/minute = 1500 minutes.\n    he responds in 1500 minutes / 6 minutes/minute = 1500 minutes.\n    he responds in 1500 minutes / 6 minutes/minute, he responds in 1500 minutes / 6 minutes/minute = 1500 minutes.\n    he responds in 1500 minutes / 1500 minutes = 1500 minutes.\n    he responds in 1500 minutes / 1500 minutes = 1500 minutes.\n    he responds in 1500 minutes / 1500 minutes = 100 minutes.\n    he responds in 1500 minutes / 1500 minutes = 100 minutes.\n    he responds in 1500 minutes / 1500 minutes = 100 minutes.\n.\n.\n6,000 minutes.\n6,000 minutes / 6 minutes/minute = 10000 minutes.\n1500 minutes / 10000 minutes = 1500 minutes / 10000 minutes = 1500 minutes / 10000 minutes.\n 1500 minutes / 1500 minutes = 1500 minutes.\n    he responds in 1500 minutes / 1500 minutes = 100 minutes.\n    he responds in 100 minutes / 100 minutes = 100 minutes.\n    he responds in 100 minutes / 100 minutes = 100 minutes.\n    he responds in 100 minutes / 100 minutes = 100 minutes.\n.\n.\n1500 minutes.\n1500 minutes / 1500 minutes = 100 minutes.\n 1500 minutes / 10000 minutes = 100 minutes.\n 1500 minutes / 10000 minutes = 1500 minutes.\n 1500 minutes / 10000 minutes = 1500 minutes.\n 1500 minutes / 10000 minutes = 100 minutes.\n 1500 minutes / 10000 minutes = 100 minutes.\n 1500 minutes / 10000 minutes = 100 minutes.\n 1500 minutes / 10000 minutes = 100 minutes.\n.\n.\n100 minutes.\n1500 minutes / 10000 minutes = 100 minutes.\n 100 minutes / 100 minutes = 100 minutes.\n 100 minutes / 100 minutes = 100 minutes.\n 100 minutes / 100 minutes = 100 minutes.\n 100 minutes / 100 minutes = 100 minutes.\n 1500 minutes / 10000 minutes = 100 minutes.\n 100 minutes / 100 minutes = 100 minutes.\n 100 minutes / 100 minutes = 100 minutes.\n 100 minutes / 100 minutes = 100 minutes.\n 100 minutes / 100 minutes = 100 minutes.\n 100 minutes / 100 minutes = 100 minutes.\n 100 minutes / 100 minutes = 100 minutes.\n 1",
+          "response_id": "8fd6080278ab7d5b",
+          "steps": 1024,
+          "eos": false,
+          "total_seconds": 32.012254397996,
+          "decode_ms_per_step": 31.21253266407109
+        },
+        "full35": {
+          "text": "Here's the step-by-step calculation:\n\n1. **Determine the number of pen pals he is still writing to:**\n   Mike started with 5 pen pals and stopped writing to 2, so he is writing to $5 - 2 = 3$ people.\n\n2. **Calculate the total number of letters he receives per week:**\n   He is writing to 3 people, and each sends 2 letters a week.\n   Total letters received = $3 \\text{ people} \\times 2 \\text{ letters/person} = 6$ letters per week.\n\n3. **Calculate the total number of pages he needs to write per week:**\n   Each letter is 5 pages long.\n   Total pages to write = $6 \\text{ letters} \\times 5 \\text{ pages/letter} = 30$ pages per week.\n\n4. **Calculate the total time spent writing in minutes:**\n   He can write 1 page every 6 minutes.\n   Total time in minutes = $30 \\text{ pages} \\times 6 \\text{ minutes/page} = 180$ minutes.\n\n5. **Convert the total time from minutes to hours:**\n   There are 60 minutes in an hour.\n   Total time in hours = $180 \\text{ minutes} / 60 \\text{ minutes/hour} = 3$ hours.\n\n####3",
+          "response_id": "1db02fb53023c5b1",
+          "steps": 308,
+          "eos": true,
+          "total_seconds": 15.182267323994893,
+          "decode_ms_per_step": 49.12290801945205
+        },
+        "selector7": {
+          "text": "Here's the step-by-step calculation:\n\n1. **Calculate the number of pen pals Mike is responding to:**\n   Mike started with 5 pen pals and stopped being penals with 2, so he is responding to $5 - 2 = 3$ pen pals.\n\n2. **Calculate the total number of letters Mike receives per week:**\n   Each of the 3 pen pals sends 2 letters a week, so Mike receives $3 \\times 2 = 6$ letters per week.\n\n3. **Calculate the total number of pages Mike writes per week:**\n   Each letter is 5 pages long, so he writes $6 \\text{ letters} \\times 5 \\text{ pages/letter} = 30$ pages per week.\n\n4. **Calculate the total time spent writing in a week (in minutes):\n   Mike writes 1 page every 6 minutes, so the total time is $30 \\text{ pages} \\times 6 \\text{ minutes/page} = 180$ minutes.\n\n5. **Convert the total time from minutes to hours:**\n   There are 60 minutes in an hour, so the total time in hours is $180 \\text{ minutes} / 60 \\text{ minutes/hour} = 3$ hours.\n\n#### 3",
+          "response_id": "5e12a9c9ce1b5273",
+          "steps": 288,
+          "eos": true,
+          "total_seconds": 13.450080751004862,
+          "decode_ms_per_step": 46.5241054826543
+        },
+        "confidence": {
+          "text": "Here's the step-by-step calculation:\n\n1. **Determine the number of pen pals he is still writing to:**\n   Mike started with 5 pen pals and stopped writing to 2, so he is writing to $5 - 2 = 3$ people.\n\n2. **Calculate the total number of letters he receives per week:**\n   He is writing to 3 people, and each sends 2 letters a week.\n   Total letters received = $3 \\text{ people} \\times 2 \\text{ letters/person} = 6$ letters per week.\n\n3. **Calculate the total number of pages he needs to write per week:**\n   Each letter is 5 pages long.\n   Total pages to write = $6 \\text{ letters} \\times 5 \\text{ pages/letter} = 30$ pages per week.\n\n4. **Calculate the total time spent writing in minutes:**\n   He can write 1 page every 6 minutes.\n   Total time in minutes = $30 \\text{ pages} \\times 6 \\text{ minutes/page} = 180$ minutes.\n\n5. **Convert the total time from minutes to hours:**\n   There are 60 minutes in an hour.\n   Total time in hours = $180 \\text{ minutes} / 60 \\text{ minutes/hour} = 3$ hours.\n\n####3",
+          "response_id": "1db02fb53023c5b1",
+          "steps": 308,
+          "eos": true,
+          "total_seconds": 14.682647848007036,
+          "decode_ms_per_step": 47.50266394807727
+        },
+        "periodic4": {
+          "text": "Here's the calculation:\n\n1. **Calculate the number of hours to be spent writing per week:**\n   * Mike spends time writing to be in 2* 6 minutes/page = 120 minutes/page.\n   *So, he spends 120 minutes writing a page per 6 minutes/page = 6 minutes/page. (6 minutes/page)\n   *Mike writes a page per 6 minutes/page = 1 page per 6 minutes.\n   *So, he writes a page per 6 minutes/page = 1 page per 6 minutes.\n   *a page per 6 minutes/page = 6 minutes/page.\n   *a page per 6 minutes/page = 6 minutes/page.\n   *a page per 6 minutes/page = 6 minutes/page.\n   *a page per 6 minutes/page = 6 minutes/page.\n   *a page per 6 minutes/page = 6 minutes/page.\n   *a page per 6 minutes/page = 6 minutes/page.\n   *a page per 6 minutes/page = 6 minutes/page.\n   *a page per 6 minutes/page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = ",
+          "response_id": "6e4095c8831ae445",
+          "steps": 1024,
+          "eos": false,
+          "total_seconds": 41.23309721999976,
+          "decode_ms_per_step": 40.21675943457126
+        },
+        "selector4": {
+          "text": "Here is the step-by-step calculation:\n\n1. **Determine the number of pen pals he responds with: **\n   Mike responds with 2 people.\n\n2. **Calculate the total number of letters he responds with:\n   Each of the pen pals each sends 2 letters a week, so $2 \\text{ letters/person} \\times 2 \\text{ people} = 4 \\text{ letters per week}$.\n   Each of these letters is 5 pages long, so $4 \\text{ letters} \\times 5 \\text{ pages/letter} = 25 \\text{ pages written per week}$.\n\n3. **Calculate the time spent writing:\n   He can write 6 minutes per page.\n   Total pages written $\\times$ Time per page $\\times$ Conversion factor (to writing time)\n   $25 \\text{ pages} \\times 6 \\text{ minutes/page} = 150 \\text{ minutes}$.\n\n4. **Convert minutes to hours:\n   There are 60 minutes in an hour.\n   $150 \\text{ minutes} \\div 60 \\text{ minutes/hour} = 2.5$ hours.\n\n#### 2",
+          "response_id": "f54e53c11f6eed54",
+          "steps": 265,
+          "eos": true,
+          "total_seconds": 10.689631575005478,
+          "decode_ms_per_step": 40.148252388682074
+        }
+      }
+    }
+  ]
+}

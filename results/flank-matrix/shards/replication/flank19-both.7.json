@@ -1,0 +1,106 @@
+{
+  "format": "worked solution, last number after final #### or in response, EOS required",
+  "instruction": "Show your calculation briefly. End with #### followed by the final number.",
+  "max_new_tokens": 1024,
+  "questions": 6,
+  "prefill": "native",
+  "correct": {
+    "fixed": 4
+  },
+  "records": [
+    {
+      "id": "920",
+      "gold": "47",
+      "modes": {
+        "fixed": {
+          "text": "Larry has 3 cats and 3 times as many dogs as cats, so he has 3*3 = 9 dogs.\nHe has 2 fewer rabbits than dogs, so he has 9-2 = 7 rabbits.\nHe has 3 times the number of fish as rabbits, so he has 3*7 = 21 fish.\nHe has 1/3 the number of fish he has, so he has 21/3 = 7 gerels.\nHe has 3 cats, 9 dogs, 7 rabbits, 21 fish, 7 gerels.\nTotal pets: 3 cats + 9 dogs + 7 rabbits + 21 fish + 7 gerels = 54 pets.\n#### 54",
+          "steps": 165,
+          "short_steps": 165,
+          "eos": true,
+          "parsed": "54",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "387",
+      "gold": "36",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Calculate the cost of the erasers:**\n   6 erasers * $2/eraser = $12\n2. **Calculate the cost of the pencils:**\n   8 pencils * $3/pencil = $24\n3. **Calculate the total cost:**\n   $12 + $24 = $36\n\n####36",
+          "steps": 82,
+          "short_steps": 82,
+          "eos": true,
+          "parsed": "36",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "60",
+      "gold": "17",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Unripe oranges:** 20% of the total oranges is 20/100 * 25 = 5 oranges.\n2. **Sour oranges:** 2 are sour.\n3. **Bad oranges:** 1 are bad.\n4. **Good oranges:** The total number of oranges that are bad, sour, and unripe is 5 + 2 + 1 = 8.\n5. **Good oranges:** The total number of oranges that are good is 25 - 8 = 17.\n\n####17",
+          "steps": 127,
+          "short_steps": 127,
+          "eos": true,
+          "parsed": "17",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "242",
+      "gold": "3",
+      "modes": {
+        "fixed": {
+          "text": "He sends 2 letters a week and each is 5 pages long so he sends 2*5 = 10 pages\nHe responds in kind so he sends 2*2 = 4 pages\nHe writes a page every 6 minutes so he writes 4 pages in 4*6 = 24 minutes\nHe writes 24 minutes a week so he spends 24/60 = 0.25 hours writing a week\n#### 0.25",
+          "steps": 103,
+          "short_steps": 103,
+          "eos": true,
+          "parsed": "0.25",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "339",
+      "gold": "160",
+      "modes": {
+        "fixed": {
+          "text": "Let c be the number of chickens and c be the number of cows. We know that the total number of animals is c + c = 60.\nWe are given that the number of chickens is twice the number of cows, so c + 2c = 60.\nCombining like terms, we get 3c = 60.\nDividing both sides by 3, we get c = 20.\nThe number of chickens is 20 * 2 = 40.\nThe number of cows is 20 / 3 = 60 / 3 = 20.\nCheck the total number of animals: 40 + 20 = 60.\nThe number of legs of the chickens is 40 * 2 = 80.\nThe number of legs of the cows is 20 * 4 = 80.\nThe total number of legs is 80 + 80 = 160.\n#### 160",
+          "steps": 219,
+          "short_steps": 219,
+          "eos": true,
+          "parsed": "160",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "441",
+      "gold": "80",
+      "modes": {
+        "fixed": {
+          "text": "Elizabeth bought 1 pack of red and 2 packs of clear beads.\nElizabeth bought 1 pack of red + 2 packs of clear beads = 3 packs of beads.\nEach pack contains 20 pieces of beads, so Elizabeth has 3 packs * 20 pieces of beads = 60 pieces of beads.\n\nMargareth bought 3 packs of blue beads + 4 packs of red beads.\nMargareth bought 3 packs of blue beads + 4 packs of red beads = 7 packs of beads.\nEach pack contains 20 pieces of beads, so Margareth has 7 packs * 20 pieces of beads = 140 pieces of beads.\n\nThe difference between Elizabeth and Margareth is 140 pieces of beads - 60 pieces of beads = 80 pieces of beads.\n#### 80",
+          "steps": 182,
+          "short_steps": 182,
+          "eos": true,
+          "parsed": "80",
+          "correct": true
+        }
+      }
+    }
+  ],
+  "execution": {
+    "device": "cuda:0",
+    "workers": 1,
+    "torch": "2.12.0a0+git78258b9",
+    "gpu": "AMD Instinct MI250X / MI250",
+    "hip": "7.14.60850"
+  },
+  "strict_final_correct": {
+    "fixed": 4
+  }
+}

@@ -1,0 +1,22 @@
+{
+ "id": "chal-61",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 1016,
+ "eos": true,
+ "text": "To find the total number of customers the waiter still has, we need to account for the change in the number of customers at the table.\n\n1.  **Initial number of customers**: 12\n2.  **Customers who left**: 15\n3.  **New customers who arrived**: 14\n\nFirst, we calculate the number of customers remaining after the ones who left:\n$$12 - 15 = -3$$\nThis indicates that the number of customers dropped below zero, which is impossible in reality. This suggests a misunderstanding of the scenario. In standard word problems of this type, \"15 customers left\" usually refers to the *total* number of customers who left the establishment, not just the ones currently at the table.\n\nLet's re-read the context: \"While 15 customers left he got 14 new customers.\"\nIf 15 customers left the establishment (total), and he started with 12, he would have $12 - 15 = -3$ customers left. This is still impossible.\n\nLet's consider an alternative interpretation: Perhaps the 15 customers who left were *from* the 12, but the phrasing implies a net change calculation where the \"15\" is the total number of people who left the restaurant, and the \"12\" is the starting number of people at the table.\nWait, if he started with 12 and 15 left, he has negative customers.\nIs it possible the 15 customers left *after* he got the new ones?\nLet's try the order:\n1. Start with 12.\n2. 15 customers leave. (Result: -3)\n3. 14 arrive. (Result: 11)\n\nThis interpretation yields a positive number, but the logic \"While 15 customers left\" usually implies the event happened simultaneously or sequentially. If 15 people left the restaurant, and he started with 12, he must have had more than 12 initially to accommodate them. However, the problem states he *had* 12.\n\nLet's reconsider the standard riddle logic. Often, these problems imply that the 15 customers left the *restaurant*, and the 12 was the starting count. If he started with 12 and 15 left, he is short 3. Then 14 came. $12 - 15 + 14 = 11$.\nDoes this make sense?\n- He had 12.\n- 15 left the restaurant. (He now has 0, and 3 are missing).\n- 14 arrived. (He now has 11).\nTotal customers at the table: 11.\n\nLet's try the other order:\n- He had 12.\n- He got 14 new customers. (He has 26).\n- 15 left. (He has 11).\nTotal customers at the table: 11.\n\nBoth interpretations of the sequence yield the same result for the final count at the table. The key is that the 15 customers who left were likely the ones who were *not* the 12 he started with, or the problem implies a net flow.\nActually, the most logical reading of \"While 15 customers left he got 14 new customers\" is that the 15 customers left the restaurant, and the 14 arrived. The starting 12 is the baseline.\nCalculation:\n$$ \\text{Start} - \\text{Left} + \\text{New} = \\text{End} $$\n$$ 12 - 15 + 14 = 11 $$\n\nLet's double check the wording \"While 15 customers left\". If he had 12, and 15 left, he can't have 15 left. Therefore, the 15 customers who left must have been distinct from the 12 he started with.\nScenario A: He had 12. 15 left (from the 12? No, that's impossible). So the 15 left from the *restaurant*. He had 12. He lost 15. He gained 14.\n$12 - 15 + 14 = 11$.\n\nScenario B: He had 12. He got 14. He had 26. 15 left. $26 - 15 = 11$.\n\nIn both valid logical paths, the final number of customers at the table is 11.\n\nCalculation:\n$$ 12 - 15 + 14 = 11 $$\n\n#### 11",
+ "generated_ids_sha256": "36a0e4a5141da98902eace9342b10daf02a380bcf16b1a8ca006bedf14d1e93b",
+ "arm": "net-b",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "svamp",
+ "checkpoint_sha256": "db41645e2133b1ebe42a310aff72324832898790b9ed066b9a6c60a13c8cbe80",
+ "design_sha256": "54840514bb4a335c6874bfc9513a81a0399d195b23d4e89d0a031e3a02e8e46a"
+}

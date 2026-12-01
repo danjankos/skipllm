@@ -1,0 +1,28 @@
+{
+ "id": 1762,
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 696,
+ "eos": true,
+ "text": "To find the number of people who tried to park without paying, we need to calculate the total number of cars that did not have valid tickets or permanent passes.\n\n**Step 1: Calculate the number of cars with valid tickets.**\nThe problem states that 75% of the cars have valid tickets.\nTotal cars = 300\nPercentage with valid tickets = 75% = 0.75\n\nNumber of cars with valid tickets = $300 \\times 0.75 = 225$\n\n**Step 2: Calculate the number of cars with permanent parking passes.**\nThe problem states that 1/5th of the cars with valid tickets have permanent parking passes.\nNumber of cars with permanent passes = $225 \\times \\frac{1}{5}$\n\nCalculation:\n$225 \\div 5 = 45$\n\nSo, 45 cars have permanent parking passes.\n\n**Step 3: Calculate the number of people who tried to park without paying.**\nThe people who tried to park without paying are those who did not have valid tickets AND did not have permanent passes.\nTotal cars = (Cars with valid tickets) + (Cars with permanent passes) + (Cars without paying)\n\nWe can also think of it as subtracting the paying cars from the total.\nNumber of paying cars = (Cars with valid tickets) + (Cars with permanent passes)\nNumber of paying cars = $225 + 45 = 270$\n\nNumber of people without paying = Total cars - Number of paying cars\nNumber of people without paying = $300 - 270 = 30$\n\nAlternatively, using fractions directly:\nCars without paying = Total - (Valid Tickets + Permanent Passes)\nCars without paying = $300 - (0.75 \\times 300 + 0.2 \\times 0.75 \\times 300)$\nCars without paying = $300 - (225 + 15)$\nCars without paying = $300 - 240 = 60$? Wait, let me re-read the logic.\n\nLet's re-calculate carefully.\n1. Valid Tickets = $0.75 \\times 300 = 225$.\n2. Permanent Passes = $1/5$ of Valid Tickets = $0.2 \\times 225 = 45$.\n3. Total Paying Cars = Valid Tickets + Permanent Passes = $225 + 45 = 270$.\n4. Non-Paying Cars = Total Cars - Total Paying Cars = $300 - 270 = 30$.\n\nLet's double check the \"1/5th that number\" phrasing.\n\"1/5th that number\" refers to \"that number\" which is the number of cars with valid tickets.\nSo, $1/5$ of 225 is indeed 45.\nTotal paying = $225 + 45 = 270$.\nTotal non-paying = $300 - 270 = 30$.\n\nThe calculation holds.\n\n#### 30",
+ "generated_ids_sha256": "8a595b7403b4b47a2c6c073d946f1eac85646f03c8b9263ef1f3b80256d86a73",
+ "bank_sources": {
+  "16": 16,
+  "17": 17,
+  "18": 18,
+  "19": 19,
+  "20": 20,
+  "21": 18,
+  "22": 20,
+  "23": 20
+ },
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "arm": "gdn21-18",
+ "depth": 24,
+ "site": "diamond"
+}

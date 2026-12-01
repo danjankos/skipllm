@@ -1,0 +1,23 @@
+{
+ "id": "transfer-3-0-bought",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 459,
+ "eos": true,
+ "text": "To find the total number of bulbs bought in the original purchase, we need to break down the order into its components: the number of gardens, the number of beds per garden, and the number of bulbs per bed.\n\n**Step 1: Calculate the total number of beds in the original order.**\nThe problem states that the order covers 5 gardens, and each garden has 8 beds.\n$$ \\text{Total Beds} = 5 \\text{ gardens} \\times 8 \\text{ beds/garden} = 40 \\text{ beds} $$\n\n**Step 2: Calculate the total number of bulbs in the original order.**\nEach of the 40 beds contains 4 bulbs.\n$$ \\text{Total Bulbs (Original)} = 40 \\text{ beds} \\times 4 \\text{ bulbs/bed} = 160 \\text{ bulbs} $$\n\n**Step 3: Calculate the number of bulbs sold.**\nLeila sells the bulbs intended for the canceled garden.\n*   The canceled garden had 8 beds.\n*   Each bed had 4 bulbs.\n*   Total bulbs sold = $8 \\text{ beds} \\times 4 \\text{ bulbs/bed} = 32 \\text{ bulbs}$.\n\n**Step 4: Calculate the total number of bulbs bought before any were sold.**\nThe question asks for the total bought *before* any were sold. This is the sum of the bulbs in the original order (which includes the bulbs for the canceled garden) and the bulbs sold.\n$$ \\text{Total Bought} = \\text{Total Bulbs (Original)} - \\text{Bulbs Sold} $$\n$$ \\text{Total Bought} = 160 - 32 = 128 $$\n\nAlternatively, you can calculate the total bulbs in the original order (160) and subtract the bulbs sold (32) to get the remaining bulbs that were bought but not sold.\n$$ 160 - 32 = 128 $$\n\nThe total number of bulbs bought altogether in the original purchase is 128.\n\n128",
+ "generated_ids_sha256": "4fbeada828b3221d3ac765713a9ac52c6f9a653a5558567c179398d4cf019799",
+ "arm": "new-repair-original",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "local",
+ "design_sha256": "8f2cf21c9aeafd167d5ca7566053871b81c9bb873b823e51c6b82ef52f7843b7",
+ "checkpoint_sha256": "6614356c68f0cabe9f80fc4bab246b60ac6c4222551999bb0c639ce6920d9367",
+ "question": "Leila pays $7 for each of the bulbs she orders. The order covers 5 gardens, each with 8 beds of 4 bulbs. One garden project is canceled. Leila sells the bulbs intended for that garden at $1 per bulb. How many bulbs were bought altogether in the original purchase, before any were sold?",
+ "predicted_counts": null
+}

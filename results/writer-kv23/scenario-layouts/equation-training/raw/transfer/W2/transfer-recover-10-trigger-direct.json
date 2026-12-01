@@ -1,0 +1,19 @@
+{
+ "id": "transfer-recover-10-trigger-direct",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 894,
+ "eos": true,
+ "text": "To find the number of drills in the room before the changes, we can break down the problem into two steps: determining the net change and then reversing it.\n\n**Step 1: Calculate the net change in the number of drills.**\n*   **Initial Count:** 98 drills (sent out)\n*   **Final Count:** 104 drills (after return)\n*   **Drills Returned:** 30 drills\n\nThe net change is the final count minus the initial count:\n$$ \\text{Net Change} = 104 - 98 = +6 \\text{ drills} $$\n\nThis means the total number of drills increased by 6.\n\n**Step 2: Determine the original count.**\nSince the number of drills increased by 6, the original number of drills must have been 6 less than the final count.\n$$ \\text{Original Count} = \\text{Final Count} - \\text{Net Change} $$\n$$ \\text{Original Count} = 104 - 6 = 98 \\text{ drills} $$\n\n*Verification:*\nIf there were 98 drills originally:\n1.  Send 98 out: $98 - 98 = 0$ remaining.\n2.  Add 30 returned: $0 + 30 = 30$ remaining.\n3.  Add the 66 that were never sent out (since the total is 104): $30 + 66 = 98$.\nWait, let's re-read the logic carefully.\n\nLet $x$ be the original number of drills.\nAfter sending 98 out: $x - 98$.\nAfter adding 30 returned: $x - 98 + 30 = x - 68$.\nThe problem states the final count is 104.\nSo, $x - 68 = 104$.\n$x = 104 + 68 = 172$.\n\nLet's re-evaluate the \"Net Change\" logic in Step 1.\nThe problem states: \"98 drills sent out... 30 came back... count was 104\".\nThis implies the room started with some number, lost 98, gained 30, and ended up with 104.\nLet $N_{start}$ be the starting number.\n$N_{start} - 98 + 30 = 104$\n$N_{start} - 68 = 104$\n$N_{start} = 104 + 68 = 172$.\n\nLet's re-read the prompt to ensure I didn't misinterpret \"count after these changes\".\n\"A tool room sent 98 drills out for service, and 30 drills came back from service. Its count after these changes was 104 drills.\"\n\nCalculation:\n1.  Start with $x$.\n2.  Subtract 98 (sent out).\n3.  Add 30 (came back).\n4.  Result is 104.\n\nEquation: $x - 98 + 30 = 104$\n$x - 68 = 104$\n$x = 104 + 68$\n$x = 172$\n\nThe previous calculation in Step 1 was flawed because I assumed the \"net change\" was simply the difference between final and initial, but I forgot that the initial count *includes* the 98 that were sent out. The 98 were removed from the room, so the room didn't have 98 to begin with.\n\nLet's double check the wording. \"Its count after these changes was 104 drills.\"\nYes, the 104 is the final state.\nFinal State = Initial - Sent Out + Returned\n$104 = x - 98 + 30$\n$104 = x - 68$\n$x = 172$\n\nThe answer is 172.\n\n#### 172",
+ "generated_ids_sha256": "0e4d161ffc901e4fa28164ab3b271c08f5057c31e47a7acbb566fa8b62410027",
+ "arm": "W2",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  20
+ ],
+ "site": "diamond",
+ "panel": "transfer",
+ "checkpoint_sha256": null,
+ "design_sha256": "a7d9e90c1ea2f5592593491485f61384e04186c691aa2c9da560aa49ac7d77fb"
+}

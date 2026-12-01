@@ -1,0 +1,22 @@
+{
+ "id": "test7-rest-count",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 813,
+ "eos": true,
+ "text": "To find the number of melons that went to the resale buyer, we need to determine the total number of melons purchased, the number of melons kept by the highlighted kiosk, and then subtract the latter from the former.\n\n**Step 1: Calculate the total number of melons in the order.**\nThe problem states that each of the 5 kiosks was assigned 6 crates, and each crate contained 2 melons.\n$$ \\text{Total Melons} = \\text{Number of Kiosks} \\times \\text{Crates per Kiosk} \\times \\text{Melons per Crate} $$\n$$ \\text{Total Melons} = 5 \\times 6 \\times 2 = 60 \\text{ melons} $$\n\n**Step 2: Calculate the number of melons kept by the highlighted kiosk.**\nThe problem states that the highlighted kiosk kept its stock. Since the highlighted kiosk is one of the 5 kiosks, it received the same allocation as the others.\n$$ \\text{Melons Kept} = 6 \\text{ crates} \\times 2 \\text{ melons/crate} = 12 \\text{ melons} $$\n\n**Step 3: Calculate the number of melons supplied to the resale buyer.**\nThe remaining melons are supplied to the buyer.\n$$ \\text{Melons to Buyer} = \\text{Total Melons} - \\text{Melons Kept} $$\n$$ \\text{Melons to Buyer} = 60 - 12 = 48 \\text{ melons} $$\n\nAlternatively, you can calculate the number of melons per kiosk first:\n- Total melons per kiosk = $6 \\times 2 = 12$.\n- Melons per kiosk for buyer = $12 - 2 = 10$.\n- Total melons for buyer = $10 \\times 5 = 50$.\n\n*Wait, let me re-read the \"highlighted kiosk\" condition carefully.*\n\"The highlighted kiosk kept its stock, and all other kiosks supplied the buyer.\"\nThis implies the highlighted kiosk did *not* supply the buyer.\nSo, the calculation $60 - 12 = 48$ is correct. The highlighted kiosk kept 12, and the other 4 kiosks supplied the buyer.\nLet's re-verify the \"all other kiosks\" part.\nTotal kiosks = 5.\nHighlighted = 1.\nOther kiosks = 4.\nEach \"other\" kiosk supplies the buyer.\nEach \"other\" kiosk has 12 melons.\nTotal supplied = $4 \\times 12 = 48$.\n\nLet's re-read the second calculation attempt in my thought process just to be sure.\n\"Total melons per kiosk = 12. Melons per kiosk for buyer = 10.\" -> This assumes the highlighted kiosk also supplied the buyer. But the text says \"The highlighted kiosk kept its stock\". So the highlighted kiosk supplied 0.\nTherefore, the remaining 4 kiosks supply the buyer.\n$4 \\times 12 = 48$.\n\nLet's double check the math.\nTotal melons = $5 \\times 6 \\times 2 = 60$.\nHighlighted kiosk kept = $6 \\times 2 = 12$.\nRemaining melons = $60 - 12 = 48$.\nThese 48 melons were supplied by the other 4 kiosks.\n\nThe resale price ($6) is extra information not needed for the quantity calculation, as the quantity is determined by the physical allocation described.\n\nFinal Answer: 48.\n\n48",
+ "generated_ids_sha256": "c28eb6ac2b3faeb4bddbc8cfb77e6be723d4981a5441fcf162f199f8c1c4fde9",
+ "arm": "solution-b",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "binding",
+ "checkpoint_sha256": "d9acbf8320e9fc2b2f60121175b38d71911122ea1d8c98985da5f3decf4d70bd",
+ "design_sha256": "d59d9dbf20a9edee44d14cd0d069e9c69c1cd7d5a13f2370cc98cbd9c1e57fc6"
+}

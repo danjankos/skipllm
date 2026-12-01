@@ -1,0 +1,607 @@
+{
+ "diagnostic": {
+  "math": {
+   "W8": {
+    "n": 96,
+    "correct": 76,
+    "unresolved": 2,
+    "truncated": 6,
+    "mean_tokens": 388.5520833333333,
+    "median_tokens": 341.5
+   },
+   "oracle": {
+    "n": 96,
+    "correct": 78,
+    "unresolved": 1,
+    "truncated": 5,
+    "mean_tokens": 411.4895833333333,
+    "median_tokens": 343.0
+   }
+  },
+  "pairs": {
+   "oracle vs W8": {
+    "n": 96,
+    "left_correct": 78,
+    "right_correct": 76,
+    "wins": 8,
+    "losses": 6,
+    "delta": 0.020833333333333332,
+    "paired_bootstrap95": [
+     -0.052083333333333336,
+     0.09375
+    ],
+    "mcnemar_exact_p": 0.79052734375,
+    "gained_ids": [
+     259,
+     272,
+     210,
+     457,
+     287,
+     468,
+     114,
+     923
+    ],
+    "lost_ids": [
+     969,
+     529,
+     777,
+     1249,
+     909,
+     789
+    ],
+    "new_truncations": 4,
+    "resolved_truncations": 5
+   }
+  },
+  "text": {
+   "W8": {
+    "n": 12288,
+    "top1": 0.8277994791666666,
+    "nll": 3.149438160161177,
+    "kl": 0.13390407408587635
+   },
+   "kv": {
+    "n": 12288,
+    "top1": 0.9359537760416666,
+    "nll": 3.0602358877658844,
+    "kl": 0.021352109353756532
+   },
+   "k": {
+    "n": 12288,
+    "top1": 0.8308919270833334,
+    "nll": 3.1446828370292983,
+    "kl": 0.12896793560745815
+   },
+   "v": {
+    "n": 12288,
+    "top1": 0.9263509114583334,
+    "nll": 3.063536010682583,
+    "kl": 0.024727215835203726
+   }
+  },
+  "text_pairs": {
+   "kv": {
+    "match": {
+     "difference": 0.108154296875,
+     "paired_passage_bootstrap_95": [
+      0.10115559895833333,
+      0.11539713541666667
+     ]
+    },
+    "nll": {
+     "difference": -0.08920227239529292,
+     "paired_passage_bootstrap_95": [
+      -0.09798540634413559,
+      -0.08083475319047768
+     ]
+    },
+    "kl": {
+     "difference": -0.11255196473211981,
+     "paired_passage_bootstrap_95": [
+      -0.11751539588027905,
+      -0.1076447552065171
+     ]
+    }
+   },
+   "k": {
+    "match": {
+     "difference": 0.0030924479166666665,
+     "paired_passage_bootstrap_95": [
+      0.0,
+      0.006266276041666667
+     ]
+    },
+    "nll": {
+     "difference": -0.0047553231318791704,
+     "paired_passage_bootstrap_95": [
+      -0.006906566706796487,
+      -0.0026343965282042835
+     ]
+    },
+    "kl": {
+     "difference": -0.004936138478418191,
+     "paired_passage_bootstrap_95": [
+      -0.0055561984326535216,
+      -0.004334858389726529
+     ]
+    }
+   },
+   "v": {
+    "match": {
+     "difference": 0.09855143229166667,
+     "paired_passage_bootstrap_95": [
+      0.09220377604166667,
+      0.10514322916666667
+     ]
+    },
+    "nll": {
+     "difference": -0.08590214947859447,
+     "paired_passage_bootstrap_95": [
+      -0.09420519055177767,
+      -0.07793594983716805
+     ]
+    },
+    "kl": {
+     "difference": -0.10917685825067262,
+     "paired_passage_bootstrap_95": [
+      -0.1141167578867074,
+      -0.10427743986001588
+     ]
+    }
+   }
+  }
+ },
+ "confirmation": {
+  "math": {
+   "W8": {
+    "n": 192,
+    "correct": 141,
+    "unresolved": 3,
+    "truncated": 11,
+    "mean_tokens": 393.7447916666667,
+    "median_tokens": 326.5
+   },
+   "target23": {
+    "n": 192,
+    "correct": 148,
+    "unresolved": 3,
+    "truncated": 11,
+    "mean_tokens": 388.796875,
+    "median_tokens": 331.0
+   },
+   "multi": {
+    "n": 192,
+    "correct": 146,
+    "unresolved": 2,
+    "truncated": 6,
+    "mean_tokens": 354.5208333333333,
+    "median_tokens": 314.0
+   }
+  },
+  "pairs": {
+   "target23 vs W8": {
+    "n": 192,
+    "left_correct": 148,
+    "right_correct": 141,
+    "wins": 19,
+    "losses": 12,
+    "delta": 0.036458333333333336,
+    "paired_bootstrap95": [
+     -0.020833333333333332,
+     0.09375
+    ],
+    "mcnemar_exact_p": 0.28104151505976915,
+    "gained_ids": [
+     547,
+     740,
+     467,
+     87,
+     89,
+     722,
+     209,
+     986,
+     1180,
+     837,
+     656,
+     1096,
+     67,
+     1077,
+     415,
+     296,
+     2,
+     187,
+     1314
+    ],
+    "lost_ids": [
+     1001,
+     1217,
+     943,
+     524,
+     968,
+     135,
+     890,
+     940,
+     532,
+     802,
+     218,
+     1056
+    ],
+    "new_truncations": 8,
+    "resolved_truncations": 8
+   },
+   "multi vs W8": {
+    "n": 192,
+    "left_correct": 146,
+    "right_correct": 141,
+    "wins": 18,
+    "losses": 13,
+    "delta": 0.026041666666666668,
+    "paired_bootstrap95": [
+     -0.03125,
+     0.08333333333333333
+    ],
+    "mcnemar_exact_p": 0.47312965989112854,
+    "gained_ids": [
+     547,
+     411,
+     740,
+     467,
+     89,
+     722,
+     209,
+     165,
+     986,
+     270,
+     203,
+     1180,
+     656,
+     1096,
+     415,
+     2,
+     225,
+     331
+    ],
+    "lost_ids": [
+     1001,
+     1217,
+     943,
+     968,
+     135,
+     533,
+     177,
+     846,
+     532,
+     282,
+     802,
+     1056,
+     413
+    ],
+    "new_truncations": 5,
+    "resolved_truncations": 10
+   },
+   "target23 vs multi": {
+    "n": 192,
+    "left_correct": 148,
+    "right_correct": 146,
+    "wins": 12,
+    "losses": 10,
+    "delta": 0.010416666666666666,
+    "paired_bootstrap95": [
+     -0.036458333333333336,
+     0.057291666666666664
+    ],
+    "mcnemar_exact_p": 0.8318119049072266,
+    "gained_ids": [
+     87,
+     533,
+     837,
+     67,
+     1077,
+     177,
+     846,
+     296,
+     282,
+     187,
+     1314,
+     413
+    ],
+    "lost_ids": [
+     411,
+     524,
+     165,
+     270,
+     203,
+     890,
+     940,
+     225,
+     218,
+     331
+    ],
+    "new_truncations": 9,
+    "resolved_truncations": 4
+   }
+  },
+  "text": {
+   "W8": {
+    "n": 12288,
+    "top1": 0.8277994791666666,
+    "nll": 3.149438160161177,
+    "kl": 0.13390407408587635
+   },
+   "target23": {
+    "n": 12288,
+    "top1": 0.91064453125,
+    "nll": 3.0856369137763977,
+    "kl": 0.031112604987962793
+   },
+   "multi": {
+    "n": 12288,
+    "top1": 0.920654296875,
+    "nll": 3.084203690290451,
+    "kl": 0.025643214874435216
+   }
+  }
+ },
+ "training": {
+  "target23": {
+   "arm": "target23",
+   "sources": [
+    16,
+    17,
+    18,
+    19,
+    20
+   ],
+   "depth": 24,
+   "steps": 768,
+   "positions": 108100,
+   "data_sha256": "4df2c8169993274bc9fd1f125afa218cb22912d09be732133f81bbd1af9e9b0a",
+   "parameters": 2097152,
+   "scope": {
+    "23_k_proj": 1048576,
+    "23_v_proj": 1048576
+   },
+   "gpu": "NVIDIA GeForce RTX 4090",
+   "gpu_seconds": 238.60870684869587,
+   "time_scope": "One exclusive GPU; synchronized wall time from first teacher step through last optimizer step including source audits; excludes loading, checkpoint IO and evaluation.",
+   "peak_allocated_bytes": 5623360512,
+   "source_audit": [
+    {
+     "step": 1,
+     "actual_w8_source_matches_k_and_v_inputs": true,
+     "same_entry_as_native_on_this_example": true
+    },
+    {
+     "step": 768,
+     "actual_w8_source_matches_k_and_v_inputs": true,
+     "same_entry_as_native_on_this_example": true
+    }
+   ],
+   "history": [
+    {
+     "step": 1,
+     "kl": 0.2730853259563446,
+     "grad_norm": 3.042342185974121
+    },
+    {
+     "step": 64,
+     "kl": 0.05177958309650421,
+     "grad_norm": 0.6817837953567505
+    },
+    {
+     "step": 128,
+     "kl": 0.041068024933338165,
+     "grad_norm": 0.3205779194831848
+    },
+    {
+     "step": 192,
+     "kl": 0.022207088768482208,
+     "grad_norm": 0.23457132279872894
+    },
+    {
+     "step": 256,
+     "kl": 0.024310005828738213,
+     "grad_norm": 0.1873239278793335
+    },
+    {
+     "step": 320,
+     "kl": 0.015049278736114502,
+     "grad_norm": 0.3532886803150177
+    },
+    {
+     "step": 384,
+     "kl": 0.016130173578858376,
+     "grad_norm": 0.2399112582206726
+    },
+    {
+     "step": 448,
+     "kl": 0.013774360530078411,
+     "grad_norm": 0.13284307718276978
+    },
+    {
+     "step": 512,
+     "kl": 0.01782209612429142,
+     "grad_norm": 0.28699854016304016
+    },
+    {
+     "step": 576,
+     "kl": 0.00997873954474926,
+     "grad_norm": 0.15118777751922607
+    },
+    {
+     "step": 640,
+     "kl": 0.01804177835583687,
+     "grad_norm": 0.15836748480796814
+    },
+    {
+     "step": 704,
+     "kl": 0.033510539680719376,
+     "grad_norm": 0.28377482295036316
+    },
+    {
+     "step": 768,
+     "kl": 0.019490348175168037,
+     "grad_norm": 0.2645009458065033
+    }
+   ]
+  },
+  "multi": {
+   "arm": "multi",
+   "sources": [
+    16,
+    17,
+    18,
+    19,
+    20
+   ],
+   "depth": 24,
+   "steps": 768,
+   "positions": 108100,
+   "data_sha256": "4df2c8169993274bc9fd1f125afa218cb22912d09be732133f81bbd1af9e9b0a",
+   "parameters": 54919168,
+   "scope": {
+    "16_in_proj_qkv": 8388608,
+    "16_in_proj_a": 32768,
+    "16_in_proj_b": 32768,
+    "17_in_proj_qkv": 8388608,
+    "17_in_proj_a": 32768,
+    "17_in_proj_b": 32768,
+    "18_in_proj_qkv": 8388608,
+    "18_in_proj_a": 32768,
+    "18_in_proj_b": 32768,
+    "19_k_proj": 1048576,
+    "19_v_proj": 1048576,
+    "20_in_proj_qkv": 8388608,
+    "20_in_proj_a": 32768,
+    "20_in_proj_b": 32768,
+    "21_in_proj_qkv": 8388608,
+    "21_in_proj_a": 32768,
+    "21_in_proj_b": 32768,
+    "22_in_proj_qkv": 8388608,
+    "22_in_proj_a": 32768,
+    "22_in_proj_b": 32768,
+    "23_k_proj": 1048576,
+    "23_v_proj": 1048576
+   },
+   "gpu": "NVIDIA GeForce RTX 4090",
+   "gpu_seconds": 332.8351976838894,
+   "time_scope": "One exclusive GPU; synchronized wall time from first teacher step through last optimizer step including source audits; excludes loading, checkpoint IO and evaluation.",
+   "peak_allocated_bytes": 6804844032,
+   "source_audit": [
+    {
+     "step": 1,
+     "actual_w8_source_matches_k_and_v_inputs": true,
+     "same_entry_as_native_on_this_example": true
+    },
+    {
+     "step": 768,
+     "actual_w8_source_matches_k_and_v_inputs": true,
+     "same_entry_as_native_on_this_example": false
+    }
+   ],
+   "history": [
+    {
+     "step": 1,
+     "kl": 0.2730853259563446,
+     "grad_norm": 6.291234970092773
+    },
+    {
+     "step": 64,
+     "kl": 0.03870939835906029,
+     "grad_norm": 1.0794541835784912
+    },
+    {
+     "step": 128,
+     "kl": 0.03463777154684067,
+     "grad_norm": 1.6449404954910278
+    },
+    {
+     "step": 192,
+     "kl": 0.03583308681845665,
+     "grad_norm": 1.311972975730896
+    },
+    {
+     "step": 256,
+     "kl": 0.019696218892931938,
+     "grad_norm": 0.3551884591579437
+    },
+    {
+     "step": 320,
+     "kl": 0.011687378399074078,
+     "grad_norm": 0.2193428874015808
+    },
+    {
+     "step": 384,
+     "kl": 0.012010091915726662,
+     "grad_norm": 0.23810094594955444
+    },
+    {
+     "step": 448,
+     "kl": 0.013082978315651417,
+     "grad_norm": 0.27780628204345703
+    },
+    {
+     "step": 512,
+     "kl": 0.014680908061563969,
+     "grad_norm": 0.5343601703643799
+    },
+    {
+     "step": 576,
+     "kl": 0.00936827715486288,
+     "grad_norm": 0.25778308510780334
+    },
+    {
+     "step": 640,
+     "kl": 0.015246986411511898,
+     "grad_norm": 0.4716649651527405
+    },
+    {
+     "step": 704,
+     "kl": 0.02966843731701374,
+     "grad_norm": 0.5485286116600037
+    },
+    {
+     "step": 768,
+     "kl": 0.019566642120480537,
+     "grad_norm": 0.637539803981781
+    }
+   ]
+  }
+ },
+ "checks": [
+  {
+   "gpu": "NVIDIA GeForce RTX 4090",
+   "lengths": [
+    40,
+    1,
+    1
+   ],
+   "student_persistent_caches_and_q_input_exact": true,
+   "teacher_replay_exact": true,
+   "intervention_changes_logits": true
+  },
+  {
+   "gpu": "AMD Instinct MI250X / MI250",
+   "lengths": [
+    40,
+    1,
+    1
+   ],
+   "student_persistent_caches_and_q_input_exact": true,
+   "teacher_replay_exact": true,
+   "intervention_changes_logits": true
+  },
+  {
+   "gpu": "AMD Radeon AI PRO R9700",
+   "lengths": [
+    40,
+    1,
+    1
+   ],
+   "student_persistent_caches_and_q_input_exact": true,
+   "teacher_replay_exact": true,
+   "intervention_changes_logits": true
+  }
+ ],
+ "test_protocol": "Question is the independent unit. Text is the same 96 WikiText passages used for diagnosis. Math confirmation is separately locked and fresh."
+}

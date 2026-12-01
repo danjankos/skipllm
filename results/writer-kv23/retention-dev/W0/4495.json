@@ -1,0 +1,13 @@
+{
+ "id": 4495,
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 1024,
+ "eos": false,
+ "text": "To find the population at the end of 10 years, we need to calculate the net change in population year by year and apply it to the initial population.\n\n### Step 1: Define the Variables\n*   **Initial Population ($P_0$):** 100,000\n*   **Annual Birth Rate:** 60% of the current population.\n*   **Annual Net Migration:**\n    *   Immigration: +2,500 people/year\n    *   Emigration: -2,000 people/year\n    *   Net Migration per year = $2,500 - 2,000 = +500$ people/year.\n\n### Step 2: Calculate the Population Growth\nThe population grows by 60% each year. This means the population at the end of year $n$ is $1.60$ times the population at the start of year $n$.\n\nLet $P_n$ be the population at the end of year $n$.\n$$P_n = P_{n-1} \\times 1.60$$\n\nWe can express this as a geometric progression where the common ratio $r = 1.60$.\n$$P_n = P_0 \\times (1.60)^n$$\n\n### Step 3: Calculate the Population at the End of Year 10\nWe need to find $P_{10}$:\n$$P_{10} = 100,000 \\times (1.60)^{10}$$\n\nFirst, let's calculate $(1.60)^{10}$:\n$$1.60^{10} \\approx 10.995116$$\n\nNow, multiply by the initial population:\n$$P_{10} = 100,000 \\times 10.995116$$\n$$P_{10} = 1,099,511.6$$\n\nSince we are dealing with people, we round to the nearest whole number:\n$$P_{10} \\approx 1,099,512$$\n\n### Step 4: Verify with Yearly Breakdown (Optional but recommended)\nLet's check the first few years to ensure the logic holds:\n*   **Year 1:** $100,000 \\times 1.6 = 160,000$\n*   **Year 2:** $160,000 \\times 1.6 = 256,000$\n*   **Year 3:** $256,000 \\times 1.6 = 409,600$\n*   **Year 4:** $409,600 \\times 1.6 = 655,360$\n*   **Year 5:** $655,360 \\times 1.6 = 1,048,576$\n*   **Year 6:** $1,048,576 \\times 1.6 = 1,677,721.6$\n*   **Year 7:** $1,677,721.6 \\times 1.6 = 2,684,354.56$\n*   **Year 8:** $2,684,354.56 \\times 1.6 = 4,294,967.296$\n*   **Year 9:** $4,294,967.296 \\times 1.6 = 6,871,947.6736$\n*   **Year 10:** $6,871,947.6736 \\times 1.6 = 10,995,116.27776$\n\nWait, there is a discrepancy in my manual calculation above vs the formula. Let's re-calculate $1.6^{10}$ carefully.\n$1.6^2 = 2.56$\n$1.6^4 = 2.56^2 = 6.5536$\n$1.6^8 = 6.5536^2 \\approx 42.94967296$\n$1.6^{10} = 1.6^8 \\times 1.6^2 = 42.94967296 \\times 2.56 \\approx",
+ "generated_ids_sha256": "f64ad6c8f8476637f467a340f9f7698978306e93004eaca80ed3de2bd9b332b4",
+ "arm": "W0",
+ "depth": 24,
+ "mode": "own",
+ "sources": [],
+ "site": "diamond"
+}

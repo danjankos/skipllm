@@ -1,0 +1,22 @@
+{
+ "id": "test24-rest-count",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 408,
+ "eos": true,
+ "text": "To find the number of radios that went to the resale buyer, we need to determine the total number of radios ordered, subtract the number of radios sent to the highlighted branch, and then divide by the number of branches that received the shipment.\n\n**Step 1: Calculate the total number of radios ordered.**\nThe dealer bought radios for 3 branches.\nEach branch was assigned 7 parcels.\nEach parcel contained 4 radios.\nTotal parcels = $7 \\times 3 = 21$ parcels.\nTotal radios = $21 \\times 4 = 84$ radios.\n\n**Step 2: Calculate the number of radios sent to the highlighted branch.**\nThe problem states that \"Every shipment except the one for the highlighted branch went to the second buyer.\"\nThis implies that the shipment for the highlighted branch was sent to the highlighted branch (or at least, it did not go to the resale buyer).\nNumber of radios for the highlighted branch = 7 parcels $\\times$ 4 radios/parcel = 28 radios.\n\n**Step 3: Calculate the number of radios sent to the resale buyer.**\nThe resale buyer received shipments from all branches *except* the highlighted one.\nNumber of branches = 3.\nNumber of highlighted branches = 1.\nNumber of branches for resale = $3 - 1 = 2$.\nNumber of radios for resale = (Total radios) - (Radios for highlighted branch).\nNumber of radios for resale = $84 - 28 = 56$.\n\n**Alternative Calculation Method:**\nNumber of radios for resale = (Radios per branch $\\times$ Total branches) - (Radios per branch $\\times$ Highlighted branch).\nNumber of radios for resale = $(7 \\times 4) \\times (3 - 1) = 28 \\times 2 = 56$.\n\nThe resale buyer received 56 radios.\n\n56",
+ "generated_ids_sha256": "0f61d8b2f3045a543c1107210e12337646e2c98c8914547da9b7f908d0cccbdf",
+ "arm": "bought-a",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "binding",
+ "checkpoint_sha256": "dceef33110ebbe77803983f3851e19ed96bfdac09ed01f31264d1967bc2fb63f",
+ "design_sha256": "d59d9dbf20a9edee44d14cd0d069e9c69c1cd7d5a13f2370cc98cbd9c1e57fc6"
+}

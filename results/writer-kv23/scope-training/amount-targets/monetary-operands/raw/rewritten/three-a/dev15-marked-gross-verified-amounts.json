@@ -1,0 +1,22 @@
+{
+ "id": "dev15-marked-gross-verified-amounts",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 907,
+ "eos": true,
+ "text": "To find the total amount paid to purchase the whole original order, we need to determine the number of cartons in the marked allocation and then calculate the total cost based on the purchase price per item.\n\n**Step 1: Calculate the total number of items sold.**\nThe ledger states that the resale brought in $60.\nThe resale price per item is $5.\n$$ \\text{Total items sold} = \\frac{\\text{Resale Revenue}}{\\text{Resale Price per item}} $$\n$$ \\text{Total items sold} = \\frac{60}{5} = 12 \\text{ items} $$\n\n**Step 2: Determine the number of items in the marked allocation.**\nWe know the total number of items in the original order is 6 hotels $\\times$ 6 cartons/hotel = 36 items.\nThe marked allocation contained only its contents, meaning all items in that specific allocation were sold.\nLet $x$ be the number of items in the marked allocation.\nThe number of items in the unmarked allocations is $36 - x$.\nThe revenue from the unmarked allocations is $5 \\times (36 - x)$.\nThe revenue from the marked allocation is $5 \\times x$.\nThe total revenue is $60$.\n\n$$ 5x + 5(36 - x) = 60 $$\n$$ 5x + 180 - 5x = 60 $$\n$$ 180 = 60 $$\n\n*Wait, there is a contradiction in the problem statement as written.*\nIf the resale price is $5 per item and the total revenue is $60, the total number of items sold must be exactly 12.\nHowever, the total inventory is 36 items.\nIf 12 items were sold, then $36 - 12 = 24$ items were *not* sold.\nThe problem states \"Only its contents were sold.\" This implies the marked allocation was the *only* allocation sold.\nIf the marked allocation was the only one sold, then the revenue should come entirely from that allocation.\nLet $N$ be the number of items in the marked allocation.\nRevenue = $5 \\times N = 60$.\nTherefore, $N = 12$.\n\nThis implies that the marked allocation contained 12 items.\nThe problem states \"Each received an allocation of 6 cartons holding 2 towels each.\"\nSo, the marked allocation contained 12 items.\nSince 12 items = 6 cartons, the marked allocation was exactly 6 cartons.\nThe remaining allocations (5 hotels) would have contained $36 - 12 = 24$ items (4 cartons each).\nThe problem states \"Only its contents were sold,\" which confirms that the marked allocation (the 12 items) was the *only* one sold. The other 24 items were never sold.\n\n**Step 3: Calculate the total purchase cost.**\nThe purchase price was $8 per item.\nThe total number of items in the original order is 36.\n$$ \\text{Total Purchase Cost} = \\text{Total Items} \\times \\text{Purchase Price per Item} $$\n$$ \\text{Total Purchase Cost} = 36 \\times 8 $$\n$$ \\text{Total Purchase Cost} = 288 $$\n\nLet's double-check the logic.\n- Total items: 36.\n- Purchase price: $8/item.\n- Total cost: $288.\n- Marked allocation: 12 items (6 cartons).\n- Resale price: $5/item.\n- Revenue from marked allocation: $12 \\times 5 = 60$.\n- Remaining items: 24.\n- Revenue from remaining: $0$ (not sold).\n- Total revenue: $60$.\n- This matches the ledger record.\n\nThe question asks: \"How many dollars were paid to purchase the whole original order?\"\nThis refers to the total cost of the inventory before any sales occurred.\nTotal Cost = $36 \\times 8 = 288$.\n\n#### 288",
+ "generated_ids_sha256": "19dbead399bccdbda053eb0cb400d532d2de6fb05541d79f745b105c6a0c9ba9",
+ "arm": "three-a",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "local",
+ "panel": "rewritten",
+ "checkpoint_sha256": "7ac23fa38fcbcb1f35b58b4bcec07ffe560d0e61f29f62db0e9fbc8157c9681d",
+ "design_sha256": "0289b920f8c404347f12c15515fec52b3e573e3d2253592c94568b33018c09d8"
+}

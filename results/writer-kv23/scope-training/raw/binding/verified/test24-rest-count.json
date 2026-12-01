@@ -1,0 +1,22 @@
+{
+ "id": "test24-rest-count",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 458,
+ "eos": true,
+ "text": "To find the number of radios that went to the resale buyer, we need to determine the total number of radios ordered, subtract the number of radios sent to the highlighted branch, and then divide by the number of branches that received the shipment.\n\n**Step 1: Calculate the total number of radios ordered.**\nEach branch was assigned 7 parcels, and each parcel contained 4 radios.\n$$ \\text{Total parcels} = 7 \\text{ branches} \\times 7 \\text{ parcels/branch} = 49 \\text{ parcels} $$\n$$ \\text{Total radios} = 49 \\text{ parcels} \\times 4 \\text{ radios/parcel} = 196 \\text{ radios} $$\n\n**Step 2: Calculate the number of radios sent to the highlighted branch.**\nThe problem states that every shipment except the one for the highlighted branch went to the second buyer. This implies the highlighted branch received its own shipment.\n$$ \\text{Radios to highlighted branch} = 7 \\text{ parcels} \\times 4 \\text{ radios/parcel} = 28 \\text{ radios} $$\n\n**Step 3: Calculate the number of radios sent to the resale buyer.**\nThe total number of radios is the sum of those sent to the highlighted branch and those sent to the resale buyer.\n$$ \\text{Total radios} = \\text{Radios to highlighted branch} + \\text{Radios to resale buyer} $$\n$$ 196 = 28 + \\text{Radios to resale buyer} $$\n$$ \\text{Radios to resale buyer} = 196 - 28 = 168 $$\n\nAlternatively, you can calculate the number of radios per branch first:\n$$ \\text{Radios per branch} = 7 \\times 4 = 28 $$\nSince 1 branch was highlighted, the remaining branches (6 branches) received the shipment.\n$$ \\text{Radios to resale buyer} = 6 \\text{ branches} \\times 28 \\text{ radios/branch} = 168 $$\n\n#### 168",
+ "generated_ids_sha256": "daa6c82e8c4f782a5646d77315fd05ab27e43119738c0e62d658e15fd417759e",
+ "arm": "verified",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "binding",
+ "checkpoint_sha256": "67eb7fcc6fcbf4d39246c744ee80755c66be91fdf3e2163a94d492fd98e45e14",
+ "design_sha256": "d59d9dbf20a9edee44d14cd0d069e9c69c1cd7d5a13f2370cc98cbd9c1e57fc6"
+}

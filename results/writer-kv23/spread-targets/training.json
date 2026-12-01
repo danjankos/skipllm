@@ -1,0 +1,102 @@
+{
+ "arm": "spread-targets",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "depth": 24,
+ "steps": 768,
+ "positions": 108100,
+ "data_sha256": "cd010988ef9084e08698d687cddb02c713ca53672dfd4cc4ded2ddd79f56acf7",
+ "parameters": 2097152,
+ "scope": {
+  "23_k_proj": 1048576,
+  "23_v_proj": 1048576
+ },
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "gpu_seconds": 232.60231896676123,
+ "time_scope": "One exclusive GPU; synchronized wall time from first teacher step through last optimizer step including source audits; excludes loading, checkpoint IO and evaluation.",
+ "peak_allocated_bytes": 5624202240,
+ "source_audit": [
+  {
+   "step": 1,
+   "actual_w8_source_matches_k_and_v_inputs": true,
+   "same_entry_as_native_on_this_example": true
+  },
+  {
+   "step": 768,
+   "actual_w8_source_matches_k_and_v_inputs": true,
+   "same_entry_as_native_on_this_example": true
+  }
+ ],
+ "history": [
+  {
+   "step": 1,
+   "kl": 0.2730853259563446,
+   "grad_norm": 3.042342185974121
+  },
+  {
+   "step": 64,
+   "kl": 0.0344722718000412,
+   "grad_norm": 0.4584129750728607
+  },
+  {
+   "step": 128,
+   "kl": 0.04192056506872177,
+   "grad_norm": 0.33819207549095154
+  },
+  {
+   "step": 192,
+   "kl": 0.023123878985643387,
+   "grad_norm": 0.24977707862854004
+  },
+  {
+   "step": 256,
+   "kl": 0.02393542230129242,
+   "grad_norm": 0.18573470413684845
+  },
+  {
+   "step": 320,
+   "kl": 0.015853965654969215,
+   "grad_norm": 0.3986921012401581
+  },
+  {
+   "step": 384,
+   "kl": 0.016761867329478264,
+   "grad_norm": 0.26003292202949524
+  },
+  {
+   "step": 448,
+   "kl": 0.013902993872761726,
+   "grad_norm": 0.13889926671981812
+  },
+  {
+   "step": 512,
+   "kl": 0.01843804307281971,
+   "grad_norm": 0.3616180419921875
+  },
+  {
+   "step": 576,
+   "kl": 0.011729787103831768,
+   "grad_norm": 0.195051372051239
+  },
+  {
+   "step": 640,
+   "kl": 0.01816520094871521,
+   "grad_norm": 0.16701596975326538
+  },
+  {
+   "step": 704,
+   "kl": 0.032602742314338684,
+   "grad_norm": 0.2572658061981201
+  },
+  {
+   "step": 768,
+   "kl": 0.020017003640532494,
+   "grad_norm": 0.3077542781829834
+  }
+ ]
+}

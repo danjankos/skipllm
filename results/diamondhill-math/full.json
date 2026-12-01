@@ -1,0 +1,466 @@
+{
+  "format": "worked solution, last number after final #### or in response, EOS required",
+  "instruction": "Show your calculation briefly. End with #### followed by the final number.",
+  "max_new_tokens": 384,
+  "questions": 32,
+  "correct": {
+    "full": 25
+  },
+  "records": [
+    {
+      "id": "1246",
+      "gold": "3360",
+      "modes": {
+        "full": {
+          "text": "Here is the calculation:\n\n1. **Games played per year:** 40 games\n2. **Total years played:** 4 years\n3. **Total games played:** $40 \\text{ games/year} \\times 4 \\text{ years} = 160 \\text{ games}$\n4. **Points per game:** 21 points\n5. **Total points scored:** $160 \\text{ games} \\times 21 \\text{ points/game} = 3360 \\text{ points}$\n\n####3360",
+          "steps": 125,
+          "short_steps": 0,
+          "eos": true,
+          "parsed": "3360",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "353",
+      "gold": "20",
+      "modes": {
+        "full": {
+          "text": "Here is the step-by-step calculation:\n\n1.  **Calculate time spent boating:**\n    Time boating = 6 hours\n\n2.  **Calculate time spent swimming:**\n    Time swimming = $\\frac{1}{2} \\times \\text{Time boating} = \\frac{1}{2} \\times 6 \\text{ hours} = 3 \\text{ hours}$\n\n3.  **Calculate time spent watching shows:**\n    Total time spent watching shows = $3 \\text{ shows} \\times 2 \\text{ hours/show} = 6 \\text{ hours}$\n\n4.  **Calculate the total time spent on known activities (boating, swimming, shows):**\n    Total known time = $6 \\text{ hours (boating)} + 3 \\text{ hours (swimming)} + 6 \\text{ hours (shows)} = 15 \\text{ hours}$\n\n5.  **Determine the total time spent on all activities:**\n    The time spent watching shows (6 hours) was 30% of the total time ($T$).\n    $0.30 \\times T = 6 \\text{ hours}$\n    $T = \\frac{6}{0.30} = 20 \\text{ hours}$\n\n6.  **Calculate the time spent sightseeing:**\n    Time sightseeing = $40\\%$ of the total time ($T$)\n    Time sightseeing = $0.40 \\times 20 \\text{ hours} = 8 \\text{ hours}$\n\n#### 8",
+          "steps": 335,
+          "short_steps": 0,
+          "eos": true,
+          "parsed": "8",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "1268",
+      "gold": "20",
+      "modes": {
+        "full": {
+          "text": "Let $B$ be the number of blue blocks, $Y$ be the number of yellow blocks, and $R$ be the number of red blocks.\n\nWe are given:\nNumber of blue blocks, $B = 4$.\nThe number of yellow blocks is twice the number of blue blocks, so $Y = 2 \\times B = 2 \\times 4 = 8$.\nThe number of red blocks is unknown, $R = x$.\nThe total number of blocks is 32.\n\nThe total number of blocks is the sum of the blocks of all colors:\n$B + Y + R = \\text{Total blocks}$\n$4 + 8 + R = 32$\n\nFirst, sum the known blocks:\n$12 + R = 32$\n\nTo find the number of red blocks ($R$), subtract the known blocks from the total:\n$R = 32 - 12$\n$R = 20$\n\n####20",
+          "steps": 214,
+          "short_steps": 0,
+          "eos": true,
+          "parsed": "20",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "31",
+      "gold": "80",
+      "modes": {
+        "full": {
+          "text": "Here are the individual guesses:\n\n1. **First guess:** 80\n2. **Second guess:** 20 more than half the first one.\n   * Half of the first guess: $80 / 2 = 40$\n   * 20 more than that: $40 + 20 = 60$\n3. **Third guess:** 25% more than the first one.\n   * Calculate 25% of 80: $0.25 \\times 80 = 20$\n   * Add this to the first guess: $80 + 20 = 100$\n\nNow, calculate the average of the three guesses:\n$$\\text{Average} = \\frac{\\text{Guess 1} + \\text{Guess 2} + \\text{Guess 3}}{3}$$\n$$\\text{Average} = \\frac{80 + 60 + 100}{3}$$\n$$\\text{Average} = \\frac{240}{3}$$\n$$\\text{Average} = 80$$\n\n####80",
+          "steps": 244,
+          "short_steps": 0,
+          "eos": true,
+          "parsed": "80",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "783",
+      "gold": "4",
+      "modes": {
+        "full": {
+          "text": "Here is the step-by-step calculation:\n\n**1. Initial state:**\n* Orange fish: 3\n* White fish: 4\n* Total initial fish: $3 + 4 = 7$\n\n**2. Fish bought:**\n* Total fish bought: 17\n\n**3. Final state:**\nLet $W$ be the number of white fish Bob bought, and $O$ be the number of orange fish Bob bought.\n* Total white fish now: $4 + W$\n* Total orange fish now: $3 + O$\n\nWe are told that the final number of orange fish is twice the final number of white fish:\n$$3 + O = 2(4 + W)$$\n$$3 + O = 8 + 2W$$\n$$O = 5 + 2W \\quad (*)$$\n\nWe also know that the total number of fish bought is 17:\n$$O + W = 17 \\quad (**)$$\n\n**4. Solve the system of equations:**\nSubstitute equation $(*)$ into equation $(**)$:\n$$(5 + 2W) + W = 17$$\n$$5 + 3W = 17$$\n$$3W = 17 - 5$$\n$$3W = 12$$\n$$W = 4$$\n\n**5. Check the result (Optional):**\nIf $W = 4$, then $O = 17 - 4 = 13$.\n* Final white fish: $4 (\\text{initial}) + 4 (\\text{bought}) = 8$\n* Final orange fish: $3 (\\text{initial}) + 13 (\\text{bought}) = 16$\n* Check the condition: Is $16$ twice $",
+          "steps": 384,
+          "short_steps": 0,
+          "eos": false,
+          "parsed": "16",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "432",
+      "gold": "30",
+      "modes": {
+        "full": {
+          "text": "Here is the step-by-step calculation:\n\n1. **Prince Thaddeus's slayings:** 100 dragons.\n\n2. **Prince Arthur's slayings:** He slew three quarters ($\\frac{3}{4}$) as many as Prince Thaddeus.\n   Calculation: $100 \\times \\frac{3}{4} = 75$ dragons.\n\n3. **Prince Walter's slayings:** He slew twice as many as Prince Arthur.\n   Calculation: $75 \\times 2 = 150$ dragons.\n\n4. **Prince Bruce's slayings:** He slew one-fifth ($\\frac{1}{5}$) as many as Prince Walter.\n   Calculation: $150 \\times \\frac{1}{5} = 30$ dragons.\n\n#### 30",
+          "steps": 181,
+          "short_steps": 0,
+          "eos": true,
+          "parsed": "30",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "83",
+      "gold": "600",
+      "modes": {
+        "full": {
+          "text": "Here is the calculation:\n\n1. **Total rose bushes:** 3\n2. **Roses per bush:** 25\n3. **Total roses:** $3 \\times 25 = 75$\n4. **Thorns per rose:** 8\n5. **Total thorns:** $75 \\times 8 = 600$\n\n####600",
+          "steps": 82,
+          "short_steps": 0,
+          "eos": true,
+          "parsed": "600",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "884",
+      "gold": "50",
+      "modes": {
+        "full": {
+          "text": "Argo started with 200 toys.\nToys given to Alyssa: 40\nToys given to Bonnie: 80\nToys given to Nicky: 30\n\nTotal toys given away: $40 + 80 + 30 = 150$\n\nToys Argo has now: $200 - 150 = 50$\n\n####50",
+          "steps": 85,
+          "short_steps": 0,
+          "eos": true,
+          "parsed": "50",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "202",
+      "gold": "100",
+      "modes": {
+        "full": {
+          "text": "Here is the calculation:\n\n1. **Calculate total tons of grapes:** 10 acres $\\times$ 5 tons/acre = 50 tons of grapes\n2. **Calculate total barrels of wine:** 50 tons $\\times$ 2 barrels/ton = 100 barrels of wine\n\n#### 100",
+          "steps": 71,
+          "short_steps": 0,
+          "eos": true,
+          "parsed": "100",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "1165",
+      "gold": "1248",
+      "modes": {
+        "full": {
+          "text": "Here is the step-by-step calculation:\n\n**1. Calculate the number of apartments in the first two complexes:**\nApartments in Complex 1 and 2 = $200 + 200 = 400$ apartments.\n\n**2. Calculate the size of the third complex:**\nThe third complex is 60% bigger than the first two combined (400).\nIncrease in size = $400 \\times 0.60 = 240$ apartments.\nApartments in Complex 3 = $400 + 240 = 640$ apartments.\n\n**3. Calculate the total number of apartments:**\nTotal apartments = $200 (\\text{Complex 1}) + 200 (\\text{Complex 2}) + 640 (\\text{Complex 3}) = 1040$ apartments.\n\n**4. Calculate the total number of collections per week:**\nJohn collects 3 times a week from each place.\nTotal collections per week = $3 \\times 3 \\text{ complexes} = 9$ collections per complex.\nTotal number of collections = $9 \\times 3 \\text{ complexes} = 27$ collections.\n*(Alternatively: $3 \\text{ collections/week} \\times 3 \\text{ complexes} = 9$ collections per complex. Total collections = $9 \\times 3$ complexes = 27 collections. Wait, the problem states he collects 3 times a week *from each place*. So, $3 \\text{ collections/week} \\times 3 \\text{ places} = 9$ total collections per week.)*\n\nLet's re-read the collection frequency: \"He collects garbage 3 times a week from each place",
+          "steps": 384,
+          "short_steps": 0,
+          "eos": false,
+          "parsed": "3",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "334",
+      "gold": "6",
+      "modes": {
+        "full": {
+          "text": "Here's the calculation:\n\n1. **Calculate the total number of guns:**\n   DJ (8) + Nick (10) + RJ (1) + Richard (5) = 24 guns\n\n2. **Calculate the number of people sharing:**\n   There are 4 people (Nick, Richard, Jason, DJ).\n\n3. **Calculate the equal share:**\n   Total guns / Number of people = 24 / 4 = 6 guns\n\n####6",
+          "steps": 103,
+          "short_steps": 0,
+          "eos": true,
+          "parsed": "6",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "1273",
+      "gold": "27",
+      "modes": {
+        "full": {
+          "text": "Here's the step-by-step calculation:\n\n1. **Find the total marbles given to the twins:**\n   Mazie started with 52 marbles and gave them to Dallas and Darla.\n\n2. **Find the number of marbles Dallas received from Mazie:**\n   Dallas has 21 marbles *after* dropping 4.\n   Marbles Dallas had before dropping: $21 + 4 = 25$ marbles.\n   Since Dallas received these marbles from Mazie, Dallas received 25 marbles.\n\n3. **Find the number of marbles Darla received from Mazie:**\n   Total marbles given to twins = Marbles Dallas received + Marbles Darla received\n   $52 = 25 + \\text{Darla's marbles}$\n   Darla's marbles = $52 - 25 = 27$ marbles.\n\n####27",
+          "steps": 193,
+          "short_steps": 0,
+          "eos": true,
+          "parsed": "27",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "510",
+      "gold": "525",
+      "modes": {
+        "full": {
+          "text": "Here is the step-by-step calculation:\n\n**1. Determine the timeframe:**\n*   Today is December 31st.\n*   The goal date is July 19th.\n*   We need to calculate the number of days between December 31st and July 19th (inclusive of the days needed for the deficit).\n\n*   Days remaining in December: 0 (We start counting from January 1st)\n*   January: 31 days\n*   February: 28 days (Assuming a non-leap year)\n*   March: 31 days\n*   April: 30 days\n*   May: 31 days\n*   June: 30 days\n*   July: 19 days\n\n*   Total number of days: $31 + 28 + 31 + 30 + 31 + 30 + 19 = 190$ days.\n\n**2. Calculate the total calorie deficit needed:**\n*   Goal weight loss: 30 lbs\n*   Calories needed per pound: 3500 calories\n*   Total calorie deficit required: $30 \\text{ lbs} \\times 3500 \\text{ calories/lb} = 105,000 \\text{ calories}$\n\n**3. Calculate the required daily calorie deficit:**\n*   Total deficit needed: 105,000 calories\n*   Total number of days: 190 days\n*   Daily calorie deficit: $\\frac{105,000 \\text{ calories}}{190 \\text{ days}} \\approx 552.63$ calories/day\n\n#### 552.63",
+          "steps": 382,
+          "short_steps": 0,
+          "eos": true,
+          "parsed": "552.63",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "370",
+      "gold": "320",
+      "modes": {
+        "full": {
+          "text": "Here is the calculation:\n\n1. **Calculate the savings:** The DIY saves 20% of the original cost.\n   Savings = $400 \\times 0.20 = \\$80$\n\n2. **Calculate the final cost:** Subtract the savings from the original market price.\n   Total Cost = $400 - 80 = \\$320$\n\n####320",
+          "steps": 88,
+          "short_steps": 0,
+          "eos": true,
+          "parsed": "320",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "860",
+      "gold": "3",
+      "modes": {
+        "full": {
+          "text": "Here is the calculation:\n\n1. **Oranges given to daughters:** 3 daughters $\\times$ 2 oranges/daughter = 6 oranges\n2. **Oranges given to the boy:** 3 oranges\n3. **Total oranges given away:** 6 + 3 = 9 oranges\n4. **Oranges remaining:** 12 (initial) - 9 (given away) = 3 oranges\n\n#### 3",
+          "steps": 92,
+          "short_steps": 0,
+          "eos": true,
+          "parsed": "3",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "791",
+      "gold": "100",
+      "modes": {
+        "full": {
+          "text": "Initial number of people: 172\n\nAt the first stop:\nPeople get off: 47\nPeople get on: 13\nChange at the first stop: $-47 + 13 = -34$\nNumber of people after the first stop: $172 - 34 = 138$\n\nAt the next stop:\nPeople get off: 38\nChange at the second stop: $-38$\nNumber of people after the second stop: $138 - 38 = 100$\n\nAlternatively, combining the changes:\nTotal change = (People on) - (People off at stop 1) - (People off at stop 2)\nTotal change = $13 - 47 - 38$\nTotal change = $13 - 85$\nTotal change = $-72$\n\nFinal number of people = Initial number + Total change\nFinal number of people = $172 - 72 = 100$\n\n####100",
+          "steps": 227,
+          "short_steps": 0,
+          "eos": true,
+          "parsed": "100",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "1285",
+      "gold": "1218",
+      "modes": {
+        "full": {
+          "text": "Here is the calculation:\n\n1. **Calculate the total meals distributed:**\n   $64 \\text{ (Friday)} + 30 \\text{ (Saturday)} + 48 \\text{ (Sunday)} = 142 \\text{ meals distributed}$\n\n2. **Calculate the remaining meals:**\n   $1,360 \\text{ (Total meals)} - 142 \\text{ (Meals distributed)} = 1,218 \\text{ meals left}$\n\n#### 1218",
+          "steps": 114,
+          "short_steps": 0,
+          "eos": true,
+          "parsed": "1218",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "689",
+      "gold": "7",
+      "modes": {
+        "full": {
+          "text": "Here is the step-by-step calculation:\n\n**1. Find the cost of the lollipops:**\nManolo bought 5 lollipops, and each costs $\\$0.40$.\nCost of lollipops = $5 \\times \\$0.40 = \\$2.00$\n\n**2. Find the cost of the candies:**\nThe total cost for 5 lollipops and 4 candies was $\\$3.20$.\nCost of candies = Total cost - Cost of lollipops\nCost of candies = $\\$3.20 - \\$2.00 = \\$1.20$\n\n**3. Find the cost of one candy:**\nManolo bought 4 candies for $\\$1.20$.\nCost of one candy = $\\$1.20 / 4 = \\$0.30$\n\n**4. Calculate the cost of 10 lollipops:**\nCost of 10 lollipops = $10 \\times \\$0.40 = \\$4.00$\n\n**5. Calculate the cost of 10 candies:**\nCost of 10 candies = $10 \\times \\$0.30 = \\$3.00$\n\n**6. Calculate the total cost:**\nTotal cost = Cost of 10 lollipops + Cost of 10 candies\nTotal cost = $\\$4.00 + \\$3.00 = \\$7.00$\n\n####7.00",
+          "steps": 316,
+          "short_steps": 0,
+          "eos": true,
+          "parsed": "7.00",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "1022",
+      "gold": "12",
+      "modes": {
+        "full": {
+          "text": "Let $P_s$ be the price of a small stuffed animal and $P_l$ be the price of a large stuffed animal.\nLet $N_s$ be the number of small stuffed animals sold and $N_l$ be the number of large stuffed animals sold.\n\nFrom the problem statement, we have the following information:\n1. Teresa sells large stuffed animals for three times the price of small stuffed animals: $P_l = 3 P_s$.\n2. Today, she sold twice as many small stuffed animals as large ones: $N_s = 2 N_l$.\n3. She earned $\\$120$ from the sales: Total earnings = (Price of small $\\times$ Number of small) + (Price of large $\\times$ Number of large) = $120$.\n   $P_s N_s + P_l N_l = 120$.\n4. Each small stuffed animal costs $\\$4$: $P_s = 4$.\n\nFirst, find the price of a large stuffed animal:\n$P_l = 3 P_s = 3 \\times 4 = 12$.\n\nNow substitute the known values and relationships into the total earnings equation:\n$P_s N_s + P_l N_l = 120$\n$4 N_s + 12 N_l = 120$\n\nWe also know that $N_s = 2 N_l$. Substitute this into the equation:\n$4 (2 N_l) + 12 N_l = 120$\n$8 N_l + 12 N_l = 120$\n$20 N_l = 120$\n$N_",
+          "steps": 384,
+          "short_steps": 0,
+          "eos": false,
+          "parsed": "120",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "421",
+      "gold": "12",
+      "modes": {
+        "full": {
+          "text": "Here is the step-by-step calculation:\n\n1. **Initial number of cats:** 50\n2. **Cats carried away:** 4 boats * 5 cats/boat = 20 cats\n3. **Cats remaining after boats:** $50 - 20 = 30$ cats\n4. **Cats that ran away:** $\\frac{3}{5}$ of the remaining cats = $\\frac{3}{5} \\times 30 = 18$ cats\n5. **Final number of cats left:** $30 - 18 = 12$ cats\n\n####12",
+          "steps": 133,
+          "short_steps": 0,
+          "eos": true,
+          "parsed": "12",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "586",
+      "gold": "800",
+      "modes": {
+        "full": {
+          "text": "Here is the step-by-step calculation:\n\n**1. Calculate calories burned during aerobics:**\nCalories burned = 500 calories/hour $\\times$ 2 hours = 1000 calories\n\n**2. Calculate calories burned during running:**\nCalories burned = 600 calories/hour $\\times$ 1 hour = 600 calories\n\n**3. Calculate total calories burned:**\nTotal calories burned = Calories from aerobics + Calories from running\nTotal calories burned = 1000 calories + 600 calories = 1600 calories\n\n**4. Calculate the required water intake:**\nHannah needs 100 ml of water for every 200 calories burned.\nWater needed = (Total calories burned / 200 calories) $\\times$ 100 ml\nWater needed = (1600 / 200) $\\times$ 100 ml\nWater needed = 8 $\\times$ 100 ml\nWater needed = 800 ml\n\n####800",
+          "steps": 226,
+          "short_steps": 0,
+          "eos": true,
+          "parsed": "800",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "229",
+      "gold": "21",
+      "modes": {
+        "full": {
+          "text": "Here is the step-by-step calculation:\n\n**Step 1: Calculate the number of watermelons ready for harvest in the first visit.**\nTotal watermelons = 120\nPercentage ready = 30%\nMelons taken home = $120 \\times 0.30 = 36$\n\n**Step 2: Calculate the number of remaining watermelons after the first visit.**\nRemaining melons = $120 - 36 = 84$\n\n**Step 3: Calculate the number of watermelons ready for harvest in the second visit.**\nFraction ready = 3/4 of the remaining melons\nMelons harvested in the second visit = $84 \\times \\frac{3}{4} = 21 \\times 3 = 63$\n\n**Step 4: Calculate the number of melons not ready to be harvested after the two weeks.**\nMelons remaining after the second visit = Remaining melons (from Step 2) - Melons harvested in the second visit\nMelons not ready = $84 - 63 = 21$\n\nAlternatively, if 3/4 were ready, then $1 - \\frac{3}{4} = \\frac{1}{4}$ were not ready:\nMelons not ready = $84 \\times \\frac{1}{4} = 21$\n\n####21",
+          "steps": 300,
+          "short_steps": 0,
+          "eos": true,
+          "parsed": "21",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "4",
+      "gold": "20",
+      "modes": {
+        "full": {
+          "text": "Here's the breakdown of the calculation:\n\n1. **Total feed needed per chicken per day:** 3 cups\n2. **Total feed needed for the entire flock per day:** 20 chickens * 3 cups/chicken = 60 cups\n3. **Feed already given in the morning:** 15 cups\n4. **Feed already given in the afternoon:** 25 cups\n5. **Total feed already given:** 15 cups + 25 cups = 40 cups\n6. **Feed remaining for the final meal:** Total feed needed - Total feed already given = 60 cups - 40 cups = 20 cups\n\n####20",
+          "steps": 145,
+          "short_steps": 0,
+          "eos": true,
+          "parsed": "20",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "29",
+      "gold": "104",
+      "modes": {
+        "full": {
+          "text": "Let $B$ be the cost of the boots.\nLet $H_1$ be the cost of the first pair of high heels, and $H_2$ be the cost of the second pair of high heels.\n\nWe are given the following information:\n1. The two pairs of high heels together cost five dollars less than the boots:\n   $H_1 + H_2 = B - 5$\n\n2. One pair of heels costs $\\$33$:\n   Let $H_1 = 33$.\n\n3. The other pair of heels costs twice as much as the first pair:\n   $H_2 = 2 \\times H_1 = 2 \\times 33 = 66$.\n\nNow, calculate the total cost of the two pairs of high heels:\n$H_1 + H_2 = 33 + 66 = 99$\n\nSubstitute this sum into the first equation:\n$99 = B - 5$\n\nTo find the cost of the boots ($B$), add 5 to both sides of the equation:\n$B = 99 + 5$\n$B = 104$\n\nCheck the condition: The total cost of the heels ($99) is five dollars less than the boots ($104 - 5 = 99$). This is correct.\n\n####104",
+          "steps": 297,
+          "short_steps": 0,
+          "eos": true,
+          "parsed": "104",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "601",
+      "gold": "104",
+      "modes": {
+        "full": {
+          "text": "Here is the calculation of the total number of games Steve has after 3 years:\n\n**Initial Games:**\nSteve starts with 5 games for his birthday.\n\n**Year 1 Purchases (Monthly Savings):**\nHe buys 1 game per month for 12 months.\nGames bought: $1 \\times 12 = 12$ games.\n\n**Year 1 Christmas Games:**\nHe gets 5 games for Christmas.\n\n**Year 1 Total:** $5 \\text{ (initial)} + 12 \\text{ (monthly)} + 5 \\text{ (Christmas)} = 22$ games.\n\n**Year 2 Purchases (Monthly Savings):**\nHe buys 1 game per month for 12 months.\nGames bought: $1 \\times 12 = 12$ games.\n\n**Year 2 Christmas Games:**\nHe gets 5 games for Christmas.\n\n**Year 2 Total:** $12 \\text{ (from Year 1)} + 12 \\text{ (monthly)} + 5 \\text{ (Christmas)} = 29$ games.\n\n**Year 3 Purchases (Monthly Savings):**\nHe buys 2 games per month for 12 months.\nGames bought: $2 \\times 12 = 24$ games.\n\n**Year 3 Christmas Games:**\nHe gets 5 games for Christmas.\n\n**Year 3 Total:** $24 \\text{ (from Year 2)} + 24 \\text{ (monthly)} + 5 \\text{ (Christmas)} = 53$ games.\n\n**Total Games After 3 Years:**\nTotal = (Year 1 Total) + (Year 2 Total) + (Year 3 Total)\nTotal = $22 + ",
+          "steps": 384,
+          "short_steps": 0,
+          "eos": false,
+          "parsed": "22",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "1029",
+      "gold": "34",
+      "modes": {
+        "full": {
+          "text": "Here is the step-by-step calculation:\n\n1.  **Initial number of balloons:**\n    *   Red balloons: 25\n    *   Green balloons: 7\n    *   Yellow balloons: 12\n    *   Total initial balloons: $25 + 7 + 12 = 44$\n\n2.  **Red balloons burst:**\n    *   Percentage burst: 40% of 25\n    *   Number of red balloons burst: $0.40 \\times 25 = 10$\n    *   Remaining red balloons: $25 - 10 = 15$\n\n3.  **Yellow balloons released:**\n    *   Half of the yellow balloons released: $12 / 2 = 6$\n    *   Remaining yellow balloons: $12 - 6 = 6$\n\n4.  **Balloons found in the tree:**\n    *   Blue balloons found: 8\n\n5.  **Blue balloons added:**\n    *   Percentage added: 75% of 8\n    *   Number of blue balloons added: $0.75 \\times 8 = 6$\n    *   Total blue balloons carried: 6\n\n6.  **Total balloons carried into school:**\n    *   Remaining red: 15\n    *   Green (unchanged): 7\n    *   Remaining yellow: 6\n    *   Added blue: 6\n    *   Total final balloons: $15 + 7 + 6 + 6 = 34$\n\n#### 34",
+          "steps": 350,
+          "short_steps": 0,
+          "eos": true,
+          "parsed": "34",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "613",
+      "gold": "93000",
+      "modes": {
+        "full": {
+          "text": "Here is the calculation:\n\n1. **Calculate total posts per day:**\n   1000 members $\\times$ 3 posts/member/day = 3000 posts per day\n\n2. **Determine the number of days in March:**\n   March has 31 days.\n\n3. **Calculate total posts in March:**\n   3000 posts/day $\\times$ 31 days = 93,000 posts\n\n#### 93000",
+          "steps": 106,
+          "short_steps": 0,
+          "eos": true,
+          "parsed": "93000",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "1105",
+      "gold": "40",
+      "modes": {
+        "full": {
+          "text": "Here is the step-by-step calculation:\n\n**1. Calculate Lauren's current annual savings:**\n* Current annual salary: $\\$100,000$\n* Savings rate: $20\\%$\n* Current annual savings: $\\$100,000 \\times 0.20 = \\$20,000$\n\n**2. Calculate the required annual retirement income:**\n* Desired retirement living expense percentage: $40\\%$ of the current annual salary.\n* Required annual income: $\\$100,000 \\times 0.40 = \\$40,000$\n\n**3. Calculate the total amount needed for retirement:**\n* Retirement period: $20$ years\n* Total required savings (assuming the savings are invested and grow, but for a simple calculation based on current savings rate, we calculate the total needed based on the required annual income):\n* Total amount needed over 20 years: $\\$40,000 \\text{/year} \\times 20 \\text{ years} = \\$800,000$\n\n**4. Calculate the time needed to reach the goal based on current savings:**\n* Lauren is saving $\\$20,000$ per year.\n* Years needed to save $\\$800,000$: $\\$800,000 / \\$20,000 \\text{/year} = 40$ years.\n\n**5. Calculate the remaining years needed:**\n* Total time required: $40$ years\n* Years already accounted for (implied by the current situation, though the problem doesn't state how long she has worked, we assume the calculation starts from the present): Since the question asks \"How many *more* years",
+          "steps": 384,
+          "short_steps": 0,
+          "eos": false,
+          "parsed": "40",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "1228",
+      "gold": "31",
+      "modes": {
+        "full": {
+          "text": "Let $S$ be the number of paintings Samantha has, $Sh$ be the number of paintings Shelley has, and $K$ be the number of paintings Kim has.\n\nWe are given the following information:\n1. Samantha has 12 fewer paintings than Shelley: $S = Sh - 12$\n2. Shelley has 8 paintings more than Kim: $Sh = K + 8$\n3. Samantha has 27 paintings: $S = 27$\n\nWe need to find the number of paintings Kim has ($K$).\n\nStep 1: Use the information about Samantha's paintings to find Shelley's paintings.\nSince $S = Sh - 12$ and $S = 27$:\n$27 = Sh - 12$\n$Sh = 27 + 12$\n$Sh = 39$\n\nStep 2: Use the information about Shelley's paintings to find Kim's paintings.\nSince $Sh = K + 8$ and $Sh = 39$:\n$39 = K + 8$\n$K = 39 - 8$\n$K = 31$\n\n####31",
+          "steps": 258,
+          "short_steps": 0,
+          "eos": true,
+          "parsed": "31",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "466",
+      "gold": "1",
+      "modes": {
+        "full": {
+          "text": "Here is the calculation for Becky's and Kelly's costs:\n\n**Becky's Cost:**\n1.  **Total cost before discount:** $20 \\text{ apples} \\times \\$0.45/\\text{apple} = \\$9.00$\n2.  **Cost after discount:** $\\$9.00 - \\$1.00 = \\$8.00$\n\n**Kelly's Cost:**\n1.  **Total cost before discount:** $20 \\text{ apples} \\times \\$0.50/\\text{apple} = \\$10.00$\n2.  **Discount amount:** $\\$10.00 \\times 0.10 = \\$1.00$\n3.  **Cost after discount:** $\\$10.00 - \\$1.00 = \\$9.00$\n\n**Difference in Cost:**\n1.  **Difference:** Kelly's cost - Becky's cost = $\\$9.00 - \\$8.00 = \\$1.00$\n\n#### 1",
+          "steps": 233,
+          "short_steps": 0,
+          "eos": true,
+          "parsed": "1",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "1003",
+      "gold": "480",
+      "modes": {
+        "full": {
+          "text": "Here is the calculation to determine the expected earnings of the dance studio in a month:\n\n**1. Calculate the cost per session:**\nCost per session = Studio rental cost + (Cost per student $\\times$ Number of students)\nCost per session = $\\$25 + (\\$1.50 \\times 10)$\nCost per session = $\\$25 + \\$15$\nCost per session = $\\$40$\n\n**2. Calculate the weekly earnings:**\nWeekly earnings = Cost per session $\\times$ Number of sessions per week\nWeekly earnings = $\\$40 \\times 3$ days\nWeekly earnings = $\\$120$\n\n**3. Calculate the monthly earnings:**\nAssuming a month has 4 weeks for estimation:\nMonthly earnings = Weekly earnings $\\times$ Number of weeks\nMonthly earnings = $\\$120 \\times 4$\nMonthly earnings = $\\$480$\n\n####480",
+          "steps": 195,
+          "short_steps": 0,
+          "eos": true,
+          "parsed": "480",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "44",
+      "gold": "20",
+      "modes": {
+        "full": {
+          "text": "Here is the calculation for Charlie's net profit:\n\n1.  **Calculate the amount of beeswax needed for 20 candles:**\n    Since 1 pound of beeswax makes 10 candles, Charlie needs:\n    $20 \\text{ candles} / 10 \\text{ candles/pound} = 2 \\text{ pounds of beeswax}$\n\n2.  **Calculate the total cost of supplies:**\n    The cost is $\\$10.00$ per pound of beeswax and wicks.\n    $2 \\text{ pounds} \\times \\$10.00/\\text{pound} = \\$20.00$\n\n3.  **Calculate the total revenue from sales:**\n    Charlie sells 20 candles at $\\$2.00$ each.\n    $20 \\text{ candles} \\times \\$2.00/\\text{candle} = \\$40.00$\n\n4.  **Calculate the net profit:**\n    Profit = Total Revenue - Total Cost\n    $\\$40.00 - \\$20.00 = \\$20.00$\n\n####20.00",
+          "steps": 247,
+          "short_steps": 0,
+          "eos": true,
+          "parsed": "20.00",
+          "correct": true
+        }
+      }
+    }
+  ],
+  "execution": {
+    "device": "cuda:0",
+    "workers": 4,
+    "torch": "2.12.0a0+git78258b9",
+    "gpu": "AMD Instinct MI250X / MI250",
+    "hip": "7.14.60850"
+  }
+}

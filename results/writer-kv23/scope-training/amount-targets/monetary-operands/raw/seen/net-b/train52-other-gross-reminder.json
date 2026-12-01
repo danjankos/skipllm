@@ -1,0 +1,22 @@
+{
+ "id": "train52-other-gross-reminder",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 474,
+ "eos": true,
+ "text": "To determine the total amount paid to purchase the whole original order, we need to calculate the cost of the items that were actually purchased and sold.\n\n**1. Analyze the Order Structure:**\n*   **Number of theaters:** 5\n*   **Lamps per theater:** 8 bins\n*   **Lamps per bin:** 5\n*   **Purchase price:** $6 per item\n*   **Resale price:** $4 per item\n*   **Inventory status:** One allocation was kept (sold), and the other allocations were sent to resale.\n\n**2. Calculate the Total Number of Items in the Original Order:**\nFirst, we find the total number of bins allocated to the theaters.\n$$ \\text{Total Bins} = \\text{Number of theaters} \\times \\text{Bins per theater} $$\n$$ \\text{Total Bins} = 5 \\times 8 = 40 \\text{ bins} $$\n\nNext, we find the total number of individual lamps in the original order.\n$$ \\text{Total Lamps} = \\text{Total Bins} \\times \\text{Lamps per bin} $$\n$$ \\text{Total Lamps} = 40 \\times 5 = 200 \\text{ lamps} $$\n\n**3. Calculate the Total Purchase Cost:**\nThe purchase price is $6 per item. We need to find the cost for the entire original order (200 lamps).\n$$ \\text{Total Purchase Cost} = \\text{Total Lamps} \\times \\text{Purchase Price per Item} $$\n$$ \\text{Total Purchase Cost} = 200 \\times 6 = 1200 $$\n\n*Note: The resale price ($4) and the fact that one allocation was kept do not affect the cost of the *original* purchase. The question asks specifically for the amount paid to purchase the \"whole original order,\" not the profit or the amount received from resale.*\n\n**Calculation Summary:**\n*   Total items purchased: 200\n*   Cost per item: $6\n*   Total cost: $200 \\times 6 = 1200$\n\n#### 1200",
+ "generated_ids_sha256": "f990f0d3bd1d4776a0c02395d235f6987bbfd0af715e104d29b6efa6cc68f172",
+ "arm": "net-b",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "seen",
+ "checkpoint_sha256": "db41645e2133b1ebe42a310aff72324832898790b9ed066b9a6c60a13c8cbe80",
+ "design_sha256": "0289b920f8c404347f12c15515fec52b3e573e3d2253592c94568b33018c09d8"
+}

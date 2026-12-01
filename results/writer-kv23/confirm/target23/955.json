@@ -1,0 +1,19 @@
+{
+ "id": 955,
+ "gpu": "AMD Radeon AI PRO R9700",
+ "steps": 727,
+ "eos": true,
+ "text": "To calculate the total number of unoccupied beds after 2 weeks, we need to determine the initial number of beds, the number of occupied beds, the number of new beds occupied, and then subtract the new occupied beds from the initial total.\n\n**Step 1: Calculate the initial number of occupied beds.**\nThe hospital has a total capacity of 1000 beds, and 1/5 of them are occupied.\n$$ \\text{Initial Occupied Beds} = 1000 \\times \\frac{1}{5} = 200 \\text{ beds} $$\n\n**Step 2: Calculate the total number of beds occupied after 2 weeks.**\n50 patients are admitted each day. Over 2 weeks (which is $2 \\times 7 = 14$ days), the total number of new admissions is:\n$$ \\text{Total New Admissions} = 50 \\text{ patients/day} \\times 14 \\text{ days} = 700 \\text{ patients} $$\n\nNow, we add the initial occupied beds to the new admissions to find the total occupied beds:\n$$ \\text{Total Occupied Beds} = 200 + 700 = 900 \\text{ beds} $$\n\n**Step 3: Calculate the total number of unoccupied beds.**\nThe total number of beds in the hospital is 1000. We subtract the total occupied beds from the total capacity to find the remaining unoccupied beds.\n$$ \\text{Unoccupied Beds} = \\text{Total Capacity} - \\text{Total Occupied Beds} $$\n$$ \\text{Unoccupied Beds} = 1000 - 900 = 100 $$\n\nAlternatively, you can calculate the unoccupied beds per day first:\n- Initial unoccupied beds: $1000 - 200 = 800$.\n- New unoccupied beds per day: $1000 - (200 + 50) = 1000 - 250 = 750$.\n- Total unoccupied beds after 14 days: $800 + (750 \\times 14) = 800 + 10500 = 11300$.\n- Wait, this logic is flawed because the total capacity is fixed at 1000. The correct logic is simply:\n  - Total beds = 1000.\n  - Total occupied = 900.\n  - Unoccupied = $1000 - 900 = 100$.\n\nLet's re-verify the logic.\nStart: 1000 beds, 200 occupied. Unoccupied = 800.\nDay 1: 50 new patients. Total occupied = 250. Total unoccupied = 750.\nDay 2: 50 new patients. Total occupied = 300. Total unoccupied = 700.\n...\nDay 14: 50 new patients. Total occupied = $200 + (14 \\times 50) = 900$. Total unoccupied = $1000 - 900 = 100$.\n\nThe calculation holds.\n\n#### 100",
+ "generated_ids_sha256": "b1d84eb0962055fc3b128c36019306f79dd46f66f1c10a8afbf1c62866522c01",
+ "arm": "target23",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "x570"
+}

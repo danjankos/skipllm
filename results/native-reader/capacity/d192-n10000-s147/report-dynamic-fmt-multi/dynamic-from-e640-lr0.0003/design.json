@@ -1,0 +1,21 @@
+{
+  "arm": "dynamic",
+  "source": "results/native-reader/capacity/d192-n10000-s147/ffn1-ref-fmt-multi/full36/e0640.safetensors",
+  "start_exposure": 640,
+  "steps": 3072,
+  "batch": 128,
+  "lr": 0.0003,
+  "final_lr": 2.9999999999999997e-06,
+  "weight_decay": 0.01,
+  "schedule": "48-step warmup, cosine to 1%",
+  "replay_every": 4,
+  "curriculum": "copy-only <=384, hidden 2/4/6 for 385-704, then 6",
+  "replay": "queries",
+  "keyed": false,
+  "pretrain_formats": "multi",
+  "held_out_entities": 1000,
+  "key_schedule": null,
+  "params": 8099520,
+  "host": "dd",
+  "device": "NVIDIA GeForce RTX 4090"
+}

@@ -1,0 +1,22 @@
+{
+ "id": "dev40-marked-gross",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 1078,
+ "eos": true,
+ "text": "To find the total cost of the entire shipment before anything was resold, we need to determine the total number of items and the cost per item.\n\n**Step 1: Calculate the total number of items in the shipment.**\n*   **Number of clubs:** 8\n*   **Cases per club:** 8\n*   **Medals per case:** 7\n*   **Total items:** $8 \\text{ clubs} \\times 8 \\text{ cases/club} \\times 7 \\text{ medals/case}$\n    $$8 \\times 8 = 64 \\text{ cases}$$\n    $$64 \\times 7 = 448 \\text{ items}$$\n\n**Step 2: Determine the number of items that were resold.**\n*   **Total items:** 448\n*   **Items with stars (unresold):** 2 allocations (which means 2 cases)\n    *   Note: The problem states \"2 of the allocations had a star\" and \"The unstarred stock stayed in storage.\" This implies the 2 allocations with stars were the ones that were *not* resold.\n*   **Items resold:** Total items - Unstarred allocations\n    $$448 - 2 = 446 \\text{ items}$$\n\n**Step 3: Calculate the cost of the resold items.**\n*   **Cost per item:** $4\n*   **Cost of resold items:** $446 \\times 4$\n    $$446 \\times 4 = 1784$$\n\n**Step 4: Calculate the cost of the unresold items.**\n*   **Number of unresold items:** 2 allocations $\\times$ 7 medals/allocation = 14 items.\n*   **Cost of unresold items:** $14 \\times 4$\n    $$14 \\times 4 = 56$$\n\n**Step 5: Calculate the total cost of the entire shipment.**\n*   **Total Cost:** Cost of resold items + Cost of unresold items\n    $$1784 + 56 = 1840$$\n\nAlternatively, you can calculate the total cost based on the total number of items:\n*   **Total items:** 448\n*   **Total Cost:** $448 \\times 4 = 1792$\n*   **Wait, let me re-read the logic.** The question asks \"How many dollars did the entire shipment cost before anything was resold?\".\n    *   The \"entire shipment\" consists of all items produced (448 items).\n    *   The \"resold\" items are a subset of the shipment.\n    *   The \"unstarred stock\" (2 allocations) stayed in storage. These are part of the original shipment.\n    *   The \"remaining stock\" (resold) is also part of the original shipment.\n    *   Therefore, the total cost is simply the cost of all 448 items.\n\nLet's re-verify the calculation:\nTotal items = $8 \\times 8 \\times 7 = 448$.\nCost per item = $4$.\nTotal Cost = $448 \\times 4 = 1792$.\n\nLet's re-read the specific wording carefully: \"How many dollars did the entire shipment cost before anything was resold?\"\nThe \"entire shipment\" refers to the goods Rosa ordered and received.\nThe goods consist of:\n1.  The 2 allocations with stars (unresold).\n2.  The remaining allocations (resold).\nBoth groups are part of the original shipment. The fact that one group was resold and the other stayed in storage does not change the fact that they were both part of the initial shipment.\n\nCalculation check:\nTotal items = $8 \\times 8 \\times 7 = 448$.\nCost per item = $4$.\nTotal Cost = $448 \\times 4 = 1792$.\n\nIs there any ambiguity?\n\"Rosa paid for an order... The order set aside 8 cases for each of them...\" -> This is the total order.\n\"On the delivery list, 2 of the allocations had a star.\" -> These are 2 specific items.\n\"The unstarred stock stayed in storage. All the remaining stock was resold.\" -> These are the other items.\nThe question asks for the cost of the \"entire shipment\". The shipment is the order Rosa placed. The cost of the order is the sum of the costs of all items in the order.\nSo, we sum the cost of the 2 unstarred items and the cost of the 446 resold items.\nCost = (2 * 4) + (446 * 4) = 8 + 1784 = 1792.\n\nThe calculation holds.\n\n#### 1792",
+ "generated_ids_sha256": "add31d51710647da3dbded22c70c711f350d47a2d5d196d37303207d1b963766",
+ "arm": "net-a",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "local",
+ "panel": "transactions",
+ "checkpoint_sha256": "e4989f5de6d996744855f26c7711615940e26713ceae6b524177f37c11f3b88c",
+ "design_sha256": "54840514bb4a335c6874bfc9513a81a0399d195b23d4e89d0a031e3a02e8e46a"
+}

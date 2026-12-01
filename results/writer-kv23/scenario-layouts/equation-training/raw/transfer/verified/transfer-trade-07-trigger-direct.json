@@ -1,0 +1,22 @@
+{
+ "id": "transfer-trade-07-trigger-direct",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 1341,
+ "eos": true,
+ "text": "To find the difference between the number of posters received and the number shipped, we need to perform the following steps:\n\n1.  **Identify the given values:**\n    *   Posters received: 205\n    *   Posters shipped: 69\n\n2.  **Set up the calculation:**\n    To find how many more were received than shipped, we subtract the number of shipped posters from the number of received posters.\n    $$ \\text{Difference} = \\text{Received} - \\text{Shipped} $$\n    $$ \\text{Difference} = 205 - 69 $$\n\n3.  **Perform the subtraction:**\n    *   Subtract the ones column: $5 - 9$. Since 5 is smaller than 9, we borrow from the tens place. The 0 in the tens place becomes 9, and the 5 becomes 15.\n    *   $15 - 9 = 6$.\n    *   Subtract the tens column: $9 - 6 = 3$.\n    *   The result is 36.\n\n    *Alternative method (using addition):*\n    The difference between two numbers is equal to the sum of the number and the difference between the other number and the result.\n    $$ 205 - 69 = 205 + (69 - 69) = 205 + 0 = 205 $$\n    Wait, that logic is flawed. Let's stick to the standard subtraction.\n    $$ 205 - 69 = 136 - 69 + 100 - 69 $$ (No, simpler way)\n    $$ 205 - 69 = 136 - 69 + 100 $$ (Still messy)\n    \n    Let's do standard column subtraction again to be sure:\n      205\n    -  69\n    -----\n      15 - 9 = 6  (Borrow 1 from 0, making it 9)\n      9 - 6 = 3\n      Result: 36.\n\n    Let's re-verify the \"sum of difference\" logic which is often used in these problems:\n    If $A - B = X$, then $A = B + X$.\n    Here $205 = 69 + X$.\n    $X = 205 - 69 = 136$.\n    Wait, $205 - 69 = 136$?\n    Let's check: $69 + 136 = 205$. Yes.\n    \n    **Correction in Step 3:**\n    My mental arithmetic in Step 3 was wrong.\n    $205 - 69$:\n    $205 - 60 = 145$\n    $145 - 9 = 136$.\n    \n    Let's re-calculate $205 - 69$ carefully.\n    $205 - 69 = 136$.\n    \n    Let's try the other way:\n    $205 - 69 = 205 - (70 - 1) = 205 - 70 + 1 = 135 + 1 = 136$.\n    \n    Okay, let's re-read the problem statement to ensure I didn't misread the numbers.\n    \"received 205 posters\"\n    \"shipped 69\"\n    \n    Calculation: $205 - 69$.\n    $205 - 69 = 136$.\n    \n    Let's try a different subtraction to be absolutely certain.\n    $205 - 69 = 136$.\n    \n    Is it possible the question implies a different interpretation? \"By how many did the number received exceed the number shipped?\" This is strictly $Received - Shipped$.\n    \n    Let's re-calculate $205 - 69$ one more time.\n    $5 - 9$ -> borrow -> $15 - 9 = 6$.\n    $0 - 6$ (after borrow) -> $9 - 6 = 3$.\n    $2 - 0 = 2$.\n    Result: 236?\n    \n    **STOP. I made a mistake in the borrowing logic in my head.**\n    Let's write it out clearly.\n    \n      205\n    -  69\n    -----\n    \n    Ones place: $5 - 9$. Cannot do. Borrow from the tens place.\n    The tens place is 0. So we borrow from the hundreds place.\n    Hundreds place (2) becomes 1.\n    Tens place (0) becomes 10.\n    Ones place (5) becomes 15.\n    \n    Now subtract:\n    $15 - 9 = 6$.\n    \n    Tens place: $10 - 1$ (borrowed) = 9.\n    Subtract: $9 - 6 = 3$.\n    \n    Hundreds place: $1$ (remaining).\n    Subtract: $1 - 0 = 1$.\n    \n    Result: **136**.\n    \n    Let's verify: $136 + 69$.\n    $6 + 9 = 13$ (write 3, carry 1)\n    $3 + 6 + 1 = 10$ (write 0, carry 1)\n    $1 + 1 + 1 = 3$\n    Total: 205. Correct.\n    \n    So the calculation is definitely 136.\n\n    **Final Answer Formulation:**\n    1.  Received: 205\n    2.  Shipped: 69\n    3.  Difference: $205 - 69 = 136$.\n\n    The number received exceeded the number shipped by 136.\n\n#### 136",
+ "generated_ids_sha256": "e7bfab70017173a54ff532f69f2fc107122be2360a393ae1c848077f1346a2d3",
+ "arm": "verified",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "transfer",
+ "checkpoint_sha256": "67eb7fcc6fcbf4d39246c744ee80755c66be91fdf3e2163a94d492fd98e45e14",
+ "design_sha256": "a7d9e90c1ea2f5592593491485f61384e04186c691aa2c9da560aa49ac7d77fb"
+}

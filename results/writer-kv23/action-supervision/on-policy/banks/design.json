@@ -1,0 +1,54 @@
+{
+ "panel_design_sha256": "e6366c1039fe046139b32a883bcbf6217ef4cc63d115a767af07a786322a46ce",
+ "weights_sha256": [
+  "2b3be8e2f091312f5d95ce627afcde4846e9e63dfcfd73e8cebe263973367374",
+  "67eb7fcc6fcbf4d39246c744ee80755c66be91fdf3e2163a94d492fd98e45e14"
+ ],
+ "updates": {
+  "weights.21_in_proj_a": {
+   "elements": 32768,
+   "changed": 29357,
+   "update_l2": 0.06767810881137848
+  },
+  "weights.21_in_proj_b": {
+   "elements": 32768,
+   "changed": 31095,
+   "update_l2": 0.06781686097383499
+  },
+  "weights.21_in_proj_qkv": {
+   "elements": 8388608,
+   "changed": 7590492,
+   "update_l2": 1.0031927824020386
+  },
+  "weights.22_in_proj_a": {
+   "elements": 32768,
+   "changed": 29303,
+   "update_l2": 0.07008080929517746
+  },
+  "weights.22_in_proj_b": {
+   "elements": 32768,
+   "changed": 30642,
+   "update_l2": 0.0673956573009491
+  },
+  "weights.22_in_proj_qkv": {
+   "elements": 8388608,
+   "changed": 7674482,
+   "update_l2": 0.9964471459388733
+  },
+  "weights.23_k_proj": {
+   "elements": 1048576,
+   "changed": 995087,
+   "update_l2": 0.32209643721580505
+  },
+  "weights.23_v_proj": {
+   "elements": 1048576,
+   "changed": 950410,
+   "update_l2": 0.355418860912323
+  }
+ },
+ "panels": [
+  "previous",
+  "fresh"
+ ],
+ "primary": "384 fresh all questions. Prespecified factorial accuracy interaction (both - GDN-only - KV-only + neither), question-paired bootstrap. Previous 384 secondary. No training or checkpoint selection. Identical W8 routing, prompt, device, greedy protocol. Only substitute the new checkpoint's learned group of rows into the common warm checkpoint. No outcomes from fresh used to choose these groups."
+}

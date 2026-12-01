@@ -1,0 +1,22 @@
+{
+ "id": "test12-rest-count",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 926,
+ "eos": true,
+ "text": "To find the total number of radios that went to the resale buyer, we need to break down the order into its components and calculate the quantity for each branch.\n\n**Step 1: Calculate the total number of radios in the order.**\nThe dealer bought radios for 5 branches.\nEach branch was assigned 5 parcels.\nEach parcel contained 6 radios.\n\nTotal radios = (Number of branches) $\\times$ (Parcels per branch) $\\times$ (Radios per parcel)\nTotal radios = $5 \\times 5 \\times 6$\nTotal radios = $15 \\times 6$\nTotal radios = $90$\n\n**Step 2: Determine the number of radios supplied by each branch.**\nThe problem states that one branch was highlighted on the dispatch sheet.\n- The **highlighted branch** kept its stock. This means it did not supply the buyer.\n- The **other branches** supplied the buyer. Since there are 5 branches in total, and 1 was highlighted, there are $5 - 1 = 4$ branches supplying the buyer.\n\n**Step 3: Calculate the number of radios supplied by the supplying branches.**\nEach of the 4 supplying branches supplied 5 parcels of 6 radios each.\nNumber of radios per supplying branch = $5 \\times 6 = 30$.\nTotal radios supplied by all 4 branches = $4 \\times 30$.\nTotal radios supplied = $120$.\n\n**Step 4: Calculate the number of radios that went to the resale buyer.**\nThe resale buyer received the radios supplied by the non-highlighted branches.\nResale buyers = Total radios supplied - Total radios kept by the highlighted branch.\nResale buyers = $120 - 0$ (since the highlighted branch kept its stock).\nAlternatively, simply sum the radios from the 4 supplying branches: $4 \\times 30 = 120$.\n\n**Verification:**\n- Total radios in order: 90.\n- Highlighted branch kept: 30 (5 parcels $\\times$ 6 radios).\n- Remaining radios to be sold: $90 - 30 = 60$.\n- Number of supplying branches: 4.\n- Radios per supplying branch: 30.\n- Total sold: $4 \\times 30 = 120$.\n\nWait, let me re-read the logic carefully.\n\"Each branch was assigned 5 parcels of 6 radios each.\"\nTotal radios = $5 \\text{ branches} \\times 5 \\text{ parcels/branch} \\times 6 \\text{ radios/parcel} = 15 \\times 6 = 90$.\n\n\"One branch was highlighted... The highlighted branch kept its stock, and all other branches supplied the buyer.\"\nThis implies the highlighted branch *still* has the radios in its inventory. It did not send them out.\nThe \"resale buyer\" is the entity receiving the radios from the *other* branches.\nSo, the quantity is the sum of radios from the 4 supplying branches.\n\nCalculation:\n1.  **Total radios in the order**: $5 \\times 5 \\times 6 = 15 \\times 6 = 90$.\n2.  **Radios kept by the highlighted branch**: $5 \\times 6 = 30$.\n3.  **Radios supplied by the other 4 branches**:\n    -   Number of supplying branches = $5 - 1 = 4$.\n    -   Quantity per branch = $5 \\times 6 = 30$.\n    -   Total supplied = $4 \\times 30 = 120$.\n\nThe question asks: \"How many radios went to the resale buyer?\"\nThe resale buyer receives the radios from the branches that did not keep their stock.\nQuantity = 120.\n\nLet's double check the wording \"All other branches supplied the buyer\".\nDoes \"all other branches\" mean the 4 branches that are not the highlighted one? Yes.\nDo they supply the *same* amount? Yes, \"Each branch was assigned 5 parcels...\".\nSo the 4 branches supply $4 \\times 30 = 120$ radios.\n\nThe calculation holds.\n\n#### 120",
+ "generated_ids_sha256": "7c57028dd934bc04f3004f95c002a3a4addde6f38bc8b31bcfd9f10a977bd3b3",
+ "arm": "sold-a",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "binding",
+ "checkpoint_sha256": "aec8a7d7d4dd991bad2ad43614ab5c41362252aba5a8b091c9d7b24cd2e07813",
+ "design_sha256": "d59d9dbf20a9edee44d14cd0d069e9c69c1cd7d5a13f2370cc98cbd9c1e57fc6"
+}

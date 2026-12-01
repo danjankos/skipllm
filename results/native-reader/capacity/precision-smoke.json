@@ -1,0 +1,299 @@
+{
+  "host": "Precision",
+  "remote_root": "/media/LexarSSD/skipllm",
+  "python": "/home/husrcf/anaconda3/envs/CATH/bin/python",
+  "torch": "2.12.1+rocm7.2",
+  "hip": "7.2.53211",
+  "source_sha256": {
+    "native_reader_route_eval.py": "3a3b1d22e84e45a602b66d01b9a347bfcc22618db769a103e52df29bb3a68eeb",
+    "native_reader_closed_book.py": "41f188f3a10c981a7efa1175c8ca9403acb774fb1309e66ea70889bbc089976c",
+    "native_reader_pointer.py": "642c3ec1fc780505302d4ff1dbfa57b09627020bd88eebbbfba04c2afce142ee",
+    "native_reader_data.py": "73e2f24afed86b674472fd543011d561d2fa0cefa8fec606b4cc3034d2c99a73",
+    "native_reader_reasoning_length.py": "bed5fcb795493d063936fdce867cabedd215d1384168f4c91c06ff6828bb6410",
+    "native_reader_model.py": "18e30dd413d09eae612e878816e3c2f54b5a2b93387557a34c5ea969d0baa449",
+    "native_reader_capacity_wsd.py": "a9e54036ef99024908cad74f301aaff43ec7a082ba4be9a56a11cf82d4700461",
+    "native_reader_dense_data.py": "395927afb5f6fdd2e28715befd66c0d71c517a01d006e4057ce167b614585e4a",
+    "native_reader_oracle.py": "e654585d1277455093a11000010371bfad7ac9aaa984c08c12f7613aa66ffbfb",
+    "native_reader_capacity.py": "4b8475dc96615981e87787c26c53353a1bb945176314ff9021e81bc5d38e409e",
+    "native_reader_selector.py": "4d739b21edd195bc7c6f8464834abd685d413ac4aca49bb8e4e99d13035fc01e",
+    "native_reader_dense_train.py": "0bd6d60e78b7121b99bb088089b6674cf6e486a1f5d3fe7ea948c502ddaad7b6",
+    "native_reader_eval.py": "8f32d3f6adb1c011d24dc2e6e7d5aa15faea0df2e26707264a4da8e0dfef0ff8",
+    "native_reader_train.py": "0b28b98ab6bc8aca71d9c27eea929b6ef515b1755d7bb2866833e8669156763f"
+  },
+  "runs": {
+    "static26": {
+      "start": {
+        "config": {
+          "arm": "static26",
+          "seed": 901,
+          "entities": 250,
+          "batch": 125,
+          "lr": 0.001,
+          "width": 192,
+          "attributes": 32,
+          "value_alphabet": 1024,
+          "nominal_bits": 80000,
+          "packing": "queries",
+          "parent": null,
+          "heads": 12,
+          "kv_heads": 3,
+          "wsd_decay": [
+            1,
+            2
+          ]
+        },
+        "depth": 26,
+        "params": 11818944,
+        "skip": [
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29
+        ],
+        "init": "from scratch, shared initial tensors",
+        "payload_per_entity": 320,
+        "report_fraction_of_sequences": 0.2,
+        "target_exposures": 1,
+        "world": 1,
+        "host": "Precision",
+        "device": "AMD Radeon Pro W7900",
+        "cuda_graphs": false,
+        "updates_per_batch": 1,
+        "weight_decay": 0.02,
+        "exposure": 1,
+        "updates": 3,
+        "input_tokens": 15000,
+        "fact_targets": 8000,
+        "wall": 2.5723255230004725,
+        "dev": {
+          "single": {
+            "correct": 0,
+            "value_only_correct": 11,
+            "count": 8000,
+            "nll": 8.311418785095215,
+            "value_nll_bits": 10.04913524518862,
+            "recovered_bits": -393.0819615089547,
+            "recovered_bits_per_parameter": -0.000033258636432235796
+          }
+        },
+        "test": {
+          "single": {
+            "correct": 0,
+            "value_only_correct": 11,
+            "count": 8000,
+            "nll": 8.311416320800781,
+            "value_nll_bits": 10.049131497342692,
+            "recovered_bits": -393.0519787415392,
+            "recovered_bits_per_parameter": -0.000033256099592445755
+          }
+        }
+      },
+      "resume": {
+        "config": {
+          "arm": "static26",
+          "seed": 901,
+          "entities": 250,
+          "batch": 125,
+          "lr": 0.001,
+          "width": 192,
+          "attributes": 32,
+          "value_alphabet": 1024,
+          "nominal_bits": 80000,
+          "packing": "queries",
+          "parent": null,
+          "heads": 12,
+          "kv_heads": 3,
+          "wsd_decay": [
+            1,
+            2
+          ]
+        },
+        "depth": 26,
+        "params": 11818944,
+        "skip": [
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29
+        ],
+        "init": "from scratch, shared initial tensors",
+        "payload_per_entity": 320,
+        "report_fraction_of_sequences": 0.2,
+        "target_exposures": 2,
+        "world": 1,
+        "host": "Precision",
+        "device": "AMD Radeon Pro W7900",
+        "cuda_graphs": false,
+        "updates_per_batch": 1,
+        "weight_decay": 0.02,
+        "exposure": 2,
+        "updates": 6,
+        "input_tokens": 30000,
+        "fact_targets": 16000,
+        "wall": 5.071665295999992,
+        "dev": {
+          "single": {
+            "correct": 0,
+            "value_only_correct": 11,
+            "count": 8000,
+            "nll": 8.308753692626953,
+            "value_nll_bits": 10.048699014634359,
+            "recovered_bits": -389.5921170748693,
+            "recovered_bits_per_parameter": -0.000032963360946195305
+          }
+        },
+        "test": {
+          "single": {
+            "correct": 0,
+            "value_only_correct": 11,
+            "count": 8000,
+            "nll": 8.308750259399414,
+            "value_nll_bits": 10.04869391844445,
+            "recovered_bits": -389.55134755559584,
+            "recovered_bits_per_parameter": -0.000032959911440108005
+          }
+        }
+      }
+    },
+    "full36": {
+      "start": {
+        "config": {
+          "arm": "full36",
+          "seed": 901,
+          "entities": 250,
+          "batch": 125,
+          "lr": 0.001,
+          "width": 192,
+          "attributes": 32,
+          "value_alphabet": 1024,
+          "nominal_bits": 80000,
+          "packing": "queries",
+          "parent": null,
+          "updates_per_batch": 2,
+          "weight_decay": 0.01,
+          "heads": 12,
+          "kv_heads": 3,
+          "wsd_decay": [
+            1,
+            2
+          ]
+        },
+        "depth": 36,
+        "params": 16062144,
+        "skip": [],
+        "init": "from scratch, shared initial tensors",
+        "payload_per_entity": 320,
+        "report_fraction_of_sequences": 0.2,
+        "target_exposures": 1,
+        "world": 1,
+        "host": "Precision",
+        "device": "AMD Radeon Pro W7900 Dual Slot",
+        "cuda_graphs": false,
+        "updates_per_batch": 2,
+        "weight_decay": 0.01,
+        "exposure": 1,
+        "updates": 6,
+        "input_tokens": 15000,
+        "fact_targets": 8000,
+        "wall": 2.4774722149995796,
+        "dev": {
+          "single": {
+            "correct": 0,
+            "value_only_correct": 11,
+            "count": 8000,
+            "nll": 8.309515747070312,
+            "value_nll_bits": 10.054552203380764,
+            "recovered_bits": -436.41762704611153,
+            "recovered_bits_per_parameter": -0.000027170571191872737
+          }
+        },
+        "test": {
+          "single": {
+            "correct": 0,
+            "value_only_correct": 11,
+            "count": 8000,
+            "nll": 8.309516510009766,
+            "value_nll_bits": 10.054553287559395,
+            "recovered_bits": -436.42630047516207,
+            "recovered_bits_per_parameter": -0.000027171111183859518
+          }
+        }
+      },
+      "resume": {
+        "config": {
+          "arm": "full36",
+          "seed": 901,
+          "entities": 250,
+          "batch": 125,
+          "lr": 0.001,
+          "width": 192,
+          "attributes": 32,
+          "value_alphabet": 1024,
+          "nominal_bits": 80000,
+          "packing": "queries",
+          "parent": null,
+          "updates_per_batch": 2,
+          "weight_decay": 0.01,
+          "heads": 12,
+          "kv_heads": 3,
+          "wsd_decay": [
+            1,
+            2
+          ]
+        },
+        "depth": 36,
+        "params": 16062144,
+        "skip": [],
+        "init": "from scratch, shared initial tensors",
+        "payload_per_entity": 320,
+        "report_fraction_of_sequences": 0.2,
+        "target_exposures": 2,
+        "world": 1,
+        "host": "Precision",
+        "device": "AMD Radeon Pro W7900 Dual Slot",
+        "cuda_graphs": false,
+        "updates_per_batch": 2,
+        "weight_decay": 0.01,
+        "exposure": 2,
+        "updates": 12,
+        "input_tokens": 30000,
+        "fact_targets": 16000,
+        "wall": 5.007277298999725,
+        "dev": {
+          "single": {
+            "correct": 0,
+            "value_only_correct": 4,
+            "count": 8000,
+            "nll": 8.311155326843261,
+            "value_nll_bits": 10.055432495891274,
+            "recovered_bits": -443.4599671301953,
+            "recovered_bits_per_parameter": -0.000027609014533190297
+          }
+        },
+        "test": {
+          "single": {
+            "correct": 0,
+            "value_only_correct": 4,
+            "count": 8000,
+            "nll": 8.311156066894531,
+            "value_nll_bits": 10.05543327738044,
+            "recovered_bits": -443.4662190435148,
+            "recovered_bits_per_parameter": -0.00002760940376599256
+          }
+        }
+      }
+    }
+  }
+}

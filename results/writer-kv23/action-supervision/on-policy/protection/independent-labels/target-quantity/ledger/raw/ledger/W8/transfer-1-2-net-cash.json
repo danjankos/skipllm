@@ -1,0 +1,22 @@
+{
+ "id": "transfer-1-2-net-cash",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 1017,
+ "eos": true,
+ "text": "To determine the change in the bookseller's cash balance, we need to calculate the net financial impact of both transactions separately and then find the difference between the final state and the initial state.\n\n### Step 1: Analyze the Initial State\nThe bookseller starts with:\n- 3 booths.\n- 2 boxes of 5 books per booth.\n- Total books = $3 \\text{ booths} \\times 2 \\text{ boxes/booth} \\times 5 \\text{ books/box} = 30$ books.\n- Cost per book = $\\$10$.\n- Total initial cash spent on books = $30 \\text{ books} \\times \\$10/\\text{book} = \\$300$.\n\n**Initial Cash Balance** = $\\$0$ (assuming the bookseller starts with no cash on hand for this specific scenario, or we are tracking the *change* relative to the start of the transaction sequence). Let's define the \"cash balance lower\" as the **net loss** incurred.\n\n### Step 2: Analyze the First Transaction (Booth Closes)\n- **Action**: One booth closes.\n- **Books Sold**: 30 books total.\n  - 2 booths $\\times$ 2 boxes $\\times$ 5 books = 20 books.\n  - 1 booth $\\times$ 2 boxes $\\times$ 5 books = 10 books.\n- **Revenue from Sale**: The problem states the later sale brought in $\\$30$.\n  - Check: $10 \\text{ books} \\times \\$3/\\text{book} = \\$30$. This matches.\n- **Cost of Goods Sold (COGS)**: The books were purchased at $\\$10$ each.\n  - Total Cost = $30 \\text{ books} \\times \\$10/\\text{book} = \\$300$.\n- **Net Impact of First Transaction**:\n  - Cash In: $\\$30$\n  - Cash Out (Cost of Books): $\\$300$\n  - **Net Loss** = $\\$30 - \\$300 = -\\$270$.\n\n### Step 3: Analyze the Second Transaction (Booth Closes Again)\n- **Action**: Another booth closes.\n- **Books Sold**: 10 books total.\n  - 2 booths $\\times$ 2 boxes $\\times$ 5 books = 20 books.\n  - 1 booth $\\times$ 2 boxes $\\times$ 5 books = 10 books.\n- **Revenue from Sale**: The problem states this sale brought in $\\$30$.\n  - Check: $10 \\text{ books} \\times \\$3/\\text{book} = \\$30$. This matches.\n- **Cost of Goods Sold (COGS)**: The books were purchased at $\\$10$ each.\n  - Total Cost = $10 \\text{ books} \\times \\$10/\\text{book} = \\$100$.\n- **Net Impact of Second Transaction**:\n  - Cash In: $\\$30$\n  - Cash Out (Cost of Books): $\\$100$\n  - **Net Loss** = $\\$30 - \\$100 = -\\$70$.\n\n### Step 4: Calculate Total Change in Cash Balance\nThe total change in the bookseller's cash balance is the sum of the net impacts of both transactions.\n\n- Total Net Loss = (Net Loss from First Sale) + (Net Loss from Second Sale)\n- Total Net Loss = $(-\\$270) + (-\\$70)$\n- Total Net Loss = $-\\$340$\n\nThe question asks: \"By how many dollars was the bookseller's cash balance **lower** after both transactions than before either one?\"\nThis is equivalent to finding the magnitude of the total net loss.\n\nTotal Lower = $\\$340$.\n\n### Verification\nLet's re-calculate to ensure no arithmetic errors.\n- **Initial Cash**: $0$\n- **After First Sale**: $30 (\\text{in}) - 300 (\\text{out}) = -270$\n- **After Second Sale**: $-270 (\\text{current}) + 30 (\\text{in}) - 100 (\\text{out}) = -340$\n- **Final Cash**: $-340$\n- **Difference**: Final ($-340$) - Initial ($0$) = $-340$.\n- **Lower by**: $340$.\n\nThe calculation holds.\n\n#### 340",
+ "generated_ids_sha256": "3bdea27142a7f39cd0aa27cebcabb85fb8080be599ff244a6510cb23450a3410",
+ "arm": "W8",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "ledger",
+ "checkpoint_sha256": null,
+ "design_sha256": "f8fac0cfbb523709e141a7fe3c6e5c9fb2973e30ca16e9713764f3cedee526ec"
+}

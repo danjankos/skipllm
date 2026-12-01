@@ -1,0 +1,28 @@
+{
+ "id": 3151,
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 1045,
+ "eos": true,
+ "text": "Let $x$ be the amount of money Jason had at first.\n\n**Step 1: Calculate the remaining money after buying books.**\nJason spent $\\frac{1}{4}$ of his initial money on books.\nRemaining money after books = $x - \\frac{1}{4}x = \\frac{3}{4}x$.\nHe then spent an additional $\\$10$ on books.\nRemaining money after books = $\\frac{3}{4}x - 10$.\n\n**Step 2: Calculate the remaining money after buying DVDs.**\nHe spent $\\frac{2}{5}$ of the remaining money on DVDs.\nRemaining money after DVDs = $(\\frac{3}{4}x - 10) - \\frac{2}{5}(\\frac{3}{4}x - 10)$.\nHe then spent an additional $\\$8$ on DVDs.\nFinal remaining money = $(\\frac{3}{4}x - 10) - \\frac{2}{5}(\\frac{3}{4}x - 10) - 8$.\n\nWe know the final remaining money is $\\$130$. So, we set up the equation:\n$$130 = \\frac{3}{4}x - 10 - \\frac{2}{5}(\\frac{3}{4}x - 10) - 8$$\n\n**Step 3: Solve for $x$.**\nFirst, simplify the right side:\n$$130 = \\frac{3}{4}x - 10 - \\frac{2}{5}(\\frac{3}{4}x) + \\frac{2}{5}(10) - 8$$\n$$130 = \\frac{3}{4}x - 10 - \\frac{6}{20}x + 4 - 8$$\nSimplify the fractions ($\\frac{6}{20} = \\frac{3}{10}$):\n$$130 = \\frac{3}{4}x - \\frac{3}{10}x - 14$$\nCombine the $x$ terms:\nTo subtract $\\frac{3}{4}x$ and $\\frac{3}{10}x$, find a common denominator (20):\n$$\\frac{3}{4}x = \\frac{15}{20}x$$\n$$\\frac{3}{10}x = \\frac{6}{20}x$$\n$$\\frac{15}{20}x - \\frac{6}{20}x = \\frac{9}{20}x$$\nNow the equation is:\n$$130 = \\frac{9}{20}x - 14$$\nAdd 14 to both sides:\n$$144 = \\frac{9}{20}x$$\nMultiply both sides by $\\frac{20}{9}$ to isolate $x$:\n$$x = 144 \\times \\frac{20}{9}$$\n$$x = 16 \\times 20$$\n$$x = 320$$\n\n**Verification:**\n1. Start with $\\$320$.\n2. Spend $\\frac{1}{4}$ on books: $320 \\times 0.25 = \\$80$. Remaining: $320 - 80 = \\$240$.\n3. Add $\\$10$ spent on books: $240 + 10 = \\$250$.\n4. Spend $\\frac{2}{5}$ of remaining on DVDs: $250 \\times 0.4 = \\$100$. Remaining: $250 - 100 = \\$150$.\n5. Add $\\$8$ spent on DVDs: $150 + 8 = \\$158$.\n6. Wait, the calculation above in the verification step seems to have an error in the logic flow. Let's re-calculate strictly based on the formula derived.\n\nLet's re-run the verification carefully:\nStart: $320$\nSpent 1/4 on books: $320 - 80 = 240$.\nSpent $10$ on books: $240 - 10 = 230$.\nSpent 2/5 of remaining ($230$) on DVDs: $230 \\times \\frac{2}{5} = 92$.\nRemaining after DVDs: $230 - 92 = 138$.\nSpent $8$ on DVDs: $138 - 8 = 130$.\nThe result matches the target.\n\nThe initial amount was $\\$320$.\n\n320",
+ "generated_ids_sha256": "3f90a5ebb82955e150552fcc0f0ff917d44012723957fd6b0adf46221a4423a9",
+ "bank_sources": {
+  "16": 16,
+  "17": 17,
+  "18": 18,
+  "19": 19,
+  "20": 20,
+  "21": 18,
+  "22": 18,
+  "23": 20
+ },
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "arm": "gdn21-22-18",
+ "depth": 24,
+ "site": "local"
+}

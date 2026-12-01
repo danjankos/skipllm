@@ -1,0 +1,22 @@
+{
+ "id": "dev41-marked-gross-verified-amounts",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 912,
+ "eos": true,
+ "text": "To find the total amount paid to purchase the whole original order, we need to determine the cost of the original 6 allocations and subtract the cost of the cancelled allocation.\n\n**Step 1: Calculate the cost of one full allocation.**\n*   **Pallets per allocation:** 4\n*   **Tiles per pallet:** 4\n*   **Total tiles per allocation:** $4 \\times 4 = 16$ tiles\n*   **Price per item:** $13\n*   **Cost of one allocation:** $16 \\text{ tiles} \\times \\$13/\\text{tile} = \\$208$\n\n**Step 2: Calculate the cost of the original order.**\n*   **Number of crews (allocations):** 6\n*   **Cost per allocation:** $208\n*   **Total cost of original order:** $6 \\times \\$208 = \\$1248$\n\n**Step 3: Calculate the cost of the cancelled allocation.**\n*   **Number of allocations cancelled:** 1\n*   **Cost of one allocation:** $208\n*   **Cost of cancelled allocation:** $1 \\times \\$208 = \\$208$\n\n**Step 4: Calculate the total amount paid for the whole original order.**\nThe question asks for the total amount paid to purchase the *whole original order*. This includes the cost of the cancelled allocation because the original order consisted of 6 allocations, one of which was cancelled.\n\n*   **Total Cost:** (Cost of original order) - (Cost of cancelled allocation)\n*   **Total Cost:** $\\$1248 - \\$208 = \\$1040$\n\nAlternatively, you can view it as the cost of the 5 remaining allocations plus the cost of the cancelled one:\n*   $5 \\times \\$208 + 1 \\times \\$208 = 6 \\times \\$208 = \\$1248$.\n*   Wait, the question asks \"How many dollars were paid to purchase the **whole original order**?\"\n    *   The original order was for 6 crews.\n    *   The ledger records the purchase cost of the *entire inventory purchase* as $1248.\n    *   The \"resale\" happened to the goods from the cancelled allocation.\n    *   The question asks for the cost of the **original order**. The original order was for 6 crews. The cancelled allocation was part of that original order.\n    *   Therefore, the total cost of the original order is simply the sum of the costs of all 6 allocations.\n    *   Cost of 1 allocation = $16 \\times 13 = 208$.\n    *   Total Cost = $6 \\times 208 = 1248$.\n\nLet's re-read carefully: \"How many dollars were paid to purchase the whole original order?\"\nThe original order consisted of 6 crews.\nCost per crew = $208.\nTotal cost = $6 \\times 208 = 1248$.\n\nThe fact that one was canceled and sold separately does not change the fact that the original order was for 6 crews and cost $1248. The ledger confirms the purchase cost of the *entire inventory purchase* (which corresponds to the 6 crews) was $1248. The resale of the cancelled item is a separate transaction (or a return/refund scenario) that affects the net profit, but the *purchase price* of the original order remains the cost of the 6 allocations.\n\nCalculation verification:\n1.  Tiles per allocation: $4 \\text{ pallets} \\times 4 \\text{ tiles/pallet} = 16 \\text{ tiles}$.\n2.  Cost per allocation: $16 \\text{ tiles} \\times \\$13/\\text{tile} = \\$208$.\n3.  Total allocations: 6.\n4.  Total purchase cost: $6 \\times \\$208 = \\$1248$.\n\nThe ledger confirms the purchase cost of the entire inventory purchase is $1248. This matches our calculation.\n\n#### 1248",
+ "generated_ids_sha256": "a289582738d543e24a8678f2b56dd27482d0138b965616bb2de4c393684ce24a",
+ "arm": "verified",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "rewritten",
+ "checkpoint_sha256": "67eb7fcc6fcbf4d39246c744ee80755c66be91fdf3e2163a94d492fd98e45e14",
+ "design_sha256": "0289b920f8c404347f12c15515fec52b3e573e3d2253592c94568b33018c09d8"
+}

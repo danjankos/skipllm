@@ -1,0 +1,22 @@
+{
+ "id": "test21-one-count",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 701,
+ "eos": true,
+ "text": "To find the number of folders that went to the resale buyer, we need to determine the total number of folders in the order and then subtract the number of folders kept by the non-highlighted offices.\n\n**Step 1: Calculate the total number of folders in the order.**\n*   There are 8 offices.\n*   Each office has 3 boxes.\n*   Each box contains 2 folders.\n*   Total folders = (Number of offices) $\\times$ (Folders per box per office)\n*   Total folders = $8 \\times 3 \\times 2 = 48$ folders.\n\n**Step 2: Calculate the number of folders kept by the non-highlighted offices.**\n*   The problem states that one office was highlighted and supplied the buyer.\n*   This means 1 office kept their stock.\n*   The remaining offices are $8 - 1 = 7$.\n*   Each of these 7 offices kept 3 boxes of 2 folders each.\n*   Folders kept = $7 \\times 3 \\times 2 = 42$ folders.\n\n**Step 3: Calculate the number of folders sent to the resale buyer.**\n*   The total number of folders is 48.\n*   The number of folders kept is 42.\n*   Folders to resale buyer = Total folders - Folders kept\n*   Folders to resale buyer = $48 - 42 = 6$.\n\nAlternatively, you can calculate the folders sent directly:\n*   Folders sent = (Total folders) - (Folders kept by 7 offices)\n*   Folders sent = $48 - (7 \\times 4) = 48 - 28 = 20$? Wait, let me re-read the logic.\n*   Let's re-verify the \"kept\" calculation.\n    *   1 office kept: $1 \\times 3 \\times 2 = 6$ folders.\n    *   7 offices kept: $7 \\times 3 \\times 2 = 42$ folders.\n    *   Total kept = $6 + 42 = 48$.\n    *   This implies all folders were kept? No, the highlighted office supplied the buyer.\n    *   Let's re-read carefully: \"The highlighted office supplied the buyer, and all other offices kept their stock.\"\n    *   So, Office A (highlighted) sent all its 6 folders.\n    *   Offices B through H (7 offices) kept their stock.\n    *   Total folders = 48.\n    *   Folders sent to buyer = 6.\n    *   Folders kept = $7 \\times 6 = 42$.\n    *   $6 + 42 = 48$. The math holds up.\n\nLet's re-calculate the \"direct\" subtraction to be absolutely sure.\nTotal folders = 48.\nNumber of offices kept = 7.\nFolders per kept office = 6.\nFolders kept = $7 \\times 6 = 42$.\nFolders to buyer = Total - Kept = $48 - 42 = 6$.\n\nThe calculation is correct.\n\n#### 6",
+ "generated_ids_sha256": "c41b2032b6d4df2b9ef891f5d5131c24faf9895f261bf9777f6d7d50e76afefe",
+ "arm": "verified",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "binding",
+ "checkpoint_sha256": "67eb7fcc6fcbf4d39246c744ee80755c66be91fdf3e2163a94d492fd98e45e14",
+ "design_sha256": "d59d9dbf20a9edee44d14cd0d069e9c69c1cd7d5a13f2370cc98cbd9c1e57fc6"
+}

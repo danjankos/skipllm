@@ -1,0 +1,34 @@
+{
+  "config": {
+    "arm": "full36",
+    "seed": 211,
+    "entities": 40000,
+    "batch": 125,
+    "lr": 0.001,
+    "width": 192,
+    "attributes": 32,
+    "value_alphabet": 1024,
+    "nominal_bits": 12800000,
+    "packing": "queries",
+    "parent": null,
+    "heads": 12,
+    "kv_heads": 3,
+    "wsd_decay": [
+      300,
+      340
+    ]
+  },
+  "depth": 36,
+  "params": 8099520,
+  "skip": [],
+  "init": "continued from results/native-reader/capacity/d192-n40000-s211/ffn1-ref-wsdstable/full36/resume-e0300.pt with its optimizer state",
+  "payload_per_entity": 320,
+  "report_fraction_of_sequences": 0.2,
+  "target_exposures": 340,
+  "world": 1,
+  "host": "dd",
+  "device": "NVIDIA GeForce RTX 4090",
+  "cuda_graphs": true,
+  "updates_per_batch": 1,
+  "weight_decay": 0.02
+}

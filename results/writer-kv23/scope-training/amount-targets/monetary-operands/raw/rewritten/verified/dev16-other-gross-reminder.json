@@ -1,0 +1,22 @@
+{
+ "id": "dev16-other-gross-reminder",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 485,
+ "eos": true,
+ "text": "To determine the total amount paid to purchase the original order, we need to calculate the cost of the items that were actually bought (the 6 cases sent to resale) and add the cost of the item that was kept.\n\n**Step 1: Calculate the number of items in one allocation.**\nEach allocation consists of 3 cases, and each case holds 6 medals.\n$$ \\text{Items per allocation} = 3 \\times 6 = 18 \\text{ medals} $$\n\n**Step 2: Calculate the number of items in the original order.**\nRosa ordered medals for 7 clubs, and each club received one allocation.\n$$ \\text{Total items} = 7 \\text{ clubs} \\times 18 \\text{ items/club} = 126 \\text{ medals} $$\n\n**Step 3: Calculate the number of items kept for resale.**\nOne allocation was kept.\n$$ \\text{Items kept} = 18 \\text{ items} $$\n\n**Step 4: Calculate the number of items sent to resale.**\nThe remaining items were sent to resale.\n$$ \\text{Items sent to resale} = \\text{Total items} - \\text{Items kept} $$\n$$ \\text{Items sent to resale} = 126 - 18 = 108 \\text{ items} $$\n\n**Step 5: Calculate the total cost of the original order.**\nThe purchase price was $5 per item.\n$$ \\text{Total Cost} = \\text{Items sent to resale} \\times \\text{Price per item} $$\n$$ \\text{Total Cost} = 108 \\times 5 = 540 $$\n\nAlternatively, we can calculate the cost of the kept item and subtract it from the total cost of all items:\n*   Cost of kept item: $18 \\times 5 = 90$\n*   Cost of total order: $126 \\times 5 = 630$\n*   Cost of resale items: $630 - 90 = 540$\n\nBoth methods yield the same result.\n\nThe total amount paid to purchase the whole original order was $540.\n\n540",
+ "generated_ids_sha256": "f3e2d34583fb2f0ddc181ddea6211f534cba6a980a380fd5404dfbd9e0b77fee",
+ "arm": "verified",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "rewritten",
+ "checkpoint_sha256": "67eb7fcc6fcbf4d39246c744ee80755c66be91fdf3e2163a94d492fd98e45e14",
+ "design_sha256": "0289b920f8c404347f12c15515fec52b3e573e3d2253592c94568b33018c09d8"
+}

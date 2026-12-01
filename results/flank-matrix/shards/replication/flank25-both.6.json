@@ -1,0 +1,106 @@
+{
+  "format": "worked solution, last number after final #### or in response, EOS required",
+  "instruction": "Show your calculation briefly. End with #### followed by the final number.",
+  "max_new_tokens": 1024,
+  "questions": 6,
+  "prefill": "native",
+  "correct": {
+    "fixed": 3
+  },
+  "records": [
+    {
+      "id": "430",
+      "gold": "132",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Calculate the total cost of the utensils:**\n   $5 \\text{ utensils} \\times \\$5.00/\\text{utquet} = \\$25.00$\n\n2. **Calculate the total cost of the items before the discount:**\n   $\\$120.00 + \\$20.00 + \\$25.00 = \\$165.00$\n\n3. **Calculate the discount amount:**\n   $\\$165.00 \\times 0.20 = \\$33.00$\n\n4. **Calculate the final order price:**\n   $\\$165.00 - \\$33.00 = \\$122.00$\n\n####122",
+          "steps": 168,
+          "short_steps": 168,
+          "eos": true,
+          "parsed": "122",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "305",
+      "gold": "4",
+      "modes": {
+        "fixed": {
+          "text": "He beat 20 people * 80% = 16 people.\nSo, he lost to 20 - 16 = 4 people.\n#### 4",
+          "steps": 40,
+          "short_steps": 40,
+          "eos": true,
+          "parsed": "4",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "172",
+      "gold": "51",
+      "modes": {
+        "fixed": {
+          "text": "Here is the step-by-step calculation:\n\n1. **Sally Thirtytwo's age:** Sally Thirtytwo is 8 years old.\n2. **Sally Thirtytwo's age vs. Sally Four's age:** Sally Four is the same age as Sally Thirtytwo, so Sally Four is 8 years old.\n3. **Granny Red's age:** Granny Red is two times as old as Sally Four, so Granny Red is $2 \\times 8 = 16$ years old.\n4. **Sally Two's age:** Sally Two is three years older than Granny Red, so Sally Two is $16 + 3 = 19$ years old.\n5. **Sally Thirtytwo's age (recheck):** Sally Thirtytwo is 8 years old.\n6. **Total age calculation:** The four birds are Sally Two, Granny Red, Sally Four, and Sally Thirtytwo.\n   Total age = Sally Two + Granny Red + Sally Four + Sally Thirtytwo\n   Total age = $19 + 16 + 8 + 8$\n   Total age = $45$ years old.\n\n####45",
+          "steps": 249,
+          "short_steps": 249,
+          "eos": true,
+          "parsed": "45",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "1225",
+      "gold": "3",
+      "modes": {
+        "fixed": {
+          "text": "Let $c$ be the number of cupcakes Carly made and $b$ be the number of brownies.\n\nWe know that Carly made 2 less than three times as many brownies as cupcakes, which means:\n$b = 3c - 2$\n\nThe total number of treats Carly made is $c + b$.\nThe class has 5 people, and each person gets 2 treats, so the total number of treats is 5 * 2 = 10.\n$c + b = 10$\n\nSubstitute the second equation into the first equation:\n$c + (3c - 2) = 10$\n\nCombine like terms:\n$4c - 2 = 10$\n\nAdd 2 to both sides:\n$4c = 12$\n\nDivide by 4:\n$c = 3$\n\n####3",
+          "steps": 187,
+          "short_steps": 187,
+          "eos": true,
+          "parsed": "3",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "312",
+      "gold": "32",
+      "modes": {
+        "fixed": {
+          "text": "Here is the step-by-step calculation:\n\n1. **Find Jane's age:** Jane is 3 years younger than Quinn, and Quinn is 30.\n   Jane's age = Quinn's age - 3 years\n   Jane's age = $30 - 3 = 27$ years old.\n\n2. **Find Trent's age:** Trent is 5 years older than Jane, and Jane is 27 years old.\n   Trent's age = Jane's age + 5 years\n   Trent's age = $27 + 5 = 32$ years old.\n\n####32",
+          "steps": 141,
+          "short_steps": 141,
+          "eos": true,
+          "parsed": "32",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "829",
+      "gold": "14000",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1.  **First Week:** Boris produces 8,000 bars.\n2.  **Second Week:** Boris produces half as much as the first week: $8,000 / 2 = 4,000$ bars.\n3.  **Third Week:** Boris produces three times as much as the first week: $3 \\times 8,000 = 24,000$ bars.\n4.  **Total for the first three weeks:**\n    $8,000 + 4,000 + 24,000 = 32,000$ bars.\n5.  **Remaining for the fourth week:**\n    Total monthly production - Total for the first three weeks = Fourth week's production\n    $50,000 - 32,000 = 18,000$ bars.\n\n####18000",
+          "steps": 211,
+          "short_steps": 211,
+          "eos": true,
+          "parsed": "18000",
+          "correct": false
+        }
+      }
+    }
+  ],
+  "execution": {
+    "device": "cuda:0",
+    "workers": 1,
+    "torch": "2.12.0a0+git78258b9",
+    "gpu": "AMD Instinct MI250X / MI250",
+    "hip": "7.14.60850"
+  },
+  "strict_final_correct": {
+    "fixed": 3
+  }
+}

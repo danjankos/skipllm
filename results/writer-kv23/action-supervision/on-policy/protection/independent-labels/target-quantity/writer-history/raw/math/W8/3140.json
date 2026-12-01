@@ -1,0 +1,22 @@
+{
+ "id": 3140,
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 505,
+ "eos": true,
+ "text": "To find the number of vacant seats from the students that can be given to the parents, we need to break down the problem into logical steps: calculating the total number of seats, determining the number of student seats, calculating the total student seats occupied, and finally finding the difference.\n\n### Step 1: Calculate the total number of chairs\nThe problem states there are 10 rows of 15 chairs.\n$$ \\text{Total Chairs} = 10 \\times 15 = 150 $$\n\n### Step 2: Determine the number of seats reserved for students\nThe distribution of rows is as follows:\n*   **Awardees (1st row):** 15 seats\n*   **Administrators & Teachers (2nd & 3rd rows):** $15 + 15 = 30$ seats\n*   **Parents (Last 2 rows):** $15 + 15 = 30$ seats\n*   **Students (Remaining rows):** The remaining rows are $10 - 4 = 6$ rows.\n    *   Calculation: $10 \\text{ (total rows)} - 1 \\text{ (awardees)} - 2 \\text{ (admin/teacher)} - 2 \\text{ (parents)} = 6 \\text{ rows}$.\n    *   Student Seats: $6 \\times 15 = 90$ seats.\n\nSo, there are **90** seats reserved for students.\n\n### Step 3: Calculate the number of occupied student seats\nThe problem states that only $4/5$ of the student seats are occupied.\n$$ \\text{Occupied Student Seats} = \\frac{4}{5} \\times 90 $$\n$$ \\text{Occupied Student Seats} = 4 \\times 18 = 72 $$\n\n### Step 4: Calculate the number of vacant student seats\nTo find the number of vacant seats, we subtract the occupied seats from the total student seats.\n$$ \\text{Vacant Student Seats} = \\text{Total Student Seats} - \\text{Occupied Student Seats} $$\n$$ \\text{Vacant Student Seats} = 90 - 72 = 18 $$\n\n### Conclusion\nThere are 18 vacant seats from the students that can be given to the parents.\n\n18",
+ "generated_ids_sha256": "3e43613f49a3ff3737a1d15f225f3a1153391af24df8c762fbc99d6da62500f6",
+ "arm": "W8",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "local",
+ "panel": "math",
+ "checkpoint_sha256": null,
+ "design_sha256": "31cdfe4f7d39821c60408e806a1f36c723e9e19920bf2cb5ec5d2d5dce35216e"
+}

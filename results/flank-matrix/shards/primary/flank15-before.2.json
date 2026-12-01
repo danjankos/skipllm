@@ -1,0 +1,134 @@
+{
+  "format": "worked solution, last number after final #### or in response, EOS required",
+  "instruction": "Show your calculation briefly. End with #### followed by the final number.",
+  "max_new_tokens": 1024,
+  "questions": 8,
+  "prefill": "native",
+  "correct": {
+    "fixed": 7
+  },
+  "records": [
+    {
+      "id": "50",
+      "gold": "294",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Eggs per day:** 252 eggs\n2. **Eggs per week:** $252 \\text{ eggs} \\times 7 \\text{ days} = 1764 \\text{ eggs}$\n3. **Eggs per dozen:** $1764 \\text{ eggs} / 12 \\text{ eggs/dozen} = 147 \\text{ eggs per dozen}$\n4. **Revenue per dozen:** $147 \\text{ eggs} \\times \\$2/\\text{dozen} = \\$294$\n5. **Total revenue per week:** $\\$294 \\text{ per dozen} \\times 7 \\text{ days} = \\$2058$\n\nAlternatively, we can calculate the revenue per week from the eggs per day:\n$252 \\text{ eggs} \\times 7 \\text{ days} = 1764 \\text{ eggs}$\n$1764 \\text{ eggs} \\times \\$2/\\text{dozen} = $3528\n(This calculation is equivalent to the $252 \\times 7 \\times 2 = 3528$ for the eggs per dozen, which is $3528 \\times 2 = 7056)\n\nWait, we can calculate the eggs per dozen from the eggs per day:\n$252 \\text{ eggs} \\times 7 \\text{ days} = 1764 \\text{ eggs}$\n$1764 \\text{ eggs} \\times 2 \\text{ per dozen} = 3528$\n\n####3528",
+          "steps": 367,
+          "short_steps": 367,
+          "eos": true,
+          "parsed": "3528",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "105",
+      "gold": "20",
+      "modes": {
+        "fixed": {
+          "text": "Cody eats 3 times as many cookies as Amir eats, so Cody eats 3 * 5 = 15 cookies.\nTogether, they eat 15 + 5 = 20 cookies.\n#### 20",
+          "steps": 50,
+          "short_steps": 50,
+          "eos": true,
+          "parsed": "20",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "110",
+      "gold": "45",
+      "modes": {
+        "fixed": {
+          "text": "Beatrice's roll-ups were 24 rolls up $\\times$ 2 wide = 48 roll-ups.\nMarcell's roll-ups were 3 roll-ups $\\times$ 14 long = 42 roll-ups.\nTogether they ate $48 + 42 = 90$ roll-ups.\nOn average, they ate $90 / 2 = 45$ roll-ups.\n\n####45",
+          "steps": 102,
+          "short_steps": 102,
+          "eos": true,
+          "parsed": "45",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "914",
+      "gold": "3",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Calculate the total miles driven:**\n   Jon drives 100 miles/day for 30 days, so the total miles driven is $100 \\times 30 = 3000$ miles.\n\n2. **Calculate the number of tune-ups needed:**\n   Since each tune-up is required every 1000 miles, he needs to perform $3000 / 1000 = 3$ tune-ups.\n\n####3",
+          "steps": 113,
+          "short_steps": 113,
+          "eos": true,
+          "parsed": "3",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "966",
+      "gold": "48",
+      "modes": {
+        "fixed": {
+          "text": "Here's the step-by-step calculation:\n\n1. **Calculate the total number of brownies Greta made:**\n   Greta made 1 dozen cream cheese swirl brownies, so $1 \\times 12 = 12$ brownies.\n\n2. **Calculate the total number of brownies she received at the office:**\n   She received 1/2 dozen brownies, so $1 \\times 6 = 6 brownies.\n\n3. **Calculate the total number of brownies she had at home:**\n   She had 4 dozen brownies waiting, so $4 \\times 12 = 48 brownies.\n\n4. **Calculate the total number of brownies eaten:**\n   1 1/2 dozen brownies were eaten, so $1 \\times 1.5 = 1.5$ dozen brownies.\n   $1.5 \\times 12 = 18 brownies.\n\n5. **Calculate the total number of brownies Greta had left over:**\n   Total brownies = (Initial amount + Office amount + Home amount)\n   Total brownies = $12 + 6 + 48 = 66$ brownies.\n   Total brownies eaten = $18$ brownies.\n   Total brownies left = $66 - 18 = 48$ brownies.\n\nAlternatively, we can calculate the total number of brownies she had at home before the party:\n$48$ brownies.\n$48 - 18 = 30$ brownies.\n\nLet's check the final answer:\nTotal brownies left = 30 (from the party) + 48 (from the home) = 78 brownies.\nWait, the question asks for the total number of brownies she had left over from the entire day.\n\nLet's re-evaluate the total number of brownies she had at home:\nTotal brownies at home = 48 brownies.\nTotal brownies left over = 48 - 30 = 18 brownies.\n\nLet's check the final answer again:\nTotal brownies left = 18 (from the party) + 30 (from the home) = 48 brownies.\n\n####48",
+          "steps": 462,
+          "short_steps": 462,
+          "eos": true,
+          "parsed": "48",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "92",
+      "gold": "4",
+      "modes": {
+        "fixed": {
+          "text": "Here is the step-by-step calculation:\n\n1. **Find Corey's age:**\n   James is 10 and is 1 year younger than Corey.\n   Corey's age = James's age + 1 = 10 + 1 = 11 years.\n\n2. **Find Amy's age:**\n   Amy is 5 years older than Jackson and 2 years younger than Corey.\n   Amy's age = Corey's age - 2 = 11 - 2 = 9 years.\n\n3. **Find Jackson's age:**\n   Amy is 5 years older than Jackson.\n   Jackson's age = Amy's age - 5 = 9 - 5 = 4 years.\n\n####4",
+          "steps": 168,
+          "short_steps": 168,
+          "eos": true,
+          "parsed": "4",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "919",
+      "gold": "90",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Calculate the total number of lollipops sold:**\n   Number of students $\\times$ Lollipops per student = $30 \\times 10 = 300$ lollipops\n\n2. **Calculate the total revenue from the lollipops sold:**\n   Selling price per lollypop = $\\$0.8$\n   Total revenue = $300 \\times \\$0.8 = \\$240$\n\n3. **Calculate the total profit made from the selling lollipops:**\n   Cost price per lollypop = $\\$0.5$\n   Total profit = Total revenue - Total cost\n   Total profit = $\\$240 - (\\$0.5 \\times 300) = \\$240 - \\$150 = \\$90$\n\n4. **Calculate the total amount raised from the profit:**\n   Total profit = $\\$90$\n\n####90",
+          "steps": 203,
+          "short_steps": 203,
+          "eos": true,
+          "parsed": "90",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "189",
+      "gold": "34",
+      "modes": {
+        "fixed": {
+          "text": "Here is the step-by-tail cost calculation:\n\n1. **Calculate the total cost of the tickets:**\n   $20.25 / 3 = $6.75 per ticket.\n\n2. **Calculate the total cost of the food:**\n   The cost of the tickets is $20.25.\n   The cost of food is $20.25 - $4.50 = $15.75.\n\n3. **Calculate the total cost of the rides:**\n   The cost of each ride is $33.\n   The total cost of the rides is $33 \\times 2 = $66.\n\n4. **Calculate the total expenses:**\n   Total expenses = Tickets + Food + Rides\n   Total expenses = $20.25 + $15.75 + $66.\n   Total expenses = $102.\n\n5. **Calculate the amount each person paid:**\n   Total expenses = $102.\n   Each person paid = $102 / 3 = $34.\n\n####34",
+          "steps": 238,
+          "short_steps": 238,
+          "eos": true,
+          "parsed": "34",
+          "correct": true
+        }
+      }
+    }
+  ],
+  "execution": {
+    "device": "cuda:0",
+    "workers": 1,
+    "torch": "2.11.0+cu130",
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "hip": null
+  },
+  "strict_final_correct": {
+    "fixed": 7
+  }
+}

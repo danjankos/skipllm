@@ -1,0 +1,22 @@
+{
+ "id": "train2-other-proceeds-verified-amounts",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 979,
+ "eos": true,
+ "text": "To find out how many dollars the seller received from the resale, we need to determine the total number of items sold and multiply that by the resale price per item.\n\n**Step 1: Calculate the total number of items purchased.**\n*   Number of clinics: 6\n*   Trays per allocation: 7\n*   Bottles per tray: 7\n*   Total items = $6 \\text{ clinics} \\times 7 \\text{ trays/clinic} \\times 7 \\text{ bottles/tray}$\n*   Total items = $6 \\times 49 = 294$ items.\n\n**Step 2: Calculate the total number of items kept for resale.**\n*   The problem states that \"One allocation was kept, with all other goods sent to resale.\"\n*   This implies that 1 out of the 6 allocations was kept.\n*   Number of items kept = $1 \\text{ allocation} \\times 7 \\text{ trays/allocation} \\times 7 \\text{ bottles/tray}$\n*   Number of items kept = $1 \\times 49 = 49$ items.\n\n**Step 3: Calculate the total resale revenue.**\n*   Resale price per item: $2\n*   Total resale revenue = $49 \\text{ items} \\times \\$2/\\text{item}$\n*   Total resale revenue = $98$.\n\n**Step 4: Verify with the ledger data (Optional but good for consistency).**\n*   Total purchase cost: $4410\n*   Purchase price per item: $15\n*   Total items purchased = $4410 / 15 = 294$ items. This matches our calculation in Step 1.\n*   The ledger states the resale brought in $490.\n*   Let's check the math: $49 \\text{ items} \\times \\$2 = \\$98$.\n*   Wait, there is a discrepancy in the problem statement numbers.\n    *   My calculation based on the \"1 allocation kept\" rule yields $98.\n    *   The ledger says the resale brought in $490.\n    *   If the resale brought in $490 at $2/item, that would imply $490 / 2 = 245$ items were sold.\n    *   If 245 items were sold, and the total was 294 items, then $294 - 245 = 49$ items were kept.\n    *   If 49 items were kept, that corresponds to $49 / 49 = 1$ allocation.\n    *   This is consistent. The ledger figure of $490 is the correct total resale revenue, and the \"1 allocation kept\" rule explains *why* that specific amount ($490) was generated (1 allocation * 49 items * $2/item = $98... wait, $490 / 49 = 10$).\n\nLet's re-read carefully: \"The ledger records that the resale brought in $490\".\nIf the resale brought in $490 and the price is $2/item, the number of items sold is $490 / 2 = 245$ items.\nTotal items available = 294.\nItems kept = $294 - 245 = 49$ items.\nItems kept per allocation = $49 / 49 = 1$ allocation.\nThis matches the condition \"One allocation was kept\".\n\nSo, the calculation holds up. The seller received $490 from the resale.\n\n**Calculation Summary:**\n1.  **Total Items**: $6 \\times 7 \\times 7 = 294$\n2.  **Items Sold**: The resale revenue is $490. At $2/item, items sold = $490 / 2 = 245$.\n3.  **Items Kept**: $294 - 245 = 49$.\n4.  **Items Kept per Allocation**: $49 / 49 = 1$ allocation.\n5.  **Resale Revenue**: The problem explicitly states the ledger records the resale brought in **$490**.\n\nThe question asks: \"How many dollars did the seller receive from this resale?\"\nBased on the ledger record provided in the problem description, the amount is $490.\n\n#### 490",
+ "generated_ids_sha256": "e86543dd9c72ddd730956f9fdc5543d94283e4b26cd653df5d0851891cdda432",
+ "arm": "net-b",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "seen",
+ "checkpoint_sha256": "db41645e2133b1ebe42a310aff72324832898790b9ed066b9a6c60a13c8cbe80",
+ "design_sha256": "0289b920f8c404347f12c15515fec52b3e573e3d2253592c94568b33018c09d8"
+}

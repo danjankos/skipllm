@@ -1,0 +1,48 @@
+{
+  "global_sequences_per_update": 96,
+  "context_length": 1024,
+  "training_microbatch": 4,
+  "seed": 12891,
+  "optimizer": "fused AdamW, reset from pilot BF16 weights; bf16 all-reduce; grad clip 1.0",
+  "lr": "4.5e-4 peak; warm 128; final 15% cosine to 10%",
+  "routes": {
+    "dense": {
+      "site": "dd",
+      "cards": [
+        0,
+        3,
+        5,
+        6
+      ]
+    },
+    "elastic": {
+      "site": "dd",
+      "cards": [
+        1,
+        2,
+        4
+      ]
+    },
+    "shared": {
+      "site": "DiamondHill",
+      "rocm_devices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    }
+  },
+  "milestone_eval": "X570 R9700; identical dev examples and singleton-length grouped batches for all arms",
+  "fresh_eval": "DiamondHill MI250; independent prompts drawn before training reached checkpoint 128 for Dense and elastic",
+  "corpus_manifest_sha256": "26c00301f14a07bce1ce598481571f834608a3c2d74e50fe80314c83f550080b",
+  "pilot_checkpoint_sha256": {
+    "dense": "1be490286300e22a096e85a6760340efa334006a33150b484b37cafb2d66b352",
+    "elastic": "bda87226f5f2b0a48f628cc356ac23d5b5d73002696a55eeee1a0658a53c0ebf",
+    "shared": "23972ba39124149b584c24555ad7aa0053f806abc3e86a6ee14f023ae4e25990"
+  }
+}

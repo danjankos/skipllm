@@ -1,0 +1,22 @@
+{
+ "id": "train24-other-proceeds-verified-amounts",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 748,
+ "eos": true,
+ "text": "To find the total amount the seller received from the resale, we need to determine the total number of items sold and the total revenue generated.\n\n**Step 1: Calculate the total number of items purchased.**\n*   **Number of shops:** 4\n*   **Items per shop:** 7 cases\n*   **Items per case:** 4 globes\n*   **Total items:** $4 \\text{ shops} \\times 7 \\text{ cases/shop} \\times 4 \\text{ globes/case} = 112 \\text{ items}$.\n\n**Step 2: Calculate the total number of items sold.**\nThe problem states that \"All goods apart from those belonging to a single allocation went to another buyer.\"\n*   **Total allocations:** 4\n*   **Items in each allocation:** 7 cases $\\times$ 4 globes/case = 28 items.\n*   **Items in the single allocation:** 28 items.\n*   **Total items in inventory:** $4 \\times 28 = 112$ items.\n*   **Items sold:** Since all items except the single allocation went to another buyer, and the single allocation remains with the seller (implied by \"The ledger records that the entire inventory...\"), the seller retains the items in the single allocation.\n*   **Items sold to other buyers:** $112 - 28 = 84$ items.\n*   **Items sold to the seller:** 28 items.\n*   **Total items sold (for resale calculation):** $84 + 28 = 112$ items.\n\n**Step 3: Calculate the total revenue from resale.**\n*   **Resale price per item:** $2\n*   **Total items sold:** 112\n*   **Total resale revenue:** $112 \\text{ items} \\times \\$2/\\text{item} = \\$224$.\n\n**Step 4: Verify with the ledger data (Optional but good for consistency).**\n*   **Total purchase cost:** $1344\n*   **Total resale revenue:** $224\n*   **Net profit:** $224 - 1344 = -\\$1120$ (A loss).\n*   **Check allocation cost:** $28 \\text{ items} \\times \\$12/\\text{item} = \\$336$.\n*   **Check allocation revenue:** $28 \\text{ items} \\times \\$2/\\text{item} = \\$56$.\n*   **Check other allocations:** $112 - 28 = 84$ items. $84 \\times 12 = 1008$. $84 \\times 2 = 168$.\n*   **Total Cost:** $336 + 1008 = 1344$. (Matches ledger).\n*   **Total Revenue:** $56 + 168 = 224$. (Matches calculated revenue).\n\nThe question asks specifically for the amount the seller received from the resale.\n\n**Calculation:**\n$$ \\text{Total Resale Revenue} = \\text{Total Items Sold} \\times \\text{Resale Price} $$\n$$ \\text{Total Resale Revenue} = 112 \\times 2 = 224 $$\n\nThe seller received $224 from the resale.\n\n224",
+ "generated_ids_sha256": "24ab1fcf0d6b440e0570a6325766c1ded6d25ce773c1d58c833fbf28327cd7ef",
+ "arm": "three-a",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "local",
+ "panel": "seen",
+ "checkpoint_sha256": "7ac23fa38fcbcb1f35b58b4bcec07ffe560d0e61f29f62db0e9fbc8157c9681d",
+ "design_sha256": "0289b920f8c404347f12c15515fec52b3e573e3d2253592c94568b33018c09d8"
+}

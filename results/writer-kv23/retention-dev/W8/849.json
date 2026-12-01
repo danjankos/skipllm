@@ -1,0 +1,19 @@
+{
+ "id": 849,
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 457,
+ "eos": true,
+ "text": "To find the number of intact balloons, we need to track the total number of balloons step-by-step.\n\n**Step 1: Calculate the initial number of balloons.**\nThe problem states there are 200 balloons in the hot air balloon.\n$$ \\text{Initial Total} = 200 $$\n\n**Step 2: Calculate the number of balloons that blow up after the first half-hour.**\nThe problem states that after half an hour, $1/5$ of the total number of balloons have blown up.\n$$ \\text{Balloons blown up (1st)} = \\frac{1}{5} \\times 200 = 40 $$\n$$ \\text{Remaining balloons (1st)} = 200 - 40 = 160 $$\n\n**Step 3: Calculate the number of balloons that blow up after the second hour.**\nThe problem states that after another hour, twice the number of balloons that had *already* blown up also blow up.\nFrom Step 2, the number of balloons that had already blown up is 40.\n$$ \\text{Balloons blown up (2nd)} = 2 \\times 40 = 80 $$\n$$ \\text{Total balloons blown up so far} = 40 + 80 = 120 $$\n\n**Step 4: Calculate the number of remaining (intact) balloons.**\nWe subtract the total number of balloons that have blown up from the initial total.\n$$ \\text{Remaining Intact} = \\text{Initial Total} - \\text{Total Blown Up} $$\n$$ \\text{Remaining Intact} = 200 - 120 = 80 $$\n\nAlternatively, we can calculate the remaining balloons directly from the remaining count after the first hour:\n$$ \\text{Remaining Intact} = \\text{Remaining after 1st hour} - \\text{Newly Blown Up} $$\n$$ \\text{Remaining Intact} = 160 - 80 = 80 $$\n\nBoth methods yield the same result.\n\n#### 80",
+ "generated_ids_sha256": "60d62b0c309748c3fdcbce5da37be7eec8f747b14953492d3524933062a55136",
+ "arm": "W8",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "local"
+}

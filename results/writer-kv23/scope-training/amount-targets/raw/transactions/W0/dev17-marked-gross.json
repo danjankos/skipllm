@@ -1,0 +1,16 @@
+{
+ "id": "dev17-marked-gross",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 814,
+ "eos": true,
+ "text": "To find the original purchase invoice amount, let's break down the transaction step by step.\n\n### 1. Calculate the total number of tiles\n*   **Crews:** 8\n*   **Tiles per pallet:** 6\n*   **Pallets per crew:** 7\n*   **Total tiles:** $8 \\text{ crews} \\times 7 \\text{ pallets/crew} \\times 6 \\text{ tiles/pallet}$\n    $$8 \\times 7 = 56 \\text{ pallets}$$\n    $$56 \\times 6 = 336 \\text{ tiles}$$\n\n### 2. Calculate the total revenue from resale\n*   **Resale price per tile:** $6\n*   **Total revenue:** $336 \\text{ tiles} \\times \\$6/\\text{tile}$\n    $$336 \\times 6 = 2016$$\n    So, the total revenue is **$2,016**.\n\n### 3. Analyze the cost structure\nThe problem states that \"Everything with a star changed hands; the seller retained everything else.\"\n*   **Items sold:** 3 allocations (which contain $3 \\times 6 = 18$ tiles).\n*   **Items retained (not sold):** The remaining allocations.\n    *   Total allocations = 336\n    *   Allocations sold = 3\n    *   Allocations retained = $336 - 3 = 333$\n\nThe seller kept the 333 allocations. The problem states that \"Every item on the invoice cost $9.\" This implies that the cost of the items the seller kept is $9 per item.\n\n### 4. Calculate the original purchase invoice amount\nThe original invoice amount represents the total cost of all tiles allocated to the crews.\n*   **Total Cost (Invoice):** (Cost of sold items) + (Cost of retained items)\n*   **Cost of sold items:** Since these were sold for $6 each, and the original cost was $9 each, the profit per sold item is $9 - $6 = $3.\n    *   Alternatively, we can just sum the costs of the sold items directly.\n    *   Sold items = 3 allocations.\n    *   Cost per allocation = $9.\n    *   Total cost of sold items = $3 \\times \\$9 = \\$27$.\n*   **Cost of retained items:** These are the 333 allocations the seller kept.\n    *   Cost per allocation = $9.\n    *   Total cost of retained items = $333 \\times \\$9$.\n\nLet's calculate the total invoice amount:\n$$ \\text{Total Invoice} = (\\text{Cost of Sold}) + (\\text{Cost of Retained}) $$\n$$ \\text{Total Invoice} = (3 \\times 9) + (333 \\times 9) $$\n$$ \\text{Total Invoice} = 9 \\times (3 + 333) $$\n$$ \\text{Total Invoice} = 9 \\times 336 $$\n\nWe already calculated $336 \\times 6$ earlier. Now we need $336 \\times 9$.\n$$ 336 \\times 9 = 3024 $$\n\n**Verification:**\n*   Sold items: 3 allocations $\\times$ $9 = $27.\n*   Retained items: 333 allocations $\\times$ $9 = $2997.\n*   Total: $27 + 2997 = 3024$.\n\nThe dollar amount on the original purchase invoice is $3,024.\n\n#### 3024",
+ "generated_ids_sha256": "20e51c8862d40bd92f1e9e03455ad1e5ad78094ec088a1e54e3362167ced60cc",
+ "arm": "W0",
+ "depth": 24,
+ "mode": "own",
+ "sources": [],
+ "site": "diamond",
+ "panel": "transactions",
+ "checkpoint_sha256": null,
+ "design_sha256": "54840514bb4a335c6874bfc9513a81a0399d195b23d4e89d0a031e3a02e8e46a"
+}

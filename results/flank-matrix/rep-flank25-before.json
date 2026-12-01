@@ -1,0 +1,696 @@
+{
+  "format": "worked solution, last number after final #### or in response, EOS required",
+  "instruction": "Show your calculation briefly. End with #### followed by the final number.",
+  "max_new_tokens": 1024,
+  "questions": 48,
+  "prefill": "native",
+  "correct": {
+    "fixed": 21
+  },
+  "records": [
+    {
+      "id": "1054",
+      "gold": "2400",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1.  **Calculate the area of one tile:**\n    Since each tile is 1ft in length, the area of one tile is $1 \\text{ft} \\times 1 \\text{ft} = 1 \\text{SqFt}$.\n\n2.  **Calculate the number of tiles needed:**\n    The total area of the floor is 200 SqFt, and each tile is 1 SqFt, so the number of tiles needed is $200 \\text{SqFt} / 1 \\text{SqFt/tile} = 200 \\text{tiles}$.\n\n3.  **Calculate the total cost:**\n    The cost per tile is $\\$12$, and you need 200 tiles, so the total cost is $200 \\text{tiles} \\times \\$12/\\text{tile} = \\$2,400$.\n\n####2400",
+          "steps": 204,
+          "short_steps": 204,
+          "eos": true,
+          "parsed": "2400",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "86",
+      "gold": "22",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **First time the alarm rang:** 4 times\n2. **Second time the alarm rang:** 3 times * 4 = 12 times\n3. **Third time the alarm rang:** 12 / 2 = 6 times\n\n**Total times the alarm rang:** 4 + 12 + 6 = 18 times\n\n####18",
+          "steps": 86,
+          "short_steps": 86,
+          "eos": true,
+          "parsed": "18",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "1233",
+      "gold": "81",
+      "modes": {
+        "fixed": {
+          "text": "Here is the step-by-step calculation:\n\n1. **Calculate the number of apples Walter ate:**\n   Walter ate $\\frac{2}{5}$ of the 60 apples.\n   Apples eaten = $\\frac{2}{5} \\times 60 = 12$ apples.\n\n2. **Calculate the remaining number of apples after eating:**\n   Remaining apples after eating = $60 - 12 = 58$ apples.\n\n3. **Calculate the number of apples given to his sister:**\n   Walter gave his sister 25% of the remaining apples.\n   Apples given to sister = $25\\% \\times 58 = 0.25 \\times 58 = 17$ apples.\n\n4. **Calculate the remaining number of apples after giving some to his sister:**\n   Remaining apples after giving to sister = $58 - 17 = 45$ apples.\n\n5. **Calculate the total money received from selling the remaining apples:**\n   Walter sold the remaining apples to his uncle at $3 each.\n   Money received = $45 \\times 3 = \\$125$.\n\n####125",
+          "steps": 257,
+          "short_steps": 257,
+          "eos": true,
+          "parsed": "125",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "156",
+      "gold": "1400",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Calculate the total bananas the monkeys need for 2 months:**\n   $200 \\text{ bananas/month} \\times 2 \\text{ months} = 400 \\text{ bananas}$\n\n2. **Calculate the total bananas the gorillas need for 2 months:**\n   $400 \\text{ bananas/month} \\times 2 \\text{ months} = 800 \\text{ bananas}$\n\n3. **Calculate the total bananas the baboons need for 2 months:**\n   $100 \\text{ bananas/month} \\times 2 \\text{ months} = 200 \\text{ bananas}$\n\n4. **Calculate the total bananas needed for 2 months:**\n   $400 \\text{ (for monkeys)} + 800 \\text{ (for gorillas)} + 200 \\text{ (for baboons)} = 1200 \\text{ bananas}$\n\n####1200",
+          "steps": 220,
+          "short_steps": 220,
+          "eos": true,
+          "parsed": "1200",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "460",
+      "gold": "84",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Calculate the weekly earnings from aluminum cans:**\n   3 cans * 2 cents/can = 6 cents\n\n2. **Calculate the weekly earnings from plastic bottles:**\n   5 bottles * 3 cents/bottle = 15 cents\n\n3. **Calculate the total weekly earnings:**\n   6 cents + 15 cents = 19 cents\n\n4. **Calculate the total earnings for a four-week month:**\n   19 cents/week * 4 weeks = 72 cents\n\n####72",
+          "steps": 118,
+          "short_steps": 118,
+          "eos": true,
+          "parsed": "72",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "1229",
+      "gold": "36",
+      "modes": {
+        "fixed": {
+          "text": "In December, the price increased by 80/100*40.\nIncrease in price = $40 * 80/100 = $32\nPrice in December = $40 + $32 = $72\n\nIn January, the price decreased by 50/100*72.\nDecrease in price = $72 * 50/100 = $31\nPrice in January = $72 - $31 = $43\n\nAlternatively, in December, the price increased by 80% of $40, so the price was $40 + $40 * 0.80 = $40 + $24 = $64.\nIn January, the price decreased by 50% of $64, so the price was $64 - $64 * 0.50 = $64 - $32 = $28.\nWait, the price in December was $40 + $40 * 0.80 = $64.\nIn January, the price decreased by 50% of $64, so the price was $64 - $64 * 0.50 = $28.\nLet's re-check the first calculation:\nIn December, the price increased by 80% of $40.\nPrice in December = $40 + $40 * 0.80 = $40 + $24 = $64.\nIn January, the price decreased by 50% of $64.\nPrice in January = $64 - $64 * 0.50 = $64 - $32 = $28.\n#### 28",
+          "steps": 383,
+          "short_steps": 383,
+          "eos": true,
+          "parsed": "28",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "430",
+      "gold": "132",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Calculate the cost of the utensils:**\n   $5 \\text{ utensils} \\times \\$5.00/\\text{utuasat} = \\$25.00$\n\n2. **Calculate the total cost before discount:**\n   $\\$120.00 (\\text{pot and pans}) + \\$20.00 (\\text{bowls}) + \\$25.00 (\\text{utuasat}) = \\$205.00$\n\n3. **Calculate the discount:**\n   $\\$205.00 \\times 0.20 = \\$41.00$\n\n4. **Calculate the final order price:**\n   $\\$205.00 - \\$41.00 = \\$164.00$\n\n####164.00",
+          "steps": 186,
+          "short_steps": 186,
+          "eos": true,
+          "parsed": "164.00",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "920",
+      "gold": "47",
+      "modes": {
+        "fixed": {
+          "text": "Here is the step-by-step calculation:\n\n1. **Cats:** Larry has 3 cats.\n2. **Dogs:** He has 3 times as many dogs as cats: $3 \\text{ cats} \\times 3 = 9 \\text{ dogs}$.\n3. **Rabbits:** He has 2 fewer rabbits than dogs: $9 \\text{ dogs} - 2 \\text{ rabbits} = 7 \\text{ rabbits}$.\n4. **Fish:** He has a fish tank with three times the number of fish as rabbits: $7 \\text{ rabbits} \\times 3 = 21 \\text{ fish}$.\n5. **Gerbils:** He has a collection of gerbils that's 1/3 the number of fish: $21 \\text{ fish} \\times \\frac{1}{3} = 7 \\text{ gerbils}$.\n\n**Total Pets Calculation:**\nLarry has 3 cats + 9 dogs + 7 rabbits + 21 fish + 7 gerbils = 40 pets.\n\n####40",
+          "steps": 236,
+          "short_steps": 236,
+          "eos": true,
+          "parsed": "40",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "1140",
+      "gold": "27",
+      "modes": {
+        "fixed": {
+          "text": "Here is the step-by-step calculation:\n\n1. **Find the number of scoops of mashed potatoes Gomer ate:**\n   Gomer ate 5 less than 23 scoops of mashed potatoes.\n   $23 - 5 = 22$ scoops of mashed potatoes.\n\n2. **Find the number of potatoes needed to make 1 less than 3 scoops of mashed potatoes:**\n   1 less than 3 scoops is $3 - 1 = 2$ scoops.\n   It takes 3 less than 6 potatoes to make 2 scoops of mashed potatoes.\n   $6 - 3 = 3$ potatoes.\n\n3. **Determine the number of potatoes Gomer ate:**\n   The problem states that Gomer ate 5 less than 23 scoops of mashed potatoes, which is 22 scoops.\n   The second part of the problem describes a relationship between potatoes and scoops, but it does not state that Gomer ate the potatoes, only the scoops.\n\n   Therefore, Gomer ate 22 scoops of mashed potatoes.\n\n####22",
+          "steps": 230,
+          "short_steps": 230,
+          "eos": true,
+          "parsed": "22",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "597",
+      "gold": "90",
+      "modes": {
+        "fixed": {
+          "text": "Let the smallest angle be $x$.\nThe other two angles are then $2x$ and $3x$.\nThe sum of the three angles in the triangle is $x + 2x + 3x = 180$ degrees.\nCombining like terms, we get $5x = 180$ degrees.\nDividing both sides by 5, we get $x = 32$ degrees.\nThe three angles in the triangle are:\nSmallest angle: $x = 32$ degrees\nSecond angle: $2x = 2 \\times 32 = 64$ degrees\nThird angle: $3x = 3 \\times 32 = 126$ degrees\nThe largest angle is $126$ degrees.\nCheck: $32 + 64 + 126 = 180$ degrees.\n#### 126",
+          "steps": 198,
+          "short_steps": 198,
+          "eos": true,
+          "parsed": "126",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "133",
+      "gold": "13",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Calculate the distance walked on Tuesday:**\n   Walt walked 6 times as many miles as he walked on Monday, so he walked 6 * 4 = 24 miles on Tuesday.\n\n2. **Calculate the total distance walked on Monday and Tuesday:**\n   Total distance for Monday and Tuesday = Monday's distance + Tuesday's distance\n   Total distance for Monday and Tuesday = 4 miles + 24 miles = 28 miles.\n\n3. **Calculate the distance walked on Wednesday:**\n   Total distance for Monday through Wednesday = Total distance for Monday and Tuesday + Wednesday's distance\n   41 miles = 28 miles + Wednesday's distance\n   Wednesday's distance = 41 miles - 28 miles = 13 miles.\n\n####13",
+          "steps": 176,
+          "short_steps": 176,
+          "eos": true,
+          "parsed": "13",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "398",
+      "gold": "168",
+      "modes": {
+        "fixed": {
+          "text": "Here is the step-by-step calculation:\n\n1. **Calculate the number of millipedes:**\n   Nancy saw 1/3rd as many millipedes as spiders.\n   Millipedes = $\\frac{1}{3} \\times 90 = 30$\n\n2. **Calculate the number of stink bugs:**\n   The number of stink bugs was twice the number of millipedes minus 12.\n   Stink bugs = $(2 \\times 30) - 12 = 60 - 12 = 48$\n\n3. **Calculate the total number of bugs:**\n   Total bugs = (Number of spiders) + (Number of millipedes) + (Number of stink bugs)\n   Total bugs = $90 + 30 + 48$\n   Total bugs = $108 + 48$\n   Total bugs = $162$\n\n####162",
+          "steps": 207,
+          "short_steps": 207,
+          "eos": true,
+          "parsed": "162",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "1155",
+      "gold": "13",
+      "modes": {
+        "fixed": {
+          "text": "The second song is 60/100 * 5 = 3 minutes longer than the first song.\nThe second song is 5 + 3 = 8 minutes longer than the first song.\nThe second song is 5 + 8 = 13 minutes longer than the first song.\nThe second song is 5 + 13 = 18 minutes longer than the first song.\nThe second song is 5 + 18 = 23 minutes longer than the first song.\nThe second song is 5 + 23 = 28 minutes longer than the first song.\nThe second song is 5 + 28 = 33 minutes longer than the first song.\nThe second song is 5 + 33 = 38 minutes longer than the first song.\nThe second song is 5 + 38 = 43 minutes longer than the first song.\nThe second song is 5 + 43 = 48 minutes longer than the first song.\nThe second song is 5 + 48 = 53 minutes longer than the first song.\nThe second song is 5 + 53 = 58 minutes longer than the first song.\nThe second song is 5 + 58 = 63 minutes longer than the first song.\nThe second song is 5 + 63 = 68 minutes longer than the first song.\nThe second song is 5 + 68 = 73 minutes longer than the first song.\nThe second song is 5 + 73 = 78 minutes longer than the first song.\nThe second song is 5 + 78 = 83 minutes longer than the first song.\nThe second song is 5 + 83 = 98 minutes longer than the first song.\nThe second song is 5 + 98 = 103 minutes longer than the first song.\nThe second song is 5 + 103 = 108 minutes longer than the first song.\nThe second song is 5 + 108 = 113 minutes longer than the first song.\nThe second song is 5 + 113 = 118 minutes longer than the first song.\nThe second song is 5 + 118 = 123 minutes longer than the first song.\nThe second song is 5 + 123 = 128 minutes longer than the first song.\nThe second song is 5 + 128 = 133 minutes longer than the first song.\nThe second song is 5 + 133 = 138 minutes longer than the first song.\nThe second song is 5 + 138 = 143 minutes longer than the first song.\nThe second song is 5 + 143 = 148 minutes longer than the first song.\nThe second song is 5 + 148 = 153 minutes longer than the first song.\nThe second song is 5 + 153 = 158 minutes longer than the first song.\nThe second song is 5 + 158 = 163 minutes longer than the first song.\nThe second song is 5 + 163 = 168 minutes longer than the first song.\nThe second song is 5 + 168 = 173 minutes longer than the first song.\nThe second song is 5 + 173 = 178 minutes longer than the first song.\nThe second song is 5 + 178 = 183 minutes longer than the first song.\nThe second song is 5 + 183 = 191 minutes longer than the first song.\nThe second song is 5 + 191 = 206 minutes longer than the first song.\nThe second song is 5 + 206 = 209 minutes longer than the first song.\nThe second song is 5 + 209 = 223 minutes longer than the first song.\nThe second song is 5 + 223 = 228 minutes longer than the first song.\nThe second song is 5 + 228 = 229 minutes longer than the first song.\nThe second song is 5 + 229 = 229 minutes longer than the first song.\nThe second song is 5 + 229 = 229 minutes longer than the first song.\nThe second song is 5 + 229 = 229 minutes longer than the first song.\nThe second song is ",
+          "steps": 1024,
+          "short_steps": 1024,
+          "eos": false,
+          "parsed": "229",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "924",
+      "gold": "12",
+      "modes": {
+        "fixed": {
+          "text": "Here is the step-by-step calculation:\n\n1.  **Determine the number of trips the sloth can make:**\n    The sloth has 8 hours to collect 24 berries.\n    Each trip takes 4 hours.\n    Number of trips = Total time / Time per trip\n    Number of trips = $8 \\text{ hours} / 4 \\text{ hours/trip} = 2 \\text{ trips}$\n\n2.  **Determine the number of berries per trip:**\n    The sloth wants to collect 24 berries in 2 trips.\n    Berries per trip = Total berries / Number of trips\n    Berries per trip = $24 \\text{ berries} / 2 \\text{ trips} = 12 \\text{ berries/trip}$\n\nThe least number of berries he can pick up per trip is 12.\n\n####12",
+          "steps": 190,
+          "short_steps": 190,
+          "eos": true,
+          "parsed": "12",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "305",
+      "gold": "4",
+      "modes": {
+        "fixed": {
+          "text": "He beat 20 people * 80% = 16 people.\nSo, he lost to 20 - 16 = 4 people.\n#### 4",
+          "steps": 40,
+          "short_steps": 40,
+          "eos": true,
+          "parsed": "4",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "387",
+      "gold": "36",
+      "modes": {
+        "fixed": {
+          "text": "6 erasers cost $2 x 6 = $12.\n8 pencils cost $3 x 8 = $24.\nSo, 6 erasers and 8 pencils cost $12 + $24 = $36.\n#### 36",
+          "steps": 58,
+          "short_steps": 58,
+          "eos": true,
+          "parsed": "36",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "18",
+      "gold": "7",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Eggs per day:** Claire makes 3 eggs per day.\n2. **Eggs per week:** 3 eggs/day * 7 days/week = 21 eggs/week\n3. **Eggs per 4 weeks:** 21 eggs/week * 4 weeks = 84 eggs\n4. **Dashes per week:** 84 eggs / 12 eggs/dozen = 7 dozens\n\n####7",
+          "steps": 100,
+          "short_steps": 100,
+          "eos": true,
+          "parsed": "7",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "327",
+      "gold": "31",
+      "modes": {
+        "fixed": {
+          "text": "Oscar starts with 24 lollipops.\nHe eats 2: $24 - 2 = 22$\nHe gives 14 to his friends: $22 - 14 = 10$\nHe buys twice as many lollipops as he gave to his friends: $14 \\times 2 = 28$\nHe has $10 + 28 = 38$ lollipops.\nHe eats 3 more: $38 - 3 = 35$\nHe eats 2 more in the morning: $35 - 2 = 33$\n#### 33",
+          "steps": 141,
+          "short_steps": 141,
+          "eos": true,
+          "parsed": "33",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "1073",
+      "gold": "21",
+      "modes": {
+        "fixed": {
+          "text": "Here is the step-by-step calculation:\n\n1. **Calculate the total bananas the first monkey eats per day:**\n   First monkey eats 10 bananas/day.\n\n2. **Calculate the total bananas the second monkey eats per day:**\n   The second monkey eats 4 more bananas than the first monkey: $10 + 4 = 14$ bananas/day.\n\n3. **Calculate the total bananas the first two monkeys eat per day:**\n   $10 + 14 = 24$ bananas/day.\n\n4. **Calculate the total bananas the third monkey eats per day:**\n   The total number of bananas the monkeys eat per day is 315 bananas / 7 days = 55 bananas/day.\n   The third monkey eats the rest of the bananas per day: $55 - 24 = 31$ bananas/day.\n\n####31",
+          "steps": 196,
+          "short_steps": 196,
+          "eos": true,
+          "parsed": "31",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "9",
+      "gold": "460",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation for Eliza's earnings:\n\n1.  **Calculate earnings for the first 40 hours:**\n    Rate per hour for the first 40 hours = $\\$10$\n    Earnings for 40 hours = $40 \\text{ hours} \\times \\$10/\\text{hour} = \\$400$\n\n2.  **Calculate the overtime hours:**\n    Total hours worked = $45$ hours\n    Overtime hours = $45 \\text{ hours} - 40 \\text{ hours} = 5 \\text{ hours}$\n\n3.  **Calculate the overtime rate:**\n    Overtime rate = $1.2 \\times \\text{Regular rate} = 1.2 \\times \\$10/\\text{hour} = \\$12/\\text{hour}$\n\n4.  **Calculate earnings for the overtime hours:**\n    Earnings for overtime hours = $5 \\text{ hours} \\times \\$12/\\text{hour} = \\$60$\n\n5.  **Calculate total earnings:**\n    Total earnings = Earnings for 40 hours + Earnings for overtime hours\n    Total earnings = $\\$400 + \\$60 = \\$460$\n\n####460",
+          "steps": 270,
+          "short_steps": 270,
+          "eos": true,
+          "parsed": "460",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "984",
+      "gold": "342",
+      "modes": {
+        "fixed": {
+          "text": "Here is the step-by-step calculation:\n\n1.  **Convert the length of the flower bed to inches:**\n    111 feet * 12 inches/foot = 1228 inches\n\n2.  **Determine the width of each plant and the space between them in inches:**\n    *   Plant width: 12 inches\n    *   Space between plants: 1.5 feet * 12 inches/foot = 18 inches\n\n3.  **Calculate the total space needed for one plant and its space:**\n    *   Plant width + Space = 12 inches + 18 inches = 24 inches\n\n4.  **Calculate the number of plants that can fit:**\n    *   Total length / Space per plant = 1228 inches / 24 inches/plant = 53.53...\n    *   Since you cannot have a fraction of a plant, the number of plants that fit is 53.\n\n5.  **Calculate the number of additional plants needed:**\n    *   Total needed plants - Plants already owned = 53 plants - 17 plants = 38 plants\n\n6.  **Calculate the cost of the additional plants:**\n    *   Additional plants * Cost per plant = 38 plants * $6/plant = $264\n\n7.  **Calculate the total cost:**\n    *   Cost of additional plants + Cost of existing plants (if we assume the cost of the existing plants is $0, as we only need to calculate the cost of the *new* ones to fill the bed): $264\n\n####264",
+          "steps": 354,
+          "short_steps": 354,
+          "eos": true,
+          "parsed": "264",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "30",
+      "gold": "109",
+      "modes": {
+        "fixed": {
+          "text": "Let $x$ be the age of Darrell.\nThe ratio of their ages is $x:11$.\nThe age of Allen is $11x$.\nThe total age of Darrell and Allen is $x+11x = 162$.\n$12x = 162$\n$x = 162/12$\n$x = 14$\nSo, Darrell's age is $x = 14$.\nAllen's age is $11x = 11(14) = 131$.\nCheck: $14+131 = 163$. Wait, the total age is 162.\nLet's re-check the ratio. The ratio of their ages is 7:11.\nLet $x$ be the age of Darrell.\nThe age of Allen is $11x$.\nThe total age is $x+11x = 162$.\n$12x = 162$\n$x = 162/12 = 15$\nSo, Darrell's age is $x = 15$.\nAllen's age is $11x = 11(15) = 185$.\nCheck: $15+185 = 200$. This is not 162.\n\nLet's use the ratio $7:11$ to find the total number of parts: $7+11 = 18$ parts.\nThe total age is 162, so each part is $162/18 = 9$ years.\nSo, Darrell's age is $7 \\times 9 = 64$ years.\nAllen's age is $11 \\times 9 = 109$ years.\nCheck: $64 + 109 = 163$. This is not 162.\n\nLet's re-check the calculation of $162/18$:\n$162/18 = 9$.\n$7 \\times 9 = 64$\n$11 \\times 9 = 109$\n$64 + 109 = 163$.\nThe total age is 163, not 162.\n\nLet's assume the total age is 163, or that the ratio is different.\nIf the total age is 162, then $12x = 162$, so $x = 162/12 = 15$.\nIf $x=15$, then the ratio of their ages is $15:11$.\nIf the ratio is $7:11$, then the total number of parts is $7+11 = 18$.\nIf the total age is 162, then the age of each part is $162/18 = 9$.\nSo, the age of Darrell is $7 \\times 9 = 64$.\nAnd the age of Allen is $11 \\times 9 = 109$.\nThe total age is $64 + 109 = 163$.\n\nSince the problem states the total age is 162, we must assume that the ratio is correct and the total age is correct, and that the calculation of $162/18$ is the correct way to find the parts. If the total age is 162, then the ratio of their ages is $162/12 = 15/1$\nThe ratio of their ages is $15/1$ or $15:1$.\nIf the ratio of their ages is $7:11$, then the total age must be $163$.\nIf we assume the ratio is correct, then the total age must be 163.\nIf we assume the total age is correct, then the ratio of their ages is $15:1$.\n\nWe will proceed by assuming the ratio is correct and the total age is 163, as this is the only way to use the given ratio.\nIf the total age is 163, then Allen's age is 109.\nAllen's age 10 years from now is $109+10 = 119$.\n\n####119",
+          "steps": 968,
+          "short_steps": 968,
+          "eos": true,
+          "parsed": "119",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "172",
+      "gold": "51",
+      "modes": {
+        "fixed": {
+          "text": "Sally Thirtytwo is 8 years old.\nSally Four is the same age as Sally Thirtytwo, so Sally Four is 8 years old.\nGranny Red is two times as old as Sally Four, so Granny Red is $2 \\times 8 = 16$ years old.\nSally Two is three years older than Granny Red, so Sally Two is $16 + 3 = 19$ years old.\nThe total age of the four birds is: Sally Thirtytwo + Sally Four + Granny Red + Sally Two\nTotal age = $8 + 8 + 16 + 19$\nTotal age = $24 + 27$\nTotal age = $59$ years old.\n####59",
+          "steps": 158,
+          "short_steps": 158,
+          "eos": true,
+          "parsed": "59",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "60",
+      "gold": "17",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Total number of oranges:** 25\n2. **Number of unripe oranges:** $25 \\times 20\\% = 25 \\times 0.2 = 5$\n3. **Number of sour oranges:** 2\n4. **Number of bad oranges:** 1\n5. **Number of good oranges:** Total oranges - (Unripe + Sour + Bad)\n   Number of good oranges = $25 - (5 + 2 + 1)$\n   Number of good oranges = $25 - 8$\n   Number of good oranges = $17$\n\n####17",
+          "steps": 141,
+          "short_steps": 141,
+          "eos": true,
+          "parsed": "17",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "838",
+      "gold": "15",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Calculate the number of slices from the large apples:**\n   3 large apples $\\times$ 5 slices/large apple = 15 slices\n\n2. **Calculate the number of slices from the small apples:**\n   5 small apples $\\times$ 3 slices/small apple = 15 slices\n\n3. **Calculate the total number of slices Adam has:**\n   15 slices (from large apples) + 15 slices (from small apples) = 30 slices\n\n4. **Calculate the number of slices left after eating:**\n   30 slices (total) - 15 slices (eaten) = 15 slices\n\n####15",
+          "steps": 149,
+          "short_steps": 149,
+          "eos": true,
+          "parsed": "15",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "850",
+      "gold": "70",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n**Farm X:**\nInitial goats: 55\nSold: 10\nRemaining goats: $55 - 10 = 45$\n\n**Farm Y:**\nInitial goats: 45\nSold: Twice as many as Farm X, so $2 \\times 10 = 20$\nRemaining goats: $45 - 20 = 25$\n\n**Total goats left:**\nTotal remaining goats: $45 + 25 = 80$\n\n####80",
+          "steps": 118,
+          "short_steps": 118,
+          "eos": true,
+          "parsed": "80",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "448",
+      "gold": "539",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Calculate the total number of sneakers sold:**\n   The salesman sold 17 on Monday.\n   The total number of sneakers is 48.\n   The remaining sneakers sold to the department store is $48 - 17 = 25$ sneakers.\n\n2. **Calculate the earnings from the flash sale:**\n   Earnings from Monday's sale: $17 \\text{ sneakers} \\times \\$20/\\text{sneaker} = \\$340$.\n\n3. **Calculate the earnings from the department store sales:**\n   Earnings from the department store sales: $25 \\text{ sneakers} \\times \\$25/\\text{sneaker} = \\$725$.\n\n4. **Calculate the total sales revenue:**\n   Total sales revenue: $\\$340 + \\$725 = \\$1065$.\n\n5. **Calculate the profit:**\n   Profit = Total sales revenue - Total cost of the sneakers\n   Profit = $\\$1065 - \\$576 = \\$441$.\n\n####441",
+          "steps": 237,
+          "short_steps": 237,
+          "eos": true,
+          "parsed": "441",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "908",
+      "gold": "14",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Calculate the number of marbles given to Jamie:**\n   Dean gives 1/5 of the 30 marbles to Jamie.\n   $30 \\times \\frac{1}{5} = 6$ marbles.\n\n2. **Calculate the total number of marbles given away:**\n   Dean gives away 6 (to Jamie) + 10 (to Donald) = 16 marbles.\n\n3. **Calculate the remaining marbles:**\n   Dean starts with 30 marbles.\n   $30 - 16 = 14$ marbles.\n\n####14",
+          "steps": 133,
+          "short_steps": 133,
+          "eos": true,
+          "parsed": "14",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "516",
+      "gold": "375",
+      "modes": {
+        "fixed": {
+          "text": "Here's the calculation:\n\n1. **Calculate the total time in minutes:**\n   5 rounds * 3 minutes/round = 15 minutes\n\n2. **Calculate the total punches thrown:**\n   25 punches/minute * 15 minutes = 375 punches\n\n####375",
+          "steps": 66,
+          "short_steps": 66,
+          "eos": true,
+          "parsed": "375",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "801",
+      "gold": "1240",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Calculate the total number of students:**\n   40 classes $\\times$ 25 students/class = 1000 students\n\n2. **Calculate the total number of trees planted by students:**\n   1000 students $\\times$ 1 tree/student = 1000 trees\n\n3. **Calculate the total number of teachers:**\n   40 classes $\\times$ 3 teachers/class = 120 teachers\n\n4. **Calculate the total number of trees planted by teachers:**\n   120 teachers $\\times$ 2 trees/teacher = 240 trees\n\n5. **Calculate the total number of trees planted:**\n   1000 trees (from students) + 240 trees (from teachers) = 1240 trees\n\n####1240",
+          "steps": 184,
+          "short_steps": 184,
+          "eos": true,
+          "parsed": "1240",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "1225",
+      "gold": "3",
+      "modes": {
+        "fixed": {
+          "text": "Let $x$ be the number of cupcakes Carly made.\nThe number of brownies Carly made is 2 less than three times as many cupcakes, which is $3x-2$.\nThe total number of treats Carly made is $x + (3x-2) = 4x-2$.\nThe total number of treats that the class gets is 5 people $\\times$ 2 treats/person = 10 treats.\nThe total number of treats Carly made is equal to the total number of treats the class gets, so $4x-2 = 10$.\n$4x = 10 + 2\n$4x = 12\n$x = 3$\n#### 3",
+          "steps": 153,
+          "short_steps": 153,
+          "eos": true,
+          "parsed": "3",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "242",
+      "gold": "3",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Number of pen pals:** Mike started with 5 and stopped with 2, so he is now pen pals with $5 - 2 = 3$ people.\n2. **Letters per week:** Each of the 3 pen pals sends 2 letters a week.\n3. **Total letters Mike responds to:** $3 \\text{ pen pals} \\times 2 \\text{ letters/pen pals} = 6 \\text{ letters per week}$.\n4. **Pages per letter:** Each letter is 5 pages long.\n5. **Total pages Mike writes per week:** $6 \\text{ letters} \\times 5 \\text{ pages/letter} = 30 \\text{ pages per week}$.\n6. **Time to write one page:** Mike can write a page in 6 minutes.\n7. **Total minutes spent writing:** $30 \\text{ pages} \\times 6 \\text{ minutes/page} = 180 \\text{ minutes per week}$.\n8. **Convert minutes to hours:** $180 \\text{ minutes} / 60 \\text{ minutes/hour} = 3 \\text{ hours per week}$.\n\n####3",
+          "steps": 264,
+          "short_steps": 264,
+          "eos": true,
+          "parsed": "3",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "1307",
+      "gold": "8",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Calculate the number of legs:** 4 tables * 4 legs/table = 16 legs\n2. **Calculate the total number of screws needed:** 16 legs * 2 screws/leg = 32 screws\n3. **Calculate the number of screws left over:** 40 screws - 32 screws = 8 screws\n\n####8",
+          "steps": 85,
+          "short_steps": 85,
+          "eos": true,
+          "parsed": "8",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "1057",
+      "gold": "24",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Movies watched on Saturday:** Jill and her friends watch 4 movies every Saturday.\n2. **Movies watched on Sunday:** Half the number of movies on Sunday is 4 / 2 = 2 movies.\n3. **Total movies watched in one weekend:** Saturday + Sunday = 4 + 2 = 6 movies.\n4. **Total movies watched in 4 weeks:** 4 weeks * 6 movies/week = 24 movies.\n\n####24",
+          "steps": 109,
+          "short_steps": 109,
+          "eos": true,
+          "parsed": "24",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "293",
+      "gold": "83",
+      "modes": {
+        "fixed": {
+          "text": "Here is the step-by-step calculation:\n\n**1. Calculate Jim's points:**\nMike has 21 points. Jim has 3 points less than Mike.\nJim's points = $21 - 3 = 18$ points.\n\n**2. Calculate Tony's points:**\nTony has 2 times more than Mike.\nTony's points = $2 \\times 21 = 42$ points.\n\n**3. Calculate the extra points for the fourth round:**\nThe extra point is given if a player has over 20 points.\n\n*   **Mike:** Has 21 points. Since $21 > 20$, Mike gets an extra point.\n*   **Jim:** Has 18 points. Since $18 < 20$, Jim does not get an extra point.\n*   **Tony:** Has 42 points. Since $42 > 20$, Tony gets an extra point.\n\n**4. Calculate the final points for each player:**\n*   Mike's final points = $21 + 1 = 22$ points.\n*   Jim's final points = $18$ points.\n*   Tony's final points = $42 + 1 = 43$ points.\n\n**5. Calculate the total points:**\nTotal points = Mike's final points + Jim's final points + Tony's final points\nTotal points = $22 + 18 + 43$\nTotal points = $51$\n\n####51",
+          "steps": 338,
+          "short_steps": 338,
+          "eos": true,
+          "parsed": "51",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "1152",
+      "gold": "12",
+      "modes": {
+        "fixed": {
+          "text": "The probability of the first ticket winning is 20% or 0.20.\nThe second ticket is three times more likely to win than the first ticket.\nThe probability of the second ticket winning is 3 times the probability of the first ticket, or 3 * 0.20 = 0.60.\nThe probability that both tickets are winners is the sum of the probabilities of the two tickets winning, which is 0.20 + 0.60 = 0.80.\n#### 80",
+          "steps": 116,
+          "short_steps": 116,
+          "eos": true,
+          "parsed": "80",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "357",
+      "gold": "2",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Calculate the cost of the arcade tokens:**\n   $5 (tokens) + $5 (tokens) = $10\n\n2. **Calculate the cost of the go-karts:**\n   $10 (ride) + $10 (ride) = $20\n\n3. **Calculate the total cost of the friends' activities:**\n   $5 (mini-golf) + $10 (arcade tokens) + $20 (go-karts) = $35\n\n4. **Calculate the remaining budget for the friends' activities:**\n   $90 (budget) - $35 (activities) = $65\n\n5. **Calculate the number of friends she can invite:**\n   $65 / $5 (mini-golf per friend) = 11 friends\n\n####11",
+          "steps": 183,
+          "short_steps": 183,
+          "eos": true,
+          "parsed": "11",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "297",
+      "gold": "55",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Calculate the total crates sold over the week:**\n   * Weekend sales: 20 crates\n   * Tuesday sales: 15 crates\n   * Wednesday sales: 12 crates\n   * Thursday sales: 18 crates\n   * Total sold = $20 + 15 + 12 + 18 = 63$ crates\n\n2. **Calculate the difference between the target and the actual sales:**\n   * Target sales: 120 crates\n   * Actual sales: 63 crates\n   * Difference = $120 - 63 = 47$ crates\n\nSam was off by 47 crates.\n#### 47",
+          "steps": 156,
+          "short_steps": 156,
+          "eos": true,
+          "parsed": "47",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "312",
+      "gold": "32",
+      "modes": {
+        "fixed": {
+          "text": "Jane is 30 - 3 = 27 years old.\nTrent is 27 + 5 = 32 years old.\n#### 32",
+          "steps": 37,
+          "short_steps": 37,
+          "eos": true,
+          "parsed": "32",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "339",
+      "gold": "160",
+      "modes": {
+        "fixed": {
+          "text": "Let $x$ be the number of cows and $y$ be the number of chickens. We know that $x+y=60$ and $y=2x$.\nSubstituting the second equation into the first equation, we get $x+2x=60\nCombining like terms, we get $3x=60\nDividing both sides by 3, we get $x=20\nSubstituting the value of $x$ back into $y=2x, we get $y=2(20)=40\nSo, the number of cows is $x=20$ and the number of chickens is $y=40$.\nThe number of legs of the cows is $20 \\times 4 = 80$.\nThe number of legs of the chickens is $40 \\times 4 = 160$.\nThe total number of legs is $80 + 160 = 240$.\nAlternatively, the total number of legs is $20 \\times 2 + 40 \\times 4 = 80 + 160 = 240$.\n#### 240",
+          "steps": 250,
+          "short_steps": 250,
+          "eos": true,
+          "parsed": "240",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "183",
+      "gold": "2",
+      "modes": {
+        "fixed": {
+          "text": "The first team will run their 400 meters in 55 seconds for each of their four members.\nTotal time for the first team = $4 \\times 55 = 220$ seconds.\n\nThe second team's first runner will run their 400 meters in 60 seconds.\nThe second runner will run their 400 meters in $60 - 3 = 57$ seconds.\nThe third runner will run their 400 meters in $57 - 3 = 52$ seconds.\nThe fourth runner will run their 400 meters in $52 - 3 = 49$ seconds.\nTotal time for the second team = $60 + 57 + 52 + 49 = 210$ seconds.\n\nThe faster team will win by $220 - 210 = 10$ seconds.\n#### 10",
+          "steps": 206,
+          "short_steps": 206,
+          "eos": true,
+          "parsed": "10",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "1110",
+      "gold": "60",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Calculate the total miles Soledad needs to hike:**\n   Total miles = 9,300 miles\n\n2. **Calculate the total miles she will hike by walking twice a day:**\n   Miles per day (walking) = 125 miles/day * 2 days/day = 250 miles/day\n   Total miles hiked by walking for the month = 250 miles/day * 30 days = 7,500 miles\n\n3. **Calculate the remaining miles she needs to hike:**\n   Remaining miles = Total miles - Miles hiked by walking\n   Remaining miles = 9,300 miles - 7,500 miles = 2,200 miles\n\n4. **Calculate the required hike per day:**\n   Required hike per day = Remaining miles / Number of days\n   Required hike per day = 2,200 miles / 30 days = 70 miles/day\n\n####70",
+          "steps": 217,
+          "short_steps": 217,
+          "eos": true,
+          "parsed": "70",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "1100",
+      "gold": "5",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Calculate the total time Bobby spends on lunch and breaks per day:**\n   * Lunch time: 30 minutes\n   * Break time: 2 * 15 minutes = 30 minutes\n   * Total time per day: 30 minutes + 30 minutes = 60 minutes\n   * Convert minutes to hours: 60 minutes / 60 minutes/hour = 1 hour per day\n\n2. **Calculate the total time for 5 days:**\n   * Total time per day $\\times$ Number of days = Total time\n   * 1 hour/day $\\times$ 5 days = 5 hours\n\n####5",
+          "steps": 148,
+          "short_steps": 148,
+          "eos": true,
+          "parsed": "5",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "254",
+      "gold": "84",
+      "modes": {
+        "fixed": {
+          "text": "Here is the step-by-step calculation:\n\n1. **Mitchel's slide count:** 30 times\n2. **Anne's slide count:** Mitchel went down 30% less than Mitchel.\n   * 30% of 30 is $0.30 \\times 30 = 9$\n   * Anne went down 30 times - 9 times = 21 times.\n   *Alternatively, Anne went down 30% of Mitchel's count: $30 \\times (1 - 0.30) = 30 \\times 0.70 = 21$ times.\n3. **Robert's slide count:** Robert went down 4 times as much as Anne.\n   * Robert went down $4 \\times 21 = 84$ times.\n\n####84",
+          "steps": 191,
+          "short_steps": 191,
+          "eos": true,
+          "parsed": "84",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "78",
+      "gold": "6",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation to find the best price for 18 flowers:\n\n**Option 1: Buying in packages of 3**\n1. **Number of packages needed:** $18 \\text{ flowers} / 3 \\text{ flowers/package} = 6 \\text{ packages}$\n2. **Cost per package:** $\\$2.50$\n3. **Total cost:** $6 \\text{ packages} \\times \\$2.50/\\text{package} = \\$15.00$\n\n**Option 2: Buying in packages of 2**\n1. **Number of packages needed:** $18 \\text{ flowers} / 2 \\text{ flowers/package} = 9 \\text{ packages}$\n2. **Cost per package:** $\\$1.00$\n3. **Total cost:** $9 \\text{ packages} \\times \\$1.00/\\text{package} = \\$9.00$\n\n**Comparison:**\nThe better price is $\\$9.00$ (Option 2).\n\n**Savings:**\nSavings = Total cost (Option 1) - Total cost (Option 2)\nSavings = $\\$15.00 - \\$9.00 = \\$6.00$\n\n####6",
+          "steps": 274,
+          "short_steps": 274,
+          "eos": true,
+          "parsed": "6",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "878",
+      "gold": "5",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Calculate the total number of glasses Micah and Mitchell sold:**\n   Total glasses sold by Julie and the boys = Total glasses sold - Julie's sales\n   Total glasses sold by Micah and Mitchell = $32 - 14 = 28$ glasses\n\n2. **Calculate the number of glasses Micah sold:**\n   Since Micah and Mitchell sold an equal number of glasses, Micah sold:\n   Micah's sales = $28 / 2 = 14$ glasses\n\n3. **Calculate the difference between Julie's sales and Micah's sales:**\n   Difference = Julie's sales - Micah's sales\n   Difference = $14 - 14 = 0$ glasses\n\n####0",
+          "steps": 161,
+          "short_steps": 161,
+          "eos": true,
+          "parsed": "0",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "829",
+      "gold": "14000",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1.  **First Week:** 8,000 bars\n2.  **Second Week:** $\\frac{1}{2} \\times 8,000 = 4,000$ bars\n3.  **Third Week:** $3 \\times 8,000 = 24,000$ bars\n\n**Total for the first three weeks:**\n$8,000 + 4,000 + 24,000 = 32,000$ bars\n\n**Remaining production for the fourth week:**\nTotal monthly production - Production for the first three weeks\n$50,000 - 32,000 = 18,000$ bars\n\n####18000",
+          "steps": 175,
+          "short_steps": 175,
+          "eos": true,
+          "parsed": "18000",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "441",
+      "gold": "80",
+      "modes": {
+        "fixed": {
+          "text": "Elizabeth bought 1 pack of red and 2 packs of clear beads.\nElizabeth's total number of packs is $1 + 2 = 3$ packs.\nElizabeth's total number of beads is $3 \\times 20 = 60$ beads.\n\nMargareth bought 3 packs of blue and 4 packs of red beads.\nMargareth's total number of packs is $3 + 4 = 7$ packs.\nMargareth's total number of beads is $7 \\times 20 = 140$ beads.\n\nThe difference in the number of beads between the two sisters is $140 - 60 = 80$ beads.\n#### 80",
+          "steps": 155,
+          "short_steps": 155,
+          "eos": true,
+          "parsed": "80",
+          "correct": true
+        }
+      }
+    }
+  ],
+  "execution": {
+    "device": "cuda:0",
+    "workers": 1,
+    "torch": "2.12.0a0+git78258b9",
+    "gpu": "AMD Instinct MI250X / MI250",
+    "hip": "7.14.60850",
+    "shards": 8
+  },
+  "strict_final_correct": {
+    "fixed": 21
+  },
+  "study_arm": "flank25-before"
+}

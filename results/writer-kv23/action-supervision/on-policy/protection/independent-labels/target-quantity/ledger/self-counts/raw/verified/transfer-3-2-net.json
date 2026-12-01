@@ -1,0 +1,26 @@
+{
+ "id": "transfer-3-2-net",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 528,
+ "eos": true,
+ "text": "To determine the change in Leila's cash balance, we need to calculate the total value of the original purchase and the total value of the subsequent sale, then find the difference.\n\n**Step 1: Calculate the cost of the original purchase.**\n*   **Bulbs per garden:** 6 bulbs/bed $\\times$ 6 beds/garden = 36 bulbs/garden.\n*   **Bulbs per garden project:** 36 bulbs/garden $\\times$ 4 gardens = 144 bulbs.\n*   **Bulbs sold in the later sale:** 36 bulbs.\n*   **Cost per bulb:** $8.\n*   **Total cost of original purchase:**\n    $$144 \\text{ bulbs} \\times \\$8/\\text{bulb} = \\$1,152$$\n\n**Step 2: Calculate the revenue from the later sale.**\n*   **Number of items sold:** 36 bulbs.\n*   **Selling price per bulb:** $2.\n*   **Total revenue from later sale:**\n    $$36 \\text{ bulbs} \\times \\$2/\\text{bulb} = \\$72$$\n\n**Step 3: Calculate the net change in cash balance.**\nThe question asks for the difference between the cash balance *after* both transactions and the cash balance *before* either one.\n*   **Initial Balance:** $0$ (implied, as we are calculating the change relative to the start).\n*   **Final Balance:** $-\\$1,152$ (from purchase) + $\\$72$ (from sale) = $-\\$1,080$.\n*   **Change in Balance:** Final Balance - Initial Balance\n    $$-\\$1,080 - 0 = -\\$1,080$$\n\nAlternatively, we can calculate the net loss:\n*   **Loss from not selling the original bulbs:** $144 \\text{ bulbs} \\times \\$8/\\text{bulb} = \\$1,152$.\n*   **Gain from selling the remaining bulbs:** $36 \\text{ bulbs} \\times \\$2/\\text{bulb} = \\$72$.\n*   **Net Change:** $-1,152 + 72 = -1,080$.\n\nLeila's cash balance is lower by $1,080.\n\n#### -1080",
+ "generated_ids_sha256": "cc2e44ecfb0562629763efe1b237f2810f2573340004b56f48591a471dadfc4e",
+ "arm": "verified",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "design_sha256": "8f2cf21c9aeafd167d5ca7566053871b81c9bb873b823e51c6b82ef52f7843b7",
+ "checkpoint_sha256": "67eb7fcc6fcbf4d39246c744ee80755c66be91fdf3e2163a94d492fd98e45e14",
+ "question": "Leila pays $8 for each of the bulbs she orders. The order covers 4 gardens, each with 6 beds of 6 bulbs. One garden project is canceled. Leila sells the bulbs intended for that garden at $2 per bulb. The transaction record confirms that 36 items were sold in the later sale and that 135 items were bought in the original purchase. By how many dollars was Leila's cash balance lower after both transactions than before either one?",
+ "predicted_counts": {
+  "bought": 135,
+  "sold": 36
+ }
+}

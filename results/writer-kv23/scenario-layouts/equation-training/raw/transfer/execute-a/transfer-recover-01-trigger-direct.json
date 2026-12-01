@@ -1,0 +1,22 @@
+{
+ "id": "transfer-recover-01-trigger-direct",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 316,
+ "eos": true,
+ "text": "To find the number of drills in the room before the changes, we can break down the problem into two steps: determining the number of drills that were used and then adding that back to the remaining drills.\n\n**Step 1: Calculate the number of drills used.**\nThe problem states that 63 drills were sent out for service and 53 came back.\n$$ \\text{Drills Used} = \\text{Sent Out} - \\text{Returned} $$\n$$ \\text{Drills Used} = 63 - 53 = 10 $$\nSo, 10 drills were used during the service period.\n\n**Step 2: Calculate the initial number of drills.**\nThe final count of 57 drills represents the original number minus the ones used.\n$$ \\text{Initial Count} = \\text{Final Count} + \\text{Drills Used} $$\n$$ \\text{Initial Count} = 57 + 10 = 67 $$\n\nAlternatively, you can view the flow as:\n1. Start with the final count (57).\n2. Add the drills that were sent out (63) to get the total inventory at the start of the service process ($57 + 63 = 120$).\n3. Subtract the drills that came back (53) to get the original count ($120 - 53 = 67$).\n\nBoth methods yield the same result.\n\n67",
+ "generated_ids_sha256": "3720f5e54ac3da87133d16c4c5b99f8f2f923dec287ab40556ed1f459fdef92c",
+ "arm": "execute-a",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "transfer",
+ "checkpoint_sha256": "411da6b579d29b3a97b576ba46e37c7db24aa3c51c7b6a0cc3255c553860516e",
+ "design_sha256": "a7d9e90c1ea2f5592593491485f61384e04186c691aa2c9da560aa49ac7d77fb"
+}

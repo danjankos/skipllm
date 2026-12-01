@@ -1,0 +1,32 @@
+{
+ "id": 57,
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 361,
+ "eos": true,
+ "text": "To find the maximum number of boxes that can be loaded, we need to determine the remaining weight capacity of the bridge and divide it by the weight of a single box.\n\n**Step 1: Calculate the remaining weight capacity of the bridge.**\nThe total weight limit for the bridge is 5000 pounds.\nThe combined weight of the driver and the empty truck is 3755 pounds.\n\n$$ \\text{Remaining Capacity} = \\text{Total Limit} - \\text{Driver + Empty Truck} $$\n$$ \\text{Remaining Capacity} = 5000 - 3755 = 1245 \\text{ pounds} $$\n\n**Step 2: Calculate the maximum number of boxes.**\nEach box weighs 15 pounds. We divide the remaining capacity by the weight of one box to find the maximum whole number of boxes.\n\n$$ \\text{Number of Boxes} = \\frac{\\text{Remaining Capacity}}{\\text{Weight per Box}} $$\n$$ \\text{Number of Boxes} = \\frac{1245}{15} $$\n\nPerforming the division:\n$$ 1245 \\div 15 = 83 $$\n\nSince 83 boxes multiplied by 15 pounds equals exactly 1245 pounds, which is within the 1245-pound limit, we can load 83 full boxes. Loading 84 boxes would result in a total weight of $84 \\times 15 = 1260$ pounds, which exceeds the 1245-pound remaining capacity.\n\n**Final Answer:**\nThe maximum number of boxes that can be loaded is 83.\n83",
+ "generated_ids_sha256": "69ab01398773dde2df44b9eb46ec14b266a53950b5171cc8e8bd153f1484f8df",
+ "mode": "post-attention",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  19.5
+ ],
+ "ffn19": true,
+ "sublayer_checks": {
+  "cache_exact": true,
+  "restored_full_logits_exact": true,
+  "writes_before_ffn_once": true,
+  "independent_delayed_reference_exact": true,
+  "cached_lengths": [
+   40,
+   1,
+   1,
+   1
+  ]
+ },
+ "arm": "mid19-full",
+ "depth": 24,
+ "site": "diamond"
+}

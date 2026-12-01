@@ -1,0 +1,22 @@
+{
+ "id": "test39-one-count",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 404,
+ "eos": true,
+ "text": "To find the number of folders that went to the resale buyer, we need to determine the total number of folders in the order, subtract the number of folders kept by the dealer, and then calculate the remaining amount.\n\n**Step 1: Calculate the total number of folders in the order.**\n*   There are 4 offices.\n*   Each office has 3 boxes.\n*   Each box has 3 folders.\n*   Total folders per office = $3 \\text{ boxes/office} \\times 3 \\text{ folders/box} = 9 \\text{ folders}$.\n*   Total folders for all 4 offices = $4 \\text{ offices} \\times 9 \\text{ folders/office} = 36 \\text{ folders}$.\n\n**Step 2: Calculate the number of folders kept by the dealer.**\n*   The dealer paid for every folder in the entire order, so the total cost is based on 36 folders.\n*   One office was highlighted on the dispatch sheet.\n*   The dealer kept the stock for every **unhighlighted** office.\n*   Since there are 4 offices total and 1 was highlighted, the number of unhighlighted offices is $4 - 1 = 3$.\n*   Folders kept = $3 \\text{ offices} \\times 9 \\text{ folders/office} = 27 \\text{ folders}$.\n\n**Step 3: Calculate the number of folders sold to the resale buyer.**\n*   The dealer sold the remaining stock.\n*   Folders sold = Total folders - Folders kept\n*   Folders sold = $36 - 27 = 9$.\n\nAlternatively, you can think of it as: The highlighted office's stock (9 folders) was sold, while the other 3 offices' stock (27 folders) was kept.\n\n#### 9",
+ "generated_ids_sha256": "33d5678301f7f3bcb22c0bf8f5fbe6f99903873815f2d0e75230a479cddc6da5",
+ "arm": "solution-b",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "binding",
+ "checkpoint_sha256": "d9acbf8320e9fc2b2f60121175b38d71911122ea1d8c98985da5f3decf4d70bd",
+ "design_sha256": "d59d9dbf20a9edee44d14cd0d069e9c69c1cd7d5a13f2370cc98cbd9c1e57fc6"
+}

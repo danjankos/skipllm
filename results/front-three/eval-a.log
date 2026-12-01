@@ -1,0 +1,80 @@
+Evaluating front-single-mixed worked on ROCm 0,1,2,3
+Greedy exact match on 96 questions: {'fixed': 2}
+Evaluating front-single-mixed answer-only on ROCm 0,1,2,3
+[rank2]: Traceback (most recent call last):
+[rank2]:   File "/media/PM4500/skipllm/check_trained_decode.py", line 239, in <module>
+[rank2]:     main()
+[rank2]:   File "/home/pc/anaconda3/envs/alse/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+[rank2]:     return func(*args, **kwargs)
+[rank2]:            ^^^^^^^^^^^^^^^^^^^^^
+[rank2]:   File "/media/PM4500/skipllm/check_trained_decode.py", line 142, in main
+[rank2]:     raise RuntimeError("Fixed-path training and generation logits differ")
+[rank2]: RuntimeError: Fixed-path training and generation logits differ
+W1127 13:47:14.924000 151217 site-packages/torch/distributed/elastic/multiprocessing/api.py:1014] Sending process 151229 closing signal SIGTERM
+W1127 13:47:14.926000 151217 site-packages/torch/distributed/elastic/multiprocessing/api.py:1014] Sending process 151230 closing signal SIGTERM
+W1127 13:47:14.927000 151217 site-packages/torch/distributed/elastic/multiprocessing/api.py:1014] Sending process 151232 closing signal SIGTERM
+E1127 13:47:15.194000 151217 site-packages/torch/distributed/elastic/multiprocessing/api.py:988] failed (exitcode: 1) local_rank: 2 (pid: 151231) of binary: /home/pc/anaconda3/envs/alse/bin/python
+Traceback (most recent call last):
+  File "/home/pc/anaconda3/envs/alse/bin/torchrun", line 6, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/pc/anaconda3/envs/alse/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 367, in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/pc/anaconda3/envs/alse/lib/python3.12/site-packages/torch/distributed/run.py", line 1016, in main
+    run(args)
+  File "/home/pc/anaconda3/envs/alse/lib/python3.12/site-packages/torch/distributed/run.py", line 1007, in run
+    elastic_launch(
+  File "/home/pc/anaconda3/envs/alse/lib/python3.12/site-packages/torch/distributed/launcher/api.py", line 191, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pc/anaconda3/envs/alse/lib/python3.12/site-packages/torch/distributed/launcher/api.py", line 371, in launch_agent
+    raise ChildFailedError(
+torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+============================================================
+check_trained_decode.py FAILED
+------------------------------------------------------------
+Failures:
+[1]:
+  time      : 2026-11-27_13:47:15
+  host      : DiamondHill
+  rank      : 0 (local_rank: 0)
+  exitcode  : -15 (pid: 151229)  (SIGTERM)
+  error_file: <N/A>
+  traceback : Signal 15 (SIGTERM) received by PID 151229
+[2]:
+  time      : 2026-11-27_13:47:15
+  host      : DiamondHill
+  rank      : 1 (local_rank: 1)
+  exitcode  : -15 (pid: 151230)  (SIGTERM)
+  error_file: <N/A>
+  traceback : Signal 15 (SIGTERM) received by PID 151230
+[3]:
+  time      : 2026-11-27_13:47:15
+  host      : DiamondHill
+  rank      : 3 (local_rank: 3)
+  exitcode  : -15 (pid: 151232)  (SIGTERM)
+  error_file: <N/A>
+  traceback : Signal 15 (SIGTERM) received by PID 151232
+------------------------------------------------------------
+Root Cause (first observed failure):
+[0]:
+  time      : 2026-11-27_13:47:14
+  host      : DiamondHill
+  rank      : 2 (local_rank: 2)
+  exitcode  : 1 (pid: 151231) 
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+============================================================
+Evaluating front-single-mixed answer-only on ROCm 0,1,2,3
+Greedy exact match on 12 questions: {'fixed': 0}
+Evaluating front-sliding-mixed worked on ROCm 0,1,2,3
+Greedy exact match on 96 questions: {'fixed': 21}
+Evaluating front-sliding-mixed answer-only on ROCm 0,1,2,3
+Greedy exact match on 12 questions: {'fixed': 0}
+Evaluating late6-gold worked on ROCm 0,1,2,3
+Greedy exact match on 96 questions: {'fixed': 35}
+Evaluating late6-gold answer-only on ROCm 0,1,2,3
+Greedy exact match on 12 questions: {'fixed': 0}
+Evaluating full answer-only on ROCm 0,1,2,3
+Greedy exact match on 12 questions: {'full': 2}

@@ -1,0 +1,7 @@
+{
+  "trigger": "middle-only reached 86/96 vs short 72 on existing dev. Conditional follow-up from its locked weights, before checking its confirmation outputs.",
+  "budget": "one final 640-step matched pair on shards 60:80; all 21-layer path weights remain fixed.",
+  "contrast": "digit objective tracking weight .10 vs .55; all else identical, same fresh training stream and LM weight .15.",
+  "selection": "choose among the two using existing 96-item dev only; require 90 tracking full, gap >=8, and math and each retrieval >=82. Prefer higher tracking, tie prefer unweighted. If neither qualifies, report both and stop this branch.",
+  "confirmation": "when eligible, train same 64-unit probe, calibrate on original split, confirm on another 256 IDs per task, disjoint from all earlier tests. Compare full, skip, global random, task/slot matched random and live probe; physically time matched requests on both sites."
+}

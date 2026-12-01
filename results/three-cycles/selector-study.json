@@ -1,0 +1,22 @@
+{
+  "registered": "2026-11-27T11:54:51.296480+00:00",
+  "checkpoint": "three15-tail-mixed",
+  "native_depth": 35,
+  "shallow_depth": 20,
+  "gate_before": 15,
+  "primary_quota": 7,
+  "secondary_quota": 4,
+  "window": 8,
+  "comparators": [
+    "full35",
+    "fixed20",
+    "periodic7",
+    "periodic4"
+  ],
+  "panels": "IDs and greedy decoding as study.json. Score recovered final mathematical answer, report agreement separately.",
+  "noninferiority": "Exploratory margin of five absolute percentage points. Paired one-sided 95% lower bound on accuracy difference vs full must exceed -0.05. Primary and replication reported separately.",
+  "speed": "Paired batch-one native prefill and free greedy generation (seed 92732, 12 timing questions, 1 warm-up). Report total time and per-output-token latency separately.",
+  "added_before_training_complete": "2026-11-27T12:01:01.664438+00:00",
+  "confidence": "Secondary unconstrained policy. On calibration select the largest prefix of lowest predicted risk with <=2% top-1 disagreement, 64 or more examples, and <=12.5% coverage. If no cutoff qualifies use native depth. Select no thresholds on test.",
+  "supplementary_paired_time": "MI250 after accuracy workers finish. Replay 12 of the registered 48 evaluation IDs selected with seed 92732, plus one warm-up, save response fingerprints for same-question and same-answer checks. Native prefill and cap 1024 as accuracy evaluation."
+}

@@ -1,0 +1,28 @@
+{
+ "id": 3066,
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 709,
+ "eos": true,
+ "text": "Let $x$ be the number of fruits Martin had initially.\nLet $o$ be the number of oranges and $l$ be the number of limes.\n\n**Step 1: Analyze the first condition.**\nThe problem states: \"After eating half of the number of fruits he had, Martin remained with twice as many oranges as limes.\"\n- Fruits remaining = Total Initial Fruits - Half of Total Initial Fruits = $\\frac{1}{2}x$.\n- Oranges remaining = $o$.\n- Limes remaining = $l$.\n- The relationship is: Oranges Remaining = 2 $\\times$ Limes Remaining.\n- So, $o = 2l$.\n\n**Step 2: Analyze the second condition.**\nThe problem states: \"If he has 50 oranges now...\"\n- This refers to the remaining amount of oranges calculated in Step 1.\n- So, $o = 50$.\n\n**Step 3: Solve for the number of limes.**\nUsing the relationship from Step 1 ($o = 2l$) and the value from Step 2 ($o = 50$):\n$$50 = 2l$$\n$$l = \\frac{50}{2}$$\n$$l = 25$$\n\nSo, he had 25 limes remaining.\n\n**Step 4: Solve for the total number of fruits initially.**\nThe total number of fruits initially is the sum of the fruits remaining (oranges + limes).\n- Oranges remaining = 50\n- Limes remaining = 25\n- Total Initial Fruits = $50 + 25 = 75$.\n\n*Verification:*\nIf he started with 75 fruits:\n- He ate half: $75 / 2 = 37.5$. Wait, usually in these problems, the number of items is an integer. Let's re-read carefully.\n- \"After eating half of the number of fruits he had\". If he started with 75, he ate 37.5 fruits. This results in 37.5 fruits remaining.\n- However, the problem says he has 50 *oranges* now.\n- If he has 50 oranges, and the remaining fruits are composed of 50 oranges and 25 limes, the total remaining fruits is 75.\n- If the total remaining is 75, then the total initial was $75 \\times 2 = 150$.\n- Let's check the math with 150:\n  - Start with 150.\n  - Eat half (75). Remaining = 75.\n  - Remaining fruits = Oranges (50) + Limes (25) = 75.\n  - Check ratio: Oranges (50) is twice Limes (25). $50 = 2 \\times 25$. This holds true.\n  - The fact that \"half of 150 is 75\" is an integer, so the calculation is valid. The previous confusion about 37.5 was a mental slip; 75 is an integer.\n\nSo, the initial number of fruits is 150.\n\n150",
+ "generated_ids_sha256": "cd670e71245deb6e791ca102b1878e971cf562e09decd7939dd82ea25ce56598",
+ "bank_sources": {
+  "16": 16,
+  "17": 17,
+  "18": 18,
+  "19": 19,
+  "20": 20,
+  "21": 18,
+  "22": 18,
+  "23": 20
+ },
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "arm": "gdn21-22-18",
+ "depth": 24,
+ "site": "local"
+}

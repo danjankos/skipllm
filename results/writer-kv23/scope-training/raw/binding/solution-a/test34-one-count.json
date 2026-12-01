@@ -1,0 +1,22 @@
+{
+ "id": "test34-one-count",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 921,
+ "eos": true,
+ "text": "To find the number of bottles that went to the resale buyer, we need to determine the total number of bottles in the order, subtract the number of bottles sold to the highlighted outlet, and then subtract the number of bottles kept for the unhighlighted outlets.\n\n**Step 1: Calculate the total number of bottles in the order.**\n*   Number of outlets: 6\n*   Bottles per case: 7\n*   Cases per outlet: 4\n*   Total bottles = (Number of outlets) $\\times$ (Bottles per case) $\\times$ (Cases per outlet)\n*   Total bottles = $6 \\times 7 \\times 4 = 168$ bottles.\n\n**Step 2: Calculate the number of bottles sold to the highlighted outlet.**\n*   The problem states that one outlet was highlighted.\n*   Bottles sold to this outlet = 4 cases $\\times$ 7 bottles/case = 28 bottles.\n\n**Step 3: Calculate the number of bottles kept for the unhighlighted outlets.**\n*   Number of unhighlighted outlets = Total outlets - Highlighted outlet = $6 - 1 = 5$.\n*   Bottles kept per unhighlighted outlet = 4 cases $\\times$ 7 bottles/case = 28 bottles.\n*   Total bottles kept = $5 \\times 28 = 140$ bottles.\n\n**Step 4: Calculate the number of bottles sold to the resale buyer.**\n*   The dealer kept the stock for every unhighlighted outlet.\n*   Resale bottles = Total bottles - (Bottles sold to highlighted outlet) - (Bottles kept for unhighlighted outlets)\n*   Resale bottles = $168 - 28 - 140$\n*   Resale bottles = $140 - 140 = 0$.\n\nAlternatively, you can calculate the total bottles kept for unhighlighted outlets and subtract that from the total:\n*   Total bottles kept = $5 \\times 28 = 140$.\n*   Resale bottles = $168 - 140 = 28$.\n\nWait, let me re-read the logic carefully.\nThe dealer kept the stock for *every unhighlighted outlet*.\nTotal bottles = 168.\nBottles sold to highlighted outlet = 28.\nBottles kept for unhighlighted outlets = 5 outlets $\\times$ 28 bottles/outlet = 140.\nBottles remaining for resale = Total - (Sold to highlighted) - (Kept for unhighlighted)\nBottles remaining = $168 - 28 - 140 = 0$.\n\nLet's re-read the question: \"The dealer kept the stock for every unhighlighted outlet and sold what was left.\"\nThis implies:\n1.  Highlighted outlet: Sold all 28 bottles.\n2.  Unhighlighted outlets: Kept all 140 bottles.\n3.  Resale buyer: Sold the remaining bottles.\n\nRemaining bottles = Total - (Sold to highlighted) - (Kept for unhighlighted)\nRemaining bottles = $168 - 28 - 140 = 0$.\n\nIs it possible I misinterpreted \"sold what was left\"?\nUsually, in these problems, the \"highlighted\" outlet is the one that was sold immediately, and the \"unhighlighted\" ones are kept. The \"what was left\" refers to the bottles that were not sold to the highlighted outlet and not kept for the unhighlighted outlets.\nSince the highlighted outlet took all its 28 bottles, and the unhighlighted outlets took all their 140 bottles, there are no bottles left for resale.\n\nLet's double check the math.\nTotal = $6 \\times 4 \\times 7 = 168$.\nHighlighted = $1 \\times 4 \\times 7 = 28$.\nUnhighlighted = $5 \\times 4 \\times 7 = 140$.\nResale = $168 - 28 - 140 = 0$.\n\nThe calculation is straightforward. The answer is 0.\n\n#### 0",
+ "generated_ids_sha256": "eb32869999da46b117677426b8e9a44198f5e0f2b5be149a39a3542998fd0788",
+ "arm": "solution-a",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "binding",
+ "checkpoint_sha256": "601321c5023339ef696c6c6561564a8a4e8f2cc4bb419a78d020c4acb5af1554",
+ "design_sha256": "d59d9dbf20a9edee44d14cd0d069e9c69c1cd7d5a13f2370cc98cbd9c1e57fc6"
+}

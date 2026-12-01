@@ -1,0 +1,28 @@
+{
+ "id": 6842,
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 1154,
+ "eos": true,
+ "text": "To find the number of available seats, we will break the problem down into logical steps:\n\n1.  **Calculate the total number of seats in the auditorium.**\n2.  **Calculate the number of seats that are currently taken.**\n3.  **Calculate the number of seats that are broken.**\n4.  **Determine the number of available seats.**\n\n### Step 1: Calculate the total number of seats\nThe problem states the auditorium holds 500 people. Therefore, the total number of seats is equal to the total number of people.\n$$ \\text{Total Seats} = 500 $$\n\n### Step 2: Calculate the number of seats currently taken\nTwo-fifths of the seats are taken. We need to calculate $\\frac{2}{5}$ of 500.\n$$ \\text{Seats Taken} = \\frac{2}{5} \\times 500 $$\n$$ \\text{Seats Taken} = 2 \\times \\left(\\frac{500}{5}\\right) $$\n$$ \\text{Seats Taken} = 2 \\times 100 = 200 $$\n\n### Step 3: Calculate the number of broken seats\nOne-tenth of the seats are broken. We need to calculate $\\frac{1}{10}$ of 500.\n$$ \\text{Broken Seats} = \\frac{1}{10} \\times 500 $$\n$$ \\text{Broken Seats} = 100 $$\n\n### Step 4: Calculate the number of available seats\nThe available seats are the total number of seats minus the number of seats that are taken.\n$$ \\text{Available Seats} = \\text{Total Seats} - \\text{Seats Taken} $$\n$$ \\text{Available Seats} = 500 - 200 = 300 $$\n\nAlternatively, we can calculate the available seats directly by subtracting the broken seats from the total:\n$$ \\text{Available Seats} = 500 - 100 = 400 $$\n\nWait, let's re-read the logic carefully.\nTotal Seats = 500.\nTaken = 200.\nBroken = 100.\nAre the broken seats included in the \"Taken\" count?\nThe problem says \"Two-fifths of the seats... are currently taken\" and \"1/10 of the seats are broken\".\nUsually, in such problems, the \"broken\" seats are part of the total population of seats. If a seat is broken, it is not available. If a seat is taken, it is not available.\nSo, Available = Total - (Taken + Broken).\n\nLet's re-calculate based on this standard interpretation:\n1.  **Total Seats**: 500.\n2.  **Taken Seats**: $2/5$ of $500 = 200$.\n3.  **Broken Seats**: $1/10$ of $500 = 500 / 10 = 50$.\n    *(Note: In the previous thought step, I calculated 100 for broken seats. Let's re-verify: $1/10$ of 500 is indeed 50. My previous mental math error was dividing 500 by 10 to get 100, which is incorrect. $500 / 10 = 50$.)*\n\nLet's re-run the calculation with the correct value for broken seats (50).\n1.  **Total Seats**: 500.\n2.  **Taken Seats**: 200.\n3.  **Broken Seats**: 50.\n4.  **Available Seats**: $500 - (200 + 50) = 500 - 250 = 250$.\n\nLet's double check the wording. \"1/10 of the seats are broken\".\n$500 \\times \\frac{1}{10} = 50$. Correct.\n$500 \\times \\frac{2}{5} = 200$. Correct.\nTotal occupied (taken or broken) = $200 + 50 = 250$.\nRemaining available = $500 - 250 = 250$.\n\nLet's re-read the first calculation attempt where I got 400.\nI calculated $500 - 100$. Where did the 100 come from? I mistakenly thought $1/10$ of 500 was 100. That is a common error ($500/5 = 100$). The divisor is 10. So the number is 50.\n\n**Correct Calculation Path:**\n1.  **Total Seats**: 500.\n2.  **Seats Taken**: $\\frac{2}{5} \\times 500 = 200$.\n3.  **Seats Broken**: $\\frac{1}{10} \\times 500 = 50$.\n4.  **Available Seats**: $500 - (200 + 50) = 250$.\n\nFinal Answer: 250.\n\n#### 250",
+ "generated_ids_sha256": "bf52bcb659db814ea97568dc48d1c037e0834119404e6a230cfcdd9d6fee34e7",
+ "bank_sources": {
+  "16": 16,
+  "17": 17,
+  "18": 18,
+  "19": 19,
+  "20": 20,
+  "21": 18,
+  "22": 18,
+  "23": 20
+ },
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "arm": "gdn21-22-18",
+ "depth": 24,
+ "site": "diamond"
+}

@@ -1,0 +1,36 @@
+{
+ "id": 1056,
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 1024,
+ "eos": false,
+ "text": "To find the total number of loads Greg does in a year, we need to break the problem down into two parts: calculating the weekly load and then multiplying by the number of weeks in a year.\n\n### Step 1: Calculate the weekly laundry load\n\nFirst, we determine the total number of sheets Greg washes in one week.\n*   **Twin Beds:** There are 4 twin beds. Since 1 sheet per bed, that is $4 \\times 1 = 4$ sheets.\n    *   *Note on \"sets\":* The problem states he puts \"clean sheets on 4 twin beds\". Usually, a \"set\" of sheets includes a coverlet or duvet, but in the context of laundry machines washing \"sheets\" (often implying just the flat sheets), we count the individual sheets. However, let's re-read carefully: \"washes 2 **twin sets** of sheets\".\n    *   If he puts 1 sheet on each of 4 beds, he has 4 sheets. If a \"set\" implies a bundle of sheets (e.g., 2 sheets per set), then 4 beds = 2 sets.\n    *   Let's look at the machine capacity: \"2 twin sets of sheets\".\n    *   Scenario A (1 sheet per bed): 4 sheets total. He can only wash 2 sets. Remaining sheets = 0.\n    *   Scenario B (2 sheets per set): 4 sheets total. He can wash 2 sets. Remaining sheets = 0.\n    *   Regardless of whether a \"set\" is 1 or 2 sheets, the total number of individual sheets is 4.\n    *   **Total sheets per week (Twin beds) = 4.**\n\n*   **King Bed:** There is 1 king bed. He puts 1 sheet on it.\n    *   **Total sheets per week (King bed) = 1.**\n\n*   **Total sheets per week:**\n    $$4 \\text{ (twin)} + 1 \\text{ (king)} = 5 \\text{ sheets per week}$$\n\nNow, let's convert this into \"loads\" based on the machine's capacity:\n*   **Capacity per week:**\n    *   2 sets of twin sheets.\n    *   1 set of king sheets.\n    *   Total sets per week = $2 + 1 = 3$ sets.\n\n*   **Weekly Load Calculation:**\n    *   **Twin Sets Washed:** 2 sets.\n    *   **King Sets Washed:** 1 set.\n    *   **Total Sets per Week:** 3 sets.\n\n### Step 2: Calculate the total number of loads in a year\n\nThere are 52 weeks in a standard year.\n*   **Total Sets per Year:**\n    $$3 \\text{ sets/week} \\times 52 \\text{ weeks} = 156 \\text{ sets}$$\n\n*   **Total Loads per Year:**\n    Since 1 set of sheets constitutes 1 load:\n    $$156 \\text{ loads}$$\n\n### Verification of Logic\nLet's double-check the \"set\" definition.\n*   Greg puts 1 sheet on 4 twin beds. Total = 4 sheets.\n*   He puts 1 sheet on 1 king bed. Total = 1 sheet.\n*   Total sheets = 5.\n*   Machine limit: 2 sets of twin + 1 set of king = 3 sets per load.\n*   If 1 sheet = 1 set, then 5 sheets = 1.66 loads.\n*   If 1 sheet = 0.5 sets (standard laundry set definition), then 5 sheets = 2.5 loads.\n\nHowever, the phrasing \"2 twin **sets** of sheets\" is specific. If he puts 1 sheet on 4 beds, he has 4 sheets. If a \"set\" is defined as a bundle of sheets, he has 2 sets. If a \"set\" is defined as a single sheet, he has 4 sets.\nGiven the constraint \"washes 2 twin sets\", and he only puts 1 sheet on 4 beds, the most logical interpretation is that **1 sheet = 1 set** for the purpose of this specific math problem, OR the problem implies he puts 2 sheets on each of the 4 beds (which contradicts \"1 sheet on 4 beds\").\nActually, the most standard interpretation of \"1 sheet on 4 beds\" in a math word problem context where the unit is \"sets\" is that **1 sheet = 1 set**.\nLet's re-read: \"Greg puts clean sheets on 4 twin beds\".\nIf he puts 1 sheet on",
+ "generated_ids_sha256": "77093f88fffcac47efebda89f0513e55aad05c8ae4278f2055dd05b036279c0a",
+ "mode": "phase",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "prefill_sources": [],
+ "decode_sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "phase_checks": {
+  "cache_and_logits_exact": true,
+  "lengths": [
+   40,
+   1,
+   1
+  ],
+  "audit_prompt_next_token": 198
+ },
+ "arm": "native-prompt",
+ "depth": 24,
+ "site": "diamond"
+}

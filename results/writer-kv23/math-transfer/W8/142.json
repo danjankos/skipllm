@@ -1,0 +1,19 @@
+{
+ "id": 142,
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 682,
+ "eos": true,
+ "text": "To solve the expression $((7 + -7 * 9 * 5) - (-2 + -6 - -8 * -2))$, we need to follow the order of operations (PEMDAS/PBODMAS): Parentheses/Brackets first, then Exponents, then Multiplication/Division (from left to right), and finally Addition/Subtraction (from left to right).\n\n**Step 1: Simplify the inner parentheses.**\n\nThe expression is divided into two main parts separated by a subtraction sign:\nPart A: $(7 + -7 * 9 * 5)$\nPart B: $(-2 + -6 - -8 * -2)$\n\nLet's calculate **Part A**:\n1.  **Multiplication first**: $-7 * 9 * 5$\n    *   $-7 * 9 = -63$\n    *   $-63 * 5 = -315$\n2.  **Addition/Subtraction**: $7 + (-315)$\n    *   $7 - 315 = -308$\n\nSo, **Part A = -308**.\n\nNow let's calculate **Part B**:\n$(-2 + -6 - -8 * -2)$\n1.  **Multiplication first**: $-8 * -2$\n    *   A negative number times a negative number is positive.\n    *   $-8 * -2 = 16$\n2.  **Substitute back into the expression**: $-2 + -6 - 16$\n3.  **Add/Subtraction from left to right**:\n    *   First term: $-2 + (-6) = -2 - 6 = -8$\n    *   Next term: $-8 - 16 = -24$\n\nSo, **Part B = -24**.\n\n**Step 2: Perform the final subtraction.**\n\nThe original expression is: $(\\text{Part A}) - (\\text{Part B})$\n$$ -308 - (-24) $$\n\nSubtracting a negative number is equivalent to adding a positive number:\n$$ -308 + 24 $$\n\nCalculate the result:\n*   $308 - 24 = 284$\n*   Since the larger number (308) has the negative sign, the result is negative.\n*   $-284$\n\n**Verification:**\nExpression: $((7 + -7 * 9 * 5) - (-2 + -6 - -8 * -2))$\n1.  Inner mults: $-7*9*5 = -315$, $-8*-2 = 16$.\n2.  First bracket: $7 + (-315) = -308$.\n3.  Second bracket: $-2 + (-6) - 16 = -8 - 16 = -24$.\n4.  Final op: $-308 - (-24) = -308 + 24 = -284$.\n\n-284",
+ "generated_ids_sha256": "c9a0847079a83f75bbafbd4c590baa32cca27a8c9837ef9578eea96a734d51c3",
+ "arm": "W8",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond"
+}

@@ -1,0 +1,23 @@
+{
+ "id": 1039,
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 506,
+ "eos": true,
+ "text": "To find the number of apartments with only one resident, we can break down the problem using set theory and basic arithmetic.\n\n**1. Define the Variables and Given Information**\n*   Total number of apartments ($N$) = 120.\n*   Percentage of apartments with at least 1 resident = 85%.\n*   Percentage of apartments with at least 2 residents = 60%.\n\n**2. Calculate the Percentage of Apartments with Exactly 1 Resident**\nFirst, we determine the percentage of apartments that have *no* residents.\n$$ \\text{Percentage with 0 residents} = 100\\% - (\\text{Percentage with at least 1 resident}) $$\n$$ \\text{Percentage with 0 residents} = 100\\% - 85\\% = 15\\% $$\n\nNext, we determine the percentage of apartments that have *exactly* 1 resident.\nAn apartment has exactly 1 resident if it has at least 1 resident but does not have at least 2 residents.\n$$ \\text{Percentage with exactly 1 resident} = (\\text{Percentage with at least 1 resident}) - (\\text{Percentage with at least 2 residents}) $$\n$$ \\text{Percentage with exactly 1 resident} = 85\\% - 60\\% = 25\\% $$\n\n**3. Calculate the Number of Apartments**\nNow, we convert the percentage to a number of apartments by multiplying by the total number of apartments.\n$$ \\text{Number of apartments with exactly 1 resident} = 25\\% \\times 120 $$\n$$ \\text{Number of apartments} = 0.25 \\times 120 $$\n$$ \\text{Number of apartments} = 30 $$\n\n**Alternative Verification Method:**\n*   Apartments with exactly 1 resident: $0.25 \\times 120 = 30$.\n*   Apartments with exactly 2 residents: $0.60 \\times 120 = 72$.\n*   Apartments with exactly 3 or more residents: $0.15 \\times 120 = 18$.\n*   Total check: $30 + 72 + 18 = 120$. The calculation is consistent.\n\n#### 30",
+ "generated_ids_sha256": "766e47b6e0c81fa3d803403da34640ffca963f04e76b5ba9204043ccdf5f99db",
+ "student_margin": 0.375,
+ "site": "local",
+ "arm": "word",
+ "depth": 24,
+ "checked_common_prefix": 90,
+ "forced_steps": 1,
+ "changed_greedy_steps": 1,
+ "point": {
+  "at": 90,
+  "warm": 28924,
+  "teacher": 19892,
+  "teacher_margin": 0.375
+ },
+ "design_sha256": "e6366c1039fe046139b32a883bcbf6217ef4cc63d115a767af07a786322a46ce",
+ "checkpoint_sha256": "67eb7fcc6fcbf4d39246c744ee80755c66be91fdf3e2163a94d492fd98e45e14"
+}

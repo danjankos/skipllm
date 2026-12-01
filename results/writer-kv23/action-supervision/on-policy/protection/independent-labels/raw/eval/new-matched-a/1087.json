@@ -1,0 +1,22 @@
+{
+ "id": 1087,
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 1154,
+ "eos": true,
+ "text": "To find the number of books borrowed by lunchtime, we can break down the problem step-by-step using an algebraic approach or a step-by-step logical deduction.\n\n**Step 1: Define the variables**\nLet $B_{lunch}$ be the number of books borrowed by lunchtime.\nLet $B_{evening}$ be the number of books borrowed by evening.\nLet $R_{evening}$ be the number of books remaining by evening.\n\n**Step 2: Analyze the changes in the number of books**\n*   **Initial state:** 100 books.\n*   **After lunchtime:** 40 books were added.\n    *   Current count = $100 + 40 = 140$.\n    *   At this point, $B_{lunch}$ books were borrowed.\n    *   Remaining books after lunch = $140 - B_{lunch}$.\n*   **After evening:** 30 more books were added.\n    *   Current count = $(140 - B_{lunch}) + 30 = 170 - B_{lunch}$.\n    *   At this point, $B_{lunch} + B_{evening}$ books were borrowed in total.\n    *   Remaining books by evening = $170 - (B_{lunch} + B_{evening})$.\n\n**Step 3: Set up the equation based on the final condition**\nWe are given that the number of books remaining by the evening is 60.\n$$170 - (B_{lunch} + B_{evening}) = 60$$\n\n**Step 4: Solve for the total number of borrowed books**\nRearranging the equation to solve for the total borrowed ($B_{total}$):\n$$170 - 60 = B_{lunch} + B_{evening}$$\n$$110 = B_{lunch} + B_{evening}$$\n\nSo, the total number of books borrowed by the evening is 110.\n\n**Step 5: Solve for the number of books borrowed by lunchtime**\nWe know that $B_{total} = B_{lunch} + B_{evening}$.\nWe also know that $B_{evening} = 30$ (since 30 books were borrowed by evening).\n\nSubstitute the known values into the total equation:\n$$B_{lunch} + 30 = 110$$\n\nSubtract 30 from both sides:\n$$B_{lunch} = 110 - 30$$\n$$B_{lunch} = 80$$\n\n**Verification:**\n1.  Start with 100.\n2.  Add 40 (lunch): 140. Borrow 80. Remaining: $140 - 80 = 60$.\n3.  Add 30 (evening): 90. Borrow 80 more (total 110). Remaining: $90 - 110 = -20$.\n*Wait, let me re-read the problem carefully.*\n\n\"By evening, 30 more books had been borrowed.\"\nThis implies the total borrowed by evening is 30.\nLet's re-calculate.\n\n*   Start: 100\n*   Add 40: 140.\n*   Borrow $x$ by lunch. Remaining: $140 - x$.\n*   Add 30: $140 - x + 30 = 170 - x$.\n*   Borrow $y$ by evening. Remaining: $170 - x - y$.\n*   Given Remaining = 60.\n*   $170 - x - y = 60 \\Rightarrow x + y = 110$.\n*   We are told \"By evening, 30 more books had been borrowed.\" This means $y = 30$.\n*   Therefore, $x + 30 = 110 \\Rightarrow x = 80$.\n\nLet's re-verify the \"remaining\" logic.\nIf $x=80$ and $y=30$:\n1.  Start: 100.\n2.  Add 40 -> 140.\n3.  Borrow 80 -> 60 remaining.\n4.  Add 30 -> 90.\n5.  Borrow 30 -> 60 remaining.\nThe math holds up perfectly. The phrase \"By evening, 30 more books had been borrowed\" refers to the cumulative total of borrowing events up to that point, or specifically the event happening at evening. Given the context of \"30 more books\", it usually implies the count of books borrowed in that specific period is 30.\n\nCalculation:\nTotal books available to be borrowed by evening = (Initial) + (Added) - (Final Remaining)\nTotal borrowed = $100 + 40 - 60 = 80$.\nSince 30 were borrowed by evening, the remaining 80 must have been borrowed by lunch.\n\n$$100 + 40 - 60 = 80$$\n\n#### 80",
+ "generated_ids_sha256": "0089d1299a0b60e9f8af43dd92424f6cba3647780a2bc7d0981327374b5ebc13",
+ "arm": "new-matched-a",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "eval",
+ "checkpoint_sha256": "8ee79f6a95baba178117876a32f1fe2f89f78d406845c02273682261d4a57fac",
+ "design_sha256": "d711da482d84d5d22d22ebab559e03933d7a41d99c329cea80037ce27bd0ecee"
+}

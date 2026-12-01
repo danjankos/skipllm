@@ -1,0 +1,23 @@
+{
+ "id": 1119,
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 414,
+ "eos": true,
+ "text": "To find the total time Jill spent talking to her boyfriend that week, we need to calculate the time spent on each day of the week and then sum them up.\n\n**Step 1: Determine the time spent on each day.**\nThe problem states that the time spent doubles each day starting from the first day.\n*   **Day 1:** 5 minutes\n*   **Day 2:** $5 \\times 2 = 10$ minutes\n*   **Day 3:** $10 \\times 2 = 20$ minutes\n*   **Day 4:** $20 \\times 2 = 40$ minutes\n*   **Day 5:** $40 \\times 2 = 80$ minutes\n\nThe parents take the phone away after the 5th day, so we do not include Day 6 or beyond.\n\n**Step 2: Calculate the total time.**\nAdd the minutes from all 5 days:\n$$5 + 10 + 20 + 40 + 80$$\n\nLet's group them for easier addition:\n$$5 + 10 = 15$$\n$$15 + 20 = 35$$\n$$35 + 40 = 75$$\n$$75 + 80 = 155$$\n\nAlternatively, using the formula for a geometric series where the first term $a = 5$ and the common ratio $r = 2$ for $n = 5$ terms:\n$$S_n = a \\frac{r^n - 1}{r - 1}$$\n$$S_5 = 5 \\frac{2^5 - 1}{2 - 1} = 5 \\frac{32 - 1}{1} = 5 \\times 31 = 155$$\n\nJill spent a total of 155 minutes.\n\n155",
+ "generated_ids_sha256": "456fc7a09cbc619df3506b2095809af59491737475d2b1a33e985728cb97baf4",
+ "student_margin": 0.375,
+ "site": "local",
+ "arm": "arithmetic",
+ "depth": 24,
+ "checked_common_prefix": 318,
+ "forced_steps": 1,
+ "changed_greedy_steps": 1,
+ "point": {
+  "at": 318,
+  "warm": 28,
+  "teacher": 283,
+  "teacher_margin": 0.25
+ },
+ "design_sha256": "d711da482d84d5d22d22ebab559e03933d7a41d99c329cea80037ce27bd0ecee",
+ "checkpoint_sha256": "67eb7fcc6fcbf4d39246c744ee80755c66be91fdf3e2163a94d492fd98e45e14"
+}

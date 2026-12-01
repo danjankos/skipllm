@@ -1,0 +1,22 @@
+{
+ "id": 6616,
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 585,
+ "eos": true,
+ "text": "To find the number of students in section Diligence before the transfer, let's break down the information given:\n\n1.  **Initial State**:\n    *   Let $D$ be the number of students in Diligence.\n    *   Let $I$ be the number of students in Industry.\n    *   We are given that the total number of students is 50. So, $D + I = 50$.\n\n2.  **The Transfer**:\n    *   2 students move from Industry to Diligence.\n    *   Let $D_{new}$ be the number of students in Diligence after the transfer.\n    *   Let $I_{new}$ be the number of students in Industry after the transfer.\n\n3.  **Final State**:\n    *   The problem states that after the transfer, the number of students in both sections is equal.\n    *   So, $D_{new} = I_{new}$.\n    *   We also know the total number of students remains 50 (since students are just moving between sections).\n    *   Therefore, $D_{new} + I_{new} = 50$.\n    *   Since $D_{new} = I_{new}$, it follows that $2 \\times D_{new} = 50$, which means $D_{new} = 25$.\n\n4.  **Relating Before and After**:\n    *   We know $D_{new} = D + 2$ (since 2 students moved *to* Diligence).\n    *   We know $I_{new} = I - 2$.\n    *   From the final state calculation, we found $D_{new} = 25$.\n\n5.  **Solving for $D$**:\n    *   Substitute the expression for $D_{new}$ into the equation:\n        $$D + 2 = 25$$\n    *   Subtract 2 from both sides:\n        $$D = 23$$\n\n**Verification**:\n*   Before transfer: Diligence has 23, Industry has $50 - 23 = 27$.\n*   Transfer 2 students from Industry to Diligence.\n*   New Diligence count: $23 + 2 = 25$.\n*   New Industry count: $27 - 2 = 25$.\n*   Are they equal? Yes (25 = 25).\n*   Is the total 50? Yes ($25 + 25 = 50$).\n\nThe number of students in section Diligence before the transfer was 23.\n\n23",
+ "generated_ids_sha256": "6e226fe0de16c36922a771ba321b310961d34befaefcdbead0188eb54b69d27b",
+ "arm": "W8",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "local",
+ "panel": "math",
+ "checkpoint_sha256": null,
+ "design_sha256": "31cdfe4f7d39821c60408e806a1f36c723e9e19920bf2cb5ec5d2d5dce35216e"
+}

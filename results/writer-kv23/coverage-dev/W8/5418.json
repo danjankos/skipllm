@@ -1,0 +1,19 @@
+{
+ "id": 5418,
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 628,
+ "eos": true,
+ "text": "To solve this problem, we need to work backwards from the current number of zombies to find the specific day when the population was less than 50.\n\n**1. Define the Variables and Formula**\n*   Let $N$ be the number of zombies on a given day.\n*   Let $D$ be the number of days ago from today.\n*   The problem states that the number of zombies doubles every day. This means if we look $D$ days ago, the population was half of what it is now.\n*   Formula: $N_{current} = N_{past} \\times 2^D$\n*   Rearranging to find the past population: $N_{past} = \\frac{N_{current}}{2^D}$\n\n**2. Set Up the Inequality**\nWe are looking for the number of days ago ($D$) such that the population in the past was less than 50.\n$$ \\frac{480}{2^D} < 50 $$\n\n**3. Solve for $D$**\nFirst, let's simplify the inequality by dividing both sides by 50:\n$$ \\frac{480}{50 \\times 2^D} < 1 $$\n$$ \\frac{480}{50} < 2^D $$\n$$ 9.6 < 2^D $$\n\nNow, we need to find the smallest integer $D$ such that $2^D$ is greater than 9.6. Let's test powers of 2:\n*   If $D = 1$, $2^1 = 2$ (Too small)\n*   If $D = 2$, $2^2 = 4$ (Too small)\n*   If $D = 3$, $2^3 = 8$ (Too small)\n*   If $D = 4$, $2^4 = 16$ (Greater than 9.6)\n\nSo, the minimum number of days ago is 4.\n\n**4. Verification**\nLet's calculate the actual number of zombies 4 days ago to be sure.\n*   Current zombies: 480\n*   Day 1 ago: $480 / 2 = 240$\n*   Day 2 ago: $240 / 2 = 120$\n*   Day 3 ago: $120 / 2 = 60$\n*   Day 4 ago: $60 / 2 = 30$\n\nOn Day 4 ago, there were 30 zombies. Since $30 < 50$, this is the first time the condition was met.\nOn Day 3 ago, there were 60 zombies, which is not less than 50.\n\nTherefore, the number of days ago is 4.\n\n4\n\n#### 4",
+ "generated_ids_sha256": "5714d676911e9a05db5490c272825acf27a7bfa613ebd9c2f752c272f32cd3cc",
+ "arm": "W8",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond"
+}

@@ -1,0 +1,23 @@
+{
+ "id": "transfer-4-1-sold",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 422,
+ "eos": true,
+ "text": "To find the number of tickets sold in the later sale, we need to determine the total number of tickets available and subtract the number of tickets that were not sold (i.e., the tickets for the group that stayed home).\n\n**Step 1: Calculate the total number of tickets purchased.**\nThe company bought tickets for 3 visiting groups.\n- Each group has 2 families.\n- Each family has 2 people.\n- Total people per group = $2 \\text{ families} \\times 2 \\text{ people/family} = 4 \\text{ people}$.\n- Since there are 3 groups, the total number of people is $3 \\times 4 = 12$ people.\n- The company bought 1 ticket per person, so the total tickets purchased = 12.\n\n**Step 2: Calculate the number of tickets sold in the later sale.**\nThe company resells every ticket for a group at $4 apiece.\n- We are told that **one group stays home**.\n- This implies that the other two groups were sold to.\n- The number of groups sold = Total groups - Groups staying home = $3 - 1 = 2$ groups.\n- The price per ticket is $4.\n- Total tickets sold = Number of groups sold $\\times$ Price per ticket\n- Total tickets sold = $2 \\times 4 = 8$.\n\n**Alternative Calculation Method (Verification):**\n1.  **Total tickets bought**: 12.\n2.  **Tickets for the group that stayed home**: Since the group stayed home, they did not buy tickets for resale. So, 0 tickets were sold for this group.\n3.  **Tickets for the sold groups**: The remaining groups are $3 - 1 = 2$.\n4.  **Tickets sold**: $2 \\text{ groups} \\times 4 \\text{ tickets/group} = 8$.\n\nBoth methods yield the same result.\n\n#### 8",
+ "generated_ids_sha256": "cfbd379dbf9c8c5cb4ca8e5317dd5a58130ca23b5795d8675dfb1e70fbe7586b",
+ "arm": "new-repair-a",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "local",
+ "design_sha256": "8f2cf21c9aeafd167d5ca7566053871b81c9bb873b823e51c6b82ef52f7843b7",
+ "checkpoint_sha256": "237fb18d6fdf3ca8623595cbc24b519f015a8e8458966be5dcab16b34f822e0a",
+ "question": "A theater company buys $15 tickets for 3 visiting groups. Each group contains 2 families of 2 people each, with one ticket per person. One group stays home. The company resells every ticket for that group at $4 apiece. How many tickets were sold in the later sale?",
+ "predicted_counts": null
+}

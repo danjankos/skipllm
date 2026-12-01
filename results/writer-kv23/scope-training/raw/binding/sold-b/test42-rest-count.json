@@ -1,0 +1,22 @@
+{
+ "id": "test42-rest-count",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 537,
+ "eos": true,
+ "text": "To find the number of radios that went to the resale buyer, we need to determine the total number of radios in the order, subtract the number of radios in the highlighted branch, and then apply the resale price to the remaining quantity.\n\n**Step 1: Calculate the total number of radios in the order.**\nThe dealer bought radios for 8 branches.\nEach branch was assigned 5 parcels.\nEach parcel contained 7 radios.\n\nTotal radios = (Number of branches) $\\times$ (Parcels per branch) $\\times$ (Radios per parcel)\n$$ \\text{Total radios} = 8 \\times 5 \\times 7 $$\n$$ \\text{Total radios} = 40 \\times 7 = 280 $$\n\n**Step 2: Calculate the number of radios in the highlighted branch.**\nThe problem states that one branch was highlighted.\nHighlighted radios = 1 branch $\\times$ 5 parcels/branch $\\times$ 7 radios/parcel\n$$ \\text{Highlighted radios} = 1 \\times 5 \\times 7 = 35 $$\n\n**Step 3: Calculate the number of radios in the resale order.**\nThe sale excluded the highlighted branch's allocation.\nResale radios = Total radios - Highlighted radios\n$$ \\text{Resale radios} = 280 - 35 = 245 $$\n\n**Step 4: Calculate the total resale price.**\nThe resale price was $2 per item.\nTotal resale price = $245 \\times 2 = \\$490$.\n\n**Step 5: Calculate the number of radios sold at the resale price.**\nThe dealer paid $5 for every radio in the entire order.\nTotal cost = $280 \\times 5 = \\$1400$.\n\nThe resale buyer paid $2 per item.\nNumber of resale items = Total cost / Resale price per item\n$$ \\text{Number of resale items} = \\frac{1400}{2} = 700 $$\n\nAlternatively, we can calculate the number of resale items directly from the count of radios:\nNumber of resale items = (Total radios) - (Highlighted radios)\n$$ \\text{Number of resale items} = 280 - 35 = 245 $$\n\nThe question asks \"How many radios went to the resale buyer?\". This refers to the quantity of items, not the total monetary value.\nQuantity = 245.\n\n#### 245",
+ "generated_ids_sha256": "c38d91dac73ed8dcda8c7b41215cb6af4431f1677a1e6190c817c191e60a71f6",
+ "arm": "sold-b",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "local",
+ "panel": "binding",
+ "checkpoint_sha256": "1e7af6baf604d92753e50be8177d4bafc2a5f26634e55816044ab9bb9ff7649e",
+ "design_sha256": "d59d9dbf20a9edee44d14cd0d069e9c69c1cd7d5a13f2370cc98cbd9c1e57fc6"
+}

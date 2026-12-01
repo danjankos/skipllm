@@ -1,0 +1,98 @@
+{
+ "calibration": "human",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "training": {
+  "gsm8k-train": {
+   "sequences": 384,
+   "positions": 59332,
+   "weighted": 59332,
+   "capped": 0
+  },
+  "c4": {
+   "sequences": 384,
+   "positions": 48768,
+   "weighted": 48768,
+   "capped": 0
+  }
+ },
+ "offline_seconds": 201.1975035551004,
+ "solve": {
+  "21": {
+   "lambda": 2145.4251681900023,
+   "solve_relative_residual": 2.1973348137831498e-15,
+   "fp64_fold_relative_error": 2.9059346189342054e-15
+  },
+  "22": {
+   "lambda": 1860.5124424743653,
+   "solve_relative_residual": 2.1527303289836684e-15,
+   "fp64_fold_relative_error": 2.3344851549488825e-15
+  },
+  "23": {
+   "lambda": 1571.8858924484252,
+   "solve_relative_residual": 2.109171026479974e-15,
+   "fp64_fold_relative_error": 1.3555518972678193e-15
+  }
+ },
+ "train_sha256": "4df2c8169993274bc9fd1f125afa218cb22912d09be732133f81bbd1af9e9b0a",
+ "dev_sha256": "bb670f316760b4b46e41b5b5845081e343d3e813e2e29440bbecf147f03d8f4c",
+ "checkpoint_sha256": "9503f09f84371cea102840107d645bdb75322f358b6785513482fdbf7ce8312c",
+ "fit_coefficients": 12582912,
+ "folded_weight_elements": 19005440,
+ "keys": [
+  "21_in_proj_qkv",
+  "21_in_proj_a",
+  "21_in_proj_b",
+  "22_in_proj_qkv",
+  "22_in_proj_a",
+  "22_in_proj_b",
+  "23_k_proj",
+  "23_v_proj"
+ ],
+ "validation_sequences": 48,
+ "relative_squared_error": {
+  "21": {
+   "base": 0.14814546437959966,
+   "folded": 0.08749939670145002
+  },
+  "22": {
+   "base": 0.24851172678198963,
+   "folded": 0.14219662999198512
+  },
+  "23": {
+   "base": 0.3766586924252582,
+   "folded": 0.17781300916480408
+  },
+  "21_in_proj_qkv": {
+   "base": 0.03398927689927486,
+   "folded": 0.01781671331252187
+  },
+  "21_in_proj_a": {
+   "base": 0.029702653278363626,
+   "folded": 0.012048624222875606
+  },
+  "21_in_proj_b": {
+   "base": 0.02919157153843942,
+   "folded": 0.01467707358002304
+  },
+  "22_in_proj_qkv": {
+   "base": 0.06892661625028834,
+   "folded": 0.034427306109162184
+  },
+  "22_in_proj_a": {
+   "base": 0.10755821345127287,
+   "folded": 0.02797464832134201
+  },
+  "22_in_proj_b": {
+   "base": 0.03258957415042167,
+   "folded": 0.01377030409884206
+  },
+  "23_k_proj": {
+   "base": 0.2594426161056754,
+   "folded": 0.06256335571456954
+  },
+  "23_v_proj": {
+   "base": 0.1382495556667037,
+   "folded": 0.014062705733623148
+  }
+ }
+}

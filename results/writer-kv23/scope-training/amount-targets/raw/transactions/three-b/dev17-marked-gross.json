@@ -1,0 +1,22 @@
+{
+ "id": "dev17-marked-gross",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 778,
+ "eos": true,
+ "text": "To find the original purchase invoice amount, we need to determine the total number of items sold and the total revenue generated, then work backward to find the cost per item.\n\n**Step 1: Calculate the total number of items sold.**\n*   **Crews:** 8\n*   **Pallets per crew:** 7\n*   **Tiles per pallet:** 6\n*   **Total items per crew:** $7 \\times 6 = 42$ tiles\n*   **Total items sold:** $8 \\text{ crews} \\times 42 \\text{ items/crew} = 336$ items.\n\n**Step 2: Calculate the total revenue.**\n*   **Items sold:** 336\n*   **Price per item:** $6\n*   **Total Revenue:** $336 \\times 6 = 2,016$ dollars.\n\n**Step 3: Determine the cost per item.**\nThe problem states that \"Everything with a star changed hands; the seller retained everything else.\"\n*   **Items with a star:** 3\n*   **Items without a star:** Total items - Items with a star = $336 - 3 = 333$.\n*   **Cost of items with a star:** Since they changed hands, the seller received the full value of these items. The problem states each item fetched $6. So, the seller received $3 \\times 6 = 18$ dollars for these items.\n*   **Cost of items without a star:** The seller kept these. The problem states \"Everything with a star changed hands; the seller retained everything else.\" This implies the seller paid for the items they kept. The cost of the items with a star is the same as the cost of the items without a star (since the invoice cost is uniform).\n*   **Total Cost of items with a star:** $3 \\times 9 = 27$ dollars.\n*   **Total Cost of items without a star:** $333 \\times 9 = 2,997$ dollars.\n*   **Total Cost of the invoice:** $27 + 2,997 = 3,024$ dollars.\n\n**Step 4: Verify the calculation.**\nLet's re-read carefully: \"Every item on the invoice cost $9.\"\nTotal Cost = (Cost of Star items) + (Cost of Non-Star items)\nTotal Cost = $(3 \\times 9) + (333 \\times 9)$\nTotal Cost = $9 \\times (3 + 333) = 9 \\times 336 = 3,024$.\n\nThe seller received the revenue from the items they sold (the star items).\nRevenue = $336 \\times 6 = 2,016$.\nThe seller's profit is Revenue - Cost = $2,016 - 3,024 = -1,008$.\nThis means the seller lost money on the transaction. The question asks for the \"dollar amount on the original purchase invoice,\" which is simply the total cost calculated in Step 3.\n\nCalculation check:\nTotal items = $8 \\times 7 \\times 6 = 336$.\nTotal Cost = $336 \\times 9 = 3,024$.\nTotal Revenue = $336 \\times 6 = 2,016$.\nThe question asks for the \"original purchase invoice,\" which is the total cost.\n\nFinal Answer: 3024\n\n3024",
+ "generated_ids_sha256": "5903eab3c5dfa9f97a12ecdee9ed892c70194ae4e5605b1e58c062552de2b987",
+ "arm": "three-b",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "transactions",
+ "checkpoint_sha256": "2f055997553ad5e1ec53c3093cc3bd915c54ea8f7c4c8219ef9982642d2a2d38",
+ "design_sha256": "54840514bb4a335c6874bfc9513a81a0399d195b23d4e89d0a031e3a02e8e46a"
+}

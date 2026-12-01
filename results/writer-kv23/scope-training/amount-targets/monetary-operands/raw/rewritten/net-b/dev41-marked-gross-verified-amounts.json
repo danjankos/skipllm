@@ -1,0 +1,22 @@
+{
+ "id": "dev41-marked-gross-verified-amounts",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 519,
+ "eos": true,
+ "text": "To find the total amount paid to purchase the whole original order, we need to determine the cost of the original 6 allocations and subtract the cost of the cancelled allocation.\n\n**Step 1: Calculate the cost of the original allocations.**\n*   **Number of crews:** 6\n*   **Pallets per allocation:** 4\n*   **Tiles per pallet:** 4\n*   **Total items per allocation:** $4 \\text{ pallets} \\times 4 \\text{ tiles/pallet} = 16 \\text{ tiles}$\n*   **Total items in the order:** $6 \\text{ crews} \\times 16 \\text{ items/crew} = 96 \\text{ items}$\n*   **Purchase price per item:** $13\n*   **Total cost of original order:** $96 \\text{ items} \\times \\$13/\\text{item} = \\$1,248$\n\n*Verification with the ledger:* The ledger states the entire inventory purchase cost was $1248. This matches our calculation.\n\n**Step 2: Calculate the cost of the cancelled allocation.**\n*   **Items in the cancelled allocation:** The problem states \"Its goods alone went to a resale buyer,\" implying the entire allocation of 16 items was cancelled.\n*   **Purchase price per item:** $13\n*   **Cost of cancelled allocation:** $16 \\text{ items} \\times \\$13/\\text{item} = \\$208$\n\n**Step 3: Calculate the total amount paid for the whole original order.**\nThe question asks for the total amount paid to purchase the *whole original order*. This includes the cost of the cancelled allocation because the original order consisted of these 6 allocations.\n\n*   **Total Cost:** (Cost of original allocations) + (Cost of cancelled allocation)\n*   **Total Cost:** $\\$1,248 + \\$208 = \\$1,456$\n\nAlternatively, you can view it as the total cost of all 96 items:\n*   $96 \\text{ items} \\times \\$13/\\text{item} = \\$1,248$ (Original) + $16 \\text{ items} \\times \\$13/\\text{item} = \\$208$ (Cancelled) = $\\$1,456$.\n\n#### 1456",
+ "generated_ids_sha256": "88b598d13b3d1236b7732acbb09c38885689f02ba3babf4af3bdcc2b140fc8cd",
+ "arm": "net-b",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "rewritten",
+ "checkpoint_sha256": "db41645e2133b1ebe42a310aff72324832898790b9ed066b9a6c60a13c8cbe80",
+ "design_sha256": "0289b920f8c404347f12c15515fec52b3e573e3d2253592c94568b33018c09d8"
+}

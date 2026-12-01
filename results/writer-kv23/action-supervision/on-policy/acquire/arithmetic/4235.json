@@ -1,0 +1,23 @@
+{
+ "id": 4235,
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 533,
+ "eos": true,
+ "text": "To find the original population, we need to work backward from the final population after 4 years.\n\n**Step 1: Understand the population change pattern.**\n*   **Initial State (Year 0):** Let the original population be $P$.\n*   **Change in Year 1:** 400 people move out. The population becomes $P - 400$.\n*   **Subsequent Years (Year 2, 3, 4):** The population is halved every year. This means the population in Year $n$ (where $n \\ge 1$) is half of the population in Year $n-1$.\n    *   Year 1 Population: $P - 400$\n    *   Year 2 Population: $\\frac{P - 400}{2}$\n    *   Year 3 Population: $\\frac{\\frac{P - 400}{2}}{2} = \\frac{P - 400}{4}$\n    *   Year 4 Population: $\\frac{\\frac{P - 400}{4}}{2} = \\frac{P - 400}{8}$\n\n**Step 2: Set up the equation based on the final data.**\nThe problem states that after 4 years, the population is 60. Therefore:\n$$ \\frac{P - 400}{8} = 60 $$\n\n**Step 3: Solve for $P$.**\nMultiply both sides by 8:\n$$ P - 400 = 60 \\times 8 $$\n$$ P - 400 = 480 $$\n\nAdd 400 to both sides:\n$$ P = 480 + 400 $$\n$$ P = 880 $$\n\n**Verification:**\n1.  **Original Population:** 880\n2.  **After 1st year (400 leave):** $880 - 400 = 480$\n3.  **After 2nd year (halve):** $480 / 2 = 240$\n4.  **After 3rd year (halve):** $240 / 2 = 120$\n5.  **After 4th year (halve):** $120 / 2 = 60$\nThe calculation matches the given information.\n\n#### 880",
+ "generated_ids_sha256": "ccb77f129ed606c4378fb5757d5af54a92d6fa4579445cfd544b33909cda9ad1",
+ "student_margin": 0.375,
+ "site": "diamond",
+ "arm": "arithmetic",
+ "depth": 24,
+ "checked_common_prefix": 33,
+ "forced_steps": 1,
+ "changed_greedy_steps": 1,
+ "point": {
+  "at": 33,
+  "warm": 760,
+  "teacher": 9,
+  "teacher_margin": 0.25
+ },
+ "design_sha256": "e6366c1039fe046139b32a883bcbf6217ef4cc63d115a767af07a786322a46ce",
+ "checkpoint_sha256": "67eb7fcc6fcbf4d39246c744ee80755c66be91fdf3e2163a94d492fd98e45e14"
+}

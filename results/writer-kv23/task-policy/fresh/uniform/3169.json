@@ -1,0 +1,20 @@
+{
+ "id": 3169,
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 940,
+ "eos": true,
+ "text": "To find the total cost per year, we need to determine how many times John cuts his grass in a year and multiply that by the cost of a single cut.\n\n**Step 1: Calculate the growth rate in inches per year.**\nThe grass grows 0.5 inches per month.\n$$0.5 \\text{ inches/month} \\times 12 \\text{ months/year} = 6 \\text{ inches/year}$$\n\n**Step 2: Determine the number of cuts per year.**\nJohn cuts the grass when it reaches 4 inches.\n*   **First cut:** He cuts it at 2 inches.\n*   **Growth:** It grows 6 inches in one year.\n*   **Second cut:** Since it grows 6 inches, it will reach 4 inches again after 2 months.\n*   **Third cut:** It will reach 10 inches after 4 months, so he cuts it back down to 2 inches after 2 more months.\n\nIn total, the cycle of cutting (2 inches $\\to$ 4 inches $\\to$ 2 inches) repeats every 2 months.\n$$2 \\text{ months} \\times 12 \\text{ months/year} = 24 \\text{ months/year}$$\n$$24 \\text{ months} / 2 \\text{ months/cycle} = 12 \\text{ cuts per year}$$\n\n*Alternative calculation method:*\nThe grass grows 6 inches per year.\nThe total length of the grass is 4 inches.\nThe number of full cycles of growth (2 inches) is $4 / 2 = 2$ cycles.\nSince he cuts at the start of each cycle, he makes 2 cuts for the first 2 months, then 2 cuts for the next 2 months, and so on.\nTotal cuts = $2 \\text{ cycles} \\times 12 \\text{ months/cycle} = 24 \\text{ cuts}$.\n\nWait, let's re-verify the cycle logic.\nStart: 2 inches. Cut #1.\nEnd of Month 1: 2.5 inches.\nEnd of Month 2: 3 inches.\nEnd of Month 3: 3.5 inches.\nEnd of Month 4: 4 inches. Cut #2.\nEnd of Month 5: 4.5 inches.\nEnd of Month 6: 5 inches.\nEnd of Month 7: 5.5 inches.\nEnd of Month 8: 6 inches.\nEnd of Month 9: 6.5 inches.\nEnd of Month 10: 7 inches.\nEnd of Month 11: 7.5 inches.\nEnd of Month 12: 8 inches.\nEnd of Month 13: 8.5 inches.\nEnd of Month 14: 9 inches.\nEnd of Month 15: 9.5 inches.\nEnd of Month 16: 10 inches. Cut #3.\n\nThe pattern is:\n- Cut 1 at 2 inches.\n- Cut 2 at 4 inches.\n- Cut 3 at 6 inches.\n- Cut 4 at 8 inches.\n...\n- Cut $n$ at $2n$ inches.\n\nHe cuts when the grass is 4 inches, 8 inches, 12 inches, etc.\nThe sequence of cut heights is $4, 8, 12, 16, \\dots$\nThis is an arithmetic sequence where the first term $a_1 = 4$ and the common difference $d = 4$.\nThe formula for the $n$-th term is $a_n = 4 + (n-1)4 = 4n$.\nWe need to find $n$ such that $4n = 100$ (the total cost).\n$$4n = 100$$\n$$n = 25$$\n\nSo, he makes 25 cuts in total.\n\n**Step 3: Calculate the total cost.**\nTotal Cost = Number of cuts $\\times$ Cost per cut\n$$25 \\times \\$100 = \\$2,500$$\n\n**Final Answer:**\nJohn pays $2,500 per year.\n\n#### 2500",
+ "generated_ids_sha256": "e1d0446b3b66e57a1a3d8c9d5c46cc54e33f04ee3244fb6e84c3cea4ece957ed",
+ "arm": "uniform",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "checkpoint_sha256": "2b3be8e2f091312f5d95ce627afcde4846e9e63dfcfd73e8cebe263973367374"
+}

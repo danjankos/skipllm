@@ -1,0 +1,20 @@
+{
+ "id": 1828,
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 1473,
+ "eos": true,
+ "text": "To calculate the total amount Joseph will have in the fund after two years, we need to break down the problem into two parts: the initial principal and the monthly contributions.\n\n### Step 1: Calculate the Total Monthly Contribution\nJoseph deposits an additional $100 every month.\n*   Monthly deposit ($PMT$): $100\n*   Number of months ($n$): 2 years $\\times$ 12 months/year = 24 months\n\nTotal monthly deposits ($T$):\n$$T = 100 \\times 24 = 2,400$$\n\n### Step 2: Calculate the Future Value of the Initial Investment\nThe initial investment is $1,000. The problem states the fund promises a yearly interest rate of 10%. We will assume this is an annual interest rate compounded monthly, as is standard for investment problems unless simple interest is specified.\n\n*   Annual Interest Rate ($r$): 10% or 0.10\n*   Monthly Interest Rate ($i$): $0.10 / 12 \\approx 0.0083333$\n*   Number of periods ($n$): 24 months\n\nThe formula for the future value of a single lump sum compounded monthly is:\n$$FV = P(1 + i)^n$$\n\nWhere:\n*   $P = 1,000$\n*   $i = 0.10 / 12$\n*   $n = 24$\n\n$$FV_{initial} = 1000 \\times (1 + \\frac{0.10}{12})^{24}$$\n$$FV_{initial} = 1000 \\times (1.0083333)^{24}$$\n\nCalculating the exponent:\n$$(1.0083333)^{24} \\approx 1.230006$$\n\n$$FV_{initial} \\approx 1000 \\times 1.230006 = 1,230.006$$\n\nSo, the future value of the initial $1,000 is approximately **$1,230.01**.\n\n### Step 3: Calculate the Future Value of the Monthly Contributions\nThe monthly contributions of $100 form an arithmetic series where the first term is $100, the last term is $100, and there are 24 terms. We can calculate the future value of this series using the formula for the future value of an annuity (since the money is deposited at the end of each month, it compounds).\n\nThe formula for the future value of an ordinary annuity is:\n$$FV_{annuity} = PMT \\times \\frac{(1 + i)^n - 1}{i}$$\n\nWhere:\n*   $PMT = 100$\n*   $i = 0.10 / 12$\n*   $n = 24$\n\n$$FV_{annuity} = 100 \\times \\frac{(1 + \\frac{0.10}{12})^{24} - 1}{\\frac{0.10}{12}}$$\n\nUsing the value calculated in Step 2 ($(1 + i)^{24} \\approx 1.230006$):\n$$FV_{annuity} = 100 \\times \\frac{1.230006 - 1}{0.0083333}$$\n$$FV_{annuity} = 100 \\times \\frac{0.230006}{0.0083333}$$\n$$FV_{annuity} = 100 \\times 27.60018$$\n$$FV_{annuity} \\approx 2,760.02$$\n\nSo, the future value of the monthly deposits is approximately **$2,760.02**.\n\n### Step 4: Calculate the Total Amount\nAdd the future value of the initial investment and the future value of the monthly contributions.\n\n$$Total = FV_{initial} + FV_{annuity}$$\n$$Total = 1,230.01 + 2,760.02$$\n$$Total = 3,990.03$$\n\n*(Note: If we use more precise intermediate rounding, the result might slightly differ in the cent place, but standard financial rounding yields $3,990.03. Let's re-calculate with higher precision to ensure accuracy.)*\n\n**Re-calculation with higher precision:**\n$i = 0.10/12 = 0.0083333333...$\n$(1+i)^{24} = 1.23000603...$\n$FV_{initial} = 1000 \\times 1.23000603 = 1230.00603$\n$FV_{annuity} = 100 \\times \\frac{1.23000603 - 1}{0.0083333333} = 100 \\times 27.6001804 = 2760.01804$\n$Total = 1230.00603 + 2760.01804 = 3990.02407$\n\nRounding to the nearest cent:\n**$3,990.02**\n\nLet's double check the rounding logic.\n$1230.006...$ rounds to $1230.01$.\n$2760.018...$ rounds to $2760.02$.\nSum: $1230.01 + 2760.02 = 3990.03$.\n\nHowever, if we sum the unrounded values first:\n$1230.00603 + 2760.01804 = 3990.02407$.\nRounding $3990.02407$ to the nearest cent gives **$3,990.02**.\n\nThe difference arises from when we round. Standard practice is to keep precision until the final step.\nFinal Sum: $3,990.02$.\n\n#### 3990.02",
+ "generated_ids_sha256": "91f60176181d3e2936a38e17c11808ccf619fa1a4f75fb41c3d63014f74e85ee",
+ "arm": "near-matched",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "local",
+ "checkpoint_sha256": "7e6d6bc2cdd66a62f2525f15cf5fb0fba8b229fe277ddca0fbf10785b8d9f325"
+}

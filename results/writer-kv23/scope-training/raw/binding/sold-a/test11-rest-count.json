@@ -1,0 +1,22 @@
+{
+ "id": "test11-rest-count",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 465,
+ "eos": true,
+ "text": "To find the number of gears that went to the resale buyer, we need to determine the total number of gears ordered, subtract the gears kept by the highlighted workshop, and then calculate the remaining amount.\n\n**Step 1: Calculate the total number of gears ordered.**\nThe problem states that each of the 8 workshops was assigned 4 bins of 6 gears each.\n*   Gears per workshop = $4 \\text{ bins} \\times 6 \\text{ gears/bin} = 24 \\text{ gears}$.\n*   Total workshops = 8.\n*   Total gears ordered = $8 \\text{ workshops} \\times 24 \\text{ gears/workshop} = 192 \\text{ gears}$.\n\n**Step 2: Calculate the total cost of the gears.**\nThe dealer paid $14 for every gear in the entire order.\n*   Total cost = $192 \\text{ gears} \\times \\$14/\\text{gear} = \\$2,688$.\n\n**Step 3: Calculate the number of gears kept by the highlighted workshop.**\nThe highlighted workshop kept its stock. We need to determine how many gears this workshop received.\n*   The problem states \"Each workshop was assigned 4 bins of 6 gears each.\" This implies every workshop received the full allocation.\n*   Gears kept by highlighted workshop = 24 gears.\n\n**Step 4: Calculate the number of gears supplied to the resale buyer.**\nThe buyer received the gears from all workshops except the highlighted one.\n*   Number of resale gears = Total gears ordered - Gears kept by highlighted workshop.\n*   Number of resale gears = $192 - 24 = 168$.\n\n**Alternative Calculation Method (Verification):**\nWe can also calculate the number of gears per workshop and multiply by the number of workshops that supplied the buyer.\n*   Gears per workshop = 24.\n*   Workshops supplying buyer = $8 - 1 = 7$.\n*   Resale gears = $7 \\times 24 = 168$.\n\nBoth methods yield the same result.\n\n#### 168",
+ "generated_ids_sha256": "08db10de5cb2dc8fff9838e677e8ad3174d87f460e9145443562930520ae8cce",
+ "arm": "sold-a",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "local",
+ "panel": "binding",
+ "checkpoint_sha256": "aec8a7d7d4dd991bad2ad43614ab5c41362252aba5a8b091c9d7b24cd2e07813",
+ "design_sha256": "d59d9dbf20a9edee44d14cd0d069e9c69c1cd7d5a13f2370cc98cbd9c1e57fc6"
+}

@@ -1,0 +1,22 @@
+{
+ "id": "dev23-marked-net",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 651,
+ "eos": true,
+ "text": "To find the total cost of the order after subtracting the resale revenue, we need to determine the total number of towels ordered, the total cost of the towels, and the total revenue from the resale.\n\n**Step 1: Calculate the total number of towels ordered.**\nThe order set aside 7 cartons for each of the 7 hotels.\n$$ \\text{Total Cartons} = 7 \\text{ hotels} \\times 7 \\text{ cartons/hotel} = 49 \\text{ cartons} $$\nEach carton contains 6 towels.\n$$ \\text{Total Towels} = 49 \\text{ cartons} \\times 6 \\text{ towels/carton} = 294 \\text{ towels} $$\n\n**Step 2: Calculate the total cost of the towels.**\nEvery item on the invoice cost $10.\n$$ \\text{Total Cost} = 294 \\text{ towels} \\times \\$10/\\text{towel} = \\$2,940 $$\n\n**Step 3: Calculate the total resale revenue.**\nThe problem states that \"All the remaining stock was resold.\"\nFirst, we determine how many items were resold.\nThe delivery list had 3 allocations with a star. These are the items that were *not* resold (they stayed in storage).\n$$ \\text{Unsold Items} = 3 \\text{ allocations} $$\nSince there were 7 allocations per hotel, the number of unsold items per hotel is 3.\n$$ \\text{Unsold Items Total} = 7 \\text{ hotels} \\times 3 \\text{ items/lot} = 21 \\text{ items} $$\nThe number of items resold is the total minus the unsold items:\n$$ \\text{Resold Items} = 294 - 21 = 273 \\text{ items} $$\nAlternatively, we can calculate the resold items directly:\n$$ \\text{Resold Items} = 7 \\text{ hotels} \\times (7 \\text{ cartons/hotel} \\times 6 \\text{ towels/carton} - 3 \\text{ unsold items/hotel}) $$\n$$ \\text{Resold Items} = 7 \\times (42 - 3) = 7 \\times 39 = 273 \\text{ items} $$\n\nEach resold item fetched $5.\n$$ \\text{Total Resale Revenue} = 273 \\text{ items} \\times \\$5/\\text{item} = \\$1,365 $$\n\n**Step 4: Calculate the final net cost.**\nSubtract the resale revenue from the total cost.\n$$ \\text{Net Cost} = \\text{Total Cost} - \\text{Total Resale Revenue} $$\n$$ \\text{Net Cost} = \\$2,940 - \\$1,365 = \\$1,575 $$\n\n#### 1575",
+ "generated_ids_sha256": "96dea912df3e4d2d28a3a6a3aa07fbb8542bddc7cd15abfbd06aed03d9677d06",
+ "arm": "verified",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "local",
+ "panel": "transactions",
+ "checkpoint_sha256": "67eb7fcc6fcbf4d39246c744ee80755c66be91fdf3e2163a94d492fd98e45e14",
+ "design_sha256": "54840514bb4a335c6874bfc9513a81a0399d195b23d4e89d0a031e3a02e8e46a"
+}

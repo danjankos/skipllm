@@ -1,0 +1,22 @@
+{
+ "id": "test41-rest-count",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 611,
+ "eos": true,
+ "text": "To find the number of gears that went to the resale buyer, we need to determine the total number of gears in the original order and subtract the number of gears excluded by the highlighted workshop.\n\n**Step 1: Calculate the total number of gears in the original order.**\nThe problem states that each of the 4 workshops was assigned 7 bins of 5 gears each.\n*   Gears per workshop = $7 \\text{ bins} \\times 5 \\text{ gears/bin} = 35 \\text{ gears}$.\n*   Total workshops = 4.\n*   Total gears in the order = $35 \\text{ gears/workshop} \\times 4 \\text{ workshops} = 140 \\text{ gears}$.\n\n**Step 2: Calculate the number of gears excluded.**\nThe problem states that one workshop was highlighted, and its allocation was excluded from the sale.\n*   Gears excluded = 35 gears (as calculated in Step 1).\n\n**Step 3: Calculate the number of gears for the resale buyer.**\nThe resale buyer received everything except the highlighted workshop.\n*   Resale gears = Total gears - Excluded gears\n*   Resale gears = $140 - 35 = 105$.\n\nAlternatively, you can calculate the number of gears per workshop for the resale buyer:\n*   Gears per workshop (resale) = $35 - 35 = 0$.\n*   Total resale gears = $0 \\times 4 = 0$.\n*   *Correction*: The question asks \"How many gears went to the resale buyer?\" based on the text \"The sale excluded the highlighted workshop's allocation and included everything else.\" This implies the *entire* order minus the specific workshop's share.\n    *   Total gears = 140.\n    *   Excluded = 35.\n    *   Remaining = 105.\n\nLet's re-read carefully: \"The sale excluded the highlighted workshop's allocation and included everything else.\"\nThis means the buyer gets the gears from the other 3 workshops.\n*   Gears in Workshop 1 (excluded) = 35\n*   Gears in Workshop 2 = 35\n*   Gears in Workshop 3 = 35\n*   Gears in Workshop 4 (included) = 35\n*   Total = 140.\n*   Resale amount = $140 - 35 = 105$.\n\nCalculation:\nTotal gears = $4 \\times 7 \\times 5 = 140$\nExcluded gears = $1 \\times 7 \\times 5 = 35$\nResale gears = $140 - 35 = 105$\n\n#### 105",
+ "generated_ids_sha256": "663731154bcfcab9d3eb82f78449c03d414466caebd56a3e3ed628b5aff7d62d",
+ "arm": "verified",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "binding",
+ "checkpoint_sha256": "67eb7fcc6fcbf4d39246c744ee80755c66be91fdf3e2163a94d492fd98e45e14",
+ "design_sha256": "d59d9dbf20a9edee44d14cd0d069e9c69c1cd7d5a13f2370cc98cbd9c1e57fc6"
+}

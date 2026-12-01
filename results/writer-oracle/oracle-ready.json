@@ -1,0 +1,312 @@
+{
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "checks": [
+  {
+   "mode": "exact",
+   "step": 0,
+   "teacher_replay_exact": true,
+   "student_logits_exact": true
+  },
+  {
+   "mode": "exact",
+   "step": 1,
+   "teacher_replay_exact": true,
+   "student_logits_exact": true
+  },
+  {
+   "mode": "exact",
+   "step": 2,
+   "teacher_replay_exact": true,
+   "student_logits_exact": true
+  },
+  {
+   "mode": "exact",
+   "step": 3,
+   "teacher_replay_exact": true,
+   "student_logits_exact": true
+  },
+  {
+   "mode": "both",
+   "step": 0,
+   "teacher_replay_exact": true,
+   "student_logits_exact": false
+  },
+  {
+   "mode": "both",
+   "step": 1,
+   "teacher_replay_exact": true,
+   "student_logits_exact": false
+  },
+  {
+   "mode": "both",
+   "step": 2,
+   "teacher_replay_exact": true,
+   "student_logits_exact": false
+  },
+  {
+   "mode": "both",
+   "step": 3,
+   "teacher_replay_exact": true,
+   "student_logits_exact": false
+  },
+  {
+   "mode": "gdn",
+   "step": 0,
+   "teacher_replay_exact": true,
+   "student_logits_exact": false
+  },
+  {
+   "mode": "gdn",
+   "step": 1,
+   "teacher_replay_exact": true,
+   "student_logits_exact": false
+  },
+  {
+   "mode": "gdn",
+   "step": 2,
+   "teacher_replay_exact": true,
+   "student_logits_exact": false
+  },
+  {
+   "mode": "gdn",
+   "step": 3,
+   "teacher_replay_exact": true,
+   "student_logits_exact": false
+  },
+  {
+   "mode": "kv",
+   "step": 0,
+   "teacher_replay_exact": true,
+   "student_logits_exact": false
+  },
+  {
+   "mode": "kv",
+   "step": 1,
+   "teacher_replay_exact": true,
+   "student_logits_exact": false
+  },
+  {
+   "mode": "kv",
+   "step": 2,
+   "teacher_replay_exact": true,
+   "student_logits_exact": false
+  },
+  {
+   "mode": "kv",
+   "step": 3,
+   "teacher_replay_exact": true,
+   "student_logits_exact": false
+  }
+ ],
+ "restoration": {
+  "W2": {
+   "schedule": [
+    [
+     20,
+     false
+    ],
+    [
+     24,
+     false
+    ],
+    [
+     23,
+     true
+    ],
+    [
+     24,
+     false
+    ]
+   ],
+   "all_cache_fields_bitwise_equal": true,
+   "restored_full_logits_bitwise_equal": true
+  },
+  "W3": {
+   "schedule": [
+    [
+     22,
+     false
+    ],
+    [
+     24,
+     false
+    ],
+    [
+     23,
+     true
+    ],
+    [
+     24,
+     false
+    ]
+   ],
+   "all_cache_fields_bitwise_equal": true,
+   "restored_full_logits_bitwise_equal": true
+  },
+  "W7": {
+   "schedule": [
+    [
+     20,
+     false
+    ],
+    [
+     24,
+     false
+    ],
+    [
+     23,
+     true
+    ],
+    [
+     24,
+     false
+    ]
+   ],
+   "all_cache_fields_bitwise_equal": true,
+   "restored_full_logits_bitwise_equal": true
+  },
+  "W8": {
+   "schedule": [
+    [
+     20,
+     false
+    ],
+    [
+     24,
+     false
+    ],
+    [
+     23,
+     true
+    ],
+    [
+     24,
+     false
+    ]
+   ],
+   "all_cache_fields_bitwise_equal": true,
+   "restored_full_logits_bitwise_equal": true
+  },
+  "W9": {
+   "schedule": [
+    [
+     20,
+     false
+    ],
+    [
+     24,
+     false
+    ],
+    [
+     23,
+     true
+    ],
+    [
+     24,
+     false
+    ]
+   ],
+   "all_cache_fields_bitwise_equal": true,
+   "restored_full_logits_bitwise_equal": true
+  },
+  "W10": {
+   "schedule": [
+    [
+     20,
+     false
+    ],
+    [
+     24,
+     false
+    ],
+    [
+     23,
+     true
+    ],
+    [
+     24,
+     false
+    ]
+   ],
+   "all_cache_fields_bitwise_equal": true,
+   "restored_full_logits_bitwise_equal": true
+  },
+  "W11": {
+   "schedule": [
+    [
+     19,
+     false
+    ],
+    [
+     24,
+     false
+    ],
+    [
+     23,
+     true
+    ],
+    [
+     24,
+     false
+    ]
+   ],
+   "all_cache_fields_bitwise_equal": true,
+   "restored_full_logits_bitwise_equal": true
+  },
+  "W12": {
+   "schedule": [
+    [
+     18,
+     false
+    ],
+    [
+     24,
+     false
+    ],
+    [
+     23,
+     true
+    ],
+    [
+     24,
+     false
+    ]
+   ],
+   "all_cache_fields_bitwise_equal": true,
+   "restored_full_logits_bitwise_equal": true
+  }
+ },
+ "native_prefix_identity": [
+  {
+   "depth": 20,
+   "input_length": 32,
+   "exact": true
+  },
+  {
+   "depth": 20,
+   "input_length": 1,
+   "exact": true
+  },
+  {
+   "depth": 20,
+   "input_length": 1,
+   "exact": true
+  },
+  {
+   "depth": 22,
+   "input_length": 32,
+   "exact": true
+  },
+  {
+   "depth": 22,
+   "input_length": 1,
+   "exact": true
+  },
+  {
+   "depth": 22,
+   "input_length": 1,
+   "exact": true
+  }
+ ],
+ "forced_off_teacher_greedy": true
+}

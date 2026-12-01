@@ -1,0 +1,22 @@
+{
+ "id": "dev16-other-proceeds-verified-amounts",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 795,
+ "eos": true,
+ "text": "To find out how many dollars the seller received from the resale, we need to determine the total number of items sold and multiply that by the resale price per item.\n\n**Step 1: Calculate the total number of items purchased.**\n*   Number of clubs: 7\n*   Cases per club: 3\n*   Medals per case: 6\n*   Total items = $7 \\text{ clubs} \\times 3 \\text{ cases/club} \\times 6 \\text{ medals/case}$\n*   Total items = $7 \\times 18 = 126$ items\n\n**Step 2: Calculate the total number of items kept for resale.**\n*   The problem states that \"One allocation was kept, with all other goods sent to resale.\"\n*   Total allocations = 7\n*   Allocations kept = 1\n*   Total items sold = $126 - 1 = 125$ items\n\n**Step 3: Calculate the total revenue from the resale.**\n*   Resale price per item: $2\n*   Total items sold: 125\n*   Total resale revenue = $125 \\times 2 = 250$ dollars\n\n**Step 4: Verify with the ledger information (Optional but good for checking).**\n*   Total purchase cost: $630\n*   Purchase price per item: $5\n*   Total items purchased: $630 / 5 = 126$ items (Matches our calculation).\n*   The ledger states the resale brought in $216.\n*   Let's check the math: $125 \\times 2 = 250$.\n*   Wait, let's re-read the ledger statement carefully. \"The resale brought in $216\".\n*   If the resale brought in $216, and the price is $2/item, then the number of items sold would be $216 / 2 = 108$ items.\n*   Let's re-evaluate the \"allocation kept\" logic.\n    *   Total items = 126.\n    *   If 1 allocation was kept, 6 allocations were sold.\n    *   Items sold = $6 \\times 18 = 108$.\n    *   Revenue = $108 \\times 2 = 216$.\n    *   This matches the ledger record exactly.\n*   The question asks: \"How many dollars did the seller receive from this resale?\"\n*   Based on the ledger record ($216) and the calculation derived from the number of items sold (108), the amount received is indeed $216.\n\n**Calculation Summary:**\n1.  **Total Items**: $7 \\times 3 \\times 6 = 126$\n2.  **Items Sold**: $126 - 1 = 125$ (if 1 kept) OR $126 - 6 = 120$ (if 6 kept).\n    *   Let's re-read: \"One allocation was kept\". This implies 1 allocation remained unsold.\n    *   Therefore, $7 - 1 = 6$ allocations were sold.\n    *   Items sold = $6 \\times 18 = 108$.\n3.  **Resale Revenue**: $108 \\text{ items} \\times \\$2/\\text{item} = \\$216$.\n4.  This matches the ledger record provided in the problem statement ($216).\n\nThe seller received $216 from the resale.\n\n216",
+ "generated_ids_sha256": "7d2802b4a79cca89d484173c4f069554ae404532f0f8f22043fd5d26d704138b",
+ "arm": "net-a",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "rewritten",
+ "checkpoint_sha256": "e4989f5de6d996744855f26c7711615940e26713ceae6b524177f37c11f3b88c",
+ "design_sha256": "0289b920f8c404347f12c15515fec52b3e573e3d2253592c94568b33018c09d8"
+}

@@ -1,0 +1,134 @@
+{
+  "format": "worked solution, last number after final #### or in response, EOS required",
+  "instruction": "Show your calculation briefly. End with #### followed by the final number.",
+  "max_new_tokens": 1024,
+  "questions": 8,
+  "prefill": "path",
+  "correct": {
+    "fixed": 2
+  },
+  "records": [
+    {
+      "id": "1054",
+      "gold": "2400",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1.  **Calculate the area of one tile:**\n    Since the tiles are square with a side length of 1ft, the area of one tile is 1 ft * 1 ft = 1 SqFt.\n\n2.  **Calculate the number of tiles needed:**\n    The total area of the floor is 200 SqFt.\n    Number of tiles needed = Total area / Area per tile\n    Number of tiles needed = 200 SqFt / 1 SqFt/tile = 200 tiles\n\n3.  **Calculate the total cost:**\n    The cost per tile is $12.\n    Total cost = Number of tiles needed * Cost per tile\n    Total cost = 200 tiles * $12/tile = $2400\n\n####2400",
+          "steps": 182,
+          "short_steps": 182,
+          "eos": true,
+          "parsed": "2400",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "86",
+      "gold": "22",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **First time the alarm went off:** 4 times\n2. **Second time the alarm went off:** 3 times * 4 = 12 times\n3. **Third time the alarm went off:** 12 / 2 = 6 times\n\n**Total times the alarm rang:** 4 + 12 + 6 = 20 times\n\n####20",
+          "steps": 89,
+          "short_steps": 89,
+          "eos": true,
+          "parsed": "20",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "1233",
+      "gold": "81",
+      "modes": {
+        "fixed": {
+          "text": "Here is the step-by-step calculation:\n\n1. **Calculate the number of apples Walter ate:**\n   Walter ate 2/5 of the 60 apples.\n   Apples eaten = $\\frac{2}{5} \\times 60 = 2 \\times 40 = 80$\n   Wait, this calculation is incorrect because 80 is more than the total number of apples. Let's re-calculate:\n   Apples eaten = $\\frac{2}{5} \\times 60 = \\frac{120}{5} = 24$ apples.\n\n2. **Calculate the number of apples remaining after eating:**\n   Remaining after eating = Total apples - Apples eaten\n   Remaining after eating = $60 - 24 = 36$ apples.\n\n3. **Calculate the number of apples given to his sister:**\n   He gave his sister 25% of the remaining number (36).\n   Apples given to sister = $25\\% \\times 36 = \\frac{25}{100} \\times 36 = \\frac{1}{4} \\times 36 = 9$ apples.\n\n4. **Calculate the number of apples remaining after giving some to his sister:**\n   Remaining after giving to sister = Remaining after eating - Apples given to sister\n   Remaining after giving to sister = $36 - 9 = 27$ apples.\n\n5. **Calculate the total money received from selling the remaining apples:**\n   He sold the remaining 27 apples at $3 each.\n   Total money received = $27 \\times 3 = 79$\n\n####79",
+          "steps": 366,
+          "short_steps": 366,
+          "eos": true,
+          "parsed": "79",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "156",
+      "gold": "1400",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Calculate the bananas needed for the monkeys in 2 months:**\n   200 bananas/month * 2 months = 400 bananas\n\n2. **Calculate the bananas needed for the gorillas in 2 months:**\n   400 bananas/month * 2 months = 800 bananas\n\n3. **Calculate the bananas needed for the baboons in 2 months:**\n   100 bananas/month * 2 months = 200 bananas\n\n4. **Calculate the total bananas needed:**\n   400 bananas + 800 bananas + 200 bananas = 1200 bananas\n\n####1200",
+          "steps": 150,
+          "short_steps": 150,
+          "eos": true,
+          "parsed": "1200",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "460",
+      "gold": "84",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Calculate the weekly earnings from aluminum cans:**\n   Three cans * 2 cents/can = 6 cents\n\n2. **Calculate the weekly earnings from plastic bottles:**\n   Five bottles * 3 cents/bottle = 15 cents\n\n3. **Calculate the total weekly earnings:**\n   6 cents + 15 cents = 21 cents\n\n4. **Calculate the total earnings for a four-week month:**\n   21 cents/week * 4 weeks = 84 cents\n\n####84",
+          "steps": 118,
+          "short_steps": 118,
+          "eos": true,
+          "parsed": "84",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "1229",
+      "gold": "36",
+      "modes": {
+        "fixed": {
+          "text": "Here is the step-by-step calculation:\n\n1.  **Price in December (after increasing by 80%):**\n    *   Increase amount: $40 \\times 80\\% = $40 \\times 0.8 = $32\n    *   Price in December: $40 + $32 = $62\n    *   Alternatively: $40 \\times 1.8 = $68 (Wait, $40 \\times 1.8 = 88.\n    *   Let's use the standard calculation: $40 \\times 1.8 = $88.\n    *   Let's re-check the increase: $40 \\times 80\\% = $32. So, $40 + $32 = $62.\n    *   Let's re-check the increase calculation: $40 \\times 1.8 = 88$. This means the price increased by 88%, not 80%.\n    *   The price increased by 80% of the original price: $40 \\times 0.8 = $32$.\n    *   So, the price in December is $40 + $32 = $62.\n\n2.  **Price in January (after decreasing by 50%):**\n    *   The price is $62$.\n    *   Decrease amount: $62 \\times 50\\% = $62 \\times 0.5 = $33\n    *   Price in January: $62 - $33 = $27\n    *   Alternatively: $62 \\times 0.5 = $33. So, $62 - $33 = $27.\n\n####27",
+          "steps": 395,
+          "short_steps": 395,
+          "eos": true,
+          "parsed": "27",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "430",
+      "gold": "132",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation for Charlotte's order:\n\n1. **Calculate the total cost of the utensils:**\n   5 utensils * $\\$5.00/utquet = \\$25.00$\n\n2. **Calculate the total cost of the utensils and bowls:**\n   $\\$25.00 + \\$20.00 = \\$45.00$\n\n3. **Calculate the total cost of the utensils and bowls and the pot and pans:**\n   $\\$45.00 + \\$120.00 = \\$175.00$\n\n4. **Calculate the discount amount (20% of the total cost):**\n   $\\$175.00 \\times 0.20 = \\$35.00$\n\n5. **Calculate the final order price:**\n   $\\$175.00 - \\$35.00 = \\$120.00$\n\n####120",
+          "steps": 207,
+          "short_steps": 207,
+          "eos": true,
+          "parsed": "120",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "920",
+      "gold": "47",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation to find the total number of pets Larry has:\n\n1. **Cats:** Larry has 3 cats.\n2. **Dogs:** He has 3 times as many dogs as cats: $3 \\times 3 = 9$ dogs.\n3. **Rabbits:** He has 2 fewer rabbits than dogs: $9 - 2 = 7$ rabbits.\n4. **Fish:** He has three times the number of fish as rabbits: $3 \\times 7 = 21$ fish.\n5. **Gerbils:** He has a collection of gerbils that is 1/3 the number of fish: $\\frac{1}{3} \\times 21 = 7$ gerbils.\n\n**Total Pets:**\nTotal pets = Cats + Dogs + Rabbits + Fish + Gerbils\nTotal pets = $3 + 9 + 7 + 21 + 7$\nTotal pets = $12 + 7 + 21 + 7$\nTotal pets = $18 + 21 + 7\nTotal pets = 39 + 7\nTotal pets = 42\n\n####42",
+          "steps": 255,
+          "short_steps": 255,
+          "eos": true,
+          "parsed": "42",
+          "correct": false
+        }
+      }
+    }
+  ],
+  "execution": {
+    "device": "cuda:0",
+    "workers": 2,
+    "torch": "2.12.0a0+git78258b9",
+    "gpu": "AMD Instinct MI250X / MI250",
+    "hip": "7.14.60850"
+  },
+  "strict_final_correct": {
+    "fixed": 2
+  }
+}

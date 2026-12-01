@@ -1,0 +1,22 @@
+{
+ "id": "test2-rest-count",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 773,
+ "eos": true,
+ "text": "To find the number of stools that went to the resale buyer, we need to determine the total number of stools ordered, subtract the number of stools kept by the highlighted warehouse, and then divide by the number of warehouses that supplied the buyer.\n\n**Step 1: Calculate the total number of stools ordered.**\nThe problem states that each of the 5 warehouses was assigned 7 pallets of 5 stools each.\n*   Stools per warehouse = $7 \\text{ pallets} \\times 5 \\text{ stools/pallet} = 35 \\text{ stools}$.\n*   Total warehouses = 5.\n*   Total stools ordered = $5 \\text{ warehouses} \\times 35 \\text{ stools/warehouse} = 175 \\text{ stools}$.\n\n**Step 2: Calculate the number of stools kept by the highlighted warehouse.**\nThe problem states that the highlighted warehouse kept its stock.\n*   Stools kept = 35 stools (as calculated in Step 1).\n\n**Step 3: Calculate the number of stools supplied by the resale buyer.**\nThe remaining stools were supplied by the other warehouses.\n*   Stools supplied = Total stools ordered - Stools kept\n*   Stools supplied = $175 - 35 = 140 \\text{ stools}$.\n\n**Step 4: Calculate the number of stools per warehouse for the resale buyer.**\nThe buyer received the remaining 140 stools across the remaining 4 warehouses (since 1 was highlighted).\n*   Stools per warehouse for resale = $140 \\text{ stools} / 4 \\text{ warehouses} = 35 \\text{ stools}$.\n\n**Step 5: Calculate the total number of stools sold at the resale price.**\nThe resale price is $7 per item.\n*   Total resale sales = $35 \\text{ stools/warehouse} \\times 4 \\text{ warehouses} = 140 \\text{ stools}$.\n\nAlternatively, using the total revenue method:\n*   Total revenue = $8 \\text{ (cost)} \\times 175 \\text{ (total items)} = \\$1,400$.\n*   Total revenue from resale = $7 \\text{ (resale price)} \\times 140 \\text{ (resale items)} = \\$980$.\n*   Cost of resale items = $980 - 1,400 = -420$? No, let's re-evaluate the cost basis.\n    *   The dealer paid $8 for *every stool in the entire order*.\n    *   Total cost = $175 \\times 8 = 1400$.\n    *   Resale price = $7$.\n    *   Profit = $7 - 8 = -1$.\n    *   This implies the dealer made a loss on the resale, which is mathematically consistent with the numbers provided (the question asks for the quantity, not the profit).\n\nLet's re-verify the \"per warehouse\" logic for the resale buyer.\nThe buyer bought 175 stools total.\n1 warehouse kept 35.\n4 warehouses supplied the rest.\n$175 - 35 = 140$ stools supplied by the 4 warehouses.\n$140 / 4 = 35$ stools per warehouse.\nResale price is $7 per item.\nTotal sold = $35 \\times 4 = 140$.\n\nThe calculation holds up.\n\n#### 140",
+ "generated_ids_sha256": "dd2cd3ef57e54638529b8c595ee038de6aecf03b17f08f7bb0c8a9d7a9f0f265",
+ "arm": "solution-b",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "binding",
+ "checkpoint_sha256": "d9acbf8320e9fc2b2f60121175b38d71911122ea1d8c98985da5f3decf4d70bd",
+ "design_sha256": "d59d9dbf20a9edee44d14cd0d069e9c69c1cd7d5a13f2370cc98cbd9c1e57fc6"
+}

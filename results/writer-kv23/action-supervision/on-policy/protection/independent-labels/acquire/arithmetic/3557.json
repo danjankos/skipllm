@@ -1,0 +1,23 @@
+{
+ "id": 3557,
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 1123,
+ "eos": true,
+ "text": "To determine how many times people can jump in the pool before Jim has to clean it, we need to track the total amount of water lost and compare it to the pool's capacity.\n\n**1. Identify the given values:**\n*   **Water lost per jump:** 400 ml\n*   **Total capacity of the pool:** 2000 Liters\n*   **Condition for cleaning:** The pool must be below 80% full.\n\n**2. Convert units to be consistent:**\nThe water loss is in milliliters (ml), but the capacity is in liters (L). We need to convert the capacity to milliliters.\n$$1 \\text{ Liter} = 1000 \\text{ milliliters}$$\n$$2000 \\text{ Liters} = 2000 \\times 1000 \\text{ ml} = 2,000,000 \\text{ ml}$$\n\n**3. Calculate the maximum number of jumps allowed before the 80% threshold is reached:**\nFirst, find 80% of the total capacity. This is the point where Jim *must* clean the pool.\n$$80\\% \\text{ of } 2,000,000 \\text{ ml} = 0.80 \\times 2,000,000 = 1,600,000 \\text{ ml}$$\n\nThis means the pool can hold up to 1,600,000 ml of water before it is considered \"below 80% full\" (i.e., it has lost more than 80% of its water).\n\nNext, calculate how many jumps correspond to this amount of water loss.\n$$\\text{Number of jumps} = \\frac{\\text{Total Capacity} - \\text{Water Remaining}}{\\text{Water Lost per Jump}}$$\n$$\\text{Number of jumps} = \\frac{2,000,000 \\text{ ml} - 1,600,000 \\text{ ml}}{400 \\text{ ml/jump}}$$\n$$\\text{Number of jumps} = \\frac{400,000 \\text{ ml}}{400 \\text{ ml/jump}}$$\n$$\\text{Number of jumps} = 1,000$$\n\nSo, after 1,000 jumps, the pool will have lost 400,000 ml of water.\nRemaining water = $2,000,000 - 400,000 = 1,600,000$ ml.\nPercentage full = $\\frac{1,600,000}{2,000,000} = 80\\%$.\n\nAt this exact point, the pool is exactly 80% full. The problem states Jim has to clean it \"when it gets below 80% full\". Therefore, the pool is still safe to use after the 1,000th jump.\n\nLet's verify the next jump (Jump #1001):\n*   Water lost = 400 ml\n*   Total lost = 400,000 ml\n*   Remaining water = 1,600,000 ml\n*   Percentage full = 80%\n*   Wait, the calculation above shows that *after* 1,000 jumps, the pool is exactly 80% full.\n*   If the pool is exactly 80% full, does it count as \"below 80%\"? Usually, \"below 80%\" means $< 80\\%$.\n*   Let's re-read carefully: \"clean... when it gets below 80% full\".\n*   After 1,000 jumps: 80% full. No clean needed yet.\n*   After 1,001 jumps: 80.0000001% full. This is below 80%. Clean needed.\n\nTherefore, the pool is cleanable after 1,000 jumps.\n\n**Calculation Summary:**\n1.  Convert 2000 L to ml: $2,000,000$ ml.\n2.  Calculate 80% of capacity: $1,600,000$ ml.\n3.  Determine total water lost before cleaning is required: $2,000,000 - 1,600,000 = 400,000$ ml.\n4.  Divide total lost water by water lost per jump: $400,000 / 400 = 1,000$.\n\nJim can have 1,000 people jump in the pool. After the 1,000th jump, the pool is exactly 80% full. The 1,001st jump would drop it below 80%, requiring a clean.\n\n#### 1000",
+ "generated_ids_sha256": "79149010a89a52162bb063117f1a7f4b8218e33622c502a3aa604bcd28c5c8c9",
+ "student_margin": 0.625,
+ "site": "local",
+ "arm": "arithmetic",
+ "depth": 24,
+ "checked_common_prefix": 519,
+ "forced_steps": 1,
+ "changed_greedy_steps": 1,
+ "point": {
+  "at": 519,
+  "warm": 15,
+  "teacher": 11,
+  "teacher_margin": 1.625
+ },
+ "design_sha256": "d711da482d84d5d22d22ebab559e03933d7a41d99c329cea80037ce27bd0ecee",
+ "checkpoint_sha256": "67eb7fcc6fcbf4d39246c744ee80755c66be91fdf3e2163a94d492fd98e45e14"
+}

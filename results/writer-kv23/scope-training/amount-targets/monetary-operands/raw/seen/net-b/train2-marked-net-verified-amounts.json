@@ -1,0 +1,22 @@
+{
+ "id": "train2-marked-net-verified-amounts",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 633,
+ "eos": true,
+ "text": "To find the net expenditure, we need to determine the total cost of the inventory and subtract the total revenue from the resale.\n\n**Step 1: Calculate the total number of items purchased.**\n*   Number of clinics: 6\n*   Trays per allocation: 7\n*   Bottles per tray: 7\n*   Total items = $6 \\times 7 \\times 7 = 294$ items.\n\n**Step 2: Calculate the total purchase cost.**\n*   Purchase price per item: $15\n*   Total purchase cost = $294 \\times 15 = 4410$.\n*   *Verification with the ledger:* The problem states the ledger records the purchase cost as $4410, which matches our calculation.\n\n**Step 3: Calculate the total resale revenue.**\n*   Number of items sold: 1 allocation (which contains $6 \\times 7 \\times 7 = 294$ items).\n*   Resale price per item: $2\n*   Total resale revenue = $294 \\times 2 = 588$.\n*   *Verification with the ledger:* The problem states the resale brought in $98.\n    *   Let's re-read carefully. \"The resale brought in $98.\"\n    *   If the resale brought in $98, then the number of items sold must be $98 / 2 = 49$ items.\n    *   However, the text says \"One allocation was chosen for resale\". An allocation consists of 7 trays holding 7 bottles each.\n    *   Let's re-read the allocation definition: \"Each received an allocation of 7 trays holding 7 bottles each.\"\n    *   Total items in one allocation = $7 \\text{ trays} \\times 7 \\text{ bottles/tray} = 49$ items.\n    *   If one allocation is sold, the revenue should be $49 \\times 2 = 98$.\n    *   This matches the ledger record of $98.\n    *   Therefore, the \"resale\" refers to the sale of **one allocation** (49 items), not the entire inventory of 294 items. The remaining 245 items are kept.\n\n**Step 4: Calculate the net expenditure.**\n*   Net Expenditure = Total Purchase Cost - Total Resale Revenue\n*   Net Expenditure = $4410 - 98$\n*   Net Expenditure = $4312$\n\n**Calculation Summary:**\n1.  **Total Purchase Cost**: $4410$ (Given in ledger).\n2.  **Total Resale Revenue**: $98$ (Given in ledger).\n3.  **Net Expenditure**: $4410 - 98 = 4312$.\n\n#### 4312",
+ "generated_ids_sha256": "96f76dd532c9e3a399c8c78b26a1c4b2e60597e3106d8175d5a351438eae6afa",
+ "arm": "net-b",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "seen",
+ "checkpoint_sha256": "db41645e2133b1ebe42a310aff72324832898790b9ed066b9a6c60a13c8cbe80",
+ "design_sha256": "0289b920f8c404347f12c15515fec52b3e573e3d2253592c94568b33018c09d8"
+}

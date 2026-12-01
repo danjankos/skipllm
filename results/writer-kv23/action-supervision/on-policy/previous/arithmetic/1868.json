@@ -1,0 +1,23 @@
+{
+ "id": 1868,
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 885,
+ "eos": true,
+ "text": "To solve this problem, we need to determine the total distance covered by both Alex and Max and then subtract the remaining distance from the total length of the road.\n\n### Step 1: Calculate the total distance covered by Alex\nWe break down Alex's movement into three distinct phases:\n\n1.  **Phase 1 (Start to First Point):**\n    *   They start at the same point (0 feet).\n    *   Alex gets ahead by 300 feet.\n    *   Distance covered = $300$ feet.\n\n2.  **Phase 2 (First Point to Second Point):**\n    *   Alex is now 300 feet ahead of Max.\n    *   Max gets ahead of Alex by 170 feet.\n    *   This means the distance between them increases by $170$ feet.\n    *   Distance covered by Alex = $300 + 170 = 470$ feet.\n\n3.  **Phase 3 (Second Point to End):**\n    *   Alex is now 440 feet ahead of Max.\n    *   Alex gets a burst of speed and gets ahead by 440 feet.\n    *   Distance covered by Alex = $440 + 440 = 880$ feet.\n\n**Total Distance for Alex:**\n$$300 + 470 + 880 = 1650 \\text{ feet}$$\n\n### Step 2: Calculate the total distance covered by Max\nWe break down Max's movement into the same three phases:\n\n1.  **Phase 1 (Start to First Point):**\n    *   They start at the same point.\n    *   Alex gets ahead by 300 feet.\n    *   Since they started together, Max has also covered 300 feet.\n    *   Distance covered = $300$ feet.\n\n2.  **Phase 2 (First Point to Second Point):**\n    *   Alex is 300 feet ahead.\n    *   Max gets ahead of Alex by 170 feet.\n    *   This means the distance between them increases by $170$ feet.\n    *   Distance covered by Max = $300 + 170 = 470$ feet.\n\n3.  **Phase 3 (Second Point to End):**\n    *   Alex is 440 feet ahead.\n    *   Max gets a burst of speed and gets ahead by 440 feet.\n    *   Distance covered by Max = $440 + 440 = 880$ feet.\n\n**Total Distance for Max:**\n$$300 + 470 + 880 = 1650 \\text{ feet}$$\n\n*Note: Since the starting positions were identical and the relative distances gained by each were identical in each phase, they have covered the exact same total distance.*\n\n### Step 3: Calculate the remaining distance\nThe total length of the road is 5000 feet. We subtract the total distance covered by both runners from the total length.\n\n$$ \\text{Remaining Distance} = \\text{Total Road Length} - (\\text{Distance Alex} + \\text{Distance Max}) $$\n$$ \\text{Remaining Distance} = 5000 - (1650 + 1650) $$\n$$ \\text{Remaining Distance} = 5000 - 3300 $$\n$$ \\text{Remaining Distance} = 1700 \\text{ feet} $$\n\nAlternatively, we can calculate the remaining distance for just one runner (since they are equidistant):\n*   Distance Alex has covered: 1650 feet.\n*   Remaining distance for Alex: $5000 - 1650 = 3350$ feet.\n*   Since Max is at the same distance, the remaining distance for Max is also 3350 feet.\n\nBoth methods yield the same result.\n\n#### 1700",
+ "generated_ids_sha256": "a3e41d491ce4dbfa060f2d57400325c2b0d02591b46b9421a528aa7a5e50c298",
+ "student_margin": 0.375,
+ "site": "diamond",
+ "arm": "arithmetic",
+ "depth": 24,
+ "checked_common_prefix": 290,
+ "forced_steps": 1,
+ "changed_greedy_steps": 1,
+ "point": {
+  "at": 290,
+  "warm": 35,
+  "teacher": 18,
+  "teacher_margin": 0.75
+ },
+ "design_sha256": "e6366c1039fe046139b32a883bcbf6217ef4cc63d115a767af07a786322a46ce",
+ "checkpoint_sha256": "67eb7fcc6fcbf4d39246c744ee80755c66be91fdf3e2163a94d492fd98e45e14"
+}

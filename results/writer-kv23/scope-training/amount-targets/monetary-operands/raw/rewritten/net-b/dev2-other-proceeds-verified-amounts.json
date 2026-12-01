@@ -1,0 +1,22 @@
+{
+ "id": "dev2-other-proceeds-verified-amounts",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 460,
+ "eos": true,
+ "text": "To find the total amount the seller received from the resale, we need to determine the total number of items sold and the total value of those items.\n\n**Step 1: Calculate the total number of items in the original allocation.**\nThe problem states that each of the 6 stations received an allocation of 3 crates, and each crate held 7 radios.\n$$ \\text{Total items} = 6 \\text{ stations} \\times 3 \\text{ crates/station} \\times 7 \\text{ radios/crate} $$\n$$ \\text{Total items} = 6 \\times 21 = 126 \\text{ radios} $$\n\n**Step 2: Determine the number of items remaining in the inventory.**\nThe problem states that one allocation was canceled, and its goods stayed.\n$$ \\text{Remaining items} = \\text{Total items} - \\text{Canceled items} $$\nSince the canceled allocation was for 1 station ($3 \\times 7 = 21$ items), we subtract 21 from the total.\n$$ \\text{Remaining items} = 126 - 21 = 105 \\text{ items} $$\n\n**Step 3: Calculate the total resale value.**\nThe resale price is $4 per item. The seller sold all the remaining allocations.\n$$ \\text{Resale Revenue} = \\text{Remaining items} \\times \\text{Resale Price} $$\n$$ \\text{Resale Revenue} = 105 \\times 4 = 420 $$\n\n**Step 4: Verify with the ledger data.**\nThe ledger records that the resale brought in $420. This matches our calculation.\nThe ledger also states the purchase cost was $756.\nLet's verify the purchase cost calculation to ensure consistency:\nTotal items = 126.\nPurchase price = $6 per item.\n$$ \\text{Total Purchase Cost} = 126 \\times 6 = 756 $$\nThis matches the ledger record.\n\n**Conclusion:**\nThe resale brought in $420.\n\n420",
+ "generated_ids_sha256": "e36bc76c7d1ae22612de78d986a656d9d27938819922161ebead931ef83ef816",
+ "arm": "net-b",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "rewritten",
+ "checkpoint_sha256": "db41645e2133b1ebe42a310aff72324832898790b9ed066b9a6c60a13c8cbe80",
+ "design_sha256": "0289b920f8c404347f12c15515fec52b3e573e3d2253592c94568b33018c09d8"
+}

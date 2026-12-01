@@ -1,0 +1,22 @@
+{
+ "id": "dev33-marked-proceeds-reminder",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 945,
+ "eos": true,
+ "text": "To find out how much money came in from the second customer, we need to determine the total value of the \"starred\" stock and then multiply that by the resale price.\n\n**Step 1: Calculate the total number of tiles in the original order.**\n*   Number of crews: 8\n*   Tiles per pallet per crew: 2\n*   Total pallets per crew: 3\n*   Total tiles per crew = $3 \\text{ pallets} \\times 2 \\text{ tiles/pallet} = 6 \\text{ tiles}$.\n*   Total tiles for all crews = $8 \\text{ crews} \\times 6 \\text{ tiles/crew} = 48 \\text{ tiles}$.\n\n**Step 2: Determine the number of starred allocations.**\nThe problem states that \"2 of the allocations had a star.\" Since there were 8 crews (allocations), and 2 of them starred, we need to find out how many of those 2 starred allocations were for the original order versus the second customer.\n\n*   The text says: \"A second customer bought only the starred stock.\"\n*   It does not explicitly state that the second customer bought *all* the starred stock, but in the context of such problems, the phrase \"bought only the starred stock\" usually implies that the entire stock of starred items was purchased by this customer.\n*   Let's re-read carefully: \"On the delivery list, 2 of the allocations had a star. A second customer bought only the starred stock.\"\n*   If the second customer bought *only* the starred stock, and the total number of starred allocations is 2, then the second customer bought 2 allocations.\n*   Therefore, the number of starred allocations for the second customer is 2.\n\n**Step 3: Calculate the total value of the starred stock.**\n*   Number of starred allocations: 2\n*   Cost per item: $12\n*   Total value of starred stock = $2 \\text{ allocations} \\times \\$12/\\text{allocation} = \\$24$.\n\n**Step 4: Calculate the revenue from the second customer.**\n*   Resale price per item: $5\n*   Number of items sold: 2 (since the customer bought the 2 starred allocations)\n*   Total revenue = $2 \\text{ items} \\times \\$5/\\text{item} = \\$10$.\n\n**Alternative Interpretation Check:**\nCould the \"2 of the allocations\" refer to the total number of starred items across the whole order, and the second customer bought a specific subset?\nThe sentence structure is: \"On the delivery list, 2 of the allocations had a star. A second customer bought only the starred stock.\"\nGrammatically, \"2 of the allocations\" refers to the count of distinct allocation records (crew assignments) that were starred. Since there are 8 crews, there are 8 allocations. If 2 of these 8 are starred, then there are 2 starred allocations.\nThe second customer bought \"only the starred stock\". This implies the customer purchased the 2 starred allocations.\nIf the second customer bought *all* the starred stock, the calculation holds. If the second customer bought *some* of the starred stock, the problem is unsolvable without knowing the ratio. Given the typical logic of such math problems, the implication is that the customer purchased the entirety of the starred inventory.\n\nCalculation:\nTotal starred allocations = 2\nValue per starred allocation = $12\nTotal value = $24\nResale price = $5\nRevenue = $24 / 5 = 4.8$? No, the customer bought the stock, not the value. The customer bought the *items*.\nNumber of items bought = 2 (the 2 starred allocations).\nRevenue = 2 items * $5/item = $10.\n\nLet's double check the wording \"Each allocation has its own entry... 2 of the allocations had a star\".\nAllocation 1: Starred\nAllocation 2: Unstarred\n...\nAllocation 8: Unstarred\nCustomer buys \"only the starred stock\". This means the customer buys Allocation 1 and Allocation 2.\nTotal items = 2.\nPrice per item = $5.\nTotal money = $2 * 5 = 10$.\n\nFinal Answer seems to be 10.\n\n#### 10",
+ "generated_ids_sha256": "1aa64467065c38cd237e932728d03d4440230bdae986ff91e7f7fced1a761c01",
+ "arm": "verified",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "local",
+ "panel": "probe",
+ "checkpoint_sha256": "67eb7fcc6fcbf4d39246c744ee80755c66be91fdf3e2163a94d492fd98e45e14",
+ "design_sha256": "57cf807f55996ba2b3c8c2cae115d54439d8e71e6ef8e7a8215377d73eec9615"
+}

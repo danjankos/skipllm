@@ -1,0 +1,41 @@
+Loading weights:   0%|          | 0/1951 [00:00<?, ?it/s]Loading weights:  16%|█▋        | 318/1951 [00:00<00:00, 3118.98it/s]Loading weights:  32%|███▏      | 630/1951 [00:00<00:00, 2710.56it/s]Loading weights:  46%|████▋     | 905/1951 [00:01<00:02, 403.08it/s] Loading weights:  54%|█████▍    | 1063/1951 [00:01<00:01, 453.19it/s]Loading weights:  61%|██████    | 1187/1951 [00:02<00:01, 451.77it/s]Loading weights:  66%|██████▌   | 1282/1951 [00:02<00:01, 450.39it/s]Loading weights:  79%|███████▉  | 1543/1951 [00:02<00:00, 703.80it/s]Loading weights:  94%|█████████▍| 1840/1951 [00:02<00:00, 1029.14it/s]Loading weights: 100%|██████████| 1951/1951 [00:02<00:00, 733.46it/s] 
+flank20-both-mixed training from step 0 of 4982
+flank20-both-mixed completed 1 of 4982
+Traceback (most recent call last):
+  File "/data/zhuoxu/hipfire/skipllm/front_three_train.py", line 191, in <module>
+    main()
+  File "/data/zhuoxu/hipfire/skipllm/front_three_train.py", line 155, in main
+    backward(group, students, row, opt.solution, wave, alpha)
+  File "/data/zhuoxu/hipfire/skipllm/front_three_train.py", line 70, in backward
+    (loss / BATCH).backward()
+  File "/data/zhuoxu/miniconda3/envs/aris-vllm/lib/python3.11/site-packages/torch/_tensor.py", line 631, in backward
+    torch.autograd.backward(
+  File "/data/zhuoxu/miniconda3/envs/aris-vllm/lib/python3.11/site-packages/torch/autograd/__init__.py", line 381, in backward
+    _engine_run_backward(
+  File "/data/zhuoxu/miniconda3/envs/aris-vllm/lib/python3.11/site-packages/torch/autograd/graph.py", line 869, in _engine_run_backward
+    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 202.00 MiB. GPU 0 has a total capacity of 23.54 GiB of which 84.56 MiB is free. Including non-PyTorch memory, this process has 23.45 GiB memory in use. Of the allocated memory 22.62 GiB is allocated by PyTorch, and 376.99 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)
+Loading weights:   0%|          | 0/1951 [00:00<?, ?it/s]Loading weights:  23%|██▎       | 449/1951 [00:00<00:00, 4479.88it/s]Loading weights:  46%|████▌     | 897/1951 [00:01<00:01, 646.41it/s] Loading weights:  57%|█████▋    | 1106/1951 [00:01<00:01, 646.14it/s]Loading weights:  64%|██████▍   | 1249/1951 [00:01<00:01, 595.26it/s]Loading weights:  69%|██████▉   | 1354/1951 [00:01<00:00, 639.68it/s]Loading weights:  87%|████████▋ | 1705/1951 [00:02<00:00, 1035.62it/s]Loading weights: 100%|██████████| 1951/1951 [00:02<00:00, 915.14it/s] 
+flank20-both-mixed training from step 0 of 4982
+flank20-both-mixed completed 1 of 4982
+flank20-both-mixed completed 250 of 4982
+flank20-both-mixed completed 500 of 4982
+flank20-both-mixed completed 750 of 4982
+flank20-both-mixed completed 1000 of 4982
+flank20-both-mixed completed 1250 of 4982
+flank20-both-mixed completed 1500 of 4982
+flank20-both-mixed completed 1750 of 4982
+flank20-both-mixed completed 2000 of 4982
+flank20-both-mixed completed 2250 of 4982
+flank20-both-mixed completed 2500 of 4982
+flank20-both-mixed completed 2750 of 4982
+flank20-both-mixed completed 3000 of 4982
+flank20-both-mixed completed 3250 of 4982
+flank20-both-mixed completed 3500 of 4982
+flank20-both-mixed completed 3750 of 4982
+flank20-both-mixed completed 4000 of 4982
+flank20-both-mixed completed 4250 of 4982
+flank20-both-mixed completed 4500 of 4982
+flank20-both-mixed completed 4750 of 4982
+flank20-both-mixed complete

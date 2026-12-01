@@ -1,0 +1,23 @@
+{
+ "id": 4931,
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 696,
+ "eos": true,
+ "text": "To find the number of dandelions that survive long enough to flower, we need to track the population through each step of the process.\n\n**Step 1: Calculate the number of seeds that land in water and die.**\n*   Total seeds produced per dandelion: 300\n*   Seeds in water: $\\frac{1}{3} \\times 300 = 100$\n*   These 100 seeds die.\n*   **Remaining seeds:** $300 - 100 = 200$\n\n**Step 2: Calculate the number of seeds eaten by insects.**\n*   The problem states \"1/6 of the *starting number* are eaten by insects.\"\n*   Starting number for this step: 300\n*   Insects eat: $\\frac{1}{6} \\times 300 = 50$\n*   **Remaining seeds:** $300 - 50 = 250$\n\n**Step 3: Calculate the number of seeds that sprout and are immediately eaten.**\n*   The problem states \"Half the remainder sprout and are immediately eaten.\"\n*   Current remainder: 250\n*   Sprouts eaten: $\\frac{1}{2} \\times 250 = 125$\n*   **Remaining seeds:** $250 - 125 = 125$\n\n**Step 4: Determine the number of dandelions that survive.**\n*   The remaining 125 seeds represent the number of dandelions that successfully sprouted and survived the immediate eating phase.\n*   Since the question asks \"How many dandelions survive long enough to flower?\", we assume these 125 seeds develop into the next generation of dandelions.\n\n**Calculation Summary:**\n1.  **Start:** 300 seeds\n2.  **After water loss:** $300 \\times (1 - \\frac{1}{3}) = 200$\n3.  **After insect loss:** $200 \\times (1 - \\frac{1}{6}) = 200 \\times \\frac{5}{6} = \\frac{1000}{6} \\approx 166.67$\n    *Wait, let's re-read the logic carefully.* The problem says \"1/6 of the *starting number* are eaten\". This implies the 1/6 is taken from the original 300, not the remaining 200.\n    *   Insects eat: $300 \\times \\frac{1}{6} = 50$.\n    *   Remaining after insects: $300 - 50 = 250$.\n4.  **After sprouting/loss:**\n    *   Half of 250 sprout and are eaten: $250 \\times \\frac{1}{2} = 125$.\n    *   Remaining: $250 - 125 = 125$.\n\nThe calculation holds. The number of dandelions that survive to flower is 125.\n\n#### 125",
+ "generated_ids_sha256": "7bacc4670ee2c9d76920bc6a57abfed389fcd7636ecf37ea6b4e7da3df79ffcf",
+ "student_margin": 0.5,
+ "site": "local",
+ "arm": "arithmetic",
+ "depth": 24,
+ "checked_common_prefix": 47,
+ "forced_steps": 1,
+ "changed_greedy_steps": 1,
+ "point": {
+  "at": 47,
+  "warm": 4699,
+  "teacher": 9,
+  "teacher_margin": 0.0
+ },
+ "design_sha256": "d711da482d84d5d22d22ebab559e03933d7a41d99c329cea80037ce27bd0ecee",
+ "checkpoint_sha256": "67eb7fcc6fcbf4d39246c744ee80755c66be91fdf3e2163a94d492fd98e45e14"
+}

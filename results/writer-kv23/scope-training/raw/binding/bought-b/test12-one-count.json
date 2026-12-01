@@ -1,0 +1,22 @@
+{
+ "id": "test12-one-count",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 437,
+ "eos": true,
+ "text": "To determine how many radios went to the resale buyer, we need to calculate the total number of radios ordered, subtract the number of radios kept by the non-highlighted branches, and then subtract the number of radios sold to the highlighted branch.\n\n**Step 1: Calculate the total number of radios ordered.**\nThe dealer bought radios for 5 branches.\nEach branch was assigned 5 parcels.\nEach parcel contained 6 radios.\nTotal radios = (Number of branches) $\\times$ (Parcels per branch) $\\times$ (Radios per parcel)\n$$ \\text{Total radios} = 5 \\times 5 \\times 6 = 150 \\text{ radios} $$\n\n**Step 2: Calculate the number of radios kept by the non-highlighted branches.**\nThe problem states that one branch was highlighted and supplied the buyer. This implies the other 4 branches kept their stock.\nNumber of non-highlighted branches = $5 - 1 = 4$.\nNumber of radios kept = (Number of non-highlighted branches) $\\times$ (Parcels per branch) $\\times$ (Radios per parcel)\n$$ \\text{Radios kept} = 4 \\times 5 \\times 6 = 120 \\text{ radios} $$\n\n**Step 3: Calculate the number of radios sold to the resale buyer.**\nThe resale price was $1 per item, and the dealer paid $5 per radio. This information confirms the transaction value but does not change the physical count of items.\nNumber of radios sold = (Total radios) - (Radios kept)\n$$ \\text{Radios sold} = 150 - 120 = 30 \\text{ radios} $$\n\nAlternatively, we can calculate the number of radios sold per branch and multiply by the number of highlighted branches:\n- Total radios per branch = 30.\n- Highlighted branch = 1.\n- Total sold = $30 \\times 1 = 30$.\n\n**Final Answer:**\n30",
+ "generated_ids_sha256": "15df3b86d91522c6b5f92d9700c67db60f0d0bef9484a10fb0a00c77cfb4ef76",
+ "arm": "bought-b",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "binding",
+ "checkpoint_sha256": "fb2a8360fc46404ca7172df168ff1ad1258777c9c0c1675b668f6f27e88baebc",
+ "design_sha256": "d59d9dbf20a9edee44d14cd0d069e9c69c1cd7d5a13f2370cc98cbd9c1e57fc6"
+}

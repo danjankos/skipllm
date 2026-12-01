@@ -1,0 +1,19 @@
+{
+ "id": 947,
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 1024,
+ "eos": false,
+ "text": "Let $P$ be the amount of practice Johnny has currently.\nLet $x$ be the number of days that pass.\n\n**Step 1: Determine the practice amount 20 days ago.**\nThe problem states that 20 days ago, he had half as much practice as he has currently.\n$$P_{20\\text{ days ago}} = \\frac{1}{2}P$$\n\n**Step 2: Determine the practice amount after $x$ days.**\nSince he practices the same amount each day, the practice amount increases by $x$ days.\n$$P_{\\text{now}} = P_{20\\text{ days ago}} + x$$\n$$P_{\\text{now}} = \\frac{1}{2}P + x$$\n\n**Step 3: Set up the equation for the target condition.**\nThe problem asks for the number of days $x$ such that the practice amount is 3 times as much as he does currently.\n$$P_{\\text{future}} = 3 \\times P_{\\text{now}}$$\n$$P_{\\text{future}} = 3 \\left( \\frac{1}{2}P + x \\right)$$\n\n**Step 4: Solve for $x$.**\nWe know that the practice amount after $x$ days is also equal to the current practice amount plus the total practice added over those $x$ days.\n$$P_{\\text{future}} = P + x$$\n\nNow, equate the two expressions for $P_{\\text{future}}$:\n$$P + x = 3 \\left( \\frac{1}{2}P + x \\right)$$\n\nExpand the right side:\n$$P + x = \\frac{3}{2}P + 3x$$\n\nSubtract $P$ from both sides:\n$$x = \\frac{3}{2}P - P + 3x$$\n$$x = \\frac{1}{2}P + 3x$$\n\nSubtract $3x$ from both sides:\n$$x - 3x = \\frac{1}{2}P$$\n$$-2x = \\frac{1}{2}P$$\n\nMultiply both sides by $-1$:\n$$2x = -\\frac{1}{2}P$$\n\nWait, this results in a negative value for $x$, which is impossible. Let me re-read the problem carefully.\n\n\"Johnny has been playing guitar for a while now. He practices the same amount each day. As of 20 days ago he had half as much practice as he has currently. How many days will pass before Johnny has 3 times as much practice as he does currently?\"\n\nLet's re-evaluate the logic.\nLet $P_{\\text{current}} = P$.\nLet $P_{\\text{20 days ago}} = 0.5P$.\nLet $x$ be the number of days passed.\nThe practice amount after $x$ days is $P_{\\text{current}} + x$.\nThe condition is: $P_{\\text{current}} + x = 3 \\times P_{\\text{current}}$.\n\nSo, $x = 2P$.\nThis implies he needs to practice for 2 times the current amount.\nBut the problem says he practices the *same amount each day*. It does not say he practices a fixed *total* amount, but rather a fixed *rate* (amount per day).\nLet $r$ be the amount practiced per day.\nThen $P_{\\text{current}} = r \\times (\\text{current days})$.\n$P_{\\text{20 days ago}} = r \\times (\\text{current days} - 20)$.\n\nThe problem states: $P_{\\text{20 days ago}} = 0.5 P_{\\text{current}}$.\nSo, $r \\times (\\text{current days} - 20) = 0.5 \\times r \\times (\\text{current days})$.\nDivide by $r$ (assuming $r \\neq 0$):\n$\\text{current days} - 20 = 0.5 \\times \\text{current days}$\n$0.5 \\times \\text{current days} = 20$\n$\\text{current days} = 40$.\n\nSo, Johnny has been playing for 40 days so far.\nThe question asks: \"How many days will pass before Johnny has 3 times as much practice as he does currently?\"\nLet $x$ be the number of days to pass.\nNew total days = $40 + x$.\nNew practice amount = $r \\times (40 + x)",
+ "generated_ids_sha256": "7d7e3ac6efcaca78e4fede2099d6fee6905e246ca82a9c8743006916a0c89c7a",
+ "arm": "target23",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "local"
+}

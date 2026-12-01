@@ -1,0 +1,22 @@
+{
+ "id": "test19-rest-count",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 430,
+ "eos": true,
+ "text": "To find the number of melons that went to the resale buyer, we need to determine the total number of melons in the order and then subtract the amount allocated to the highlighted kiosk.\n\n**Step 1: Calculate the total number of melons in the order.**\n*   The dealer bought melons for 6 kiosks.\n*   Each kiosk was assigned 8 crates.\n*   Each crate contained 3 melons.\n*   Total melons = (Number of kiosks) $\\times$ (Crates per kiosk) $\\times$ (Melons per crate)\n*   Total melons = $6 \\times 8 \\times 3$\n*   Total melons = $48 \\times 3 = 144$ melons.\n\n**Step 2: Calculate the number of melons allocated to the highlighted kiosk.**\n*   The highlighted kiosk received 8 crates.\n*   Melons per crate = 3.\n*   Melons for highlighted kiosk = $8 \\times 3 = 24$ melons.\n\n**Step 3: Calculate the number of melons allocated to the resale buyer.**\n*   The problem states that \"Every shipment except the one for the highlighted kiosk went to the second buyer.\"\n*   This means the remaining melons go to the resale buyer.\n*   Melons for resale buyer = (Total melons) - (Melons for highlighted kiosk)\n*   Melons for resale buyer = $144 - 24$\n*   Melons for resale buyer = $120$.\n\nAlternatively, you can calculate the number of melons per kiosk first:\n*   Melons per kiosk = $8 \\times 3 = 24$.\n*   Total melons = $6 \\times 24 = 144$.\n*   Melons for resale buyer = $144 - 24 = 120$.\n\n#### 120",
+ "generated_ids_sha256": "a122c8168cf774c285ac0d7077d0f4b9d703f860f8f7545cc8134fc4eeeb4725",
+ "arm": "solution-b",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "binding",
+ "checkpoint_sha256": "d9acbf8320e9fc2b2f60121175b38d71911122ea1d8c98985da5f3decf4d70bd",
+ "design_sha256": "d59d9dbf20a9edee44d14cd0d069e9c69c1cd7d5a13f2370cc98cbd9c1e57fc6"
+}

@@ -1,0 +1,25 @@
+{
+ "id": 811,
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 423,
+ "eos": true,
+ "text": "To find the total number of fish Steve has in stock, we need to track the inventory step-by-step through the three distinct events described in the problem.\n\n**Step 1: Initial Stock**\nSteve starts with a stock of **200** fish.\n\n**Step 2: First Sale and Spoilage**\n*   **Action:** He sells 50 fish.\n*   **Calculation for remaining fish:** $200 - 50 = 150$ fish.\n*   **Action:** Because refrigerators stop working, a third of the *remaining* fish become spoiled.\n*   **Calculation for spoiled fish:** $\\frac{1}{3} \\times 150 = 50$ fish.\n*   **Calculation for fish left in stock:** We subtract the spoiled fish from the remaining fish.\n    $$150 - 50 = 100 \\text{ fish}$$\n    *(Alternatively, if a third is spoiled, two-thirds remain: $\\frac{2}{3} \\times 150 = 100$)*.\n\n**Step 3: New Stock Arrival**\n*   **Action:** A new stock of 200 fish arrives.\n*   **Calculation for total stock:** Add the new stock to the remaining fish from the previous step.\n    $$100 + 200 = 300 \\text{ fish}$$\n\n**Final Calculation Summary:**\n1.  Start: 200\n2.  After selling 50: $200 - 50 = 150$\n3.  After 1/3 spoilage: $150 - (1/3 \\times 150) = 150 - 50 = 100$\n4.  After adding new stock: $100 + 200 = 300$\n\n#### 300",
+ "generated_ids_sha256": "979b52f5a61c8f9a140a74ca5ceb73972faf0bb831b5dffc0f683d7fc9bdf7f1",
+ "mode": "ffn-source",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  "FFN19"
+ ],
+ "attention19_reader": true,
+ "ffnsource_checks": {
+  "cache_and_restoration_exact": true,
+  "ffn_once": true,
+  "writer_precedes_optional_query": true
+ },
+ "arm": "ffn19-full",
+ "depth": 24,
+ "site": "local"
+}

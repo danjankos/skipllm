@@ -1,0 +1,22 @@
+{
+ "id": "dev34-marked-gross-verified-amounts",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 1006,
+ "eos": true,
+ "text": "To find the total amount paid to purchase the whole original order, we need to break down the costs into the original purchase and the resale transaction.\n\n**Step 1: Calculate the cost of the original order.**\n*   **Number of stations:** 4\n*   **Crates per station:** 4\n*   **Radios per crate:** 2\n*   **Purchase price per item:** $14\n\nFirst, determine the total number of radios in the original order:\n$$4 \\text{ stations} \\times 4 \\text{ crates/station} \\times 2 \\text{ radios/crate} = 32 \\text{ radios}$$\n\nNext, calculate the total purchase cost:\n$$32 \\text{ radios} \\times \\$14/\\text{radio} = \\$448$$\n\nThis matches the information given in the problem statement (\"the entire inventory purchase cost $448\").\n\n**Step 2: Calculate the cost of the resale transaction.**\n*   **Number of items sold:** 1 allocation (which contained 4 crates of 2 radios each = 8 radios).\n*   **Resale price per item:** $1\n*   **Total resale revenue:** $8 (as stated in the ledger)\n\nThe cost of the resale transaction is the difference between the revenue and the cost of the items sold.\n$$ \\text{Cost of resale} = \\text{Resale Revenue} - \\text{Number of items sold} \\times \\text{Purchase Price} $$\n$$ \\text{Cost of resale} = \\$8 - (8 \\text{ items} \\times \\$14/\\text{item}) $$\n$$ \\text{Cost of resale} = \\$8 - \\$112 = -\\$104 $$\n\n*Correction/Refinement based on the problem logic:*\nThe problem states \"The resale price was $1 per item\" and \"The resale brought in $8\".\nIf the resale price is $1 per item, and the revenue is $8, then the number of items sold must be 8.\nThe purchase price is $14 per item.\nCost of the 8 items sold = $8 \\times 14 = \\$112$.\nThe problem states the \"entire inventory purchase cost $448\". This implies the $448 covers the *original* order, not the resale. The resale is a separate event where goods were sold.\nThe question asks: \"How many dollars were paid to purchase the **whole original order**?\"\n\nThe phrase \"paid to purchase the whole original order\" refers to the initial expenditure made by Amir before the resale happened. The resale is a subsequent event where he sold some of that inventory. The cost of the resale is a *loss* or a *revenue* event, not a new purchase payment. The $448 figure represents the total money spent to acquire the inventory that was later sold.\n\nLet's re-read carefully: \"The purchase price was $14 per item... The ledger records that the resale brought in $8 and that the entire inventory purchase cost $448.\"\nThe sentence \"entire inventory purchase cost $448\" refers to the $448 calculated in Step 1. It is the cost of the goods that were sold in the resale.\nThe question asks for the cost of the \"whole original order\".\nThe \"whole original order\" consists of the 32 radios.\nWe calculated the cost of the 32 radios in Step 1: $32 \\times 14 = 448$.\n\nThe resale transaction involves selling 8 of those 32 radios. The cost of those 8 radios is $8 \\times 14 = 112$. The fact that the resale brought in $8 (which is less than the cost of 8 items) indicates a loss, but the *purchase* of the original order happened at the start. The purchase price was fixed at $14 per item.\n\nTherefore, the total amount paid to purchase the original order is simply the total number of items in the original order multiplied by the purchase price per item.\n\nTotal Items = 32\nPurchase Price = $14\nTotal Cost = $32 \\times 14 = 448$.\n\nThe resale information is extraneous to the question of *how much was paid to purchase the original order*. It provides context for the financial outcome (a loss of $104 on the resale) but does not change the initial purchase price.\n\nCalculation:\n$$ 32 \\times 14 = 448 $$\n\nThe ledger confirms the purchase cost of the inventory was $448.\n\n#### 448",
+ "generated_ids_sha256": "47dfe9400159029e89821304b0501c2c4f46d28b1c4a9cd33b6b54068c368cfd",
+ "arm": "three-b",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "rewritten",
+ "checkpoint_sha256": "2f055997553ad5e1ec53c3093cc3bd915c54ea8f7c4c8219ef9982642d2a2d38",
+ "design_sha256": "0289b920f8c404347f12c15515fec52b3e573e3d2253592c94568b33018c09d8"
+}

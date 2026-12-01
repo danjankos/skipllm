@@ -1,0 +1,106 @@
+{
+  "format": "worked solution, last number after final #### or in response, EOS required",
+  "instruction": "Show your calculation briefly. End with #### followed by the final number.",
+  "max_new_tokens": 1024,
+  "questions": 6,
+  "prefill": "native",
+  "correct": {
+    "fixed": 3
+  },
+  "records": [
+    {
+      "id": "460",
+      "gold": "84",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Calculate the total cents earned from aluminum cans per week:**\n   Aluminum cans * 2 cents/can = 3 cans * 2 cents/can = 6 cents\n\n2. **Calculate the total cents earned from plastic bottles per week:**\n   Plastic bottles * 3 cents/bottle = 5 bottles * 3 cents/bottle = 15 cents\n\n3. **Calculate the total cents earned per week:**\n   Total cents/week = 6 cents + 15 cents = 21 cents\n\n4. **Calculate the total cents earned in a four-week month:**\n   Total cents/week * 4 weeks = 21 cents/week * 4 weeks = 84 cents\n\n####84",
+          "steps": 163,
+          "short_steps": 163,
+          "eos": true,
+          "parsed": "84",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "1155",
+      "gold": "13",
+      "modes": {
+        "fixed": {
+          "text": "The second song is 60/100 * 5 minutes = 3 minutes longer.\nThe second song is 5 minutes + 3 minutes = 8 minutes long.\nThe total time of the cassette is 5 minutes + 8 minutes = 13 minutes.\n#### 13",
+          "steps": 66,
+          "short_steps": 66,
+          "eos": true,
+          "parsed": "13",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "984",
+      "gold": "342",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Convert the length to feet:**\n   Pat's flower bed is 111 feet long.\n\n2. **Determine the space needed for one plant:**\n   Each plant needs 12 inches wide, so it needs 12/12 = 1 foot space.\n   The space needed for one plant and the space between it is 1+1.5 = 2.5 feet.\n\n3. **Calculate the number of plants needed:**\n   The total length of the flower bed is 111 feet.\n   The number of plants needed is 111 feet / 2.5 feet per plant.\n   Number of plants = 111 / 2.5 = 424.25\n   Since Pat cannot buy half a plant, she needs to buy 424 plants.\n\n4. **Calculate the number of plants needed to fill the bed:**\n   Pat already owns 17 flowers.\n   Plants needed = Total length / Space per plant - 17\n   Plants needed = 424 - 17 = 307 plants.\n\n5. **Calculate the total cost:**\n   The cost per plant is $6.\n   Total cost = 307 plants * $6/plant = $1836.\n\n####1836",
+          "steps": 295,
+          "short_steps": 295,
+          "eos": true,
+          "parsed": "1836",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "516",
+      "gold": "375",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Calculate the total time Joe throws punches:**\n   Joe throws punches for 5 rounds * 3 minutes/round = 15 minutes.\n\n2. **Calculate the total number of punches thrown:**\n   Joe throws punches per minute * Total time = 25 punches/minute * 15 minutes = 375 punches.\n\n####375",
+          "steps": 85,
+          "short_steps": 85,
+          "eos": true,
+          "parsed": "375",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "357",
+      "gold": "2",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Calculate the total cost of the mini-golf games:**\n   Morgan's dad budgeted $90 for the mini-golf games.\n   Total cost of mini-golf games = $90 - $5 (mini-golf game per person)\n   Total cost of mini-golf games = $85\n\n2. **Calculate the total cost of the go-karts:**\n   Morgan's dad budgeted $5 for arcade tokens.\n   Total cost of go-karts = $10 (go-karts per person) * 2 ( number of go-karts per person)\n   Total cost of go-karts = $20\n\n3. **Calculate the total cost of the mini-golf games and go-karts:**\n   Total cost = $85 + $20 = $105\n\n4. **Calculate the number of friends she can invite:**\n   Total cost / Cost per person = Number of friends\n   Number of friends = $105 / $5 (mini-golf game per person)\n   Number of friends = 21\n\n####21",
+          "steps": 246,
+          "short_steps": 246,
+          "eos": true,
+          "parsed": "21",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "78",
+      "gold": "6",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n**1. Calculate the best price for 18 flowers:**\n*   **Option 1 (3 packages):** 18 flowers / 3 packages = 6 packages\n*   **Option 1 (Option 1):** 6 packages * $2.50/package = $12.50\n\n**2. Calculate the best price for 18 flowers:**\n*   **Option 2 (2 packages):** 18 flowers / 2 packages = 9 packages\n*   **Option 2 (Option 2):** 9 packages * $1/package = $9.00\n\n**3. Calculate the savings:**\n*   **Savings:** $12.50 - $9.00 = $3.50\n\n####3.50",
+          "steps": 178,
+          "short_steps": 178,
+          "eos": true,
+          "parsed": "3.50",
+          "correct": false
+        }
+      }
+    }
+  ],
+  "execution": {
+    "device": "cuda:0",
+    "workers": 1,
+    "torch": "2.12.0a0+git78258b9",
+    "gpu": "AMD Instinct MI250X / MI250",
+    "hip": "7.14.60850"
+  },
+  "strict_final_correct": {
+    "fixed": 3
+  }
+}

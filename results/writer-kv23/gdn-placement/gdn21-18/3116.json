@@ -1,0 +1,28 @@
+{
+ "id": 3116,
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 585,
+ "eos": true,
+ "text": "To find the total number of people who landed in Virginia, we need to track the number of passengers and crew members through each leg of the journey.\n\n**Step 1: Analyze the first leg (California to Texas)**\n*   **Initial passengers:** 124\n*   **Passengers getting off:** 58\n*   **Passengers getting on:** 24\n*   **Passengers remaining:** $124 - 58 + 24 = 90$\n*   **Crew members:** 10 (The crew stays on the plane for the entire duration of the flight, so they are part of the total count for every destination).\n*   **Total people at the end of the first leg:** $90 \\text{ (passengers)} + 10 \\text{ (crew)} = 100$\n\n**Step 2: Analyze the second leg (Texas to North Carolina)**\n*   **Passengers getting off:** 47\n*   **Passengers getting on:** 14\n*   **Passengers remaining:** $90 - 47 + 14 = 57$\n*   **Crew members:** Still 10 (they did not leave).\n*   **Total people at the end of the second leg:** $57 \\text{ (passengers)} + 10 \\text{ (crew)} = 67$\n\n**Step 3: Analyze the third leg (North Carolina to Virginia)**\n*   **Passengers getting off:** 0 (The problem states they flew *to* Virginia, implying the final destination, so no one got off at the airport).\n*   **Passengers getting on:** 0 (No new passengers are mentioned for the final leg).\n*   **Passengers remaining:** $67 - 0 + 0 = 67$\n*   **Crew members:** Still 10.\n*   **Total people landing in Virginia:** $67 \\text{ (passengers)} + 10 \\text{ (crew)} = 77$\n\n**Final Calculation Summary:**\n1.  Start: 124 passengers + 10 crew = 134 total.\n2.  After CA-TX: $134 - 58 + 24 = 100$ total.\n3.  After TX-NC: $100 - 47 + 14 = 67$ total.\n4.  After NC-VA: $67 - 0 + 0 = 67$ passengers.\n5.  Add crew: $67 + 10 = 77$.\n\n77",
+ "generated_ids_sha256": "e347727bcd0d1aba4e3730fd4b318e5fff9af2fe76d0f761e4ce3e1b20501c33",
+ "bank_sources": {
+  "16": 16,
+  "17": 17,
+  "18": 18,
+  "19": 19,
+  "20": 20,
+  "21": 18,
+  "22": 20,
+  "23": 20
+ },
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "arm": "gdn21-18",
+ "depth": 24,
+ "site": "local"
+}

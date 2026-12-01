@@ -1,0 +1,22 @@
+{
+ "id": 3552,
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 991,
+ "eos": true,
+ "text": "To find the total number of ridges on all the records, we need to determine the total number of records Jerry has and then multiply that by the number of ridges per record.\n\n**Step 1: Calculate the total number of shelves.**\nJerry has 4 cases.\nEach case has 3 shelves.\nTotal shelves = $4 \\times 3 = 12$ shelves.\n\n**Step 2: Calculate the total number of records.**\nEach shelf can hold 20 records.\nTotal records = Total shelves $\\times$ Records per shelf\nTotal records = $12 \\times 20 = 240$ records.\n\n**Step 3: Calculate the number of records on full shelves.**\nThe problem states that the shelves are 60% full.\nNumber of full records = Total records $\\times$ Percentage full\nNumber of full records = $240 \\times 0.60 = 144$ records.\n\n**Step 4: Calculate the number of empty shelves.**\nNumber of empty shelves = Total shelves - Number of full records\nNumber of empty shelves = $12 - 144$.\nWait, this results in a negative number, which is impossible. Let me re-read the problem carefully.\n\n\"If his shelves are 60% full...\"\nTotal capacity = 240.\n60% of 240 is 144.\nThis implies that 144 records are on the shelves, and the remaining $240 - 144 = 96$ records are *not* on the shelves.\nThe question asks: \"how many ridges are there on **all his records**?\"\nThis implies we need to count the ridges on the records that are currently on the shelves (the full ones) AND the ridges on the records that are *not* on the shelves (the empty ones).\n\nLet's re-verify the calculation:\n1.  **Total Capacity**: $4 \\text{ cases} \\times 3 \\text{ shelves/case} \\times 20 \\text{ records/shelf} = 240 \\text{ records}$.\n2.  **Records on Shelves**: $60\\%$ of $240 = 0.60 \\times 240 = 144 \\text{ records}$.\n3.  **Records NOT on Shelves**: The remaining $40\\%$ of $240 = 0.40 \\times 240 = 96 \\text{ records}$.\n    *   Alternatively: $240 - 144 = 96$.\n4.  **Total Ridges**:\n    *   Ridges on shelves = $144 \\text{ records} \\times 20 \\text{ ridges/record} = 2,880$.\n    *   Ridges on empty shelves = $96 \\text{ records} \\times 20 \\text{ ridges/record} = 1,920$.\n    *   Total Ridges = $2,880 + 1,920 = 4,800$.\n\nLet's double check the logic.\nTotal capacity = 240.\n60% full means 144 are used.\nThe remaining 96 are empty.\nTotal records = $144 + 96 = 240$.\nTotal ridges = $(144 \\times 20) + (96 \\times 20) = 20 \\times (144 + 96) = 20 \\times 240 = 4800$.\n\nThe calculation holds up.\n\n**Calculation Summary:**\n1.  **Total Capacity**: $4 \\times 3 \\times 20 = 240$ records.\n2.  **Records on Shelves**: $240 \\times 0.60 = 144$ records.\n3.  **Records on Empty Shelves**: $240 - 144 = 96$ records.\n4.  **Total Ridges**:\n    *   From full shelves: $144 \\times 20 = 2,880$.\n    *   From empty shelves: $96 \\times 20 = 1,920$.\n    *   Total: $2,880 + 1,920 = 4,800$.\n\n#### 4800",
+ "generated_ids_sha256": "5ec654889baf9bbd5a5a356540265e366aeafbd583c00fe85d5bcaa9d9e4425d",
+ "arm": "matched-b",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "previous384",
+ "checkpoint_sha256": "c486025efd6893304581d95f354a7ecdb87947ac108c8abb017d701a0f895a11",
+ "design_sha256": "80b1cec37399a1fc019fd5d3526bd1982228d5a015a997fd190dc50e86d6d8b1"
+}

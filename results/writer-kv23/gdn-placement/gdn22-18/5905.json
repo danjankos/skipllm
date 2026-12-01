@@ -1,0 +1,28 @@
+{
+ "id": 5905,
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 1018,
+ "eos": true,
+ "text": "To find the number of dishes that include lentils, let's break down the information given and set up an algebraic equation.\n\n### 1. Define Variables\nLet $x$ be the number of dishes with only **beans**.\nLet $y$ be the number of dishes with only **seitan**.\nLet $z$ be the number of dishes with only **lentils**.\n\nThe total number of dishes is 10.\nThe remaining dishes are those with only one kind of protein. The problem states: \"The remaining dishes only have one kind of protein in them.\"\nSo, the sum of dishes with only beans, only seitan, and only lentils must equal the total number of dishes.\n\n$$x + y + z = 10$$\n\n### 2. Analyze the Specific Groups\nThe problem provides specific counts for certain groups:\n*   \"Half of the remaining dishes have only beans.\"\n    *   \"Remaining dishes\" refers to the dishes with only one kind of protein (excluding the mixed ones).\n    *   So, the number of dishes with only beans is half of the total remaining dishes.\n    *   Total remaining dishes = $x + y + z$.\n    *   Therefore, $x = \\frac{1}{2}(x + y + z)$.\n    *   Since $x + y + z = 10$, then $x = \\frac{1}{2}(10) = 5$.\n\n*   \"There are three times as many dishes with only beans as with only seitan.\"\n    *   This translates to the equation: $x = 3y$.\n\n### 3. Solve for $y$ and $z$\nNow we have a system of two equations:\n1.  $x = 5$\n2.  $x = 3y$\n\nSubstitute the value of $x$ into the second equation:\n$$5 = 3y$$\n$$y = \\frac{5}{3}$$\n\nWait, the number of dishes must be a whole number. Let me re-read the problem statement carefully to ensure I haven't misinterpreted \"remaining dishes\".\n\n**Re-reading the text:**\n\"There are ten dishes on their menu. Two have beans and lentils, and two have beans and seitan. The remaining dishes only have one kind of protein in them. Half of the remaining dishes have only beans, and there are three times as many dishes with only beans as with only seitan.\"\n\nLet's re-evaluate the \"remaining dishes\" part.\nTotal dishes = 10.\nDishes with mixed proteins = 2 (beans+lentils) + 2 (beans+seitan) = 4.\nSo, \"The remaining dishes\" = $10 - 4 = 6$.\n\nThe problem states: \"Half of the remaining dishes have only beans\".\nNumber of dishes with only beans = $\\frac{1}{2} \\times 6 = 3$.\n\nSo, $x = 3$.\n\nNext part: \"there are three times as many dishes with only beans as with only seitan.\"\nNumber of dishes with only seitan ($y$) = $\\frac{\\text{dishes with only beans}}{3}$.\n$$y = \\frac{3}{3} = 1$$\n\nNow we can find the number of dishes with only lentils ($z$).\nThe total number of dishes is the sum of dishes with only one protein type.\nTotal = (Only Beans) + (Only Seitan) + (Only Lentils)\n$$10 = 3 + 1 + z$$\n$$10 = 4 + z$$\n$$z = 6$$\n\nLet's verify the counts:\n- Only Beans: 3\n- Only Seitan: 1\n- Only Lentils: 6\n- Total: 10 (Matches)\n- Mixed: 2 (Beans+Lentils) + 2 (Beans+Seitan) = 4.\n- Remaining (Only one protein): $10 - 4 = 6$.\n- Half of remaining: $6 / 2 = 3$ (Matches \"only beans\").\n- Three times as many only beans as only seitan: $3 = 3 \\times 1$ (Matches).\n\nThe calculation holds up.\n\n### 4. Final Calculation\nThe question asks: \"How many dishes include lentils?\"\nThis refers to the dishes with **only** lentils, as the other groups (mixed) do not contain *only* lentils.\nNumber of dishes with only lentils = $z = 6$.\n\n#### Answer\nThe number of dishes that include lentils (specifically, only lentils) is 6.\n\n6",
+ "generated_ids_sha256": "831a7347b1cf6282444391173fa08a3187fe5d7b77bd974982c1633c11f4dbad",
+ "bank_sources": {
+  "16": 16,
+  "17": 17,
+  "18": 18,
+  "19": 19,
+  "20": 20,
+  "21": 20,
+  "22": 18,
+  "23": 20
+ },
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "arm": "gdn22-18",
+ "depth": 24,
+ "site": "diamond"
+}

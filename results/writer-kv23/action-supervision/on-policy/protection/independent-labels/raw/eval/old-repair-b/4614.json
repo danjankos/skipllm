@@ -1,0 +1,22 @@
+{
+ "id": 4614,
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 1183,
+ "eos": true,
+ "text": "Let $B$ be the new balance in Yasmin's account after the check is deposited.\nLet $C$ be the amount of the check, which is $50.\nLet $X$ be the balance in the account before the check was deposited.\n\nAccording to the problem, the check was worth a quarter of her new balance. This can be written as:\n$$C = \\frac{1}{4}B$$\n\nWe are given that the check amount is $50, so:\n$$50 = \\frac{1}{4}B$$\n\nTo find the new balance $B$, we multiply both sides by 4:\n$$B = 50 \\times 4$$\n$$B = 200$$\n\nSo, the new balance after the deposit is $200.\n\nThe problem states that the check money is added to the account to reach this new balance. Therefore, the balance before the deposit ($X$) is the new balance minus the check amount:\n$$X = B - C$$\n$$X = 200 - 50$$\n$$X = 150$$\n\nAlternatively, we can set up the equation directly:\n$$X + 50 = \\frac{1}{4}(X + 50)$$\nMultiply both sides by 4 to clear the fraction:\n$$4(X + 50) = X + 50$$\n$$4X + 200 = X + 50$$\nSubtract $X$ from both sides:\n$$3X + 200 = 50$$\nSubtract 200 from both sides:\n$$3X = -150$$\nWait, this leads to a negative number, which is impossible for a bank balance. Let me re-read the problem statement carefully.\n\n\"The check was worth a quarter of her new balance after the check money is added.\"\nLet $B_{new}$ be the new balance.\nCheck amount $C = 50$.\nCondition: $C = \\frac{1}{4} B_{new}$.\nThis implies $B_{new} = 4 \\times 50 = 200$.\nThe balance before the check was $B_{old}$.\n$B_{new} = B_{old} + C$\n$200 = B_{old} + 50$\n$B_{old} = 150$.\n\nMy previous algebraic attempt had a sign error in the expansion. Let's re-verify:\nEquation: $X + 50 = \\frac{1}{4}(X + 50)$\nIf $X = 150$:\nLeft side: $150 + 50 = 200$.\nRight side: $\\frac{1}{4}(150 + 50) = \\frac{1}{4}(200) = 50$.\n$200 \\neq 50$. The condition \"check was worth a quarter of her new balance\" means the check amount equals 25% of the *new* total.\nSo, $50 = 0.25 \\times B_{new}$.\n$B_{new} = 200$.\nThe relationship is: New Balance = Old Balance + Check Amount.\n$200 = X + 50$.\n$X = 150$.\n\nLet's re-read the algebraic setup I just tried to correct.\nThe condition is: Check Amount = 0.25 * New Balance.\n$50 = 0.25 * (X + 50)$.\nMultiply by 4:\n$200 = X + 50$.\n$X = 150$.\n\nWhere did the previous error come from?\nI wrote: $4(X + 50) = X + 50$. This is incorrect. The check amount is 50, not $(X+50)$.\nThe equation should be: $50 = 0.25(X + 50)$.\nOr multiplying by 4: $200 = X + 50$.\nThen $X = 150$.\n\nLet's double check the wording \"worth a quarter of her new balance\".\nNew Balance = $B_{new}$.\nCheck = $50$.\n$50 = \\frac{1}{4} B_{new} \\Rightarrow B_{new} = 200$.\nBefore deposit, $B_{old} = B_{new} - 50 = 200 - 50 = 150$.\n\nThe calculation is solid.\n\n1.  **Identify the check amount**: $50.\n2.  **Set up the relationship**: The check amount is 1/4 of the new balance.\n    $$50 = \\frac{1}{4} \\times \\text{New Balance}$$\n3.  **Solve for the new balance**:\n    $$\\text{New Balance} = 50 \\times 4 = 200$$\n4.  **Calculate the original balance**:\n    $$\\text{Original Balance} = \\text{New Balance} - \\text{Check Amount}$$\n    $$\\text{Original Balance} = 200 - 50 = 150$$\n\nThe original balance was $150.\n\n150",
+ "generated_ids_sha256": "033cc33586b4313b99725aa2a424ce75f7cc82ae6987d2646bba289937d50036",
+ "arm": "old-repair-b",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "eval",
+ "checkpoint_sha256": "5c483558d31f4eb28bdf691bb76c45880514512c009849417de632d88527c0fe",
+ "design_sha256": "d711da482d84d5d22d22ebab559e03933d7a41d99c329cea80037ce27bd0ecee"
+}

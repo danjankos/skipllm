@@ -1,0 +1,22 @@
+{
+ "id": "dev41-other-gross",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 437,
+ "eos": true,
+ "text": "To find the total cost of the entire shipment, we need to determine the total number of tiles and the cost per tile.\n\n**Step 1: Calculate the total number of tiles allocated.**\nThe order set aside 4 pallets for each of the 6 crews.\nNumber of crews = 6\nPallets per crew = 4\nTiles per pallet = 4\n\nTotal tiles = (Number of crews) $\\times$ (Pallets per crew) $\\times$ (Tiles per pallet)\nTotal tiles = $6 \\times 4 \\times 4 = 96$ tiles.\n\n**Step 2: Determine the number of tiles that were resold.**\nThe problem states that \"one of the allocations had a star\" and the \"starred stock stayed in storage.\" This implies that 1 allocation (which corresponds to 1 crew) did not have its stock sold.\nNumber of crews with stock = 6 - 1 = 5 crews.\n\nTotal resold tiles = (Number of crews with stock) $\\times$ (Pallets per crew) $\\times$ (Tiles per pallet)\nTotal resold tiles = $5 \\times 4 \\times 4 = 80$ tiles.\n\n**Step 3: Calculate the total cost of the shipment.**\nThe invoice cost is $13 per item.\nTotal cost = (Total number of tiles) $\\times$ (Cost per item)\nTotal cost = $96 \\times 13$\n\nCalculation:\n$96 \\times 10 = 960$\n$96 \\times 3 = 288$\n$960 + 288 = 1248$\n\nAlternatively:\n$13 \\times 96 = 13 \\times (100 - 4) = 1300 - 52 = 1248$.\n\nThe total cost of the entire shipment before anything was resold is $1,248.\n\n#### 1248",
+ "generated_ids_sha256": "17fe8e513b1f3ea02ea9472348c6a2ba4b9665a6a7014b3c2dcc9755fb08fb09",
+ "arm": "net-b",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "transactions",
+ "checkpoint_sha256": "db41645e2133b1ebe42a310aff72324832898790b9ed066b9a6c60a13c8cbe80",
+ "design_sha256": "54840514bb4a335c6874bfc9513a81a0399d195b23d4e89d0a031e3a02e8e46a"
+}

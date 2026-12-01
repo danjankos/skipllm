@@ -1,0 +1,20 @@
+{
+ "id": 4653,
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 690,
+ "eos": true,
+ "text": "Let's define the number of cans each person brought in as a variable:\n*   Let $M$ be the number of cans Mark brought in.\n*   Let $J$ be the number of cans Jaydon brought in.\n*   Let $R$ be the number of cans Rachel brought in.\n\nWe can translate the problem statement into the following equations:\n1.  \"Mark brings in 4 times as many cans as Jaydon\":\n    $$M = 4J$$\n2.  \"Jaydon brings in 5 more than twice the amount of cans that Rachel brought in\":\n    $$J = 2R + 5$$\n3.  \"There are 135 cans total\":\n    $$M + J + R = 135$$\n\nWe need to find the value of $M$. We can solve this system of equations by expressing all variables in terms of one variable (let's choose $R$) and then substitute into the total sum equation.\n\n**Step 1: Express $J$ in terms of $R$.**\nFrom equation (2), we already have:\n$$J = 2R + 5$$\n\n**Step 2: Express $M$ in terms of $R$.**\nFrom equation (1), we have $M = 4J$. Substitute the expression for $J$ from Step 1:\n$$M = 4(2R + 5)$$\n$$M = 8R + 20$$\n\n**Step 3: Substitute $M$ and $J$ into the total sum equation.**\nFrom equation (3), we know:\n$$M + J + R = 135$$\n\nSubstitute the expressions for $M$ and $J$ in terms of $R$:\n$$(8R + 20) + (2R + 5) + R = 135$$\n\n**Step 4: Solve for $R$.**\nCombine like terms:\n$$8R + 2R + R + 20 + 5 = 135$$\n$$11R + 25 = 135$$\n\nSubtract 25 from both sides:\n$$11R = 110$$\n\nDivide by 11:\n$$R = 10$$\n\nSo, Rachel brought in 10 cans.\n\n**Step 5: Calculate the number of cans Mark brought in.**\nNow that we have $R$, we can find $M$ using the expression from Step 2:\n$$M = 8R + 20$$\n$$M = 8(10) + 20$$\n$$M = 80 + 20$$\n$$M = 100$$\n\n**Verification:**\n*   Rachel ($R$) = 10\n*   Jaydon ($J$) = $2(10) + 5 = 25$\n*   Mark ($M$) = $4(25) = 100$\n*   Total = $100 + 25 + 10 = 135$.\nThe calculation is correct.\n\n#### 100",
+ "generated_ids_sha256": "13be1a3110d867f6686e5d2d461606f57774bad50e53e8376509cddaa21329cb",
+ "arm": "repair",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "checkpoint_sha256": "f5cb3cb16e0f892a7321b6e4785083eda7107d7c7cbc59d782e5666e706a8488"
+}

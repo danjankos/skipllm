@@ -1,0 +1,106 @@
+{
+  "format": "worked solution, last number after final #### or in response, EOS required",
+  "instruction": "Show your calculation briefly. End with #### followed by the final number.",
+  "max_new_tokens": 1024,
+  "questions": 6,
+  "prefill": "native",
+  "correct": {
+    "fixed": 2
+  },
+  "records": [
+    {
+      "id": "1229",
+      "gold": "36",
+      "modes": {
+        "fixed": {
+          "text": "In December, the price increased by 80/100*40.\nIncrease in price = $40 * 80/100 = $32\nPrice in December = $40 + $32 = $72\n\nIn January, the price decreased by 50/100*72.\nDecrease in price = $72 * 50/100 = $31\nPrice in January = $72 - $31 = $43\n\nAlternatively, in December, the price increased by 80% of $40, so the price was $40 + $40 * 0.80 = $40 + $24 = $64.\nIn January, the price decreased by 50% of $64, so the price was $64 - $64 * 0.50 = $64 - $32 = $28.\nWait, the price in December was $40 + $40 * 0.80 = $64.\nIn January, the price decreased by 50% of $64, so the price was $64 - $64 * 0.50 = $28.\nLet's re-check the first calculation:\nIn December, the price increased by 80% of $40.\nPrice in December = $40 + $40 * 0.80 = $40 + $24 = $64.\nIn January, the price decreased by 50% of $64.\nPrice in January = $64 - $64 * 0.50 = $64 - $32 = $28.\n#### 28",
+          "steps": 383,
+          "short_steps": 383,
+          "eos": true,
+          "parsed": "28",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "924",
+      "gold": "12",
+      "modes": {
+        "fixed": {
+          "text": "Here is the step-by-step calculation:\n\n1.  **Determine the number of trips the sloth can make:**\n    The sloth has 8 hours to collect 24 berries.\n    Each trip takes 4 hours.\n    Number of trips = Total time / Time per trip\n    Number of trips = $8 \\text{ hours} / 4 \\text{ hours/trip} = 2 \\text{ trips}$\n\n2.  **Determine the number of berries per trip:**\n    The sloth wants to collect 24 berries in 2 trips.\n    Berries per trip = Total berries / Number of trips\n    Berries per trip = $24 \\text{ berries} / 2 \\text{ trips} = 12 \\text{ berries/trip}$\n\nThe least number of berries he can pick up per trip is 12.\n\n####12",
+          "steps": 190,
+          "short_steps": 190,
+          "eos": true,
+          "parsed": "12",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "30",
+      "gold": "109",
+      "modes": {
+        "fixed": {
+          "text": "Let $x$ be the age of Darrell.\nThe ratio of their ages is $x:11$.\nThe age of Allen is $11x$.\nThe total age of Darrell and Allen is $x+11x = 162$.\n$12x = 162$\n$x = 162/12$\n$x = 14$\nSo, Darrell's age is $x = 14$.\nAllen's age is $11x = 11(14) = 131$.\nCheck: $14+131 = 163$. Wait, the total age is 162.\nLet's re-check the ratio. The ratio of their ages is 7:11.\nLet $x$ be the age of Darrell.\nThe age of Allen is $11x$.\nThe total age is $x+11x = 162$.\n$12x = 162$\n$x = 162/12 = 15$\nSo, Darrell's age is $x = 15$.\nAllen's age is $11x = 11(15) = 185$.\nCheck: $15+185 = 200$. This is not 162.\n\nLet's use the ratio $7:11$ to find the total number of parts: $7+11 = 18$ parts.\nThe total age is 162, so each part is $162/18 = 9$ years.\nSo, Darrell's age is $7 \\times 9 = 64$ years.\nAllen's age is $11 \\times 9 = 109$ years.\nCheck: $64 + 109 = 163$. This is not 162.\n\nLet's re-check the calculation of $162/18$:\n$162/18 = 9$.\n$7 \\times 9 = 64$\n$11 \\times 9 = 109$\n$64 + 109 = 163$.\nThe total age is 163, not 162.\n\nLet's assume the total age is 163, or that the ratio is different.\nIf the total age is 162, then $12x = 162$, so $x = 162/12 = 15$.\nIf $x=15$, then the ratio of their ages is $15:11$.\nIf the ratio is $7:11$, then the total number of parts is $7+11 = 18$.\nIf the total age is 162, then the age of each part is $162/18 = 9$.\nSo, the age of Darrell is $7 \\times 9 = 64$.\nAnd the age of Allen is $11 \\times 9 = 109$.\nThe total age is $64 + 109 = 163$.\n\nSince the problem states the total age is 162, we must assume that the ratio is correct and the total age is correct, and that the calculation of $162/18$ is the correct way to find the parts. If the total age is 162, then the ratio of their ages is $162/12 = 15/1$\nThe ratio of their ages is $15/1$ or $15:1$.\nIf the ratio of their ages is $7:11$, then the total age must be $163$.\nIf we assume the ratio is correct, then the total age must be 163.\nIf we assume the total age is correct, then the ratio of their ages is $15:1$.\n\nWe will proceed by assuming the ratio is correct and the total age is 163, as this is the only way to use the given ratio.\nIf the total age is 163, then Allen's age is 109.\nAllen's age 10 years from now is $109+10 = 119$.\n\n####119",
+          "steps": 968,
+          "short_steps": 968,
+          "eos": true,
+          "parsed": "119",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "801",
+      "gold": "1240",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Calculate the total number of students:**\n   40 classes $\\times$ 25 students/class = 1000 students\n\n2. **Calculate the total number of trees planted by students:**\n   1000 students $\\times$ 1 tree/student = 1000 trees\n\n3. **Calculate the total number of teachers:**\n   40 classes $\\times$ 3 teachers/class = 120 teachers\n\n4. **Calculate the total number of trees planted by teachers:**\n   120 teachers $\\times$ 2 trees/teacher = 240 trees\n\n5. **Calculate the total number of trees planted:**\n   1000 trees (from students) + 240 trees (from teachers) = 1240 trees\n\n####1240",
+          "steps": 184,
+          "short_steps": 184,
+          "eos": true,
+          "parsed": "1240",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "297",
+      "gold": "55",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Calculate the total crates sold over the week:**\n   * Weekend sales: 20 crates\n   * Tuesday sales: 15 crates\n   * Wednesday sales: 12 crates\n   * Thursday sales: 18 crates\n   * Total sold = $20 + 15 + 12 + 18 = 63$ crates\n\n2. **Calculate the difference between the target and the actual sales:**\n   * Target sales: 120 crates\n   * Actual sales: 63 crates\n   * Difference = $120 - 63 = 47$ crates\n\nSam was off by 47 crates.\n#### 47",
+          "steps": 156,
+          "short_steps": 156,
+          "eos": true,
+          "parsed": "47",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "878",
+      "gold": "5",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Calculate the total number of glasses Micah and Mitchell sold:**\n   Total glasses sold by Julie and the boys = Total glasses sold - Julie's sales\n   Total glasses sold by Micah and Mitchell = $32 - 14 = 28$ glasses\n\n2. **Calculate the number of glasses Micah sold:**\n   Since Micah and Mitchell sold an equal number of glasses, Micah sold:\n   Micah's sales = $28 / 2 = 14$ glasses\n\n3. **Calculate the difference between Julie's sales and Micah's sales:**\n   Difference = Julie's sales - Micah's sales\n   Difference = $14 - 14 = 0$ glasses\n\n####0",
+          "steps": 161,
+          "short_steps": 161,
+          "eos": true,
+          "parsed": "0",
+          "correct": false
+        }
+      }
+    }
+  ],
+  "execution": {
+    "device": "cuda:0",
+    "workers": 1,
+    "torch": "2.12.0a0+git78258b9",
+    "gpu": "AMD Instinct MI250X / MI250",
+    "hip": "7.14.60850"
+  },
+  "strict_final_correct": {
+    "fixed": 2
+  }
+}

@@ -1,0 +1,28 @@
+{
+ "id": 6842,
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 1574,
+ "eos": true,
+ "text": "To find the number of available seats, we will break the problem down into logical steps:\n\n1.  **Calculate the total number of seats in the auditorium.**\n2.  **Calculate the number of seats that are currently taken.**\n3.  **Calculate the number of seats that are broken.**\n4.  **Determine the number of available seats.**\n\n### Step 1: Calculate the total number of seats\nThe problem states the auditorium holds 500 people. Therefore, the total number of seats is equal to the total number of people.\n$$ \\text{Total Seats} = 500 $$\n\n### Step 2: Calculate the number of seats currently taken\nTwo-fifths of the seats are taken. We need to calculate $\\frac{2}{5}$ of 500.\n$$ \\text{Seats Taken} = \\frac{2}{5} \\times 500 $$\n$$ \\text{Seats Taken} = 2 \\times \\left(\\frac{500}{5}\\right) $$\n$$ \\text{Seats Taken} = 2 \\times 100 = 200 $$\n\n### Step 3: Calculate the number of broken seats\nOne-tenth of the seats are broken. We need to calculate $\\frac{1}{10}$ of 500.\n$$ \\text{Broken Seats} = \\frac{1}{10} \\times 500 $$\n$$ \\text{Broken Seats} = 100 $$\n\n### Step 4: Calculate the number of available seats\nThe available seats are the total number of seats minus the number of seats taken.\n$$ \\text{Available Seats} = \\text{Total Seats} - \\text{Seats Taken} $$\n$$ \\text{Available Seats} = 500 - 200 = 300 $$\n\nAlternatively, we can calculate the available seats directly by subtracting the broken seats from the total:\n$$ \\text{Available Seats} = 500 - 100 = 400 $$\n\nLet's re-verify the logic.\n- Total seats: 500.\n- Taken: $2/5$ of 500 = 200.\n- Broken: $1/10$ of 500 = 100.\n- Available = Total - Taken = $500 - 200 = 300$.\n- Available = Total - Broken = $500 - 100 = 400$.\n\nWait, I made a small error in the second thought process above. If 200 are taken, and 100 are broken, then the remaining available seats must be the ones that are neither taken nor broken.\nLet's re-calculate carefully.\nTotal = 500.\nTaken = 200.\nBroken = 100.\nAre the broken seats included in the \"taken\" seats? The problem says \"1/10 of the seats are broken\". It does not explicitly state that broken seats are taken. However, usually in such problems, \"taken\" implies occupied, and \"broken\" implies damaged. If a seat is broken, it is not usable. If it is taken, it is occupied.\nThe question asks for \"seats still available\". A seat is available if it is not taken AND not broken.\nSo, Available = Total - (Taken + Broken).\nLet's check the overlap.\nIf a seat is broken, it is definitely not available. If it is taken, it is definitely not available.\nSo, Available = Total - (Seats Taken + Broken Seats).\n$$ \\text{Available} = 500 - (200 + 100) $$\n$$ \\text{Available} = 500 - 300 = 200 $$\n\nLet's re-read the phrasing: \"Two-fifths of the seats in an auditorium that holds 500 people are currently taken. It was found that 1/10 of the seats are broken.\"\nInterpretation A: The set of taken seats and the set of broken seats are disjoint (no seat is both taken and broken).\nInterpretation B: The sets overlap.\n\nStandard logic for these types of word problems usually implies that the groups are distinct categories of unavailability unless stated otherwise (e.g., \"some seats are broken and some are taken\"). If a seat is broken, it is broken regardless of whether it is taken. If a seat is taken, it is taken regardless of whether it is broken.\nSo, the number of seats that are *not* available is the sum of seats that are taken plus seats that are broken.\nTotal Unavailable = Taken + Broken\nTotal Unavailable = 200 + 100 = 300.\nTotal Available = Total - Total Unavailable = 500 - 300 = 200.\n\nLet's double check the calculation.\nTotal = 500.\nTaken = $0.4 \\times 500 = 200$.\nBroken = $0.1 \\times 500 = 100$.\nIf a seat is taken, it is full. If a seat is broken, it is unusable.\nSo, Available = Total - (Taken + Broken).\nAvailable = $500 - (200 + 100) = 200$.\n\nLet's try the other interpretation just in case (disjoint sets).\nIf the sets are disjoint, then Available = Total - Taken = 300.\nHowever, the phrasing \"1/10 of the seats are broken\" is a property of the total population of seats. If the broken seats were a subset of the taken seats, the problem would likely specify \"1/10 of the *unavailable* seats are broken\" or similar. The most standard interpretation is that these are two separate conditions reducing the total count.\nCondition 1: Occupied (Taken). Count = 200.\nCondition 2: Damaged (Broken). Count = 100.\nSince a seat cannot be both fully occupied and fully broken in a practical sense (you can't sit in a broken seat), we assume the sets of \"Taken\" and \"Broken\" are mutually exclusive.\nTherefore, the number of seats that are neither taken nor broken is the answer.\n\nCalculation:\nTotal = 500\nTaken = 200\nBroken = 100\nAvailable = $500 - 200 - 100 = 200$.\n\nFinal check:\n- 200 seats are taken.\n- 100 seats are broken.\n- Remaining seats = 200.\n- Are any of the 200 taken seats broken? If yes, the number of available seats would be even lower. If no, the number is 200.\n- In standard math problems of this level, unless specified \"some broken seats are also taken\", we assume the categories are separate.\n- So, Available = Total - Taken - Broken.\n\n$$ 500 - 200 - 100 = 200 $$\n\n#### 200",
+ "generated_ids_sha256": "f7b2ff22ef9c3973b63d8ed79e0470c2eb4cb2207d2030bf5974b7fd8a71eb2d",
+ "bank_sources": {
+  "16": 16,
+  "17": 17,
+  "18": 18,
+  "19": 19,
+  "20": 20,
+  "21": 18,
+  "22": 20,
+  "23": 20
+ },
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "arm": "gdn21-18",
+ "depth": 24,
+ "site": "diamond"
+}

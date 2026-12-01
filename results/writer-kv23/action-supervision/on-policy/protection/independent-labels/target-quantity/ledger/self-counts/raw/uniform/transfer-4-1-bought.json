@@ -1,0 +1,23 @@
+{
+ "id": "transfer-4-1-bought",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 408,
+ "eos": true,
+ "text": "To find the total number of tickets bought, we need to break down the composition of the three groups and the number of tickets each group purchased.\n\n**Step 1: Analyze the structure of the groups**\nThe problem states that each group contains:\n*   2 families of 2 people each.\n*   One ticket per person.\n\nLet's calculate the number of people in one group:\n*   Family 1: 2 people $\\times$ 2 families = 4 people\n*   Family 2: 2 people $\\times$ 2 families = 4 people\n*   Total people in one group = $4 + 4 = 8$ people.\n\n**Step 2: Calculate the number of tickets per group**\nSince there is one ticket per person:\n*   Tickets per group = 8 tickets.\n\n**Step 3: Calculate the total tickets for all groups**\nThere are 3 groups in total.\n*   Total tickets = (Tickets per group) $\\times$ (Number of groups)\n*   Total tickets = $8 \\times 3 = 24$ tickets.\n\n**Step 4: Verify with the \"stays home\" condition**\nThe problem states \"One group stays home.\"\n*   If one group stays home, they do not buy tickets.\n*   The remaining two groups buy tickets.\n*   Total tickets bought = (Tickets for Group 1) + (Tickets for Group 2) + (Tickets for Group 3).\n*   Total tickets bought = $8 + 8 + 8 = 24$.\n\nThe information about reselling at $4 apiece is extra information not needed to determine the total number of tickets bought in the original purchase.\n\n**Final Calculation:**\n$$8 \\text{ (people/group)} \\times 3 \\text{ (groups)} = 24 \\text{ tickets}$$\n\n24",
+ "generated_ids_sha256": "b9fb7370b05b44b41e897e9093b482459265ce1cff7f1a15de910bd3db454cf2",
+ "arm": "uniform",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "local",
+ "design_sha256": "8f2cf21c9aeafd167d5ca7566053871b81c9bb873b823e51c6b82ef52f7843b7",
+ "checkpoint_sha256": "2b3be8e2f091312f5d95ce627afcde4846e9e63dfcfd73e8cebe263973367374",
+ "question": "A theater company buys $15 tickets for 3 visiting groups. Each group contains 2 families of 2 people each, with one ticket per person. One group stays home. The company resells every ticket for that group at $4 apiece. How many tickets were bought altogether in the original purchase, before any were sold?",
+ "predicted_counts": null
+}

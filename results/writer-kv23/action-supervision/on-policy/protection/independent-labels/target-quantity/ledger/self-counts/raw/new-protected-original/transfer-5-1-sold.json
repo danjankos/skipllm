@@ -1,0 +1,23 @@
+{
+ "id": "transfer-5-1-sold",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 385,
+ "eos": true,
+ "text": "To find the number of cans sold in the later sale, we need to determine the total number of cans originally allocated to the job that was canceled, and then subtract the value of the cans Ben sold for $11 each.\n\n**Step 1: Calculate the total number of cans allocated to one job.**\n*   Each job uses 6 crates.\n*   Each crate holds 3 cans.\n*   Total cans per job = $6 \\text{ crates/job} \\times 3 \\text{ cans/crate} = 18 \\text{ cans/job}$.\n\n**Step 2: Calculate the total number of cans allocated to all 6 jobs.**\n*   Total jobs = 6.\n*   Total cans = $18 \\text{ cans/job} \\times 6 \\text{ jobs} = 108 \\text{ cans}$.\n\n**Step 3: Calculate the number of cans in the canceled job.**\n*   Since one job was canceled, the number of cans in that job is the same as the total per job.\n*   Canceled cans = 18 cans.\n\n**Step 4: Calculate the number of cans sold in the later sale.**\n*   Ben sells the cans allocated to the canceled job.\n*   Number of cans sold = Total canceled cans = 18.\n\n**Verification of the \"later sale\" logic:**\nThe problem states Ben sells the cans allocated to the canceled job. It does not imply he sells *all* the cans he had (which would be 108). It specifically says \"One job is canceled and Ben sells the cans allocated to that job\". Therefore, the quantity sold is strictly the number of cans in that single canceled job.\n\nCalculation:\n$$18 \\text{ cans}$$\n\n#### 18",
+ "generated_ids_sha256": "b6519aa81b22057a1f273c896f7b77395d17fdb772a2089aeeddfe081db858d8",
+ "arm": "new-protected-original",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "local",
+ "design_sha256": "8f2cf21c9aeafd167d5ca7566053871b81c9bb873b823e51c6b82ef52f7843b7",
+ "checkpoint_sha256": "631dc8a7f85b1daf541b4f7e261716cc188aa5564529b4999a07b154689d393d",
+ "question": "Ben orders paint for 6 jobs. Each job uses 6 crates, each holding 3 cans. The supplier charges $13 per can. One job is canceled and Ben sells the cans allocated to that job for $11 each. How many cans were sold in the later sale?",
+ "predicted_counts": null
+}

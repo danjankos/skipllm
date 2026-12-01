@@ -1,0 +1,22 @@
+{
+  "arm": "fixed36",
+  "source": "results/native-reader/capacity/d192-n10000-s211/ffn1-ref-fmt-multicopy/full36/e0640.safetensors",
+  "start_exposure": 640,
+  "steps": 12000,
+  "batch": 128,
+  "lr": 0.0003,
+  "final_lr": 2.9999999999999997e-06,
+  "weight_decay": 0.01,
+  "schedule": "48-step warmup, cosine to 1%",
+  "replay_every": 4,
+  "curriculum": "copy-only <=384, hidden 2/4/6 for the next 320, then 6",
+  "copy_weight": 4.0,
+  "replay": "queries",
+  "keyed": false,
+  "pretrain_formats": "multicopy",
+  "held_out_entities": 1000,
+  "key_schedule": null,
+  "params": 8099520,
+  "host": "dd",
+  "device": "NVIDIA GeForce RTX 4090"
+}

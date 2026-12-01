@@ -1,0 +1,22 @@
+{
+ "id": "dev17-other-gross",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 1251,
+ "eos": true,
+ "text": "To find the original purchase invoice amount, we need to determine the total number of items sold and the total revenue generated, then work backward to find the cost per item.\n\n**Step 1: Calculate the total number of items sold.**\n*   **Crews:** 8\n*   **Pallets per crew:** 7\n*   **Tiles per pallet:** 6\n*   **Total items per crew:** $7 \\times 6 = 42$ tiles\n*   **Total items sold:** $8 \\text{ crews} \\times 42 \\text{ items/crew} = 336$ items.\n\n**Step 2: Calculate the total revenue.**\n*   **Selling price per item:** $6\n*   **Total revenue:** $336 \\text{ items} \\times \\$6/\\text{item} = \\$2,016$.\n\n**Step 3: Determine the number of items sold at the original price.**\nThe problem states that \"Everything without a star changed hands.\"\n*   **Total allocations:** 336 items.\n*   **Allocations with a star:** 3\n*   **Allocations without a star:** $336 - 3 = 333$ items.\n*   **Items sold at original price:** 333 items.\n\n**Step 4: Calculate the cost per item.**\n*   **Total revenue:** $2,016\n*   **Revenue from sold items:** $333 \\times \\$6 = \\$1,998$\n*   **Revenue from unsold items (retained by seller):** The remaining items are $336 - 333 = 3$ items.\n    *   Cost of unsold items = Selling price of unsold items = $3 \\times \\$6 = \\$18$.\n    *   (Note: The seller keeps these items, so they are not sold for revenue, but their cost is part of the total expenditure).\n*   **Total Cost of Goods Sold (Expenditure):**\n    *   Cost of sold items = $1,998$\n    *   Cost of unsold items = $18$\n    *   Total Expenditure = $1,998 + 18 = \\$2,016$.\n*   **Total Purchase Price (Invoice Amount):**\n    *   Total Expenditure = $2,016$\n    *   Number of items sold = 333\n    *   Cost per item = $\\frac{2,016}{333} = 6$.\n\nWait, let's re-read the logic carefully. The invoice amount is the total money paid for *all* items.\nTotal Revenue = $2,016$.\nTotal Cost = Total Revenue (since the seller bought everything and sold everything).\nTotal Cost = $2,016$.\nNumber of items = 336.\nCost per item = $2,016 / 336 = 6$.\n\nLet's re-verify the \"Star\" logic.\nThe problem says \"Everything without a star changed hands\". This means the 333 items sold for $6 each.\nThe problem says \"the seller retained everything else\". This means the 3 items with stars were *not* sold.\nThe seller bought the 336 items for the invoice amount.\nThe seller sold the 333 items for $6 each.\nThe seller kept the 3 items.\nThe total money the seller received is $333 \\times 6 = 1998$.\nThe total money the seller spent is the Invoice Amount.\nTherefore, Invoice Amount = $1998 + (\\text{Cost of the 3 items})$.\nThe cost of the 3 items is the same as the cost of the items they sold, which is $6 \\times 3 = 18$.\nInvoice Amount = $1998 + 18 = 2016$.\n\nAlternatively, simply:\nTotal Revenue = $336 \\times 6 = 2016$.\nSince the seller bought everything and sold everything, the total expenditure equals the total revenue.\nTotal Expenditure = Total Revenue = $2016$.\nThis expenditure covers all 336 items.\nCost per item = $2016 / 336 = 6$.\n\nThe mention of the \"star\" and the \"6 tiles in a pallet\" seems to be a distractor or a way to verify the total count, but the core calculation relies on the total number of items (336) and the selling price ($6). The fact that 3 were unsold doesn't change the fact that the total cost incurred to acquire the 336 items is equal to the total money received from selling the 333 items plus the cost of the 3 unsold items.\n\nCalculation Check:\n1.  **Total Items**: $8 \\times 7 \\times 6 = 336$.\n2.  **Sold Items**: $336 - 3 = 333$.\n3.  **Revenue from Sold Items**: $333 \\times 6 = 1998$.\n4.  **Cost of Unsold Items**: $3 \\times 6 = 18$.\n5.  **Total Expenditure (Invoice Amount)**: $1998 + 18 = 2016$.\n6.  **Check**: $2016 / 336 = 6$.\n\nThe cost per item is indeed $6.\nThe invoice amount is the total cost, which is $2,016.\n\n#### 2016",
+ "generated_ids_sha256": "c03783ce7ece8d0c0cf4ffd9c885fe6423985381686f7ba2aa15f0bba666298f",
+ "arm": "net-b",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "transactions",
+ "checkpoint_sha256": "db41645e2133b1ebe42a310aff72324832898790b9ed066b9a6c60a13c8cbe80",
+ "design_sha256": "54840514bb4a335c6874bfc9513a81a0399d195b23d4e89d0a031e3a02e8e46a"
+}

@@ -1,0 +1,36 @@
+{
+ "id": 846,
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 428,
+ "eos": true,
+ "text": "To determine how many groups can perform, we need to calculate the total available time for the show and subtract the time required for every single group to enter, perform, and exit.\n\n**Step 1: Calculate the total duration of one full group cycle.**\nThe time required for a single group to go on stage, perform, and get off stage is the sum of these individual intervals:\n*   Time to get on stage: 2 minutes\n*   Time to perform: 6 minutes\n*   Time to exit stage: 2 minutes\n*   Total per group = $2 + 6 + 2 = 10$ minutes.\n\n**Step 2: Calculate the total time available for the show.**\nThe concert lasts for 2 hours. We must convert this into minutes to match the unit used in Step 1.\n*   Total show time = $2 \\text{ hours} \\times 60 \\text{ minutes/hour} = 120$ minutes.\n\n**Step 3: Calculate the total time available for intermissions.**\nThe problem states a 10-minute intermission is allowed.\n*   Total intermission time = 10 minutes.\n\n**Step 4: Calculate the total time available for performances.**\nSubtract the total time for intermissions from the total show time to find the remaining time for groups.\n*   Total performance time = Total show time - Total intermission time\n*   Total performance time = $120 \\text{ minutes} - 10 \\text{ minutes} = 110$ minutes.\n\n**Step 5: Calculate the maximum number of groups.**\nDivide the total available performance time by the time required for one full group cycle.\n*   Number of groups = $\\frac{\\text{Total performance time}}{\\text{Time per group}}$\n*   Number of groups = $\\frac{110}{10} = 11$\n\nVicki can allow 11 groups to perform.\n\n11",
+ "generated_ids_sha256": "7bb463675f39e66201ae0aa27cc654eed4ae0f7ca2ba3446da5e0754905a2102",
+ "mode": "phase",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "prefill_sources": [],
+ "decode_sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "phase_checks": {
+  "cache_and_logits_exact": true,
+  "lengths": [
+   40,
+   1,
+   1
+  ],
+  "audit_prompt_next_token": 198
+ },
+ "arm": "native-prompt",
+ "depth": 24,
+ "site": "diamond"
+}

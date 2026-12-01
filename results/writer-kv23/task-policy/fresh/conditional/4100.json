@@ -1,0 +1,20 @@
+{
+ "id": 4100,
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 586,
+ "eos": true,
+ "text": "To find the distance between the consecutive checkpoints, we can break down the problem into logical steps:\n\n1.  **Determine the total distance of the marathon:**\n    The problem states the marathon is a 26-mile circular route.\n\n2.  **Identify the positions of the checkpoints relative to the start and finish:**\n    *   **Start Line (S):** Position 0.\n    *   **Finish Line (F):** Position 26.\n    *   **First Checkpoint (C1):** One mile from the start line. Since it's on a circular track, this is at position 1.\n    *   **Last Checkpoint (C4):** One mile from the finish line. Since the finish is at 26, the last checkpoint is at $26 - 1 = 25$.\n\n3.  **Determine the total distance covered by the checkpoints:**\n    The checkpoints are located at positions 1, 2, 3, and 25.\n    To find the total distance between the first and the last checkpoint along the track, we calculate the difference in their positions:\n    $$ \\text{Total Distance} = 25 - 1 = 24 \\text{ miles} $$\n\n4.  **Calculate the number of intervals between the checkpoints:**\n    There are 4 checkpoints in total (C1, C2, C3, C4).\n    The number of intervals (gaps) between $n$ points is $n - 1$.\n    $$ \\text{Number of Intervals} = 4 - 1 = 3 $$\n\n5.  **Calculate the distance between consecutive checkpoints:**\n    The problem states the checkpoints have equal spacing. Therefore, we divide the total distance covered by the checkpoints by the number of intervals.\n    $$ \\text{Distance per interval} = \\frac{\\text{Total Distance}}{\\text{Number of Intervals}} $$\n    $$ \\text{Distance per interval} = \\frac{24}{3} = 8 \\text{ miles} $$\n\n**Verification:**\n*   Start (0) $\\to$ C1 (1): 1 mile\n*   C1 (1) $\\to$ C2 (2): 1 mile\n*   C2 (2) $\\to$ C3 (3): 1 mile\n*   C3 (3) $\\to$ C4 (25): 22 miles\n*   C4 (25) $\\to$ Finish (26): 1 mile\n*   Total: $1 + 1 + 1 + 22 + 1 = 26$ miles. The calculation holds.\n\nThe distance between each consecutive checkpoint is 8 miles.\n\n8",
+ "generated_ids_sha256": "ef94fe21d5f889678530be1e0c528f20d84caf9568286178d6f4e80eff73408c",
+ "arm": "conditional",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "local",
+ "checkpoint_sha256": "73c05bbdbcb09bf719493fb51ef36d7e9d53248dc68cf46693b7430a3c7d5337"
+}

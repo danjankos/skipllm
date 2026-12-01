@@ -1,0 +1,22 @@
+{
+ "id": "test22-rest-count",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 744,
+ "eos": true,
+ "text": "To find the number of bottles that went to the resale buyer, we need to determine the total number of bottles in the order, subtract the number of bottles excluded (the highlighted outlet), and then divide by the resale price per item.\n\n**Step 1: Calculate the total number of bottles in the order.**\nThe problem states that each of the 3 outlets was assigned 4 cases of 7 bottles each.\n*   Bottles per outlet = $4 \\text{ cases} \\times 7 \\text{ bottles/case} = 28 \\text{ bottles}$.\n*   Total bottles = $3 \\text{ outlets} \\times 28 \\text{ bottles/outlet} = 84 \\text{ bottles}$.\n\n**Step 2: Calculate the number of bottles excluded.**\nThe problem states that one outlet was highlighted and its allocation was excluded.\n*   Excluded bottles = $28 \\text{ bottles}$.\n\n**Step 3: Calculate the number of bottles included in the sale.**\nThe sale included everything else (Total bottles - Excluded bottles).\n*   Included bottles = $84 - 28 = 56 \\text{ bottles}$.\n\n**Step 4: Calculate the number of bottles sold at the resale price.**\nThe resale price is $3 per item.\n*   Number of bottles sold = $\\frac{\\text{Included bottles}}{\\text{Resale price per item}}$\n*   Number of bottles sold = $\\frac{56}{3}$.\n\nSince the number of bottles must be a whole integer, we check if the division results in a whole number.\n$56 \\div 3 = 18$ with a remainder of $2$.\nThis implies that the remaining 2 bottles were not sold at the $3 price, or the problem implies a specific integer number of items were sold. However, looking at the phrasing \"How many bottles went to the resale buyer?\", it usually implies the total count of items available for sale at that price. If the calculation yields a fraction, it means the buyer bought the full 18 sets of 3 bottles and had 2 left over.\n\nLet's re-read carefully: \"The sale excluded the highlighted outlet's allocation and included everything else. The resale price was $3 per item. How many bottles went to the resale buyer?\"\n\nIf the dealer sold the remaining 56 bottles at $3 each, the buyer would pay for 18 bottles (since 19 bottles would cost $57, which is more than $56).\nCalculation: $18 \\times 3 = 54$.\nThe remaining 2 bottles were likely discarded or not sold at the $3 price.\nTherefore, the number of bottles that successfully went to the resale buyer (at the $3 price) is 18.\n\n**Summary of Calculation:**\n1.  **Total Bottles**: $3 \\times 4 \\times 7 = 84$.\n2.  **Excluded Bottles**: $3 \\times 4 \\times 7 - (3 \\times 4 \\times 7 - 28) = 28$.\n3.  **Remaining Bottles**: $84 - 28 = 56$.\n4.  **Bottles Sold at $3**: $56 / 3 = 18$ (with 2 remaining).\n\nThe number of bottles that went to the resale buyer is 18.\n\n18",
+ "generated_ids_sha256": "8d22ce9b50daae239391a47d5858e0730b3840db7b07b66cdf767d8e71e956ea",
+ "arm": "sold-b",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "binding",
+ "checkpoint_sha256": "1e7af6baf604d92753e50be8177d4bafc2a5f26634e55816044ab9bb9ff7649e",
+ "design_sha256": "d59d9dbf20a9edee44d14cd0d069e9c69c1cd7d5a13f2370cc98cbd9c1e57fc6"
+}

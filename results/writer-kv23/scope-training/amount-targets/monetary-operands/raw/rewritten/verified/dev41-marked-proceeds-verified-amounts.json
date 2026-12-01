@@ -1,0 +1,22 @@
+{
+ "id": "dev41-marked-proceeds-verified-amounts",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 740,
+ "eos": true,
+ "text": "To find the total amount the seller received from the resale, we need to determine the number of items sold and the price per item.\n\n**Step 1: Calculate the total number of items in the original allocation.**\nEach of the 6 crews received 4 pallets, and each pallet held 4 tiles.\n$$ \\text{Total Items} = 6 \\text{ crews} \\times 4 \\text{ pallets/crew} \\times 4 \\text{ tiles/pallet} = 96 \\text{ tiles} $$\n\n**Step 2: Calculate the number of items in the canceled allocation.**\nThe problem states that one allocation was canceled. Since each crew received 4 pallets, the canceled allocation also contained:\n$$ \\text{Canceled Items} = 6 \\text{ crews} \\times 4 \\text{ pallets/crew} \\times 4 \\text{ tiles/pallet} = 96 \\text{ tiles} $$\n\n**Step 3: Calculate the number of items sold to the resale buyer.**\nThe seller sold the goods from the canceled allocation.\n$$ \\text{Sold Items} = 96 \\text{ items} $$\n\n**Step 4: Calculate the total revenue from the resale.**\nThe resale price was $9 per item.\n$$ \\text{Total Resale Revenue} = 96 \\text{ items} \\times \\$9/\\text{item} = \\$864 $$\n\n**Verification using the ledger data (Optional Check):**\nThe ledger states the total purchase cost was $1248.\nTotal Purchase Cost = (Total Items) $\\times$ ($13 - \\text{Resale Price}$)\n$1248 = 96 \\times (13 - 9)$\n$1248 = 96 \\times 4$\n$1248 = 384$\n*Wait, there is a discrepancy in the problem statement's numbers.*\nLet's re-read carefully: \"The ledger records that the entire inventory purchase cost $1248\".\nIf the purchase price is $13 and the resale is $9, the profit per item is $4.\n$96 \\text{ items} \\times \\$4 = \\$384$.\nThe ledger says the cost was $1248. This implies the ledger figure might be incorrect or the \"purchase price\" per item in the ledger context refers to something else, or the \"4 pallets\" logic is different.\nHowever, the question asks: \"How many dollars did the seller receive from this resale?\"\nThe resale price is explicitly given as **$9 per item**.\nThe number of items sold is explicitly derived from the allocation details (6 crews, 4 pallets, 4 items/pallet).\nRegardless of the ledger's total cost figure (which seems inconsistent with the per-item math provided), the specific transaction details for the resale are clear:\n- Resale Price: $9 per item.\n- Items Sold: 96.\n\nCalculation:\n$$ 96 \\times 9 = 864 $$\n\nThe discrepancy in the total ledger cost ($1248 vs calculated $384) does not affect the calculation of the specific resale revenue based on the explicit per-item pricing and item count provided in the narrative. The narrative defines the transaction parameters clearly.\n\n$$ 96 \\times 9 = 864 $$\n\n#### 864",
+ "generated_ids_sha256": "fb0da2357a8dc3c97278d62f1f189ed5ccccdc212f3c1e19c148413777045fcd",
+ "arm": "verified",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "rewritten",
+ "checkpoint_sha256": "67eb7fcc6fcbf4d39246c744ee80755c66be91fdf3e2163a94d492fd98e45e14",
+ "design_sha256": "0289b920f8c404347f12c15515fec52b3e573e3d2253592c94568b33018c09d8"
+}

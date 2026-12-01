@@ -1,0 +1,988 @@
+{
+  "format": "worked solution, last number after final #### or in response, EOS required",
+  "instruction": "Show your calculation briefly. End with #### followed by the final number.",
+  "max_new_tokens": 1024,
+  "questions": 48,
+  "prefill": "native",
+  "correct": {
+    "fixed": 9
+  },
+  "records": [
+    {
+      "id": "1054",
+      "gold": "2400",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Calculate the area of one square tile:**\n   Since one side is 1 ft, the area of one tile is $1 \\times 1 = 1 sq \\ft$.\n2. **Calculate the total number of tiles:**\n   Total area / Total area per tile = $200 \\text{ sq ft} / 1 sq \\ft/\\text{tile} = 200 \\text{ tiles}$.\n3. **Calculate the total cost:**\n   Total cost = Total number of tiles $\\times$ Cost per tile = $200 \\text{ sq ft} \\times \\$12/ \\text{sq ft} = \\$2400$.\n\n####2400",
+          "steps": 159,
+          "short_steps": 80,
+          "eos": true,
+          "parsed": "2400",
+          "correct": true,
+          "depth_counts": {
+            "20": 80,
+            "35": 79
+          },
+          "depth_increases": 79,
+          "depth_decreases": 79
+        }
+      }
+    },
+    {
+      "id": "86",
+      "gold": "22",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **First time the alarm went off:**\n   The alarm rang 4 times.\n\n2. **Second time the alarm went off:**\n    the duration of the second ring is three times the first time.\n   Duration of second ring = $3 \\times 4 = 12$ times.\n\n3. **Third time the alarm went off:**\n    the duration of the second ring is 12 times, so the third time went for half as long.\n   Duration of the third ring = $12 / 2 = 6$ times.\n\n4. **Total number of rings:**\n   Total rings = $4 + 12 + 6 = 20$ times.\n\n####20",
+          "steps": 161,
+          "short_steps": 81,
+          "eos": true,
+          "parsed": "20",
+          "correct": false,
+          "depth_counts": {
+            "20": 81,
+            "35": 80
+          },
+          "depth_increases": 80,
+          "depth_decreases": 80
+        }
+      }
+    },
+    {
+      "id": "1233",
+      "gold": "81",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Calculate the number of apples Walter ate:**\n   $60 \\text{ apples} \\times 2/5 \\text{ (the fraction) } = 12 \\text{ apples}$\n\n2. **Calculate the remaining number of apples after eating:**\n   $60 - 12 = 48 \\text{ apples}$\n\n3. **Calculate the remaining number of apples after giving his sister 25% of the remaining amount:**\n   *   Calculate the amount remaining after giving to his sister: $48 \\times 25\\% = 12 \\text{ apples}$\n   *   Calculate the final remaining apples: $48 - 12 = 36 \\text{ apples}$\n   *(Note: 25% of 48 is $48 \\times 0.25 = 12$.\n   $48 - 12 = 36$ apples remaining. Alternatively, if he gave his sister 25%, he kept 75%: $48 \\text{ apples} - (1/2 \\text{ of } 48) = 36$ apples. Or, $3/4 \\text{ apples} \\times 48 = 36$ apples.)\n   **The remainder is $36$ apples.**\n   \n4. **Calculate the money received:**\n   Walter received $\\$3$ per apple, and the remaining apples were $36$.\n   $36 \\text{ apples} \\times \\$3/ \\text{apple} = \\$108$\n   \n####108",
+          "steps": 353,
+          "short_steps": 176,
+          "eos": true,
+          "parsed": "108",
+          "correct": false,
+          "depth_counts": {
+            "20": 176,
+            "35": 177
+          },
+          "depth_increases": 176,
+          "depth_decreases": 176
+        }
+      }
+    },
+    {
+      "id": "156",
+      "gold": "1400",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Calculate the monthly total for the monkeys and gorillas:**\n   * The monkeys need 200 bananas per month.\n   * The gorillas need 400 bananas per month.\n   * The total for monkeys and gorillas is $200 + 400 = 600$ bananas per month.\n   * The total for the first two months is $600 \\times 2 = 1200$ bananas.\n   * *The baboons need 100 bananas per month, so for the two months, the total for baboons is $100 \\times 2 = 200$ bananas.*\n   * *The total for the two months is $1200 + 200 = 1400$ bananas.*\n   * **Therefore, the total for 2 months is:** $600 + 100$ = 600 bananas per month.\n   * **Total bananas needed for 2 months is:** $600 + 100 = 700 bananas per month.\n   **Total bananas needed for 2 months is:** $700 \\times 2 = 1400 bananas.\n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n1400",
+          "steps": 480,
+          "short_steps": 240,
+          "eos": true,
+          "parsed": "1400",
+          "correct": true,
+          "depth_counts": {
+            "20": 240,
+            "35": 240
+          },
+          "depth_increases": 240,
+          "depth_decreases": 239
+        }
+      }
+    },
+    {
+      "id": "460",
+      "gold": "84",
+      "modes": {
+        "fixed": {
+          "text": "Here is the step-by-step calculation:\n\n1.  **Calculate the earnings from one aluminum can:** 2 cents/can * 3 cans/week = 6 cents/week\n2.  **Calculate the earnings from one plastic bottle:** 3 cents/bottle * 5 bottles/week = 15 cents/week\n3.  **Calculate the total earnings from recycling one week:** 6 cents/week + 15 cents/week = 21 cents/week\n4.  **Calculate the total earnings for a four weeks:** 21 cents/week * 4 weeks/month = 84 cents\n\n#### 84",
+          "steps": 141,
+          "short_steps": 71,
+          "eos": true,
+          "parsed": "84",
+          "correct": true,
+          "depth_counts": {
+            "20": 71,
+            "35": 70
+          },
+          "depth_increases": 70,
+          "depth_decreases": 70
+        }
+      }
+    },
+    {
+      "id": "1229",
+      "gold": "36",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Calculate the price in December ():**\n   The price increase in December was 80% *of the November price*.\n   Increase in price = $40 \\times 0.80 = \\$32$\n   The price in December was the price in November plus the increase:\n   December's price = $40 + \\$32 = \\$72$\n\n   **Alternatively, using the multiplier of 80% increase:**\n   December's price = $40 \\times (0.80) = \\$32$\n   The problem was phrously: $40$ $\\rightarrow $ increased by $80$%.\n   $40 \\times (0.80) = \\$32$.\n   $40 + \\$32 = \\$72$.\n   $40 \\ + \\ $ (or $72) \\ $\\times$ $0.80$ is $40 + $32 = $72$.\n   **Correction: An increase of 80% is multiplying the original price by $100 \\div 100 \\times 100 \\div 100 = 40 \\times $ (or $72) \\times 0.80$ is $52.20$**\n   **Correct calculation for the increase: $72$**\n   $40 \\ $\\times$ $72$ (or $72) = $480$ (or $40 $\\times $100$ + $480$ is $520$ - $480$ is $32$)\n   **Price of toy $40$ $\\times $ (or $40 $\\times $100$ + $480$ is $520$ - $480$ is $32$)\n   **Price of toy $40$ $\\times $ (or $40 $\\times $100$ + $480$ is $520$ - $480$ is $32$)\n   $40 \\ $\\times $120$ (or $40 $\\times $120$ is $480$ - $480$ is $32$)\n   $480$ is $480$\n   $72$ is $480$\n   $72$ is $480$\n   $72$ is $480$\n  ** $480$**\n  **Let $P$ be $40$. $P$ increased $80\\%$ means $P$ becomes $P \\times 100$ (or $40 $\\times $100$ is $400$ - $400$ is $32$)\n  **Price of toy $40$ $\\times $ $1.80$ is $72$\n  **Price of toy $40 \\times 1.80 = 40 \\times 100\\% + $ (or $40$ $\\times $100$ $\\times $ $1.80$ is $72$)\n  $40 \\ $\\times $120$ is $480$\n  $40 $\\times $120$ is $480$\n  $40 $\\times $120$ is $480$\n  $40 $\\times $120$ is $480$\n  $40 $\\times $120$ is $480$\n  $40 $\\times $120$ is $480$\n  $40 $\\times $120$ is $480$\n  $ $480$\n  ** $480$**\n   $480$\n  ** $480$**\n   $480$\n  ** $480$**\n   $480$\n  ** $480$**\n   $480$\n  ** $480$**\n   $480$\n  ** $480$**\n   $480$\n  ** $480$**\n   $480$\n  ** $480$**\n   $480$\n  ** $480$**\n   $480$\n  ** $480$**\n   $480$\n  ** $480$**\n   $480$\n  ** $480$",
+          "steps": 1024,
+          "short_steps": 512,
+          "eos": false,
+          "parsed": "480",
+          "correct": false,
+          "depth_counts": {
+            "20": 512,
+            "35": 512
+          },
+          "depth_increases": 511,
+          "depth_decreases": 512
+        }
+      }
+    },
+    {
+      "id": "430",
+      "gold": "132",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Calculate the cost of the pot and pans:**\n   $120.00\n\n2. **Calculate the cost of the mixing bowls:**\n   $20.00\n\n3. **Calculate the cost of the utensils:**\n    $5.00 \\times 5 = $25.00\n\n4. **Calculate the total original cost:**\n    $120.00 + $20.00 + $25.00 = $175.00\n\n4. **Calculate the discount:**\n   $175.00 \\times 0.20 = $35.00\n\n5. **Calculate the final price:**\n   $175.00 - $35.00 = $140.00\n\n#### 140.00",
+          "steps": 191,
+          "short_steps": 96,
+          "eos": true,
+          "parsed": "140.00",
+          "correct": false,
+          "depth_counts": {
+            "20": 96,
+            "35": 95
+          },
+          "depth_increases": 95,
+          "depth_decreases": 95
+        }
+      }
+    },
+    {
+      "id": "920",
+      "gold": "47",
+      "modes": {
+        "fixed": {
+          "text": "Here is the breakdown of Larry has:\n\n1. ****Cats**:** 3 cats\n2. ******Dogs**:** 3 times the number of cats, so $3 \\times 3 = 9$ dogs.\n3. ******R rabbits****:** $2 \\text{ fewer than dogs} = 9 - 2 = 7$ rabbits.\n3. ******Fish**:** $\\text{Three times the number of fish as rabbits} = 3 \\times 7 = 21$ fish.\n4. ********Gerbils**:** $\\frac{1/3 \\text{ the number of fish}}{1/3 \\ \\times 21} = 1/3 \\ \\times 21 = 7$ gerbils.\n\n**Total** pets:\n* Cats + Dogs + Rabbids + gerbils + fish = $3 \\text{ ( cats)} + 21 \\text{ ( )dogs} + 7 \\text{ ( )r rabbits} + 7 \\text{ ( gerbils} + 21 \\text{ ( fish} = $55$**\n\n####55",
+          "steps": 254,
+          "short_steps": 127,
+          "eos": true,
+          "parsed": "55",
+          "correct": false,
+          "depth_counts": {
+            "20": 127,
+            "35": 127
+          },
+          "depth_increases": 127,
+          "depth_decreases": 126
+        }
+      }
+    },
+    {
+      "id": "1140",
+      "gold": "27",
+      "modes": {
+        "fixed": {
+          "text": "Here is the step-by-step calculation:\n\n1. **Calculate how many scoops of mashed potatoes Gomer ate:**\n   Gomer ate 5 less than 23 scoops of mashed potatoes.\n   Gomer ate = 23 - 5 = 18 scoops.\n\n2. **Calculate the total number of potatoes Gomer ate:**\n   The problem stated that Gomer ate 18 - 3 scoops of mashed potatoes (1 less than 3 scoops).\n   Potatoes eaten = 18 - 3 = 15 potatoes.\n\n####15",
+          "steps": 124,
+          "short_steps": 62,
+          "eos": true,
+          "parsed": "15",
+          "correct": false,
+          "depth_counts": {
+            "20": 62,
+            "35": 62
+          },
+          "depth_increases": 62,
+          "depth_decreases": 61
+        }
+      }
+    },
+    {
+      "id": "597",
+      "gold": "90",
+      "modes": {
+        "fixed": {
+          "text": "Let x be the measure of the smallest angle.\nThe three angles in the triangle are:\n1. Small angle:\n   1. **x = x = x + 3x = 2x + 3x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x= 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x + x = 3x +",
+          "steps": 1024,
+          "short_steps": 512,
+          "eos": false,
+          "parsed": "3",
+          "correct": false,
+          "depth_counts": {
+            "20": 512,
+            "35": 512
+          },
+          "depth_increases": 511,
+          "depth_decreases": 512
+        }
+      }
+    },
+    {
+      "id": "133",
+      "gold": "13",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Calculate the total miles on Monday:**\n   Monday = 4 miles\n2. **Calculate the total miles on Tuesday:**\n   Tuesday = $6 \\times (\\text{Total miles on Monday) = 6 \\times 4 = 24$ miles\n3. **Calculate the total miles on Monday through Tuesday:**\n   Total miles ( Monday + Tuesday) = $4 + 24 = 24$ miles\n4. **Calculate the miles on Wednesday:**\n   Total miles ( Monday + Tuesday + Wednesday) = 41 miles\n   Wednesday = Total miles ( Monday through Wednesday) - Total miles ( Monday + Tuesday)\n   Total miles ( Wednesday) = 41 - 24 = 13 miles\n   ####13",
+          "steps": 169,
+          "short_steps": 84,
+          "eos": true,
+          "parsed": "13",
+          "correct": true,
+          "depth_counts": {
+            "20": 84,
+            "35": 85
+          },
+          "depth_increases": 84,
+          "depth_decreases": 84
+        }
+      }
+    },
+    {
+      "id": "398",
+      "gold": "168",
+      "modes": {
+        "fixed": {
+          "text": "Here is the step-by-step calculation:\n\n1.  **Number of spiders:** 90\n2.  **Number of millipedes:** $\\frac{1}{3}$ as many as spiders, so $90 \\times \\frac{1}{3} = 30$ millipedes.\n3.  **Number of stink bugs:** Twice the number of millipedes, minus 12.\n    $$(2 \\text{ ms} \\times 30) + 12 = 30 + 12 = 30$$.\n4.  **Total number of bugs:**\n    Total = (Spidars) + (Millipedes) + (Stink bugs)\n    Total = $30 + 30 + 30 = 90$\n\n#### 90",
+          "steps": 181,
+          "short_steps": 91,
+          "eos": true,
+          "parsed": "90",
+          "correct": false,
+          "depth_counts": {
+            "20": 91,
+            "35": 90
+          },
+          "depth_increases": 90,
+          "depth_decreases": 90
+        }
+      }
+    },
+    {
+      "id": "1155",
+      "gold": "13",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Calculate the time of the second song:**\n   The first song is 5 minutes.\n   The second song is 60% longer than the first.\n   Increase the time by 5 minutes * 0.10 = 5 * 0.6 = 3 minutes.\n   Time of the second song: $5 \\text{ minutes} + 3 \\text{ minutes} = 8 \\text{ minutes}$.\n   The alternative time calculation: $5 \\text{ minutes} + (60\\% \\text{ longer than the first} = 5 \\times 0.6 \\times 5 \\text{ minutes} = 3 minutes) = 8 \\ minutes$.\n   $5 \\times 100 \\times 0.6 = 30 \\text minutes$.\nThe second song is 60% longer than the first, so the length of the first song is $5$ minutes.\nIncrease the time by $5 \\text{ minutes} + (5 \\text{ minutes} \\times 0.6) = $ $5 + 3 \\text{ minutes = } 8 minutes$.\nAlternatively, $80 \\text{ percent of } 5 \\text{ minutes = } 4 \\text{ minutes. } \\text{ So the second song is $5 \\text{ minutes} + $ $4 \\text{ minutes} = 5 \\ \\text{minutes}$.\nThe second song is $1 \\text{00\\% \\text{ of the first $\\text{time = } $ } 5 \\text minutes.\n$5 \\ \\text{minutes} \\times 60 \\text{ percent = } 30 \\ minutes$.\nTime of the second song: $30 \\text{ minutes} + $ $5 \\ minutes = $ $35 \\ minutes.\n####35",
+          "steps": 407,
+          "short_steps": 203,
+          "eos": true,
+          "parsed": "35",
+          "correct": false,
+          "depth_counts": {
+            "20": 203,
+            "35": 204
+          },
+          "depth_increases": 203,
+          "depth_decreases": 203
+        }
+      }
+    },
+    {
+      "id": "924",
+      "gold": "12",
+      "modes": {
+        "fixed": {
+          "text": "Here is the step-by-step calculation:\n\n1.  **Determine the number of trips per 8 hours:**\n    The sloth takes 4 hours for the round trip (Trip time) and 8 hours total for the 24 berries.\n    Number of trips per 8 hours = Total trips allowed / Time per trip = $4 \\text{ hours} / 8 \\text{ hours} = 2$ trips.\n    The sloth picks berries per trip = Total trips / Number of trips = $2 \\text{ trips / } 2 \\text{ trips} = 1 \\text{ trip per } 2 \\text{ hours. (.)}$\n    *Correction: The number of trips is 2 trips in 8 hours.*\n    *Number of trips per 8 hours = $24 / (\\Number \\ of \\ trips \\ per \\ 8 hours)$\n    Number of trips = $24 \\ / \\ \\text{Berberries per trip}$\n    Number of trips = $8 \\text{ hours / }2 \\text{ hours per trip} = 4$ trips.\n    Number of trips = $24 \\ / \\ 4 \\text{ trips} = 6 \\text{ berries per trip. (.)}$\n    *Let's calculate based on the number of trips first: $6 \\ \\text{berries / trip} \\times 6 \\ \\text{tri trips} = 24 \\text{ berries. (.)}$\n    *Let's calculate based on the number of trips: $24 \\ / \\ 4 \\text{ trips} = 6 \\text{ berries per trip. (.)}$\n    **Number of trips = 6**\n    **Berberries per trip = 24 / 6 = 4 berries. (.)**\n    **Wait, let's calculate the number of trips based on the 8 hours:**\n    Number of trips = $8 \\text{ hours / } 4 \\text{ hours per trip} = 2 \\text{ trips. (.)}$\n    Number of trips = $2 \\text{ trips / } 8 \\text{ hours} = $ This means he can only pick berries per trip *if he completes the entire trip*.\n    **Number of trips = 6**\n    Number of trips = $8 \\text{ hours / } 4 \\text{ hours per trip} = $ This means he can only pick berries per trip.\n    **Number of trips = 2. (.)**\n    **Berberries per trip = 2 / 6 = 1.3. (.)**\n    **Let's calculate the number of trips based on the 8 hours:**\n    Number of trips = $8 \\text{ hours / } 4 \\text{ hours per trip} = $ This means he can only pick berries per trip.\n    **Number of trips = 2. (.)**\n    **Berberries per trip = 2 / 6 = $1 \\text{ berry / trip. (.)}$\n    **Total berries collected = $2 \\text{ trips} \\times 1 \\text{ berry per trip = } $ 2 berries. (.)**\n    **This is incorrect. The sloth needs to collect 24 berries. We are looking to find the * 24 berries }**\n    **Total berries needed = 24 / Number of trips = Berberries per trip.**\n    **Number of trips = 6.**\n    Number of trips = $8 \\text{ hours / } 4 \\text{ hours per trip = } $ This means he can only pick berries per trip.\n    **Number of trips = $8 \\text{ hours / } 4 \\text{ hours per trip = } $ This means he can only pick berries per trip.\n    **Number of trips = 2. (.)**\n    **Berberries per trip = $2 \\text{ trips / } 6 \\text{ trips = } $ This means he can only pick berries per trip.\n    **Number of trips = $8 \\text{ hours / } 4 \\text{ hours per trip = } $ This means he can only pick berries per trip.\n    **Number of trips = 2. (.)**\n    **Berberries per trip = $2 \\text{ trips / } 6 \\text{ trips = } $ This means he can only pick berries per trip.\n    **Total berries = $24 \\text{ berries / } 2 \\text{ trips = } $ 24 / 6 = $4 \\text{ berries. (.)}$\n    **Berberries per trip = $24 \\ / \\ 2 \\text{ trips = } $ 4 berries. (.)**\n    ",
+          "steps": 1024,
+          "short_steps": 512,
+          "eos": false,
+          "parsed": "4",
+          "correct": false,
+          "depth_counts": {
+            "20": 512,
+            "35": 512
+          },
+          "depth_increases": 512,
+          "depth_decreases": 511
+        }
+      }
+    },
+    {
+      "id": "305",
+      "gold": "4",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Calculate the total number of people who lost to John: **\n   Total people who lost = $20 \\times 80\\%$\n   Total people who lost = $20 \\times 0.80$\n   Total people who lost = $16$\n\n2. **Calculate the total number of people lost to John:**\n   Total people lost = $20 - 16$\n   Total people lost = $4$\n\n####4",
+          "steps": 108,
+          "short_steps": 54,
+          "eos": true,
+          "parsed": "4",
+          "correct": true,
+          "depth_counts": {
+            "20": 54,
+            "35": 54
+          },
+          "depth_increases": 53,
+          "depth_decreases": 54
+        }
+      }
+    },
+    {
+      "id": "387",
+      "gold": "36",
+      "modes": {
+        "fixed": {
+          "text": "Cost of 6 erasers: $6 \\times \\$2 = \\$12$\nCost of 8 pencils: $8 \\times \\$3 = \\$24$\nTotal cost: $\\$12 + \\$24 = \\$36$\n\n####36",
+          "steps": 57,
+          "short_steps": 28,
+          "eos": true,
+          "parsed": "36",
+          "correct": true,
+          "depth_counts": {
+            "20": 28,
+            "35": 29
+          },
+          "depth_increases": 28,
+          "depth_decreases": 28
+        }
+      }
+    },
+    {
+      "id": "18",
+      "gold": "7",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Eggs Claire eats in one morning:**\n   Total eggs = 3 eggs/day\n   Days in 4 weeks = 4 weeks $\\times$ 7 days/week = 28 days\n   Total eggs = 28 eggs/day $\\times$ 3 eggs/day = 84 eggs\n   Total eggs in 4 weeks = 84 eggs/day $\\times$ 28 days = 1,600 eggs\n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   ",
+          "steps": 1024,
+          "short_steps": 512,
+          "eos": false,
+          "parsed": "1600",
+          "correct": false,
+          "depth_counts": {
+            "20": 512,
+            "35": 512
+          },
+          "depth_increases": 512,
+          "depth_decreases": 511
+        }
+      }
+    },
+    {
+      "id": "327",
+      "gold": "31",
+      "modes": {
+        "fixed": {
+          "text": "Here's the step-by-step calculation:\n\n1. **Initial lollipops:** Oscar starts with 24.\n2. ****Enor while on the school way:** $24 - 2 = 22$\n3. ****Gere to his friends:** $22 - 14 = 10$\n4. **** buys on his way home:** $10 \\times 2 = 20$\n5. ****Total number after the purchase:** $20 + 20 = 40$\n4. ******E**ats 3 more that night:** $40 - 3 = 37$\n4. ******E**ats 2 more in the morning:** $37 - 3 - 2 = 32$\n\n#### 32",
+          "steps": 182,
+          "short_steps": 91,
+          "eos": true,
+          "parsed": "32",
+          "correct": false,
+          "depth_counts": {
+            "20": 91,
+            "35": 91
+          },
+          "depth_increases": 90,
+          "depth_decreases": 91
+        }
+      }
+    },
+    {
+      "id": "1073",
+      "gold": "21",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Calculate the total bananas eaten by the first monkey per day:**\n   The first monkey eats 10 bananas/day * 3 monkeys = 30 bananas/day (a preliminary calculation, so we must use the total bananas available. Let's find the total daily bananas consumed by the second monkey and the third monkey.\n\n2. **Calculate the bananas eaten by the first monkey per day:**\n   The first monkey eats 10 bananas/day * 3 monkeys = 30 bananas/day.\n   The problem gives the total bananas per week, so the daily consumption must be calculated by dividing the total bananas by the number of days.\n\n3. **Calculate the total daily banana consumption:**\n   The total bananas are 315 bananas for a week, which is 315 / 7 = 255 bananas per day.\n\n4. **Calculate the bananas eaten by the first monkey per day:**\n   The first monkey eats 10 bananas/day * 3 monkeys = 30 bananas/day.\n   The problem's daily consumption of the second monkey and the third monkey is based on the total daily consumption of the 3 monkeys.\n\n4. **Calculate the bananas eaten by the second monkey per day:**\n   The second monkey eats 4 more than the first, so the second monkey eats 10 + 4 = 14 bananas/day.\n   The total daily consumption of the second and third monkey is $315 \\text{ bananas/day} - (3 \\0 \\ \\text{banons/day for the first monkey})$.\n\n   The problem's daily consumption of the second monkey and the third monkey is: $255 \\text{ (daily total) } - 30 \\text{ (daily for the first monkey)} = 225$ bananas.\n   The second monkey eats 14 bananas/day.\n\n4. **Calculate the bananas eaten by the third monkey per day:**\n   The third monkey eats 225 - 14 = 195 bananas per day.\n\n####195",
+          "steps": 454,
+          "short_steps": 227,
+          "eos": true,
+          "parsed": "195",
+          "correct": false,
+          "depth_counts": {
+            "20": 227,
+            "35": 227
+          },
+          "depth_increases": 226,
+          "depth_decreases": 227
+        }
+      }
+    },
+    {
+      "id": "9",
+      "gold": "460",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation for the earnings for the first week:\n\n1. **Calculate the regular hourly rate:** $\\$10 \\text{ per hour}$\n2. **Calculate regular hourly earnings:** Eliza's regular hours worked are 40 hours.\n*Regular hourly earnings: $10 \\times 40 = \\$400$*\n3. **Calculate overtime earnings rate:** The overtime rate is 1.2 times the regular rate.\n*Overtime rate: $10 \\times 1.2 = \\$12 \\text{}$ per hour*\n4. **Calculate overtime earnings:** Overtime earnings are $40 \\times 1.2 = \\$480$ (or $45 \\text{ total hours} \\times \\$12 \\text{ overtime rate} = \\$520$ if the overtime rate applies to all the hours. However, the overtime is 520 hours total. Let's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's's'",
+          "steps": 1024,
+          "short_steps": 512,
+          "eos": false,
+          "parsed": "520",
+          "correct": false,
+          "depth_counts": {
+            "20": 512,
+            "35": 512
+          },
+          "depth_increases": 511,
+          "depth_decreases": 512
+        }
+      }
+    },
+    {
+      "id": "984",
+      "gold": "342",
+      "modes": {
+        "fixed": {
+          "text": "Here is the step-by-step calculation:\n\n1.  **Convert the flower bed length to inches:**\n    Length = 111 feet\n    Convert to inches: 111 feet $\\times$ 12 inches/foot = 1320 inches.\n    Length of the flower bed = 1320 inches.\n\n2.  **Calculate the total space for one flower and the space for the plants/ flower spacing:**\n    The flower width is 12 inches.\n    The space for the plants/ space between every plant = 1.5 feet.\n    Convert the spacing space to inches: 1.5 feet $\\times$ 12 inches/foot = 18 inches.\n\n    The repeating space unit is: (Flower space) + ( space between the next flower) = $12 \\text{ inches} + 18 \\text{ inches} = 20 \\text{ inches. }$\n\n3.  **Determine the number of plant space units:**\n    If the plants are placed in a place where the spacing is consistent, we need to calculate how long the space required per plant is.\n    *   The first flower takes 12 inches.\n    *   Every plant after the first takes an additional 18 inches of space (1.5 feet).\n\n    Let the number of plants = $17 \\text{ (17 flowers already) } \\rightarrow 17 \\ flowers \\ = 17 \\text flowers to fill the flower bed.\n    The total space for $17 \\text{ plants} = $ (17 flowers $\\) + (17 -1 \\) spaces)\n    Total space needed = $(17 \\times 17 \\text{ flowers}) + (16 \\times 17 \\text{ spaces})$\n    Total space = $17 \\times 17 \\text{ flowers} + 16 \\times 17 \\text{ spaces}$\n    Total space = $17 \\times 17 \\text{ flowers} + 16 \\times 17 \\text{ spaces}$\n    *Correction: The flowers themselves are 12 inches wide. The space * are 1.5 feet. We are calculating the total space occupied space.*\n\n    *   **Space for 17 flowers:** $17 \\times 12 \\text{ inches} = $ 172 inches.\n    *   **Space between the 17 flowers:** $17 - 17 = 17 - 16 = 17$ flowers means the number of gaps = $17 \\text{ flowers} - 1 \\text{ gap} = $ 16 spaces.\n    *   **Space for gaps:** $16 \\times 18 \\text{ spaces} = $ 252 inches.\n    *   Total space = $172 \\text{ inches} + 252 \\text{ spaces} = 222 \\text{ inches.}$\n    *   **Convert $222 inches$ to feet: $222 / 172 \\approx 17.56 \\text{ feet. }$\n    **This is not the correct space calculation. We are filling the 111 ft space.**\n\n4.  **Recive the space required for $17 \\text{ plants} + $ the space between the plants. (17 flowers)**\n    **Total space required = (17 flowers $\\) + $ (16 spaces))\n    Total space = $17 \\text{ flowers} + 16 \\text{ spaces} = $ 175 units.\n    Space = $(17 \\times 17 \\text{ flowers}) + (16 \\times 17 \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\space \\",
+          "steps": 1024,
+          "short_steps": 512,
+          "eos": false,
+          "parsed": "17",
+          "correct": false,
+          "depth_counts": {
+            "20": 512,
+            "35": 512
+          },
+          "depth_increases": 512,
+          "depth_decreases": 511
+        }
+      }
+    },
+    {
+      "id": "30",
+      "gold": "109",
+      "modes": {
+        "fixed": {
+          "text": "Let the age of Allen be x and the age of Darrell and Allen's age be 7+11 = 11 parts.\nLet the age of Darrell be x and the age of Allen's age be 11.\nThe total age is the age of Darrell plus the age of Allen, which is $x + 11$.\nThe age ratio of Darrell and Allen is $x:x+11.\nThe ratio of their ages is 7+11, which is 11 parts.\nThe total age is 162.\nSo, the total age is 162/11 parts.\nSo, the total age is 162/11.\nLet x be the common parts.\nDarrell's age is $x$.\nSo, the ratio of Darrell's age to Allen's age is $x:11.\nSo, the total age is $x + 11 = 162$.\n$x = 11 \\times 11 = 122$.\nDarrell's age is 122.\nAllen's age is $122 + 11 = 134$.\nCheck the ratio of ages of Darrell and Allen: $122:134$.\n$122 \\times 11 = 1342.\nThe ratio of Darrell's age to Allen's age is $122:134$.\n$122/134 = 6.1.\nSo, the ratio of ages of Darrell and Allen is $122:134$.\n$122/134 = 6.1.\nSo, the ratio of ages of Darrell and Allen is $122:134$.\nThe total age is $122 + 134 = 162$.\nThe total parts of the age ratio is $11.\nSo, the value of one parts is $162/11 = 1.4.\nSo, the age of Darrell's age is $7.\nSo, the age of Darrell's age is $7.\nSo, the age of Darrell's age is $7.\nSo, the age of Darrell's age is $7.\nSo, the age of Darrell's age is $7.\nSo, Allen's age is $11.\nSo, the age of Allen's age is $11.\nAllen's age is $1.4.\nSo, the age of Allen's age is $1.4.\nSo, the age of Allen's age is $1.4.\nSo, $1.4.\nSo, $1.4.\nSo, $1.4.\nSo, $1.4.\nSo, $1.4.\nSo, $1.4.\nSo, $1.4.\nSo, $1.4.\nSo, $1.4.\nSo, $1.4.\nSo, $1.4.\nSo, $1.4.\nSo, $1.4.\nSo, $1.4.\nSo, $1.4.\nSo, $1.4.\nSo, $1.4.\nSo, $1.4.\nSo, $1.4.\nSo, $1.4.\nSo, $1.4.\nSo, $1.4.\nSo, $1.4.\nSo, $1.4.\nSo, $1.4.\nSo, $1.4.\nSo, $1.4.\nSo, $1.4.\nSo, $1.4.\nSo, $1.4.\nSo, $1.4.\nSo, $1.4.\nSo, $1.4.\nSo, $1.4.\nSo, $1.4.\nSo, $1.4.\nSo, $1.4.\nSo, $1.4.\nSo, $1.4.\nSo, $1.4.\nSo, $1.4.\nSo, $1.4.\nSo, $1.4.\nSo, $1.4.\nSo, $1.4.\nSo, $1.4.\nSo, $1.4.\nSo, $1.4.\nSo, $1.4.\nSo, $1.4.\nSo, $1.4.\nSo, $1.4.\nSo, $1.4.\nSo, $1.4.\nSo,",
+          "steps": 1024,
+          "short_steps": 512,
+          "eos": false,
+          "parsed": "1.4",
+          "correct": false,
+          "depth_counts": {
+            "20": 512,
+            "35": 512
+          },
+          "depth_increases": 512,
+          "depth_decreases": 511
+        }
+      }
+    },
+    {
+      "id": "172",
+      "gold": "51",
+      "modes": {
+        "fixed": {
+          "text": "Here is the step-by-step calculation to find the total age of the caboose:\n\n1. **Find Sally Thirty Two's age:**\n   Sally Thirtytwo is 8 years old.\n    Sally Thirty Two = 8 years\n\n2. **Find Granny Red's age:**\n    Granny Red is two times as old as Sally Four, and Sally Four is the same age as Sally Thirtytwo, so Sally Four is also 8 years old.\n   Granny Red = $8 \\text{ years} \\times 2 = 16$ years\n\n3. **Sally Two's age:**\n    Sally Two is three years older than Granny Red.\n    Sally Two = $16 \\text{ years} + 3 \\text{ years} = 19$ years\n\n4. **Sally Thirtytwo's age (4th age):\n    Sally Four is the same age as Sally Thirtytwo, so Sally Four is 8 years old.\n    Sally Four = 8 years\n\n5. **Total Age of the caboose:**\n   Total age = $ \\text{Total} \\text{ Age} = $ Sally Two + Granny Red + Sally Thirtytwo + Sally Four\n   Total age = $19 + 16 + 8 + 8$\n   Total age = $19 + 16 + 8 + $ 8\n   Total age = $33 + $ 8 + $ 8\n   Total age = $40 + $ 8\n   Total age = $48$ years\n\n####48",
+          "steps": 336,
+          "short_steps": 168,
+          "eos": true,
+          "parsed": "48",
+          "correct": false,
+          "depth_counts": {
+            "20": 168,
+            "35": 168
+          },
+          "depth_increases": 168,
+          "depth_decreases": 167
+        }
+      }
+    },
+    {
+      "id": "60",
+      "gold": "17",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Total oranges:** 25\n2. **Bad oranges:** 1\n3. ** unripe oranges:** $20\\% \\times 25 = 0.50$ (oranges)\n2. **sour oranges:** $2 \\text{ oranges} $\n4. **Good oranges:** Total oranges - (Bad oranges + unripe oranges) - (Sour oranges)\n   Total good oranges = $25 - $ (1 + $0.50 + $2)\n   Total good oranges = $25 - 1.50 = 23\n   ####23",
+          "steps": 136,
+          "short_steps": 68,
+          "eos": true,
+          "parsed": "23",
+          "correct": false,
+          "depth_counts": {
+            "20": 68,
+            "35": 68
+          },
+          "depth_increases": 68,
+          "depth_decreases": 67
+        }
+      }
+    },
+    {
+      "id": "838",
+      "gold": "15",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Slices from large apples:** 3 large apples $\\times$ 5 pieces/large apple = 15 slices\n2. **S slices from large apples:** 3 large apples $\\times$ 5 slices/large apple = 15 slices\n3. **S slices from small apples:** 3 small apples $\\times$ 3 slices/small apple = 9 slices\n4. **S total slices:** 15 slices + 9 slices = 24 slices\n5. **S slices left:** 24 slices - 15 eaten = 12 slices\n\n####12",
+          "steps": 136,
+          "short_steps": 68,
+          "eos": true,
+          "parsed": "12",
+          "correct": false,
+          "depth_counts": {
+            "20": 68,
+            "35": 68
+          },
+          "depth_increases": 68,
+          "depth_decreases": 67
+        }
+      }
+    },
+    {
+      "id": "850",
+      "gold": "70",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Go goats sold from Farm X:** 10\n2. **Go goats sold from Farm Y:** $2 \\times 10 = 20$\n3. **Go goats left in Farm X:** $55 - 10 = 45$\n4. **Go goats left in Farm Y:** $45 - 20 = 25$\n5. **Total goats left:** $45 + 25 = 100$\n\n####100",
+          "steps": 118,
+          "short_steps": 59,
+          "eos": true,
+          "parsed": "100",
+          "correct": false,
+          "depth_counts": {
+            "20": 59,
+            "35": 59
+          },
+          "depth_increases": 59,
+          "depth_decreases": 58
+        }
+      }
+    },
+    {
+      "id": "448",
+      "gold": "539",
+      "modes": {
+        "fixed": {
+          "text": "Here is the step-by-step calculation of the salesman's profit:\n\n1.  **Calculate the cost of the sneakers:**\n    $\\$576 \\text{ (cost)}$\n    $\\$576 \\text{ (cost)}$\n\n2.  **Calculate the revenue of the sale on Monday:**\n    $\\$20 \\text{ (price)}$ $\\times 17 \\text{ ( revenue)}$ = $\\$850$\n    $\\$20 \\text{ revenue} \\times 17 = \\$340$\n\n3.  **Calculate the total number of sneakers sold:**\n    Total sneakers = 48 sneakers\n    Sneman sold = 17 sneakers\n    Sneman remaining = $48 \\text{ - 17} = 31$ sneakers\n    Total sold from the remaining batch = 31 sneakers\n\n4.  **Calculate the revenue from the remaining sales:**\n    Remaining sneakers sold for $25 each = $31 \\times \\$25$\n    $31 \\text{} \\times 25 = \\$775$\n\n5.  **Calculate the total revenue:**\n    Total revenue = Revenue of Monday sale + revenue from the rest of the week\n    Total revenue = $340 \\text{ ( revenue)} + \\$775 \\text{ ( revenue)} = \\$1115$\n\n6.  **Calculate the profit:**\n    Profit = Total revenue - Cost\n    Profit = $\\$1115 \\text{ - Cost of the case of 48 sneakers}$\n    Profit = $1115 - $576$\n    Profit = $\\$1029$\n\n####1029",
+          "steps": 368,
+          "short_steps": 184,
+          "eos": true,
+          "parsed": "1029",
+          "correct": false,
+          "depth_counts": {
+            "20": 184,
+            "35": 184
+          },
+          "depth_increases": 184,
+          "depth_decreases": 183
+        }
+      }
+    },
+    {
+      "id": "908",
+      "gold": "14",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Marides given away to Jamie:**\n   1/5 of the 30 marbles = 30 / 5 = 6 marbles\n2. **Marbles given to Donald:**\n   10 marbles\n3. **Total marbles given away:**\n   Total given away = 6 + 10 = 16 marbles\n3. **Marides left for Dean:**\n   Marides left = Initial amount - Initial amount - Given away\n   Marides left = 30 - 16 = 4 marbles\n   ####4",
+          "steps": 125,
+          "short_steps": 63,
+          "eos": true,
+          "parsed": "4",
+          "correct": false,
+          "depth_counts": {
+            "20": 63,
+            "35": 62
+          },
+          "depth_increases": 62,
+          "depth_decreases": 62
+        }
+      }
+    },
+    {
+      "id": "516",
+      "gold": "375",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n**1. Calculate the total punches per minute:**\nJoe throws 25 punches per minute.\n$$\\text{Total punches per minute} = 25$$\n(or $50 \\text{ punches per minute}$ if he throws 25 punches per minute and the fight lasts 5 rounds of 3 minutes, so $5 \\ \\text{rounds} \\ \\times \\ 3 \\ \\text{minutes} = 18 \\ minutes$.\nLet's calculate based on the fight duration: $18 \\text minutes \\ \\times$ $25 \\ \\text{ punches/minute}$)\n\n**2. Calculate the total duration:**\nJoe fights 5 rounds of 3 minutes each.\n$$\\text{Total punches} = \\text{Total minutes} \\times \\text{Number of punches per minute}$$\n$$\\text{Total minutes} = 5 \\text{ rounds} \\times 3 \\ \\text{minutes/round} = 18 \\ \\text{minutes}$$.\n$$\\text{Total punches = } 18 \\ \\text{minutes} \\times 25 \\ \\text{ punches/minute}$$\n$$25 \\times 18 = 450 \\text{ punches}$$.\n\n####450",
+          "steps": 274,
+          "short_steps": 137,
+          "eos": true,
+          "parsed": "450",
+          "correct": false,
+          "depth_counts": {
+            "20": 137,
+            "35": 137
+          },
+          "depth_increases": 137,
+          "depth_decreases": 136
+        }
+      }
+    },
+    {
+      "id": "801",
+      "gold": "1240",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1.  **Calculate the total number of trees planted by students:**\n   *   Number of students in the school = 40 classes * 25 students/class = 1000 students\n   *   Number of teachers in the school = 40 classes * 3 teachers/class = 120 teachers\n   *   Trees planted by students = 1000 students * 2 trees/student = 2000 trees\n\n2.  **Calculate the total number of trees planted by teachers:**\n   *   Trees planted by teachers = 120 teachers * 2 trees/teacher = 240 trees\n\n3.  **Calculate the total number of trees planted for the school:**\n   *   Total trees planted = Total trees planted by students + Total trees planted by teachers\n   *   Total trees planted = 2000 trees + 240 trees = 2440 trees\n\n####2440",
+          "steps": 214,
+          "short_steps": 107,
+          "eos": true,
+          "parsed": "2440",
+          "correct": false,
+          "depth_counts": {
+            "20": 107,
+            "35": 107
+          },
+          "depth_increases": 106,
+          "depth_decreases": 107
+        }
+      }
+    },
+    {
+      "id": "1225",
+      "gold": "3",
+      "modes": {
+        "fixed": {
+          "text": "Let $C$ be the number of cupcakes Carly made.\nCarly made 2 less than three times as many brownies as cupcakes.\nCnumber of brownies = $3C$ - 2\nSo, $C_{c} = C_{b - 2} = 3C - 2$\nWait, the number of brownies is $3C - 2$. Let $B$ be the number of brownies.\nCarly made 3 times as many cupcakes as $C$ is $3C$.\nShe made 2 less than three times as many brownies as cupcakes, so $B$ is $3C - 2$.\nCarly made 3 times as many cupcakes as $C$ is $3C$.\nThe number of cupcakes is $C$ and the number of brownies is $3C$ minus 2.\nCarly made 3 times as many cupcakes as $C$ is $3C$.\nThe number of cupcakes is $C$ and the number's number of brownies is $3C - 2.\nCarly made 3 times as many cupcakes as $C$ is $3C$.\nThe number of cupcakes is $C$ and the number of brownies is $3C - 2$.\nThe number of cupcakes is $C$ and the number of brownies is $3C - 2$.\nThe number of cupcakes is $C$ and the number of brownies is $3C - 2$.\nThe number of cupcakes is $C_{cupcupcakes = C_{cupcupcakes = C_{cupcupcakes = C_{cupcupcakes = C_{cupcupcakes = C_{cupcupcakes = C_{cupcupcakes = C_{cupcupcakes = C_{cupcupcakes = C_{cupcupcakes = C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{cupcupcakes=C_{",
+          "steps": 1024,
+          "short_steps": 512,
+          "eos": false,
+          "parsed": "2",
+          "correct": false,
+          "depth_counts": {
+            "20": 512,
+            "35": 512
+          },
+          "depth_increases": 511,
+          "depth_decreases": 512
+        }
+      }
+    },
+    {
+      "id": "242",
+      "gold": "3",
+      "modes": {
+        "fixed": {
+          "text": "Here's the calculation:\n\n1. **Calculate the number of hours to be spent writing per week:**\n   * Mike spends time writing to be in 2* 6 minutes/page = 120 minutes/page.\n   *So, he spends 120 minutes writing a page per 6 minutes/page = 6 minutes/page. (6 minutes/page)\n   *Mike writes a page per 6 minutes/page = 1 page per 6 minutes.\n   *So, he writes a page per 6 minutes/page = 1 page per 6 minutes.\n   *a page per 6 minutes/page = 6 minutes/page.\n   *a page per 6 minutes/page = 6 minutes/page.\n   *a page per 6 minutes/page = 6 minutes/page.\n   *a page per 6 minutes/page = 6 minutes/page.\n   *a page per 6 minutes/page = 6 minutes/page.\n   *a page per 6 minutes/page = 6 minutes/page.\n   *a page per 6 minutes/page = 6 minutes/page.\n   *a page per 6 minutes/page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = 6 minutes/page.\n   *a page a page = ",
+          "steps": 1024,
+          "short_steps": 512,
+          "eos": false,
+          "parsed": "6",
+          "correct": false,
+          "depth_counts": {
+            "20": 512,
+            "35": 512
+          },
+          "depth_increases": 512,
+          "depth_decreases": 511
+        }
+      }
+    },
+    {
+      "id": "1307",
+      "gold": "8",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Calculate the total number of legs:** 4 tables * 4 legs/table = 16 legs\n2. **Calculate the total number of legs screws needed:** 16 legs * 2 screws/leg = 32 screws\n3. **Calculate the remaining screws:** 40 total - 32 screws needed = 8 screws\n#### 8",
+          "steps": 86,
+          "short_steps": 43,
+          "eos": true,
+          "parsed": "8",
+          "correct": true,
+          "depth_counts": {
+            "20": 43,
+            "35": 43
+          },
+          "depth_increases": 42,
+          "depth_decreases": 43
+        }
+      }
+    },
+    {
+      "id": "1057",
+      "gold": "24",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Calculate movies on Saturday:** Jill and her friends watch 4 movies every Saturday.\n2. **Calculate movies on Sunday:** Half the number of movies on Sunday than on Saturday is $4 \\div 2 = 2$ movies.\n3. **Calculate total movies per weekend:** $4 + 2 = 6$ movies per weekend.\n4. **Calculate total movies per week:** Since there are 2 weeks in a weekend, the total movies per week is $6 \\text{ movies/week} \\times 2 \\text{ weekends} = 12$ movies per weekend.\n    * *Note: there are 2 days in a weekend, so they watch 6 movies in a weekend. If there are 2 days in a week, they watch $12 \\text{ movies/weekend} / 2 \\text{ days per weekend} = 6$ movies per day. Let's make the total per week clearer. They watch 6 movies per weekend. Since they watch 4 Saturday and Sunday, they watch 6 a week. Wait, the weekend is 2 days. they watch 4 Saturday + 2 Sunday = 6 days of Saturday/ Sunday movies. This is confusing. Let's let's stick the interpretation of \" weekend\" is Saturday and Sunday. So they watch 6 movies in a weekend. If they watch 6 a weekend, they watch 12 in 2 weeks. Let's let's assume they watch 6 a week.\n    *\n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n",
+          "steps": 1024,
+          "short_steps": 512,
+          "eos": false,
+          "parsed": "6",
+          "correct": false,
+          "depth_counts": {
+            "20": 512,
+            "35": 512
+          },
+          "depth_increases": 511,
+          "depth_decreases": 512
+        }
+      }
+    },
+    {
+      "id": "293",
+      "gold": "83",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation step-by-step:\n\n1. **Calculate the points of each player after the 3 rounds:**\n   * Mike (3 rounds) = 21 points\n   * Jim (3 rounds) = Mike's 3-point less = 21 - 3 = 18 points\n   * Tony ( 3 rounds) = 2 times more than Mike = 21 * 2 = 42 points\n\n2. **Determine the points of each player after the extra points in the fourth round:**\n   * **Mike:** Over 20 points (M=21) $\\times$ 1 = +1 point\n     * Mike's total = 21 + 1 = 22 points\n   * (Jim's total remains 18, after checking the condition of over 20)\n   * **Tony:** Over 20 points (M=21) $\\ - $ 1 = +1 point\n     * Tony's total = 42 + 1 = 43 points\n\n3. **Calculate the total points for all three players:**\n   * Total = Mike's total + Jim's total + Tony's total\n   *Total = 22 + 18 + 43\n   *Total = 43 + 43 = 86\n\n####86",
+          "steps": 297,
+          "short_steps": 148,
+          "eos": true,
+          "parsed": "86",
+          "correct": false,
+          "depth_counts": {
+            "20": 148,
+            "35": 149
+          },
+          "depth_increases": 148,
+          "depth_decreases": 148
+        }
+      }
+    },
+    {
+      "id": "1152",
+      "gold": "12",
+      "modes": {
+        "fixed": {
+          "text": "Here is the step-by-step calculation:\n\n1.  **Probability of the lottery ticket that Mark buys first: $20% = 0.20$\n    **\n2.  **Second lottery ticket probability: The lottery ticket that is three times more likely to win, compared to the first one, has 3*20% = 60% chance.\n    **\n    **Probability of the lottery ticket that Mark buys second: $3 \\times 0.20 = 60% = 0.60$\n    **\n    *(Note: the phrasing of the second ticket is interpreted as having 3* the probability of the first. If the problem's first ticket probability is 20%, the second ticket's probability is $0.20 + (0.60) = 0.80$\n    **\n    *The standard probability interpretation of \"The second lottery ticket's probability is 3* times more likely to win, than the first's is\" is $0.20 + (0.3 \\times 0.20) = $ $0.60$ or the probability of the first is $P$ and the second is $0.6P$. Given the context of simple the problem's first probability is $0.20$. We know the probability of the second ticket is $3*0.20 = $ $0.60. We know the probability of the second ticket is $3*0.20 = $ $0.60$ or the probability of the first is $0.20$ and the second is $3*0$ is $0.60$.\n    **\n    *The most probability-written interpretation of \" the second ticket is $3* $ $more than likely to win, than the first's is\" is: $P(T'|P) = P(T'|P) + 0.60$ or the probability of the second ticket is $0.60$ (or $0.20*3). We know the probability of the second ticket is $0.60$.\n    **\n\n*   **Probability of both the first ticket AND the second ticket winning: Since the events are independent, we can multiply the probabilities:\n    $$$P(Both)= P(Ticket'1|Win) \\times P(Ticket'2|Win) = $0.20 \\times 0.60$\n    $$$P(Both)= 0.60$\n*   **Convert the result:\n    $$$0.60 \\times 100 = $60\\%$.\n\n####60",
+          "steps": 580,
+          "short_steps": 290,
+          "eos": true,
+          "parsed": "60",
+          "correct": false,
+          "depth_counts": {
+            "20": 290,
+            "35": 290
+          },
+          "depth_increases": 290,
+          "depth_decreases": 289
+        }
+      }
+    },
+    {
+      "id": "357",
+      "gold": "2",
+      "modes": {
+        "fixed": {
+          "text": "Here is the step-by-step calculation:\n\n1. **Calculate the cost of activities:**\n   * Mini-golf cost: $\\$5$/person * (1 round of mini-golf)\n   * Cost of mini-golf for one person: $\\$5$/person * (1 round of mini-golf) = $5$\n   * Cost of mini-golf for one friend: $\\$5$/friend * (1 round of mini-golf) = $5$\n   * Cost of mini-karts for one friend: $2$ rides * $\\$10$ /ride = $2$ rides * $\\$10$ = $2$\n   * Cost of the arcade tokens: $5$\n\n   *Total cost for one friend:* $5$ (minig-golf for that friend) + $5$ (go-kart for that friend) + (1 share of arcade tokens) = This cost structure is tricky. Let's let $1$ friend represent the total cost for one person.\n\n   *Total cost for one friend:* $5$ ( minig-golf for that friend) + $5$ (go-kart for that friend) + (1 share of arcade tokens) = This cost structure is tricky. Let's let $1$ friend represent the total cost for one person.\n\n   *Total cost for one friend:* $5$ ( minig-golf for that friend) + $5$ (go-kart for that friend) + (1 share of arcade tokens) = This cost structure.\n\n   Let $F$ be the number of friends.\n   *Total mini-golf for everyone: $5 \\text{ / person} \\times (1 + 1 \\text{ (for Morgan) } + F) = $5 \\times 2 \\text{ (for Morgan) } + 5 \\text{ (for Morgan)} + 5F$ - $5$ (minig-golf for Morgan) + $5$ (minig-golf for each friend)\n   *Total cost for one friend: $5$ (mini-golf for that friend) + $5$ (go-kart for that friend) + (1 share of arcade tokens) = $5 + $10 + $5$ (1/2 share of tokens) - $5$ (minig-golf for Morgan)\n\n   Let $N$ be the total number of friends invited. The total number of people covered is $N + 1$.\n\n   *Total Mini-Golf: $5 \\text{ / person} \\times (1 + 1 + N) = $5 \\times 2 + 5N$ (1 for Morgan, 1 for each friend)\n   *Total cost for one friend: $5$ (mini-golf for that friend) + $5$ (go-kart for that friend) + (1 share of arcade tokens) = $5 + $10 + $5$ (1/2 share of tokens)\n\n   Let $P$ be the total number of friends invited. Total cost is $P + 5$ (for one round) + $2$ (for go-kards) + $5$ (tokens)\n\n   *Total cost for $N$ friends:* $5$ ( minig-golf for Morgan ) + $5$ ( minig-golf for $N$ friends ) + $5$ (tokens) + $2$ ( go-karts)\n   *Total cost for $N$ friends:* $5$ ( minig-golf for Morgan ) + $5$ ( $N) + $2$ ( $N) + $5$ ( tokens) = $5 + $5 + $5N$ + $2$ ( )\n\n   Total $N' = $ Number of people $ = $ Morgan's $10$ (for one round) + $N' \\ = $ $10 + $ $5N$ ( ) + $2$ ( ) + $5$ ( )\n\n   Total $N' = $ Number of people $ = $ $5 \\times (1 + $ Number of friends) + $2$ ( ) + $5$ ( )\n\n   Total $N' = $ Number $ = $ $5 \\times (1 + $ Number of friends) + $2$ ( ) + $5$ ( )\n\n   Total $N' = $ Number $ = $ $5 \\times ( $ Number of friends) + $5$ ( ) + $2$ ( ) + $5$ ( )\n\n   Total $N' = $ Number $ = $ $5 \\ \\text{ ( ) } + $ $5 \\ \\text{ ) } + $ $2 \\ \\text{ ) } + $ $5 \\ \\text{ ) } = $ $10",
+          "steps": 1024,
+          "short_steps": 512,
+          "eos": false,
+          "parsed": "10",
+          "correct": false,
+          "depth_counts": {
+            "20": 512,
+            "35": 512
+          },
+          "depth_increases": 511,
+          "depth_decreases": 512
+        }
+      }
+    },
+    {
+      "id": "297",
+      "gold": "55",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation to find out how many crates Sam was off from his target:\n\n1. **Calculate the total crates from the weekend:**\n   Daily sales = 20 crates\n\n*Note from the weekend: 20 crates / 2 days = 10 crates per day (so Saturday and Sunday are not sales days. The total weekend sales are 20 crates.)*\n\n2. **Calculate the total crates from the week:**\n   Total sales = Weekend days sales + Tuesday sales + Wednesday sales + Thursday sales\n   Total sales = 20 + 15 + 12 + 18\n   Total sales = 60 crates\n\n3. **Calculate the total shortfall of crates:**\n   Target - Actual total sales = Shortatsfall\n   Total shortfall = 120 - 60\n   Total shortfall = 60 crates\n\n####60",
+          "steps": 188,
+          "short_steps": 94,
+          "eos": true,
+          "parsed": "60",
+          "correct": false,
+          "depth_counts": {
+            "20": 94,
+            "35": 94
+          },
+          "depth_increases": 93,
+          "depth_decreases": 94
+        }
+      }
+    },
+    {
+      "id": "312",
+      "gold": "32",
+      "modes": {
+        "fixed": {
+          "text": "Here is the step-by-step calculation:\n\n1. **Find Jane's age:** Quinn is 30, Jane is 30 years younger than Quinn. Jane's age is $30 - 3 = 23$ years old.\n2. **Find Trent's age:** Trent is 5 years older than Jane. Trent's age is $23 + 5 = 28$ years old.\n\n####28",
+          "steps": 98,
+          "short_steps": 49,
+          "eos": true,
+          "parsed": "28",
+          "correct": false,
+          "depth_counts": {
+            "20": 49,
+            "35": 49
+          },
+          "depth_increases": 49,
+          "depth_decreases": 48
+        }
+      }
+    },
+    {
+      "id": "339",
+      "gold": "160",
+      "modes": {
+        "fixed": {
+          "text": "Let x be the number of cows and y be the number of chickens.\nWe know the number of cows and x chickens, so the total number of animals is x + x = 60.\nWe know that x = 2x, so the number of cows is 2x.\nThe total number of animals is cows + chickens = 60\nLet x be the number of cows, and x be the number of chickens.\nLet $x$ be the number of cows.\nThe number of cows is $x$ and the number of chickens is $x + x = 2x$.\nThe number of cows is $x + 2x = 60\n$2x = 60\nx = 20\nSo, there are 20 cows.\nThe number of chickens is $2x = 20 \\times 2 = 40$.\nCheck the total number of animals: $2x + x = 2x + 2x = 40 + 2x = 40 + 40 = 80$.\nWait, the number of cows is x and the number of chickens are twice as many as cows.\nThe number of cows is $x$.\nThe number of chickens is $2x$.\nTotal number of cows and chickens is $x + 2x = 60.\n$3x = 60$\n$x = 60 / 3 = 20$\nThe number of cows is $20$ and the number of chickens is $2 \\times 20 = 40.\nThe total number of animals is $20 + 40 = 60$.\nNumber of legs\nCows have $4 \\times 2 = 8$ legs each.\nThe total number of cows' legs is $20 \\times 8 = 160.\nThe chickens have $2 \\times 40 = 80 legs each.\nThe total number of legs for the chickens is $80 \\times 2 = 160$.\nTotal legs = $160 + 160 = 320.\n\n####320",
+          "steps": 470,
+          "short_steps": 235,
+          "eos": true,
+          "parsed": "320",
+          "correct": false,
+          "depth_counts": {
+            "20": 235,
+            "35": 235
+          },
+          "depth_increases": 234,
+          "depth_decreases": 235
+        }
+      }
+    },
+    {
+      "id": "183",
+      "gold": "2",
+      "modes": {
+        "fixed": {
+          "text": "Here is the step-by-by calculation:\n\n1. **Calculate the time of the first team:**\n   Since each of their four members runs 400 meter in 55 seconds, the total time is:\n\n   *Team 1: $55 \\text{ s} \\times 4 = 220 \\text{ seconds}$*\n\n2. **Calculate the time of the second team:**\n   The first runner takes 60 seconds, and each subsequent runner is 3 seconds faster, meaning each subsequent runner takes 3 seconds * minus* 3 seconds, which is 3 seconds * minus* 3 seconds, which is 3 seconds * minus* 3 seconds, which is 3 seconds * minus* 3 seconds, and so as long as the 3 seconds faster is applied to the the previous runner's time.\n\n   *Team 1 Runner's time: $60 \\text{ s}$\n   *Team 2 runner 3: $60 - 3 \\text{ s} = 57 \\text{ s}$\n   *Team 2 runner 3: $57 - 3 \\text{ s = } 57 \\ \\text{s} - 3 \\text{ s = } 57 \\ \\text{s} - 3 \\text{ s = } 57 \\ \\text{s} - 3 \\text\uc18d = $ Wait, the 3 seconds faster is applied to the previous runner's time.\n   *Team 2 runner 3: $60 - 3 \\text{ s} = $ This means the 3 seconds faster is applied to the previous runner's time.\n   *Runner 1: $60 \\text{ s}\n   *Runner 3: $60 - 3 \\text{ s = } $ This means the 3 seconds faster is applied to the previous runner's time.\n   *Runner 2: $57 \\text{ s}\n   *Runner 3: $57 - 3 \\text{ s = } $ This means the 3 seconds faster is applied to the the previous runner's time.\n   *Runner 3: $57 - 3 \\text{ s = } $ This means the the 3 seconds faster is applied to the the previous runner's time.\n   *Runner 4: $54 \\text{ s}\n\n   Let's $re$check the pattern:\n   *Team 1 Runner's time: $60 \\text{ s}$\n   *Team 2 runner 3: $60 - 3 \\text{ s = } $ This means the 3 seconds faster is applied to the the previous runner's time.\n   *Team 2 runner 3: $57 \\text{ s}\n   *Team 2 runner 4: $57 - 3 \\text{ s = } 54 \\text{ s}\n\n'Team' 3 Runner's time: $57 - $ Wait, the 3 seconds faster is applied to the the previous runner's time.\n'Team 2 runner 3: $60 - $ This means the the 3 seconds faster is to the the previous runner's time.\n'Team 2 runner 3: $60 - $ This means the the 3 seconds faster is to the the previous runner's time.\n'Team 2 runner 3: $60 - $ This means the the 3 seconds faster is to the the previous runner's time.\n'Team 2 runner 3: $60 - $ This means the the 3 seconds faster is to the the previous runner's time.\n'Team 2 runner 3: $60 - $ This means the the 3 seconds faster is to the the previous runner's time: $57 \\text{ s}\n'Team 2 runner 3: $57 - $ This means the the 3 seconds faster is to the the previous runner's time: $54 \\text{ s\n'Team 2 runner 4: $ $ This means the the 3 seconds faster is to the the previous runner's time: $51 \\text{ s\n' Team 2 runner 4: $ $ This means the the 3 seconds faster is to the the previous runner's time: $51 \\text\uc18d\n\n'Team 2 runner 3: $60 - $ This means the the 3 seconds faster is to the the previous runner's time: $57 \\text{ s\n' Team 2 runner 4: $ $ This means the the 3 seconds faster is to the the previous runner's time: $5",
+          "steps": 1024,
+          "short_steps": 512,
+          "eos": false,
+          "parsed": "5",
+          "correct": false,
+          "depth_counts": {
+            "20": 512,
+            "35": 512
+          },
+          "depth_increases": 511,
+          "depth_decreases": 512
+        }
+      }
+    },
+    {
+      "id": "1110",
+      "gold": "60",
+      "modes": {
+        "fixed": {
+          "text": "Here is the step-by-step calculation:\n\n1.  **Calculate the total number of miles Soledad plans to hike:**\n    Total miles needed = 9,300 miles\n2.  **Calculate the total number of miles Soledad plans to hike in the month:**\n    Total planned miles = 2 * 125 miles/walk = 250 miles\n3.  **Calculate the remaining total miles:**\n    Remaining miles = 9,300 miles - 250 miles = 9,000 miles\n4.  **Calculate the remaining number of hiking days:**\n    Remaining days = 9300 miles / 125 miles/walk = 72.5 walks\n    Remaining days = 72 walks (72 walks * 125 miles/walk = 9,000 miles)\n    Remaining days = 72 walks (72 walks * 2 walks/day = 144 walks total\n    remaining days = 72 walks / 2 walks/day = 36 days\n     remaining days = 36 walks (72 walks total)\n\nRemaining days remaining = 72 walks / 36 days = 2 walks per day (72 walks / 36 days = 2 walks per day\nWait, let's calculate the remaining days:\nRemaining miles = 9,000 miles\nMiles remaining per day = 9,000 / 1 = 9,000\nTotal miles needed to cover the remaining days: 9,000 miles.\nIf the total number of days in the month, June, is 36 days, and the current number of days accounted to be:\nTotal planned = 36 days * 2 days/day = 72 walks\nRemaining days = 36 days / 72 walks = 0.5\nThis means she must hike 9,000 miles over the remaining days.\nRemaining days = 36 days / 2 walks/day = 18 days remaining\nMiles remaining per day = 9,000 miles / 18 days = 500 miles per day\nSince there are 2 days planned to be completed by the current number of days, she needs to hike 500 miles on the remaining days.\nThe remaining days = 36 days - 18 days = 36 days (\nLet's calculate the remaining days:\nSoledad has 30 days in the month, but she is going on vacation for 30 days, so she has 0 days.\nThe total number of days in June is 30, but she is going on vacation for 30 days, which is impossible. We are assuming Soledad's vacation is 30 days.\nSoledad has 30 days in the month, and she is going on vacation for 30 days, which is impossible.\nSoledad has 30 days in the month, and she is are going on vacation for the 30 days, which is impossible.\nSoledad's total hiking days available = 30 days.\nTotal days planned = 30 days * 2 days/day = 60 walks\nTotal miles planned = 9,300 miles\nMiles = 9,300 / 60 = 191 miles per day.\nMiles remaining per day = 191 miles/day.\nMiles remaining per days = 9,300 / 30 days = 3,150 miles/day.\nMiles remaining per day = 3,150 miles/day.\nMiles remaining per day = 3,150 miles/day.\nMiles remaining per day = 3,150 miles/day.\nMiles remaining per day = 3,150 miles/day.\nMiles remaining per day = 3,150 miles/\nMiles remaining per day = 3,150 miles/\nMiles remaining per day = 3,150 miles/\nMiles remaining per day = 3,150 miles/\nMiles remaining per day = 3,150 miles/\nMiles remaining per day = 3,150 miles/\nMiles remaining per day = 3,150 miles/\nMiles remaining per day = 3,150 miles/\nMiles remaining per day = 3,150 miles/\nMiles remaining per day = 3,150 miles/\nMiles remaining per day = 3,150 miles/\nMiles remaining per day = 3,150 miles/\nMiles remaining per day = 3,150",
+          "steps": 1024,
+          "short_steps": 512,
+          "eos": false,
+          "parsed": "3150",
+          "correct": false,
+          "depth_counts": {
+            "20": 512,
+            "35": 512
+          },
+          "depth_increases": 512,
+          "depth_decreases": 511
+        }
+      }
+    },
+    {
+      "id": "1100",
+      "gold": "5",
+      "modes": {
+        "fixed": {
+          "text": "Here's the calculation:\n\n1. **Calculate daily lunch and breaks in minutes:**\n   Daily lunch and break = 30 minutes ( lunch) + 2 * 15 minutes (breaks)\n   Daily lunch and break = 30 minutes + 2 * 15 minutes = 30 minutes + 30 minutes = 60 minutes per day.\n\n2. **Calculate total hours for lunch and breaks over 5 days in minutes:**\n   Total minutes = 60 minutes/day * 5 days = 300 minutes.\n\n3. **Convert total hours from minutes to hours:**\n   Total hours = Total minutes / 60 minutes/hour = 300 / 60 = 5 hours.\n\n####5",
+          "steps": 164,
+          "short_steps": 82,
+          "eos": true,
+          "parsed": "5",
+          "correct": true,
+          "depth_counts": {
+            "20": 82,
+            "35": 82
+          },
+          "depth_increases": 82,
+          "depth_decreases": 81
+        }
+      }
+    },
+    {
+      "id": "254",
+      "gold": "84",
+      "modes": {
+        "fixed": {
+          "text": "Here is the step-by-step calculation:\n\n1. **Mitchel went down the slide 30 times. (\n   **Mitchel = 30**\n2. **Anne went down the slide 30% less than Mitchel.**\n   So, the reduction of 30% is $30 \\times 0.30 = 9$\n   So, the number of times Robert went down is $30 - 9 = 21$\n   **Anne = 21**\n3. **Robert went down 4 times as much as Anne.**\n   Robert's total is $4 \\times 21 = 84$\n   ####84",
+          "steps": 152,
+          "short_steps": 76,
+          "eos": true,
+          "parsed": "84",
+          "correct": true,
+          "depth_counts": {
+            "20": 76,
+            "35": 76
+          },
+          "depth_increases": 76,
+          "depth_decreases": 75
+        }
+      }
+    },
+    {
+      "id": "78",
+      "gold": "6",
+      "modes": {
+        "fixed": {
+          "text": "Here's the calculation to find the better price of buying 18 flowers:\n\n1. **Option of buying flowers in packages of 3: **\n   * To buy 18 flowers, we need 18 / 3 = 6 packages.\n   * Total cost of packages of 3: $2.50 per package * 6 packages = $15.00\n   * Total cost for 18 flowers: $15.00\n\n2. **Option of buying flowers in package of 2: **\n   * To buy 18 flowers, we need 18 / 2 = 9 packages.\n   * Total cost of packages of 2: $10.00 per package * 9 packages = $10.00\n   * Total cost of 18 flowers: $10.00\n\n3. **Option of buying flowers in packages of 2 (18 - 16 = 2 remaining flowers):\n   * If the price of 2 flowers is $1, the cost of 2 flowers is $1.00.\n   * The remaining flowers (2) are bought at the price of 2 flowers for 1.\n   * Total cost of 18 flowers: $10.00\n\n4. **Option of buying flowers in packages of 1 (18 - 18 = 18 - not 2-packs of 18 - this means we need to buy 18 - 16 = 1 more flowers, so we need to buy one more package of 1 or one more more package of 2).\n   * Since the only two options of packaging of 2 are 2-for-1, we need 18 - 16 = 1 more more flowers. If the only two options of packaging of 2 are 2-for-1, we need 18 - 16 = 1 more more flowers.\n   * Total cost of 18 flowers using the 2-pack option: 16 - 2 = 8 more flowers. 16 - 2 = 8 more flowers. 8 / 2 = 8 packages. $1 * 8 = $10.00.\n   * Wait, 18 - 16 = 1.\n   * To buy 18 flowers using the 2-pack option: 18 - 16 = 1 flower. We need to buy one more package of 1 (1 flower). Since the deal is \" 2-for-1, $1\", the cost of 1 flower is not $1.\n   * If we bought 17 flowers: 8 - 1 = 7 more flowers. 17 - 16 = 1 flower.\n   * The most efficient way to get 18 flowers is to buy 16 - 2 = 16 flowers. 16 - 2 = 16 flowers. 16 - 2 = 16 flowers. 16 - 2 = 16 flowers. 16 - 2 = 16 flowers. 16 - 2 = 16 flowers. 16 - 2 = 16 flowers. 16 - 2 = 16 flowers. 16 - 2 = 16 flowers. 16 - 2 = 16 flowers. 16 - 2 = 16 flowers. 16 - 2 = 16 flowers. 16 - 2 = 16 flowers. 16 - 2 = 16 flowers. 16 - 2 = 16 flowers. 16 - 2 = 16 flowers. 16 - 2 = 16 flowers. 16 - 2 = 16 flowers. 16 - 2 = 16 flowers. 16 - 2 = 16 flowers. 16 - 2 = 16 flowers. 16 - 2 = 16 flowers. 16 - 2 = 16 flowers. 16 - 2 = 16 flowers. 16 - 2 = 16 flowers. 16 - 2 = 16 flowers. 16 - 2 = 16 flowers. 16 - 2 = 16 flowers. 16 - 16 = 16 flowers.\n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   ",
+          "steps": 1024,
+          "short_steps": 512,
+          "eos": false,
+          "parsed": "16",
+          "correct": false,
+          "depth_counts": {
+            "20": 512,
+            "35": 512
+          },
+          "depth_increases": 512,
+          "depth_decreases": 511
+        }
+      }
+    },
+    {
+      "id": "878",
+      "gold": "5",
+      "modes": {
+        "fixed": {
+          "text": "Here's the calculation:\n\n1. **1.1 Find the number of glasses Julie sold:**\n   Julie sold 14 glasses.\n   Total glasses that the boys sold is $14 + (\\14 + 14) = 42$.\n   Total glasses that Julie sold and the boys sold is $14 + 24 = 36$.\n   Total glasses that were sold is $32$.\n   Total glasses that the boys sold is $32 - 32 = 14$.\n   Since the boys sold an equal number of glasses, Micah and Mitchell each sold $14 / 2 = 7$ glasses.\n   Micah and Mitchell each sold $7 + 14 = 21$ glasses. Wait, this means the boys sold $7 + 21 = 32$. This means Julie and the boys sold $14 + 32 = 40$, and the boys sold $32$.\n   If Julie sold 14 glasses, the boys sold $14 + 14 = 28$ glasses.\n   Total glasses sold is $32$ glasses.\n   If the boys sold 28 glasses, the total number of glasses sold is $32$ (). This means Julie and the boys sold $14 + 28 = 40$, and the boys sold $28$.\n   If Julie sold 14 glasses, the remaining $32 - 14 = 14$ glasses were sold by the boys.\n   Since the boys sold an equal number of glasses, Micah and Mitchell each sold $14 / 2 = 7$ glasses.\n   Micah and Mitchell each sold $7 + 21 = 32$. This means the $14$ glasses sold by the boys are $7$ each.\n\n$Julie's total = $14$ glasses.\n$ Micah's total = 14$ glasses / $7$ glasses per hour = $20$ glasses.\n$ Micah's total = 20 glasses.\n$ Micah's total = 14 + 21 = 28$ glasses.\n$ Micah's total = $7$ glasses per person.\n\n$Julie's total = $14$ glasses.\n$ Micah's total = 14 + 21 = 28$ glasses.\n$ Micah's total = $7$ glasses per person.\n\n$Julie's total = $14$ glasses.\n$ Micah's total = 14 + 21 = 14$ glasses.\n$ Micah's total = $7$ glasses per person.\n\n$Julie's total = $14$ glasses.\n$ Micah's total = 14 $ glasses.\n$ Micah's total = $7$ glasses per person.\n\n$Julie's total = $14$ glasses.\n$ Micah's total = 14 $ glasses.\n$ Micah's total = $7$ glasses per person.\n\n $Julie's total = $14$ glasses.\n $ Micah's total = 14 $ glasses.\n $ Micah's total = $7$ glasses per person.\n\n $Julie's total = $14$ glasses.\n $ Micah's total = 14 $ glasses.\n $ Micah's total = $7$ glasses per person.\n\n $Julie's total = $14$ glasses.\n $ Micah's total =  $7$ glasses per person.\n\n $Julie's total = $14$ glasses.\n $ Micah's total = $7$ glasses per mean.\n $ Micah's total = $7$ glasses per person.\n $ Micah's total = $7$ glasses per person.\n $ Micah's total = $7$ glasses per person.\n $ Micah's total = $7$ glasses per person.\n $ Micah's total = $7$ glasses per person.\n $ Micah's total = $7$ $glasses.\n\n $Julie's total = $14$ glasses.\n $ Micah's total = $7$ $glasses.\n\n $Julie's total = $14$ glasses.\n $ Micah's total = $7$ $glasses.\n\n $Julie's total = $14$ glasses.\n $ Micah's total = $7$ $glasses.\n\n $Julie's total = $14$ glasses.\n $ Micah's total = $7$ $glasses.\n\n $Julie's total = $14$ glasses.\n $ Micah's total = $7$ $glasses.\n\n $Julie's total = $14$ glasses.\n $ Micah's total",
+          "steps": 1024,
+          "short_steps": 512,
+          "eos": false,
+          "parsed": "14",
+          "correct": false,
+          "depth_counts": {
+            "20": 512,
+            "35": 512
+          },
+          "depth_increases": 512,
+          "depth_decreases": 511
+        }
+      }
+    },
+    {
+      "id": "829",
+      "gold": "14000",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **First week:** 50,000 bars (or 50,000 / 2000 = 125 bars per day. Since the total production is 50,000 per week, then the first week is 50,000 / 2000 = 125 bars per day. However, the first piece of information is \"a first week, Boris produces 8,000 bars of chocolate.\"\n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n   \n",
+          "steps": 1024,
+          "short_steps": 512,
+          "eos": false,
+          "parsed": "8000",
+          "correct": false,
+          "depth_counts": {
+            "20": 512,
+            "35": 512
+          },
+          "depth_increases": 511,
+          "depth_decreases": 512
+        }
+      }
+    },
+    {
+      "id": "441",
+      "gold": "80",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n**1. Calculate the total number of beads Elizabeth has:**\nElizabeth bought 1 pack of red and 2 sets of clear beads.\nTotal packs = $2 + 1 = 3$\nTotal packs of red beads = 3 packs\nTotal blocks of blue/clear beads = 3 packs\nTotal blocks of red beads = 3 packs\nTotal blocks of red beads = $3 \\times 20 = 60$\nTotal blocks of clear and blue beads = $3 \\times 20 = 60$\nElizabeth has $60 + 60 = 120$ beads.\n*(Note: Elizabeth's purchase is 60 red + 40 clear = 100 beads. Let's also calculate the total blocks: 1 packs red + 2 packs clear = 3 packs total. $1 \\text{ packs red + } 2 \\text{ packs clear} = 3 \\ packs$.\nElizabeth has: $1 \\times 20 (\\text{ red}) + 3 \\ \\times 20 (\\text{ clear}) = 1 \\ \\text{pack} + 2 \\ \\text{pack} = 3 \\ \\text{packs. } 3 \\times 20 = 60$. Wait, the packs are 1 packs red + 2 packs clear.\nElizabeth has: $1 \\times 20 (\\text{ red}) + 2 \\ \\times \\text{packs of clear = } 1 \\times 20 + 2 \\times 20 = $ $60$ beads.\n#### 60",
+          "steps": 354,
+          "short_steps": 177,
+          "eos": true,
+          "parsed": "60",
+          "correct": false,
+          "depth_counts": {
+            "20": 177,
+            "35": 177
+          },
+          "depth_increases": 176,
+          "depth_decreases": 177
+        }
+      }
+    }
+  ],
+  "execution": {
+    "device": "cuda:0",
+    "workers": 1,
+    "torch": "2.12.0a0+git78258b9",
+    "gpu": "AMD Instinct MI250X / MI250",
+    "hip": "7.14.60850",
+    "shards": 8
+  },
+  "depth_policy": {
+    "type": "periodic",
+    "deep_quota": 4
+  },
+  "strict_final_correct": {
+    "fixed": 8
+  },
+  "study_arm": "periodic4"
+}

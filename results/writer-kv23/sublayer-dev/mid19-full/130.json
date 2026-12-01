@@ -1,0 +1,32 @@
+{
+ "id": 130,
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 203,
+ "eos": true,
+ "text": "To find the number of elves left, we will calculate the number of elves remaining at each step of the process.\n\n**Step 1: Calculate the number of elves who quit after the children vomit.**\nNissa starts with 60 elves.\nA third of the elves quit.\n$$ \\text{Elves quitting} = \\frac{1}{3} \\times 60 = 20 $$\n$$ \\text{Remaining elves} = 60 - 20 = 40 $$\n\n**Step 2: Calculate the number of elves who quit after the kids kick their shins.**\nFrom the previous step, 40 elves are left.\n10 of the remaining elves quit.\n$$ \\text{Elves quitting} = 10 $$\n$$ \\text{Remaining elves} = 40 - 10 = 30 $$\n\n**Conclusion:**\nThere are 30 elves left.\n\n30",
+ "generated_ids_sha256": "49463893edd3cff419aa9693bec802d3a2073ad670d03668ecdb3235ff4228a4",
+ "mode": "post-attention",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  19.5
+ ],
+ "ffn19": true,
+ "sublayer_checks": {
+  "cache_exact": true,
+  "restored_full_logits_exact": true,
+  "writes_before_ffn_once": true,
+  "independent_delayed_reference_exact": true,
+  "cached_lengths": [
+   40,
+   1,
+   1,
+   1
+  ]
+ },
+ "arm": "mid19-full",
+ "depth": 24,
+ "site": "local"
+}

@@ -1,0 +1,6 @@
+{
+  "condition": "If neither partial schedule attains >=90/96 dev tracking with >=8 more full correct than all-short, run same full-only training on just bypassed reader parameters from step 5760.",
+  "constants": "identical 1280 batches, learning rate and loss to full-only; fixed prefix, bank, input norm at block18, last three blocks and LM head.",
+  "prediction": "static skip15 must be identical at all input histories; full gains now require the middle pathway.",
+  "selector": "if full dev tracking >=90 and gap>=8 and full baseline task scores >=82, fit the same KL probe and evaluate on the locked test cohort."
+}

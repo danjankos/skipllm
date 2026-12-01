@@ -1,0 +1,22 @@
+{
+ "id": "dev36-marked-net",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 741,
+ "eos": true,
+ "text": "To find out how much of the original payment was still out of pocket, we need to calculate the total value of the items sold and subtract the total amount paid.\n\n**Step 1: Calculate the total number of items.**\nThe order set aside 3 trays for each of the 5 kiosks.\n$$ \\text{Total trays} = 5 \\text{ kiosks} \\times 3 \\text{ trays/kiosk} = 15 \\text{ trays} $$\nEach tray contains 2 cups.\n$$ \\text{Total cups} = 15 \\text{ trays} \\times 2 \\text{ cups/tray} = 30 \\text{ cups} $$\n\n**Step 2: Calculate the total value of the original payment.**\nThe invoice cost $9 per item.\n$$ \\text{Total Original Cost} = 30 \\text{ items} \\times \\$9/\\text{item} = \\$270 $$\n\n**Step 3: Calculate the total value of the items sold.**\nThe problem states that \"Everything with a star changed hands; the seller retained everything else.\"\nThis implies that the items with the star were sold, and the items without the star were kept by the seller.\nThe problem states: \"Each item resold fetched $4.\"\nSince the items with the star were the ones sold, we assume all 30 items were sold (or at least the ones that fetched money). Even if some were kept, the text says \"Everything with a star changed hands,\" implying the transaction happened for those. However, the question asks \"How many dollars of the original payment were still out of pocket after the resale?\" This implies we are looking for the difference between the total cost and the total revenue from the resale.\nIf the seller kept the non-star items, they did not sell them, so they did not generate revenue. If the seller sold the star items, they generated revenue.\nThe phrasing \"Everything with a star changed hands\" suggests the star items were the ones sold. The non-star items were retained.\nTherefore, the total revenue from the resale is based on the number of star items.\n$$ \\text{Total Resale Revenue} = 30 \\text{ items} \\times \\$4/\\text{item} = \\$120 $$\n*(Note: The problem does not specify how many had stars, but it says \"one of the allocations had a star\" and \"Everything with a star changed hands\". This implies the star items were the ones sold. The non-star items were kept. The calculation of revenue is based on the sold items.)*\n\n**Step 4: Calculate the remaining amount out of pocket.**\nThe amount out of pocket is the total cost minus the total revenue.\n$$ \\text{Out of Pocket} = \\text{Total Original Cost} - \\text{Total Resale Revenue} $$\n$$ \\text{Out of Pocket} = \\$270 - \\$120 = \\$150 $$\n\nLet's double-check the logic.\n- Total items: 30.\n- Cost per item: $9. Total Cost = $270.\n- Sold items: 30 (assuming all were sold, as the non-star ones were \"retained\").\n- Revenue per sold item: $4. Total Revenue = $120.\n- Remaining cash: $270 - $120 = $150.\n\nThe calculation holds.\n\n#### 150",
+ "generated_ids_sha256": "12a5240799f69ccf51cb139f334b92e014a249baf7efcda92883925b4e11b062",
+ "arm": "net-a",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "transactions",
+ "checkpoint_sha256": "e4989f5de6d996744855f26c7711615940e26713ceae6b524177f37c11f3b88c",
+ "design_sha256": "54840514bb4a335c6874bfc9513a81a0399d195b23d4e89d0a031e3a02e8e46a"
+}

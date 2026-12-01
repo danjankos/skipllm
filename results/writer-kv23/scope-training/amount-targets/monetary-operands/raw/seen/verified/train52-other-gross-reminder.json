@@ -1,0 +1,22 @@
+{
+ "id": "train52-other-gross-reminder",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 519,
+ "eos": true,
+ "text": "To determine the total amount paid to purchase the whole original order, we need to calculate the cost of the inventory that was actually purchased and sold.\n\n**1. Analyze the Order Structure**\n*   **Total Theaters:** 5\n*   **Lamps per Theater:** 5\n*   **Total Lamps in Original Order:** $5 \\text{ theaters} \\times 5 \\text{ lamps/theater} = 25 \\text{ lamps}$.\n\n**2. Analyze the Allocation**\n*   **Allocation per Theater:** 8 bins.\n*   **Lamps per Bin:** 5\n*   **Total Lamps per Allocation:** $8 \\text{ bins} \\times 5 \\text{ lamps/bin} = 40 \\text{ lamps}$.\n\n**3. Determine the Quantity Purchased**\nThe problem states that \"One allocation was kept, with all other goods sent to resale.\"\n*   **Quantity Purchased:** 1 allocation $\\times$ 40 lamps/allocation = **40 lamps**.\n*   **Quantity Resold:** The remaining allocations (4 theaters $\\times$ 40 lamps/theater = 160 lamps) were sent to resale.\n\n**4. Calculate the Cost of Purchase**\n*   **Purchase Price per Item:** $6\n*   **Total Cost:** $40 \\text{ lamps} \\times \\$6/\\text{lamp} = \\$240$.\n\n**5. Verify with Ledger Entries (Logical Check)**\nThe problem mentions that the ledger records the purchase and resale receipts.\n*   **Purchase Entry:** Records the cost of the 40 lamps purchased ($40 \\times \\$6 = \\$240$).\n*   **Resale Entry:** Records the revenue from the 160 lamps sold ($160 \\times \\$4 = \\$640$).\n*   The question asks specifically for the **amount paid to purchase the whole original order**. This refers to the cost basis of the inventory acquired, not the revenue generated from the resale.\n\n**Calculation Summary:**\n$$ \\text{Total Purchase Cost} = \\text{Number of Lamps Purchased} \\times \\text{Price per Lamp} $$\n$$ \\text{Total Purchase Cost} = 40 \\times 6 = 240 $$\n\nThe total amount paid to purchase the whole original order is $240.\n\n240",
+ "generated_ids_sha256": "35a6186dbf7278c47ae245509b0892384f71be91d3b43f819dbf44c7ca076c86",
+ "arm": "verified",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "seen",
+ "checkpoint_sha256": "67eb7fcc6fcbf4d39246c744ee80755c66be91fdf3e2163a94d492fd98e45e14",
+ "design_sha256": "0289b920f8c404347f12c15515fec52b3e573e3d2253592c94568b33018c09d8"
+}

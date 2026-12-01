@@ -1,0 +1,25 @@
+{
+ "id": 442,
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 417,
+ "eos": true,
+ "text": "To find the final temperature of the house, we need to track the temperature changes step-by-step.\n\n**Step 1: Initial Temperature**\nThe problem states that when Marcus wakes up, the house is at **40 degrees**.\n\n**Step 2: Heating Effect (Baking)**\n*   **Duration:** 3 hours.\n*   **Rate:** The oven raises the temperature by 5 degrees per hour.\n*   **Calculation:**\n    $$3 \\text{ hours} \\times 5 \\text{ degrees/hour} = 15 \\text{ degrees}$$\n*   **New Temperature:**\n    $$40^\\circ \\text{C} + 15^\\circ \\text{C} = 55^\\circ \\text{C}$$\n\n**Step 3: Cooling Effect (Window)**\n*   **Duration:** 30 minutes.\n*   **Rate:** The house cools down by 2 degrees for every 10 minutes the window is open.\n*   **Calculation:**\n    First, determine how many 10-minute intervals are in 30 minutes:\n    $$30 \\div 10 = 3 \\text{ intervals}$$\n    Now, calculate the total temperature drop:\n    $$3 \\text{ intervals} \\times 2^\\circ \\text{C/interval} = 6^\\circ \\text{C}$$\n*   **New Temperature:**\n    $$55^\\circ \\text{C} - 6^\\circ \\text{C} = 49^\\circ \\text{C}$$\n\n**Final Calculation Summary:**\n1.  Start: $40$\n2.  Add baking heat: $+15$ (Total: $55$)\n3.  Subtract cooling loss: $-6$ (Total: $49$)\n\nThe house's final temperature is 49 degrees.\n\n49",
+ "generated_ids_sha256": "d9cf5722d70499ad0843f973131f075ed4794015283a3b6659ed32e9f219049b",
+ "mode": "ffn-source",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  "FFN19"
+ ],
+ "attention19_reader": true,
+ "ffnsource_checks": {
+  "cache_and_restoration_exact": true,
+  "ffn_once": true,
+  "writer_precedes_optional_query": true
+ },
+ "arm": "ffn19-full",
+ "depth": 24,
+ "site": "diamond"
+}

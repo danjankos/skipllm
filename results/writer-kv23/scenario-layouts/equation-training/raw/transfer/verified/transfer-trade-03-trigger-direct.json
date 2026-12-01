@@ -1,0 +1,22 @@
+{
+ "id": "transfer-trade-03-trigger-direct",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 1456,
+ "eos": true,
+ "text": "To find the difference between the number of posters received and the number shipped, we need to perform the following steps:\n\n1.  **Identify the given values:**\n    *   Posters received: $186$\n    *   Posters shipped: $57$\n\n2.  **Set up the calculation:**\n    To find how many more were received than shipped, we subtract the number of shipped posters from the number of received posters.\n    $$ \\text{Difference} = \\text{Received} - \\text{Shipped} $$\n    $$ \\text{Difference} = 186 - 57 $$\n\n3.  **Perform the subtraction:**\n    *   Subtract the ones column: $6 - 7$. Since $6$ is smaller than $7$, we borrow from the tens place. The $8$ becomes $7$, and the $6$ becomes $16$.\n    *   $16 - 7 = 9$.\n    *   Subtract the tens column: $7 - 5 = 2$.\n    *   The result is $29$.\n\n    *Alternative method (using addition):*\n    The difference is equal to the sum of the received posters and the shipped posters.\n    $$ 186 + 57 = 243 $$\n    Wait, this logic is incorrect. The question asks \"By how many did the number **received** exceed the number **shipped**?\" This is strictly a subtraction problem ($A - B$).\n    \n    Let's re-verify the subtraction:\n      $186$\n    $-  57$\n    -------\n      $16 - 7 = 9$\n      $7 - 5 = 2$\n      Result: $29$\n\n    Let's re-verify the addition logic just to be sure I didn't misinterpret the question.\n    If I add them ($186 + 57 = 243$), that represents the total number of posters involved in the day's activity. The question asks for the *excess* of received over shipped.\n    \n    Calculation:\n    $186 - 57 = 129$? No.\n    $186 - 50 = 136$\n    $136 - 7 = 129$.\n    \n    Let's re-calculate carefully.\n    $186 - 57$\n    $6 - 7 = 9$ (borrow from 8, so 8 becomes 7)\n    $7 - 5 = 2$\n    Result: $129$.\n\n    Let's re-check the previous mental math.\n    $186 - 57$\n    $186 - 50 = 136$\n    $136 - 7 = 129$.\n    \n    Where did I get 29 earlier?\n    Ah, I did $7 - 5 = 2$ and $16 - 7 = 9$.\n    $16 - 7 = 9$. Correct.\n    $7 - 5 = 2$. Correct.\n    So $29$ is the result of $16 - 57$? No.\n    \n    Let's write it out vertically again clearly.\n      $186$\n    $-  57$\n    -------\n    Ones: $6 - 7$. Borrow from tens. $16 - 7 = 9$.\n    Tens: The 8 became a 7. $7 - 5 = 2$.\n    Result: $29$.\n    \n    Wait, $186 - 57$.\n    $186 - 57 = 129$.\n    Why did my vertical calculation yield 29?\n    Let's re-do the vertical subtraction.\n      $186$\n    $-  57$\n    -------\n    $6 - 7$: Borrow from 8. $16 - 7 = 9$.\n    $7 - 5 = 2$.\n    Result: $29$.\n    \n    Is $186 - 57$ actually $29$?\n    $29 + 57 = 86$.\n    $186 \\neq 86$.\n    \n    Where is the error?\n    $186 - 57$.\n    $186 - 50 = 136$.\n    $136 - 7 = 129$.\n    \n    Let's look at the vertical alignment again.\n      $186$\n    $-  57$\n    -------\n    The digit in the tens place of the subtrahend ($57$) is $5$. The digit in the tens place of the minuend ($186$) is $8$.\n    So, $8 - 5 = 3$? No, we borrowed.\n    \n    Let's restart the vertical subtraction step-by-step.\n    Number: $186$\n    Minuend: $186$\n    Subtrahend: $57$\n    \n    Step 1: Ones place. $6 - 7$. Cannot do directly. Borrow from the tens place.\n    The tens place is $8$. It becomes $7$. The ones place becomes $16$.\n    $16 - 7 = 9$.\n    \n    Step 2: Tens place. We have $7$ (because we borrowed). We subtract $5$.\n    $7 - 5 = 2$.\n    \n    Step 3: Hundreds place. We have $1$. We subtract $0$.\n    $1 - 0 = 1$.\n    \n    Result: $129$.\n    \n    My previous error was thinking $7-5=2$ and $16-7=9$ resulted in $29$. That was a calculation error in the final assembly. $129$ is the correct mathematical result.\n    \n    Let's double check with addition:\n    $129 + 57 = 186$.\n    $9 + 7 = 16$ (write 6, carry 1)\n    $2 + 5 + 1 = 8$\n    $1 + 0 = 1$\n    Result: $186$.\n    \n    The calculation is correct. The number received ($186$) exceeded the number shipped ($57$) by $129$.\n\n#### 129",
+ "generated_ids_sha256": "f63d1a02ed95c6d43625dbf4c6653d8a141080ce40acd9ffe971b00893a0e22a",
+ "arm": "verified",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "transfer",
+ "checkpoint_sha256": "67eb7fcc6fcbf4d39246c744ee80755c66be91fdf3e2163a94d492fd98e45e14",
+ "design_sha256": "a7d9e90c1ea2f5592593491485f61384e04186c691aa2c9da560aa49ac7d77fb"
+}

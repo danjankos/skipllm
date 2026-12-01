@@ -1,0 +1,22 @@
+{
+ "id": 2364,
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 595,
+ "eos": true,
+ "text": "To find the lowest grade the absent student can get, we need to determine the current total score of the students who took the test and then calculate the score required to maintain an average of at least 75%.\n\n**Step 1: Calculate the total score of the students who took the test.**\nThere are 25 students in the class.\nOne student is absent, so only $25 - 1 = 24$ students took the test.\nThe average score of these 24 students is 77%.\n\n$$ \\text{Total Score} = \\text{Number of Students} \\times \\text{Average Score} $$\n$$ \\text{Total Score} = 24 \\times 77\\% $$\n\nCalculating the value:\n$$ 24 \\times 77 = 1848 $$\nSo, the total score of the 24 students is 1848 points.\n\n**Step 2: Determine the total score required for the class to have an average of 75%.**\nFor the class to get a pizza party, the average score must be **higher** than 75%.\nThe problem asks for the *lowest* grade the absent student can get to *still* get a pizza party. This implies we need the average to be at least 75% (since 75% is not higher than 75%, the threshold is technically 75.000001%, but in standard math problems of this type, we look for the boundary value).\n\nLet $x$ be the score of the absent student.\nThe new total number of students is still 25.\nThe new total score must be at least $25 \\times 75\\%$.\n\n$$ \\text{New Total Score} = 25 \\times 75\\% = 25 \\times 0.75 = 1875 $$\n\n**Step 3: Calculate the lowest grade for the absent student.**\nThe new total score is the sum of the scores of the 24 students who took the test plus the score of the absent student ($x$).\n$$ \\text{New Total Score} = (\\text{Total Score of 24 students}) + x $$\n$$ 1875 = 1848 + x $$\n\nSolving for $x$:\n$$ x = 1875 - 1848 $$\n$$ x = 27 $$\n\nSo, the absent student needs a score of 27 to bring the class average up to 75%. If the student gets 27 or any higher score, the average will be 75% or higher, satisfying the condition \"higher than 75%\".\n\n#### 27",
+ "generated_ids_sha256": "d83466a4d8f969f4e240d1637755f86f794b1b0b42bd5f0ffc0cfbb14596ccac",
+ "arm": "protected-b",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "fresh512",
+ "checkpoint_sha256": "522d4a8b88237f2e9702743f6ff47f94091a8af7a3642f155bc755d509ee9c71",
+ "design_sha256": "80b1cec37399a1fc019fd5d3526bd1982228d5a015a997fd190dc50e86d6d8b1"
+}

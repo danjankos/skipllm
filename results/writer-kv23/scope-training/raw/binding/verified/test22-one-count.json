@@ -1,0 +1,22 @@
+{
+ "id": "test22-one-count",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 665,
+ "eos": true,
+ "text": "To find the number of bottles that went to the resale buyer, we need to determine the total number of bottles in the order and then subtract the number of bottles sold to the other two outlets.\n\n**Step 1: Calculate the number of bottles per outlet.**\nThe problem states that each outlet was assigned 4 cases of 7 bottles each.\n$$ \\text{Bottles per outlet} = 4 \\times 7 = 28 \\text{ bottles} $$\n\n**Step 2: Calculate the total number of bottles in the order.**\nSince there are 3 outlets, we multiply the bottles per outlet by the number of outlets.\n$$ \\text{Total bottles} = 28 \\times 3 = 84 \\text{ bottles} $$\n\n**Step 3: Calculate the number of bottles sold to the resale buyer.**\nThe problem states that the sale included the highlighted outlet's allocation alone. This means the other two outlets received 0 bottles in this specific transaction.\n$$ \\text{Bottles to resale buyer} = \\text{Total bottles} - (\\text{Bottles to Outlet 1} + \\text{Bottles to Outlet 2}) $$\n$$ \\text{Bottles to resale buyer} = 84 - (28 + 0) $$\n$$ \\text{Bottles to resale buyer} = 84 - 28 = 56 $$\n\nAlternatively, since the sale was for only one outlet, the number of bottles is simply the capacity of that single outlet:\n$$ \\text{Bottles to resale buyer} = 28 $$\n\n*Correction on Step 3 logic*: The question asks \"How many bottles went to the resale buyer?\". The text says \"The sale included the highlighted outlet's allocation alone.\" This implies the transaction was *only* for that one outlet. Therefore, the resale buyer received the full allocation of that one outlet.\n\nLet's re-read carefully: \"The sale included the highlighted outlet's allocation alone.\"\nThis means:\n- Outlet 1 (Highlighted): 28 bottles\n- Outlet 2: 0 bottles\n- Outlet 3: 0 bottles\nTotal sold = 28 bottles.\n\nThe question asks: \"How many bottles went to the resale buyer?\"\nThe \"resale buyer\" is the entity that purchased the highlighted outlet's allocation.\nTherefore, the number of bottles is 28.\n\nLet's double-check the calculation logic provided in the thought process above.\nTotal bottles = 84.\nSold to Outlet 1 = 28.\nSold to Outlet 2 = 0.\nSold to Outlet 3 = 0.\nResale buyer bought the 28 bottles.\n\nThe calculation is:\n1. Bottles per outlet = $4 \\times 7 = 28$.\n2. Total bottles = $28 \\times 3 = 84$.\n3. The sale was for *one* outlet only.\n4. Therefore, the resale buyer received the full allocation of that one outlet.\n5. Result = 28.\n\n#### 28",
+ "generated_ids_sha256": "06d9ac8d951baf69a7ae12d672a14a494a352a90e602f96c5fd75d3622b7379c",
+ "arm": "verified",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "binding",
+ "checkpoint_sha256": "67eb7fcc6fcbf4d39246c744ee80755c66be91fdf3e2163a94d492fd98e45e14",
+ "design_sha256": "d59d9dbf20a9edee44d14cd0d069e9c69c1cd7d5a13f2370cc98cbd9c1e57fc6"
+}

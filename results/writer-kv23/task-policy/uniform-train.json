@@ -1,0 +1,143 @@
+{
+ "arm": "uniform",
+ "checkpoint_sha256": "2b3be8e2f091312f5d95ce627afcde4846e9e63dfcfd73e8cebe263973367374",
+ "train_sha256": "b23f8befa61f6cbd2600e779de365ba9e7fc8b4c73b1283ee20632c7e7324097",
+ "design_sha256": "18c69e90576ebcbca2d1017b29af82e41b6235e2a4ff131ca51f81623e524b80",
+ "scope": {
+  "21_in_proj_qkv": 8388608,
+  "21_in_proj_a": 32768,
+  "21_in_proj_b": 32768,
+  "22_in_proj_qkv": 8388608,
+  "22_in_proj_a": 32768,
+  "22_in_proj_b": 32768,
+  "23_k_proj": 1048576,
+  "23_v_proj": 1048576
+ },
+ "steps": 768,
+ "counts": {
+  "native_steps": 768,
+  "input_tokens": 184551,
+  "kl_positions": 36864,
+  "math_ce_positions": 18432
+ },
+ "selected_w8_steps": [],
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "gpu_seconds": 275.71292878407985,
+ "peak_bytes": 6576223744,
+ "initial_logits_exact": true,
+ "installed_final_logits_exact": true,
+ "history": [
+  {
+   "step": 1,
+   "kind": "preserve-w8",
+   "w8_teacher": false,
+   "kl": 0.006142382510006428,
+   "ce": 0.033682048320770264,
+   "grad": 0.8280459046363831
+  },
+  {
+   "step": 2,
+   "kind": "c4",
+   "w8_teacher": false,
+   "kl": 0.10084804147481918,
+   "ce": null,
+   "grad": 1.4233856201171875
+  },
+  {
+   "step": 64,
+   "kind": "preserve-w8",
+   "w8_teacher": false,
+   "kl": 0.06709886342287064,
+   "ce": 0.14058388769626617,
+   "grad": 5.256643772125244
+  },
+  {
+   "step": 128,
+   "kind": "c4",
+   "w8_teacher": false,
+   "kl": 0.05801393836736679,
+   "ce": null,
+   "grad": 3.4520058631896973
+  },
+  {
+   "step": 192,
+   "kind": "preserve-w8",
+   "w8_teacher": false,
+   "kl": 0.018284130841493607,
+   "ce": 0.04765671491622925,
+   "grad": 0.8171948790550232
+  },
+  {
+   "step": 256,
+   "kind": "c4",
+   "w8_teacher": false,
+   "kl": 0.01927480474114418,
+   "ce": null,
+   "grad": 0.32595643401145935
+  },
+  {
+   "step": 320,
+   "kind": "c4",
+   "w8_teacher": false,
+   "kl": 0.01223330944776535,
+   "ce": null,
+   "grad": 0.33685964345932007
+  },
+  {
+   "step": 384,
+   "kind": "c4",
+   "w8_teacher": false,
+   "kl": 0.017497336491942406,
+   "ce": null,
+   "grad": 0.49104660749435425
+  },
+  {
+   "step": 448,
+   "kind": "c4",
+   "w8_teacher": false,
+   "kl": 0.010044155642390251,
+   "ce": null,
+   "grad": 0.20662334561347961
+  },
+  {
+   "step": 512,
+   "kind": "preserve-w8",
+   "w8_teacher": false,
+   "kl": 0.026993615552783012,
+   "ce": 0.10747615993022919,
+   "grad": 1.676676630973816
+  },
+  {
+   "step": 576,
+   "kind": "preserve-w8",
+   "w8_teacher": false,
+   "kl": 0.009982781484723091,
+   "ce": 0.010358002968132496,
+   "grad": 0.4880218505859375
+  },
+  {
+   "step": 640,
+   "kind": "c4",
+   "w8_teacher": false,
+   "kl": 0.01532141026109457,
+   "ce": null,
+   "grad": 0.3061840832233429
+  },
+  {
+   "step": 704,
+   "kind": "c4",
+   "w8_teacher": false,
+   "kl": 0.03021601401269436,
+   "ce": null,
+   "grad": 0.41847851872444153
+  },
+  {
+   "step": 768,
+   "kind": "preserve-w8",
+   "w8_teacher": false,
+   "kl": 0.0191841758787632,
+   "ce": 0.12069827318191528,
+   "grad": 1.5829380750656128
+  }
+ ]
+}

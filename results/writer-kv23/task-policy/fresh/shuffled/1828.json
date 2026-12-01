@@ -1,0 +1,20 @@
+{
+ "id": 1828,
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 1113,
+ "eos": true,
+ "text": "To calculate the total amount of money Joseph will have in the fund after two years, we need to break down the problem into two parts: the initial principal and the monthly contributions.\n\n### Step 1: Calculate the Total Monthly Contribution\nJoseph deposits an additional $100 every month.\n*   Monthly Deposit ($PMT$): $100\n*   Number of months in 2 years: $2 \\times 12 = 24$ months\n*   Total Monthly Amount ($T$): $100 \\times 24 = 2,400$\n\n### Step 2: Calculate the Future Value of the Initial Investment\nThe initial investment is $1,000. The interest rate is 10% per year. Since the interest is compounded annually (implied by \"yearly interest rate\"), we use the compound interest formula:\n$$A = P(1 + r)^t$$\nWhere:\n*   $A$ is the final amount.\n*   $P$ is the principal ($1,000).\n*   $r$ is the annual interest rate (0.10 or 10%).\n*   $t$ is the time in years (2).\n\n$$A = 1000(1 + 0.10)^2$$\n$$A = 1000(1.10)^2$$\n$$A = 1000(1.21)$$\n$$A = 1,210$$\n\nSo, after 2 years, the initial $1,000 grows to **$1,210**.\n\n### Step 3: Calculate the Future Value of the Monthly Deposits\nThe monthly deposits of $2,400 (calculated in Step 1) are made for 24 months. We use the future value of an annuity formula:\n$$FV = PMT \\times \\frac{(1 + r)^n - 1}{r}$$\nWhere:\n*   $PMT$ is the monthly payment ($2,400).\n*   $r$ is the monthly interest rate. Since the annual rate is 10%, the monthly rate is $\\frac{0.10}{12}$.\n*   $n$ is the number of periods (24 months).\n\nFirst, calculate the monthly interest rate:\n$$r_{monthly} = \\frac{0.10}{12} \\approx 0.0083333$$\n\nNow, plug the values into the formula:\n$$FV = 2400 \\times \\frac{(1 + \\frac{0.10}{12})^{24} - 1}{\\frac{0.10}{12}}$$\n\nLet's calculate the term inside the parenthesis first:\n$$(1 + 0.0083333)^{24} \\approx (1.0083333)^{24} \\approx 1.221106$$\n\nNow substitute this back:\n$$FV = 2400 \\times \\frac{1.221106 - 1}{0.0083333}$$\n$$FV = 2400 \\times \\frac{0.221106}{0.0083333}$$\n$$FV = 2400 \\times 26.3333$$\n$$FV \\approx 63,200.00$$\n\n*Alternative Calculation Check using exact fractions to ensure precision:*\n$$FV = 2400 \\times \\frac{(1 + \\frac{1/12})^{24} - 1}{1/12} = 2400 \\times 12 \\times ((1 + \\frac{1}{12})^{24} - 1)$$\n$$(1 + \\frac{1}{12})^{24} = (\\frac{13}{12})^{24} \\approx 1.22110616$$\n$$FV = 2400 \\times 12 \\times (1.22110616 - 1)$$\n$$FV = 2880 \\times 0.22110616$$\n$$FV \\approx 63,200.00$$\n\nSo, the total value of the monthly deposits is **$63,200**.\n\n### Step 4: Calculate the Final Total\nAdd the future value of the initial investment and the future value of the monthly contributions.\n*   Future Value of Initial Investment: $1,210\n*   Future Value of Monthly Deposits: $63,200\n\n$$Total = 1,210 + 63,200 = 64,410$$\n\nJoseph will have **$64,410** in the fund after two years.\n\n64410",
+ "generated_ids_sha256": "f7a69341854b8b13c29bf8a71dabc7920462e04004bb7da811799733b26d17ec",
+ "arm": "shuffled",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "local",
+ "checkpoint_sha256": "23263fcb820d543d3e7684aaf1738f9980d4efb3b312b4e39a535822ac91dcd9"
+}

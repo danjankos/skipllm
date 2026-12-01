@@ -1,0 +1,19 @@
+{
+ "id": "transfer-recover-06-trigger-direct",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 329,
+ "eos": true,
+ "text": "To find the number of drills in the room before the changes, we can break down the problem into two steps: determining the net change and then reversing it.\n\n**Step 1: Calculate the net change in the number of drills.**\n- The number of drills sent out for service: $-74$\n- The number of drills returned from service: $+40$\n- Total change = (Drills returned) - (Drills sent out)\n- Total change = $40 - 74 = -34$\n\nThe room's drill count decreased by 34 drills due to these events.\n\n**Step 2: Determine the original count.**\nThe problem states that the final count after these changes is $90$. To find the original count, we need to reverse the negative change. We add the total change back to the final count.\n\n- Final Count = Original Count + Total Change\n- $90 = \\text{Original Count} + (-34)$\n- $\\text{Original Count} = 90 - (-34)$\n- $\\text{Original Count} = 90 + 34$\n- $\\text{Original Count} = 124$\n\n**Verification:**\n- Start with 124 drills.\n- Send 74 out: $124 - 74 = 50$.\n- Return 40 in: $50 + 40 = 90$.\n- The final count matches the given information.\n\n#### 124",
+ "generated_ids_sha256": "7271c9be0b8af04a16f3ec0438a307298a452fe606d8385fc7944d997ebb8775",
+ "arm": "W2",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  20
+ ],
+ "site": "diamond",
+ "panel": "transfer",
+ "checkpoint_sha256": null,
+ "design_sha256": "a7d9e90c1ea2f5592593491485f61384e04186c691aa2c9da560aa49ac7d77fb"
+}

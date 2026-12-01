@@ -1,0 +1,22 @@
+{
+ "id": "train14-other-proceeds-verified-amounts",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 1163,
+ "eos": true,
+ "text": "To find out how many dollars the seller received from the resale, we need to determine the total number of items sold and the total revenue generated.\n\n**Step 1: Calculate the total number of items purchased.**\n*   Number of studios: 5\n*   Parcels per studio: 5\n*   Mugs per parcel: 7\n*   Total items = $5 \\text{ studios} \\times 5 \\text{ parcels/studio} \\times 7 \\text{ mugs/parcel}$\n*   Total items = $175 \\times 7 = 1,225$ items.\n\n**Step 2: Determine the number of items sold.**\nThe problem states that \"All goods apart from those belonging to a single allocation went to another buyer.\"\n*   Total items = 1,225\n*   Items in the single allocation = 5 (since there are 5 studios, each with 5 parcels, the total number of items in one specific allocation is $5 \\times 5 \\times 7 = 175$).\n*   Items sold = Total items - Items in single allocation\n*   Items sold = $1,225 - 175 = 1,050$ items.\n\n**Step 3: Calculate the total resale revenue.**\n*   Resale price per item: $2\n*   Total resale revenue = Items sold $\\times$ Resale price per item\n*   Total resale revenue = $1,050 \\times 2 = 2,100$ dollars.\n\n**Step 4: Verify with the ledger data (Optional but good for consistency).**\n*   Total purchase cost: $1,575\n*   Purchase price per item: $9\n*   Total items purchased = $1,575 / 9 = 175$ items.\n*   This matches our calculation in Step 1 ($5 \\times 5 \\times 7 = 175$).\n*   The ledger states the resale brought in $280.\n*   Let's check the math: $280 / 2 = 140$ items sold.\n*   Wait, there is a discrepancy. Let's re-read carefully.\n    *   \"The ledger records that the resale brought in $280\".\n    *   \"The resale price was $2 per item\".\n    *   If the resale price is $2 and the total revenue is $280, then the number of items sold should be $280 / 2 = 140$ items.\n    *   However, our calculation of total items was 1,225.\n    *   Items in single allocation = 175.\n    *   Items sold = $1225 - 175 = 1050$.\n    *   Revenue from 1050 items at $2/item = $2100.\n    *   Revenue from 140 items at $2/item = $280.\n\nLet's re-read the problem statement to see if I missed a detail about the \"single allocation\".\n\"Leon ordered mugs for 5 studios. Each received an allocation of 5 parcels holding 7 mugs each.\"\nTotal items = $5 \\times 5 \\times 7 = 175$ per studio? No, \"Each received an allocation of 5 parcels\".\nSo, per studio: 5 parcels $\\times$ 7 mugs = 35 mugs.\nTotal for 5 studios: $5 \\times 35 = 175$ items.\nTotal items purchased = 175.\n\nThe problem says: \"All goods apart from those belonging to a single allocation went to another buyer.\"\nThis implies the \"single allocation\" is the specific set of items assigned to one studio.\nItems in single allocation = 35.\nItems sold = Total items - Items in single allocation = $175 - 35 = 140$.\nRevenue = $140 \\times \\$2 = \\$280$.\n\nThis matches the ledger record exactly ($280).\nThe purchase cost of $1575 is consistent with $175 \\times \\$9 = \\$1,575$.\n\nSo, the number of items sold is 140.\nThe total resale revenue is $280.\n\n**Calculation Summary:**\n1.  **Items per studio**: $5 \\text{ parcels} \\times 7 \\text{ mugs/parcel} = 35 \\text{ mugs}$.\n2.  **Total items purchased**: $5 \\text{ studios} \\times 35 \\text{ mugs/studio} = 175 \\text{ mugs}$.\n3.  **Items in single allocation**: 35 mugs.\n4.  **Items sold**: $175 - 35 = 140$ mugs.\n5.  **Resale revenue**: $140 \\text{ items} \\times \\$2/\\text{item} = \\$280$.\n\nThe ledger confirms the resale brought in $280. The question asks \"How many dollars did the seller receive from this resale?\".\n\nThe answer is $280.\n\n#### 280",
+ "generated_ids_sha256": "5f2e3dd5afc1d001c7871395b0984a079d5b062409330f812aa269f5474d7993",
+ "arm": "net-a",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "seen",
+ "checkpoint_sha256": "e4989f5de6d996744855f26c7711615940e26713ceae6b524177f37c11f3b88c",
+ "design_sha256": "0289b920f8c404347f12c15515fec52b3e573e3d2253592c94568b33018c09d8"
+}

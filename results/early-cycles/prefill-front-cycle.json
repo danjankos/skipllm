@@ -1,0 +1,78 @@
+{
+  "format": "worked solution, last number after final #### or in response, EOS required",
+  "instruction": "Show your calculation briefly. End with #### followed by the final number.",
+  "max_new_tokens": 1024,
+  "questions": 4,
+  "prefill": "path",
+  "correct": {
+    "fixed": 1
+  },
+  "records": [
+    {
+      "id": "1054",
+      "gold": "2400",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Calculate the area of the square tiles:**\n   The area of a square tile is 1 ft * 1 ft = 1 sq ft.\n   The total area of the square tiles is 200 sq ft * 1 sq ft/tile = 200 tiles.\n\n2. **Calculate the total cost:**\n   The cost per tile is $12.\n   The total cost is 200 tiles * $12/tile = $240.\n\n####240",
+          "steps": 118,
+          "short_steps": 118,
+          "eos": true,
+          "parsed": "240",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "86",
+      "gold": "22",
+      "modes": {
+        "fixed": {
+          "text": "Here is the step-by-step calculation:\n\n1. **First time it rang:**\n    *   First time it rang: 4 times.\n    *   Second time it rang: 3 times.\n    *   Third time it rang: 3 times/2 = 1.\n    *   Total times it rang: 4 + 3 + 1 = 7 times.\n\n2. **Calculate the total time it rang:**\n    *   First time it rang: 4 times.\n    *   Second time it rang: 3 times.\n    *   Third time it rang: 1 time/2 = 0.5 times.\n    *   Total times it rang: 7 times.\n\n####7",
+          "steps": 160,
+          "short_steps": 160,
+          "eos": true,
+          "parsed": "7",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "1233",
+      "gold": "81",
+      "modes": {
+        "fixed": {
+          "text": "Walter started with 60 apples.\nHe ate 2/5 of them, so he ate 2/5*60 = 12 apples.\nThe remaining number of apples is 60-12 = 48 apples.\nHe gave his sister 25% of the remaining number, so he gave his sister 25%*48 = 0.75*48 = 36 apples.\nThe remaining number of apples is 48-36 = 12 apples.\nHe sold the remaining apples to his uncle at $3 each, so he received 12*3 = $36.\n#### 36",
+          "steps": 146,
+          "short_steps": 146,
+          "eos": true,
+          "parsed": "36",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "156",
+      "gold": "1400",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Calculate the total number of bananas needed for the gorillas:**\n   Gorilla needs 400 bananas per month.\n   Total bananas needed for the gorillas is $400 \\times 2 = 800$ bananas.\n\n2. **Calculate the total number of bananas needed for the monkeys:**\n   Total bananas needed for the monkeys is $200 \\times 2 = 400$ bananas.\n\n3. **Calculate the total number of bananas needed for the baboons:**\n   Total bananas needed for the baboons is $100 \\times 2 = 200$ bananas.\n\n4. **Calculate the total number of bananas needed for the zoo:**\n   Total bananas needed for the gorillas, and the monkeys, and the baboons is $800 + 400 + 200 = 1400$ bananas.\n\n####1400",
+          "steps": 203,
+          "short_steps": 203,
+          "eos": true,
+          "parsed": "1400",
+          "correct": true
+        }
+      }
+    }
+  ],
+  "execution": {
+    "device": "cuda:0",
+    "workers": 1,
+    "torch": "2.12.0a0+git78258b9",
+    "gpu": "AMD Instinct MI250X / MI250",
+    "hip": "7.14.60850"
+  },
+  "strict_final_correct": {
+    "fixed": 1
+  }
+}

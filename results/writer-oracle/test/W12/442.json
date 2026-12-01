@@ -1,0 +1,16 @@
+{
+ "id": 442,
+ "arm": "W12",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18
+ ],
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 402,
+ "eos": true,
+ "text": "To find the final temperature of the house, we will break the problem down into three distinct phases: the initial state, the heating phase, and the cooling phase.\n\n### **Phase 1: Initial State**\n*   **Initial Temperature ($T_{start}$):** 40 degrees.\n\n### **Phase 2: Heating Phase**\n*   **Duration:** 3 hours.\n*   **Rate of Heating:** 5 degrees per hour.\n*   **Total Heat Added:**\n    $$ \\text{Heat Added} = 3 \\text{ hours} \\times 5 \\frac{\\text{degrees}}{\\text{hour}} = 15 \\text{ degrees} $$\n*   **New Temperature ($T_{after\\_heating}$):**\n    $$ T_{after\\_heating} = 40 + 15 = 55 \\text{ degrees} $$\n\n### **Phase 3: Cooling Phase**\n*   **Duration:** 30 minutes.\n*   **Rate of Cooling:** The problem states the house cools down **2 degrees for every 10 minutes** the window is open.\n*   **Total Time in 10-minute Blocks:**\n    Since the window is open for 30 minutes, we divide by 10:\n    $$ \\frac{30}{10} = 3 \\text{ blocks} $$\n*   **Total Heat Removed:**\n    $$ \\text{Heat Removed} = 3 \\text{ blocks} \\times 2 \\frac{\\text{degrees}}{\\text{block}} = 6 \\text{ degrees} $$\n*   **Final Temperature ($T_{final}$):**\n    $$ T_{final} = 55 - 6 = 49 \\text{ degrees} $$\n\n### **Final Answer**\nThe house's final temperature is 49 degrees.\n\n49",
+ "generated_ids_sha256": "fc21f56fd90b4377c3f68fec305f42a8ae059745123fd649a406df32bdd397a5"
+}

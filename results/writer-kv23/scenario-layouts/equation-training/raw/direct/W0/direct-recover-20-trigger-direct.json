@@ -1,0 +1,16 @@
+{
+ "id": "direct-recover-20-trigger-direct",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 962,
+ "eos": true,
+ "text": "To find out how many bottle caps Danny had at first, we need to work backward from the total number he has now.\n\n**Step 1: Calculate the number of new bottle caps found.**\nDanny found 65 new bottle caps.\n$$ \\text{New caps} = 65 $$\n\n**Step 2: Calculate the number of old bottle caps thrown away.**\nDanny threw away 86 old bottle caps.\n$$ \\text{Old caps thrown away} = 86 $$\n\n**Step 3: Calculate the total number of bottle caps Danny had at first.**\nThe total number of caps at first is the sum of the new caps found and the old caps thrown away.\n$$ \\text{Total at first} = \\text{New caps} + \\text{Old caps thrown away} $$\n$$ \\text{Total at first} = 65 + 86 $$\n$$ \\text{Total at first} = 151 $$\n\nAlternatively, you can verify this by adding the current total (92) and the caps he threw away (86) to see if it matches the sum of new caps (65):\n$$ 92 + 86 = 178 $$\n$$ 178 - 65 = 113 $$\nWait, let's re-read the logic carefully.\nCurrent Total = (Caps thrown away) + (Caps found) + (Caps at first)\n$$ 92 = 86 + 65 + \\text{Caps at first} $$\n$$ 92 = 151 + \\text{Caps at first} $$\n$$ \\text{Caps at first} = 92 - 151 $$\nThis results in a negative number, which is impossible. Let me re-read the problem statement again.\n\n\"He threw away 86 of the old ones... while he found 65 bottle caps new ones. Now he has 92 bottle caps in his collection.\"\n\nLet's re-calculate the sum of the knowns:\nOld thrown away: 86\nNew found: 65\nSum of these two actions: $86 + 65 = 151$.\n\nIf he threw away 86 and found 65, the net change is $+65 - 86 = -21$.\nIf he started with $X$, and ended with 92, then:\n$$ X - 21 = 92 $$\n$$ X = 92 + 21 $$\n$$ X = 113 $$\n\nLet's re-verify the addition in my previous mental check.\n$86 + 65 = 151$.\n$151 + X = 92$? No, that implies he gained 151 caps.\nThe equation is:\nStart + (New) - (Thrown away) = End\n$X + 65 - 86 = 92$\n$X - 21 = 92$\n$X = 113$\n\nMy previous calculation in Step 3 was flawed because I was trying to add the \"old caps thrown away\" to the \"total at first\" as if they were separate components of the final count, but the \"old caps thrown away\" are *removed* from the collection.\nThe logic should be:\n1. Start with $X$.\n2. Add 65 (new caps).\n3. Subtract 86 (old caps).\n4. Result is 92.\n\nCalculation:\n$$ X + 65 - 86 = 92 $$\n$$ X - 21 = 92 $$\n$$ X = 92 + 21 $$\n$$ X = 113 $$\n\nLet's double check the addition $86 + 65$.\n$6+5=11$, $8+6=14$, $14+1=15$. So $86+65=151$.\nIf he had 151 caps, threw away 86, he would have $151 - 86 = 65$ caps left.\nBut he has 92 caps.\nSo he must have started with more.\n$92 + 86 = 178$.\n$178 - 65 = 113$.\n\nThe calculation holds.\n\n#### 113",
+ "generated_ids_sha256": "dddf4c5693962717685f13eeabe5be43e1e3ddbae1749f60c27b0beaf63de0d5",
+ "arm": "W0",
+ "depth": 24,
+ "mode": "own",
+ "sources": [],
+ "site": "diamond",
+ "panel": "direct",
+ "checkpoint_sha256": null,
+ "design_sha256": "a7d9e90c1ea2f5592593491485f61384e04186c691aa2c9da560aa49ac7d77fb"
+}

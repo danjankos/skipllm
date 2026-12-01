@@ -1,0 +1,23 @@
+{
+ "id": 3215,
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 544,
+ "eos": true,
+ "text": "To find the final volume of the balloon, we need to apply the growth factor for each hour of time underwater.\n\n**1. Understand the Growth Factor**\nThe problem states the balloon increases by two-fifths of its *previous* volume.\n*   Initial Volume ($V_0$) = $500 \\text{ cm}^3$\n*   Growth Amount = $\\frac{2}{5} \\times V_{\\text{previous}}$\n*   Final Volume for one hour ($V_{\\text{new}}$) = $V_{\\text{previous}} + \\frac{2}{5} \\times V_{\\text{previous}}$\n*   Combined Growth Factor ($r$) = $1 + \\frac{2}{5} = \\frac{7}{5}$ or $1.4$\n\nThis means every hour, the volume becomes $\\frac{7}{5}$ times the volume from the previous hour.\n\n**2. Set Up the Calculation**\nWe need to find the volume after 2 hours ($V_2$).\n*   After 1 hour: $V_1 = V_0 \\times \\frac{7}{5}$\n*   After 2 hours: $V_2 = V_1 \\times \\frac{7}{5} = (V_0 \\times \\frac{7}{5}) \\times \\frac{7}{5} = V_0 \\times (\\frac{7}{5})^2$\n\n**3. Perform the Calculation**\nSubstitute the original volume ($500$) into the equation:\n$$V_2 = 500 \\times \\left(\\frac{7}{5}\\right)^2$$\n$$V_2 = 500 \\times \\frac{49}{25}$$\n\nFirst, divide $500$ by $25$:\n$$500 \\div 25 = 20$$\n\nThen, multiply by $49$:\n$$20 \\times 49 = 980$$\n\nAlternatively, you can calculate the volume after one hour first:\n$$V_1 = 500 \\times 1.4 = 700 \\text{ cm}^3$$\nThen calculate the volume after the second hour:\n$$V_2 = 700 \\times 1.4 = 980 \\text{ cm}^3$$\n\nThe final volume is $980 \\text{ cm}^3$.\n\n980",
+ "generated_ids_sha256": "ecd77907d7df8638552c9f04c43dc13b5ab6b3b9b8c731fdaca10a9e3866a68f",
+ "student_margin": 0.125,
+ "site": "diamond",
+ "arm": "word",
+ "depth": 24,
+ "checked_common_prefix": 36,
+ "forced_steps": 1,
+ "changed_greedy_steps": 1,
+ "point": {
+  "at": 36,
+  "warm": 421,
+  "teacher": 279,
+  "teacher_margin": 0.125
+ },
+ "design_sha256": "e6366c1039fe046139b32a883bcbf6217ef4cc63d115a767af07a786322a46ce",
+ "checkpoint_sha256": "67eb7fcc6fcbf4d39246c744ee80755c66be91fdf3e2163a94d492fd98e45e14"
+}

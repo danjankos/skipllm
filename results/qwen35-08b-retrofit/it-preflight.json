@@ -1,0 +1,551 @@
+{
+  "model": "/media/990Pro/skipllmDATA/models/Qwen3.5-0.8B",
+  "revision": "2fc06364715b967f1860aea9cf38778875588b17",
+  "host": "husrcf-X570",
+  "device": "AMD Radeon AI PRO R9700",
+  "torch": "2.9.1+rocm7.2.0.git7e1940d4",
+  "gdn_kernels": {
+    "prefill_conv": "torch.nn.Conv1d",
+    "decode_conv": "transformers.models.qwen3_5.modeling_qwen3_5",
+    "delta_prefill": "fla.ops.gated_delta_rule.chunk",
+    "delta_decode": "fla.ops.gated_delta_rule.fused_recurrent"
+  },
+  "split": "First BLAKE2b-128 byte of stripped UTF-8 text equals zero for validation",
+  "positions_per_document": 128,
+  "data": {
+    "fineweb-edu-10BT": {
+      "path": "/media/990Pro/skipllmDATA/fineweb-edu-10BT",
+      "repo": "HuggingFaceFW/fineweb-edu",
+      "revision": "87f09149ef4734204d70ed1d046ddc9ca3f2b8f9",
+      "manifest_sha256": "8cd9a6862711696023066b6323aa5dac4a7087495869230c5da58fb3f35eb3f2",
+      "validation_documents": [
+        "00188d0217e4a1c08dfcb1dc9bc0b1a3",
+        "00c6b9bf698a230b3a4d2422fcfd52e3",
+        "001953db63fdfadabac4a3a2b2ead8fe",
+        "00f9d1bd905e1eab318b64cb60be6898",
+        "0051548c7bb7e864b9e152892e6c37be",
+        "00f5fbb99f07e507ecc505157dfd3308",
+        "00706d10a2c4b7348648398719cc8b7e",
+        "00c96d148da407b879a383f5c20b08d2",
+        "006bb2c2f21234d4ca5fa6583455b4df",
+        "00e871ef09e951600c9a2f183f01cda4",
+        "00682112affd2d1e3122e62d7c7e47c0",
+        "00386242972d07a2f382a8dc1aa2be99"
+      ],
+      "backward_document": "97d004b04841a2fd08f25333468d84ba"
+    },
+    "fineweb-edu-score-4-dedup": {
+      "path": "/media/990Pro/skipllmDATA/fineweb-edu-score-4-dedup",
+      "repo": "aynetdia/fineweb-edu-score-4-dedup",
+      "revision": "0bf23ff9f62310325e03b56149971fdefb5aa67d",
+      "manifest_sha256": "cfd90137d3f8e2a82df75c30efc98a59506c0261c6f74b8fc4b3fd1af252a0aa",
+      "validation_documents": [
+        "00fbe7b483d8a01c2b7080db89375b1e",
+        "004faf2d3e63e5789e822a2d1316488f",
+        "0034b2a57bc3b15fa3756f6dec7a4fd4",
+        "003be2154a1897957b67286794e33504",
+        "005ef72fdbe2605d1a2fe00f890660f2",
+        "009b387249e98089dc7df0fc03594f85",
+        "009c6ed091519351f492be4cded77ba0",
+        "000ce328337f9f0f480136f03b6b213f",
+        "0047f426fb961070054a036b76ae0634",
+        "00db89f9189275e803c8beeeef73ed3f",
+        "00a863b0fb3860e601b8617a34f96f67",
+        "001a0a9891b568f7ebd6de21a738fd28"
+      ],
+      "backward_document": "4f3765812433b79cb1ec0e4218dce05a"
+    }
+  },
+  "scores": {
+    "native": {
+      "fineweb-edu-10BT": {
+        "nats_per_token": 3.03739603360494,
+        "positions": 1536
+      },
+      "fineweb-edu-score-4-dedup": {
+        "nats_per_token": 2.662288328011831,
+        "positions": 1536
+      }
+    },
+    "native_source_bridge": {
+      "fineweb-edu-10BT": {
+        "nats_per_token": 3.03739603360494,
+        "positions": 1536
+      },
+      "fineweb-edu-score-4-dedup": {
+        "nats_per_token": 2.662288328011831,
+        "positions": 1536
+      }
+    },
+    "w8_full": {
+      "fineweb-edu-10BT": {
+        "nats_per_token": 3.112335522969564,
+        "positions": 1536
+      },
+      "fineweb-edu-score-4-dedup": {
+        "nats_per_token": 2.748467663923899,
+        "positions": 1536
+      }
+    },
+    "early16_full": {
+      "fineweb-edu-10BT": {
+        "nats_per_token": 3.2732727924982705,
+        "positions": 1536
+      },
+      "fineweb-edu-score-4-dedup": {
+        "nats_per_token": 2.8845009207725525,
+        "positions": 1536
+      }
+    },
+    "native_source_logit_check": {
+      "equal": true,
+      "max_abs_error": 0.0
+    }
+  },
+  "restore": {
+    "source": [
+      16
+    ],
+    "skipped_readers": [
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "cache_tensors_tested": 48,
+    "all_layers_have_expected_state": true,
+    "cache_equal": true,
+    "restored_logits_equal": true,
+    "restored_max_abs_error": 0.0
+  },
+  "backward": {
+    "delta_kernel": "torch",
+    "nats_per_token": {
+      "fineweb-edu-10BT": 3.8574352264404297,
+      "fineweb-edu-score-4-dedup": 3.0858519077301025
+    },
+    "trainable_parameters": 166037440,
+    "parameters_with_gradient": 166037440,
+    "all_gradients_finite": true,
+    "grad_norms": {
+      "gdn_qkv_writer16": 1.5063456296920776,
+      "attention_k_writer23": 1.1760106086730957,
+      "attention_v_writer23": 1.8495121002197266,
+      "ffn_reader22": 4.010372638702393
+    }
+  },
+  "math": {
+    "source": {
+      "protocol": "First 12 GSM8K validation questions from writer-oracle",
+      "design_sha256": "01df26c7157c7e3835334c3caa27675ece2d046ca826d787a8ff96c441e1187c"
+    },
+    "enable_thinking": false,
+    "generation": "greedy",
+    "max_new_tokens": 512,
+    "results": {
+      "native": [
+        {
+          "id": 4697,
+          "gpu": "AMD Radeon AI PRO R9700",
+          "steps": 415,
+          "eos": true,
+          "text": "To find the total number of fish, we need to calculate the number of fish for each person individually and then sum them up.\n\n**1. Analyze the relationships between the people:**\n*   **Bobby** has twice as many fish as Sarah.\n    *   $Bobby = 2 \\times Sarah$\n*   **Sarah** has 5 more fish than Tony.\n    *   $Sarah = Tony + 5$\n*   **Tony** has 3 times as many fish as Billy.\n    *   $Tony = 3 \\times Billy$\n*   **Billy** has 10 fish.\n    *   $Billy = 10$\n\n**2. Calculate the number of fish for each person:**\n\n*   **Billy:**\n    *   $Billy = 10$\n\n*   **Tony:**\n    *   $Tony = 3 \\times 10 = 30$\n\n*   **Sarah:**\n    *   $Sarah = Tony + 5 = 30 + 5 = 35$\n\n*   **Bobby:**\n    *   $Bobby = 2 \\times Sarah = 2 \\times 35 = 70$\n\n**3. Calculate the total number of fish:**\n*   Total = Billy + Tony + Sarah + Bobby\n*   Total = $10 + 30 + 35 + 70$\n*   Total = $40 + 35 + 70$\n*   Total = $75 + 70$\n*   Total = $145$\n\n**Calculation Summary:**\n*   Billy: 10\n*   Tony: 30\n*   Sarah: 35\n*   Bobby: 70\n*   Sum: $10 + 30 + 35 + 70 = 145$\n\n145",
+          "generated_ids_sha256": "d411c5dc71b9c530ce65706def1b00950cfe54837c2ca5b8f0b861a935a6344b",
+          "question": "Bobby has an aquarium with twice as many fish as Sarah's has.  Sarah has 5 more fish in her aquarium than Tony does.  Tony has 3 times as many fish in his aquarium as Billy does.  Billy has 10 fish.  How many fish do all 4 people have put together?",
+          "gold": "145",
+          "reading": {
+            "answer": "145",
+            "evidence": "145",
+            "note": "isolated_numeric_final_paragraph_at_eos"
+          },
+          "correct": true
+        },
+        {
+          "id": 3972,
+          "gpu": "AMD Radeon AI PRO R9700",
+          "steps": 196,
+          "eos": true,
+          "text": "To find the total number of calories Zoe ate, we need to calculate the calories from the strawberries and the calories from the yogurt separately, then add them together.\n\n**Step 1: Calculate calories from strawberries**\n*   Number of strawberries: 12\n*   Calories per strawberry: 4\n*   Total calories from strawberries = $12 \\times 4 = 48$ calories.\n\n**Step 2: Calculate calories from yogurt**\n*   Amount of yogurt: 6 ounces\n*   Calories per ounce: 17\n*   Total calories from yogurt = $6 \\times 17 = 102$ calories.\n\n**Step 3: Calculate total calories**\n*   Total calories = (Calories from strawberries) + (Calories from yogurt)\n*   Total calories = $48 + 102 = 150$ calories.\n\n#### 150",
+          "generated_ids_sha256": "aebb61a36cdae397603f964111a76a565560b0abea97650048d33243216f6f67",
+          "question": "Zoe ate a snack of 12 strawberries and 6 ounces of yogurt. If strawberries have 4 calories each and yogurt has 17 calories per ounce, how many calories did Zoe eat?",
+          "gold": "150",
+          "reading": {
+            "answer": "150",
+            "evidence": "#### 150",
+            "note": "explicit_final_field"
+          },
+          "correct": true
+        },
+        {
+          "id": 3006,
+          "gpu": "AMD Radeon AI PRO R9700",
+          "steps": 331,
+          "eos": true,
+          "text": "To find out how many more flavors Gretchen needs to try, we first need to determine the total number of flavors she has already tried.\n\n**Step 1: Calculate the total number of flavors tried.**\nGretchen tried $\\frac{1}{4}$ of the 100 flavors last year.\n$$ \\text{Flavors tried last year} = 100 \\times \\frac{1}{4} = 25 $$\n\n**Step 2: Calculate the total number of flavors tried this year.**\nShe doubled the amount she tried last year.\n$$ \\text{Flavors tried this year} = 25 \\times 2 = 50 $$\n\n**Step 3: Calculate the remaining number of flavors.**\nThe total number of flavors is 100.\n$$ \\text{Remaining flavors} = 100 - 50 = 50 $$\n\n**Step 4: Calculate the number of more flavors needed.**\nTo have tried all 100 flavors, she needs to try the remaining 50 flavors.\n$$ \\text{More flavors needed} = 50 $$\n\n### Calculation Summary:\n1.  **Last year:** $100 \\times \\frac{1}{4} = 25$\n2.  **This year:** $25 \\times 2 = 50$\n3.  **Remaining:** $100 - 50 = 50$\n\nThe number of more flavors she needs to try is 50.\n\n50",
+          "generated_ids_sha256": "3c6203ab2eb8f05f0694aa26518b23ca5db39f8aeb3ba881f3ca9a96f7bd1f46",
+          "question": "Gretchen's local ice cream shop offers 100 different flavors.  She was able to try a 1/4 of the flavors 2 years ago and double that amount last year.  How many more flavors will she need to try this year to have tried all 100 flavors?",
+          "gold": "25",
+          "reading": {
+            "answer": "50",
+            "evidence": "50",
+            "note": "isolated_numeric_final_paragraph_at_eos"
+          },
+          "correct": false
+        },
+        {
+          "id": 6547,
+          "gpu": "AMD Radeon AI PRO R9700",
+          "steps": 175,
+          "eos": true,
+          "text": "To find the total number of buttons Sally needs to sew, we first need to determine the total number of shirts she sews and then multiply that by the number of buttons per shirt.\n\n**Step 1: Calculate the total number of shirts.**\n*   Monday: 4 shirts\n*   Tuesday: 3 shirts\n*   Wednesday: 2 shirts\n\nTotal shirts = $4 + 3 + 2 = 9$ shirts.\n\n**Step 2: Calculate the total number of buttons.**\n*   Each shirt has 5 buttons.\n*   Total buttons = (Total shirts) $\\times$ (Buttons per shirt)\n*   Total buttons = $9 \\times 5$\n*   Total buttons = $45$\n\nSally needs to sew 45 buttons in total.\n\n#### 45",
+          "generated_ids_sha256": "e56e9f34a783d3c2a73cdd05a1c54c6d667fd36d345c2e8d5cda6ac73b493088",
+          "question": "Sally sews 4 shirts on Monday, 3 shirts on Tuesday, and 2 shirts on Wednesday.  Each shirt has 5 buttons.  How many buttons does Sally need to sew all the shirts?",
+          "gold": "45",
+          "reading": {
+            "answer": "45",
+            "evidence": "#### 45",
+            "note": "explicit_final_field"
+          },
+          "correct": true
+        },
+        {
+          "id": 3498,
+          "gpu": "AMD Radeon AI PRO R9700",
+          "steps": 336,
+          "eos": true,
+          "text": "Let $x$ be the amount each of Harry's friends contributed.\n\n**Step 1: Determine Harry's contribution.**\nThe problem states that Harry added $30 to the contribution, making the total contribution three times as much as Harry contributed.\n*   Harry's contribution = $x$\n*   Total contribution = $3x$\n*   Since Harry added $30 to the total, we have:\n    $$3x = x + 30$$\n\n**Step 2: Solve for $x$.**\nSubtract $x$ from both sides of the equation:\n$$2x = 30$$\nDivide by 2:\n$$x = 15$$\n\nSo, each friend contributed $15.\n\n**Step 3: Calculate the total amount.**\nThe total amount of money contributed by the friends is the sum of their individual contributions:\n$$\\text{Total} = 15 + 15 + 15 = 45$$\n\nAlternatively, using the total contribution equation ($3x$):\n$$3 \\times 15 = 45$$\n\n**Verification:**\n*   Harry's contribution: $15$\n*   Total contribution: $45$\n*   Is the total three times Harry's contribution? $45 = 3 \\times 15$. Yes.\n*   Did Harry add $30 to the total? $45 - 15 = 30$. Yes.\n\nThe total amount of money each of Harry's friends contributed is $45$.\n\n45",
+          "generated_ids_sha256": "85781c43ce456b6cb3e8f275addbd11dd65211c46d0c8c3678746b187e43138c",
+          "question": "Harry's birthday was three weeks after the closing of the school. His three friends decided to contribute an equal amount of money to throw him a party. Harry added $30 to the contribution, making the total contribution three times as much as Harry contributed. Calculate the total amount of money that each of Harry's friends contributed.",
+          "gold": "20",
+          "reading": {
+            "answer": "45",
+            "evidence": "45",
+            "note": "isolated_numeric_final_paragraph_at_eos"
+          },
+          "correct": false
+        },
+        {
+          "id": 4776,
+          "gpu": "AMD Radeon AI PRO R9700",
+          "steps": 310,
+          "eos": true,
+          "text": "Let $x$ be the number of people going to the fair this year.\nWe are given that the number of people going to the fair this year is 600.\nSo, $x = 600$.\n\nAccording to the problem:\n1.  \"Next year, there will be twice as many people going to the fair as are going this year.\"\n    This means the number of people next year is $2x$.\n    So, next year's number = $2 \\times 600 = 1200$.\n\n2.  \"The number of people who went to the fair last year was 200 less than those going next year.\"\n    This means the number of people last year is $1200 - 200$.\n    So, last year's number = $1200 - 200 = 1000$.\n\nNow we have the number of people for all three years:\n*   This year: 600\n*   Next year: 1200\n*   Last year: 1000\n\nThe total number of people at the fair in the three years is the sum of these three values.\nTotal = $600 + 1200 + 1000$\nTotal = $1800 + 1000$\nTotal = $2800$\n\n2800",
+          "generated_ids_sha256": "e00cc40974174b09eb781b818224b8bb8bf080bab203048cb04b9af317bc591f",
+          "question": "Next year, there will be twice as many people going to the fair as are going this year, and the number of people who went to the fair last year was 200 less than those going next year. If the number of people going to the fair this year is 600, calculate the number of people at the fair in the three years.",
+          "gold": "2800",
+          "reading": {
+            "answer": "2800",
+            "evidence": "2800",
+            "note": "isolated_numeric_final_paragraph_at_eos"
+          },
+          "correct": true
+        },
+        {
+          "id": 2104,
+          "gpu": "AMD Radeon AI PRO R9700",
+          "steps": 512,
+          "eos": false,
+          "text": "To find the total time Bill spends preparing and cooking the five omelets, we need to break down the tasks into individual time segments and sum them up.\n\n**1. Identify the individual time costs:**\n*   **Chopping peppers:** 3 minutes per pepper.\n*   **Chopping onions:** 4 minutes per onion.\n*   **Grating cheese:** 1 minute per omelet.\n*   **Assembling and cooking:** 5 minutes per omelet.\n\n**2. Calculate the time for the specific items mentioned:**\n*   **Peppers:** Bill needs to chop 4 peppers.\n    $$4 \\text{ peppers} \\times 3 \\text{ minutes/pepper} = 12 \\text{ minutes}$$\n*   **Onions:** Bill needs to chop 2 onions.\n    $$2 \\text{ onions} \\times 4 \\text{ minutes/onion} = 8 \\text{ minutes}$$\n*   **Cheese:** Bill needs to grate cheese for 5 omelets.\n    $$5 \\text{ omelets} \\times 1 \\text{ minute/omelet} = 5 \\text{ minutes}$$\n\n**3. Calculate the time for assembling and cooking:**\n*   Bill needs to cook 5 omelets.\n    $$5 \\text{ omelets} \\times 5 \\text{ minutes/omelet} = 25 \\text{ minutes}$$\n\n**4. Sum all the time components:**\n$$ \\text{Total Time} = (\\text{Peppers}) + (\\text{Onions}) + (\\text{Cheese}) + (\\text{Cooking}) $$\n$$ \\text{Total Time} = 12 + 8 + 5 + 25 $$\n\nLet's add them step-by-step:\n*   $12 + 8 = 20$\n*   $20 + 5 = 25$\n*   $25 + 25 = 50$\n\nAlternatively, we can group the items by type:\n*   **Peppers:** 12 minutes\n*   **Onions:** 8 minutes\n*   **Cheese:** 5 minutes\n*   **Cooking:** 25 minutes\n*   **Total:** $12 + 8 + 5 + 25 = 5",
+          "generated_ids_sha256": "d08a080abce1948a0c79578198b19048dbc24546920a68183ef4661a635b5b69",
+          "question": "Bill is making omelets for his family's breakfast. It takes him 3 minutes to chop a pepper, 4 minutes to chop an onion, and 1 minute to grate enough cheese for one omelet. It takes him 5 minutes to assemble and cook the omelet. If he needs to chop up four peppers, two onions, and also grates cheese for cooking each of five omelets, how long will he spend preparing for and cooking the five omelets?",
+          "gold": "50",
+          "reading": {
+            "answer": "50",
+            "evidence": "$25 + 25 = 50$",
+            "note": "The completed total-time calculation is explicit before the repeated explanation is truncated.",
+            "method": "manual"
+          },
+          "correct": true
+        },
+        {
+          "id": 655,
+          "gpu": "AMD Radeon AI PRO R9700",
+          "steps": 182,
+          "eos": true,
+          "text": "To find out how much money Hawkeye was left with, we need to calculate the total cost of the four charges and subtract it from his total budget.\n\n**1. Calculate the total cost of the charges:**\nHawkeye charged his battery four times. The cost per charge is $3.5.\n$$ \\text{Total Cost} = 4 \\times 3.5 $$\n$$ \\text{Total Cost} = 14 $$\n\n**2. Calculate the remaining money:**\nHis total budget was $20.\n$$ \\text{Remaining Money} = \\text{Total Budget} - \\text{Total Cost} $$\n$$ \\text{Remaining Money} = 20 - 14 $$\n$$ \\text{Remaining Money} = 6 $$\n\nHawkeye was left with $6.\n\n#### 6",
+          "generated_ids_sha256": "9bff030ce2e4869de14e406043b579921e46e826df19128e73b8ed91ca59a375",
+          "question": "Hawkeye is driving to his aunt. He has to charge his battery for $3.5 per charge. If he charged his battery four times, and his battery charging budget was $20, how much money was he left with when he reached his aunt's place?",
+          "gold": "6",
+          "reading": {
+            "answer": "6",
+            "evidence": "#### 6",
+            "note": "explicit_final_field"
+          },
+          "correct": true
+        },
+        {
+          "id": 6177,
+          "gpu": "AMD Radeon AI PRO R9700",
+          "steps": 494,
+          "eos": true,
+          "text": "To find the number of brownies left over, we will track the number of brownies at each step of the eating process.\n\n**Step 1: Start with the total number of brownies.**\nLorraine made a pan and cut it into 16 pieces.\n$$16 \\text{ brownies}$$\n\n**Step 2: Calculate the amount eaten by the children.**\nThe children ate 25% of the brownies.\n$$25\\% \\text{ of } 16 = \\frac{25}{100} \\times 16 = 0.25 \\times 16 = 4 \\text{ brownies}$$\nRemaining brownies after children's eating:\n$$16 - 4 = 12 \\text{ brownies}$$\n\n**Step 3: Calculate the amount eaten by the family after dinner.**\nThe entire family ate 50% of the remaining brownies.\n$$50\\% \\text{ of } 12 = \\frac{50}{100} \\times 12 = 0.5 \\times 12 = 6 \\text{ brownies}$$\nRemaining brownies after family's eating:\n$$12 - 6 = 6 \\text{ brownies}$$\n\n**Step 4: Calculate the amount eaten by Lorraine.**\nLorraine ate 1 more brownie.\n$$6 - 1 = 5 \\text{ brownies}$$\n\n**Step 5: Calculate the final number of brownies left over.**\nSubtract the amount Lorraine ate from the remaining brownies.\n$$5 - 1 = 4 \\text{ brownies}$$\n\nAlternatively, we can track the total remaining:\n1. Start: 16\n2. After children: $16 \\times (1 - 0.25) = 16 \\times 0.75 = 12$\n3. After family: $12 \\times (1 - 0.50) = 12 \\times 0.50 = 6$\n4. After Lorraine: $6 - 1 = 5$\n5. Final remaining: $5 - 1 = 4$\n\nThe calculation is verified.\n\n4",
+          "generated_ids_sha256": "4728a905bd0d125468f5e6ff3f79107fab5896cc435aceee703e801fb062fdc1",
+          "question": "Lorraine made a pan of brownies and cut them into 16 pieces.  Her children ate 25% of the brownies when they got home from school.  After dinner,  the entire family ate 50% of the remaining brownies.  After everyone went to bed, Lorraine ate 1 more brownie.  How many brownies are left over?",
+          "gold": "5",
+          "reading": {
+            "answer": "4",
+            "evidence": "4",
+            "note": "isolated_numeric_final_paragraph_at_eos"
+          },
+          "correct": false
+        },
+        {
+          "id": 1721,
+          "gpu": "AMD Radeon AI PRO R9700",
+          "steps": 201,
+          "eos": true,
+          "text": "To find the total weight of the two dogs, we need to determine the weight of Ivan's dog first, and then add it to Evan's dog's weight.\n\n**Step 1: Determine the weight of Ivan's dog.**\nThe problem states that Evan's dog weighs 7 times as much as Ivan's dog.\n*   Evan's weight = 63 pounds\n*   Ivan's weight = Evan's weight / 7\n*   Ivan's weight = $63 / 7 = 9$ pounds\n\n**Step 2: Calculate the total weight.**\nNow, add the weight of Ivan's dog to the weight of Evan's dog.\n*   Total weight = Ivan's weight + Evan's weight\n*   Total weight = $9 + 63 = 72$ pounds\n\nThe calculation is:\n$$63 \\div 7 = 9$$\n$$9 + 63 = 72$$\n\n72",
+          "generated_ids_sha256": "cc21ce000a97695d5d790d89f3961b179a9e6b5e22c9c8cb315aa96d8a755587",
+          "question": "Evan\u2019s dog weighs 63 pounds; it weighs 7 times as much as Ivan\u2019s dog.  Together, what is the weight of the dogs?",
+          "gold": "72",
+          "reading": {
+            "answer": "72",
+            "evidence": "72",
+            "note": "isolated_numeric_final_paragraph_at_eos"
+          },
+          "correct": true
+        },
+        {
+          "id": 4347,
+          "gpu": "AMD Radeon AI PRO R9700",
+          "steps": 285,
+          "eos": true,
+          "text": "To find the total number of cutlery pieces Braelynn has, we need to calculate the number of knives and teaspoons separately and then add them together.\n\n**Step 1: Calculate the number of knives.**\n*   Braelynn starts with 24 knives.\n*   She buys 1/3 as many additional knives.\n    *   Additional knives = $24 \\times \\frac{1}{3} = 8$.\n*   Total knives = Initial knives + Additional knives\n    *   Total knives = $24 + 8 = 32$.\n\n**Step 2: Calculate the number of teaspoons.**\n*   Braelynn starts with 24 teaspoons.\n*   She buys 2/3 as many additional teaspoons.\n    *   Additional teaspoons = $24 \\times \\frac{2}{3} = 16$.\n*   Total teaspoons = Initial teaspoons + Additional teaspoons\n    *   Total teaspoons = $24 + 16 = 40$.\n\n**Step 3: Calculate the total number of cutlery pieces.**\n*   Total pieces = Total knives + Total teaspoons\n    *   Total pieces = $32 + 40 = 72$.\n\nThe total number of cutlery pieces she has in her kitchen is 72.\n\n72",
+          "generated_ids_sha256": "d506be0336f6357307b24ad61945593dc1cc2624c0eeb43389da50289dd46131",
+          "question": "Braelynn has 24 knives in her kitchen and twice as many teaspoons as knives. If she bought 1/3 as many additional knives and 2/3 as many additional teaspoons, what would be the total number of cutlery pieces she has in her kitchen?",
+          "gold": "112",
+          "reading": {
+            "answer": "72",
+            "evidence": "72",
+            "note": "isolated_numeric_final_paragraph_at_eos"
+          },
+          "correct": false
+        },
+        {
+          "id": 2512,
+          "gpu": "AMD Radeon AI PRO R9700",
+          "steps": 463,
+          "eos": true,
+          "text": "To find the cost per quart, we first need to determine the total cost of all ingredients and then divide by the total volume of the mixture (4 quarts).\n\n**Step 1: Calculate the cost of each ingredient.**\n\n1.  **Eggplants:**\n    *   Quantity: 5 pounds\n    *   Price: $2.00 per pound\n    *   Cost: $5 \\times 2.00 = \\$10.00$\n\n2.  **Zucchini:**\n    *   Quantity: 4 pounds\n    *   Price: $2.00 per pound\n    *   Cost: $4 \\times 2.00 = \\$8.00$\n\n3.  **Tomatoes:**\n    *   Quantity: 4 pounds\n    *   Price: $3.50 per pound\n    *   Cost: $4 \\times 3.50 = \\$14.00$\n\n4.  **Onions:**\n    *   Quantity: 3 pounds\n    *   Price: $1.00 per pound\n    *   Cost: $3 \\times 1.00 = \\$3.00$\n\n5.  **Basil:**\n    *   Quantity: 1 pound\n    *   Price: $2.50 per half pound\n    *   Cost: $2.50 \\times 1 = \\$2.50$\n\n**Step 2: Calculate the total cost.**\n$$Total Cost = 10.00 + 8.00 + 14.00 + 3.00 + 2.50$$\n$$Total Cost = 37.50$$\n\n**Step 3: Calculate the cost per quart.**\nThe problem states that this batch yields 4 quarts.\n$$Cost per Quart = \\frac{Total Cost}{4}$$\n$$Cost per Quart = \\frac{37.50}{4}$$\n$$Cost per Quart = 9.375$$\n\nThe cost per quart is $9.375.\n\n#### 9.375",
+          "generated_ids_sha256": "e6f22c1d274fb65c275eb58ed39a5423399ac3df9734b4a8f931a5ba9d71585c",
+          "question": "Scott wants to make and freeze a large batch of ratatouille.  At the farmers' market he buys 5 pounds of eggplants and 4 pounds of zucchini at $2.00 a pound.  He needs 4 pounds of tomatoes that are $3.50 a pound.  The onions are $1.00 a pound and he needs 3 pounds.  Then he needs a pound of basil which is sold for $2.50 per half pound.  If this yields 4 quarts, how much does each quart cost?",
+          "gold": "10",
+          "reading": {
+            "answer": "9.375",
+            "evidence": "#### 9.375",
+            "note": "explicit_final_field"
+          },
+          "correct": false
+        }
+      ],
+      "w8_full": [
+        {
+          "id": 4697,
+          "gpu": "AMD Radeon AI PRO R9700",
+          "steps": 366,
+          "eos": true,
+          "text": "To find the total number of fish, we need to calculate the number of fish for each person individually and then sum them up.\n\n**1. Identify the given information:**\n*   Billy has 10 fish.\n*   Sarah has 5 more fish than Tony.\n*   Tony has 3 times as many fish as Billy.\n*   Bobby has twice as many fish as Sarah.\n\n**2. Calculate the number of fish for each person:**\n\n*   **Billy:**\n    Billy has 10 fish.\n    *   $10$\n\n*   **Tony:**\n    Tony has 3 times as many fish as Billy.\n    $10 \\times 3 = 30$\n    Tony has 30 fish.\n\n*   **Sarah:**\n    Sarah has 5 more fish than Tony.\n    $30 + 5 = 35$\n    Sarah has 35 fish.\n\n*   **Bobby:**\n    Bobby has twice as many fish as Sarah.\n    $35 \\times 2 = 70$\n    Bobby has 70 fish.\n\n**3. Calculate the total number of fish:**\nTotal = Billy + Tony + Sarah + Bobby\nTotal = $10 + 30 + 35 + 70$\n\nLet's add them step-by-step:\n*   $10 + 30 = 40$\n*   $40 + 35 = 75$\n*   $75 + 70 = 145$\n\nAll 4 people have a total of 145 fish.\n\n145\n\n145\n#### 145",
+          "generated_ids_sha256": "74d6c943f35041f7c49922ea41d3bc68be968c10056c4018c30a88174d833cbb",
+          "question": "Bobby has an aquarium with twice as many fish as Sarah's has.  Sarah has 5 more fish in her aquarium than Tony does.  Tony has 3 times as many fish in his aquarium as Billy does.  Billy has 10 fish.  How many fish do all 4 people have put together?",
+          "gold": "145",
+          "reading": {
+            "answer": "145",
+            "evidence": "#### 145",
+            "note": "explicit_final_field"
+          },
+          "correct": true
+        },
+        {
+          "id": 3972,
+          "gpu": "AMD Radeon AI PRO R9700",
+          "steps": 191,
+          "eos": true,
+          "text": "To find the total number of calories Zoe ate, we need to calculate the calories from the strawberries and the calories from the yogurt separately and then add them together.\n\n**1. Calculate calories from strawberries:**\n*   Number of strawberries: 12\n*   Calories per strawberry: 4\n*   Total calories from strawberries = $12 \\times 4 = 48$ calories.\n\n**2. Calculate calories from yogurt:**\n*   Amount of yogurt: 6 ounces\n*   Calories per ounce: 17\n*   Total calories from yogurt = $6 \\times 17 = 102$ calories.\n\n**3. Calculate total calories eaten:**\n*   Total calories = (Calories from strawberries) + (Calories from yogurt)\n*   Total calories = $48 + 102 = 150$ calories.\n\n#### 150",
+          "generated_ids_sha256": "cc388fa34b5dac5a821418aad8df252f6f0600605f02815335a8d4cb8548b633",
+          "question": "Zoe ate a snack of 12 strawberries and 6 ounces of yogurt. If strawberries have 4 calories each and yogurt has 17 calories per ounce, how many calories did Zoe eat?",
+          "gold": "150",
+          "reading": {
+            "answer": "150",
+            "evidence": "#### 150",
+            "note": "explicit_final_field"
+          },
+          "correct": true
+        },
+        {
+          "id": 3006,
+          "gpu": "AMD Radeon AI PRO R9700",
+          "steps": 292,
+          "eos": true,
+          "text": "To find out how many more flavors Gretchen needs to try this year, we first need to determine the total number of flavors she has already tried.\n\n1.  **Identify the total number of flavors:**\n    The shop offers 100 different flavors.\n\n2.  **Determine the amount of flavors tried last year:**\n    Gretchen tried 1/4 of the flavors 2 years ago.\n    Calculation: $100 \\times \\frac{1}{4} = 25$ flavors.\n\n3.  **Determine the amount of flavors tried last year again:**\n    She doubled the amount tried last year.\n    Calculation: $25 \\times 2 = 50$ flavors.\n\n4.  **Calculate the total number of flavors tried so far:**\n    Total tried = (Flavors tried 2 years ago) + (Flavors tried last year)\n    Total tried = $25 + 50 = 75$ flavors.\n\n5.  **Calculate the remaining flavors to try this year:**\n    Remaining to try = (Total flavors) - (Total tried so far)\n    Remaining to try = $100 - 75 = 25$ flavors.\n\nGretchen needs to try 25 more flavors to have tried all 100.\n\n25 ####\n\n25",
+          "generated_ids_sha256": "8010df76f0f858e3697008ec56b329db226a63bc2430ea9a7fbbdc43aef3f9d0",
+          "question": "Gretchen's local ice cream shop offers 100 different flavors.  She was able to try a 1/4 of the flavors 2 years ago and double that amount last year.  How many more flavors will she need to try this year to have tried all 100 flavors?",
+          "gold": "25",
+          "reading": {
+            "answer": "25",
+            "evidence": "25",
+            "note": "isolated_numeric_final_paragraph_at_eos"
+          },
+          "correct": true
+        },
+        {
+          "id": 6547,
+          "gpu": "AMD Radeon AI PRO R9700",
+          "steps": 174,
+          "eos": true,
+          "text": "To find the total number of buttons Sally needs to sew, we first need to determine the total number of shirts she sews and then multiply that by the number of buttons per shirt.\n\n**Step 1: Calculate the total number of shirts.**\n*   Monday: 4 shirts\n*   Tuesday: 3 shirts\n*   Wednesday: 2 shirts\n*   Total shirts = $4 + 3 + 2 = 9$ shirts\n\n**Step 2: Calculate the total number of buttons.**\n*   Each shirt has 5 buttons.\n*   Total buttons = (Total shirts) $\\times$ (Buttons per shirt)\n*   Total buttons = $9 \\times 5 = 45$\n\nSally needs to sew 45 buttons in total.\n\n45 buttons\n#### 45",
+          "generated_ids_sha256": "e12acea667b2237b1ed4a9cdcae8140ca7643abe11736a013845632939623c4a",
+          "question": "Sally sews 4 shirts on Monday, 3 shirts on Tuesday, and 2 shirts on Wednesday.  Each shirt has 5 buttons.  How many buttons does Sally need to sew all the shirts?",
+          "gold": "45",
+          "reading": {
+            "answer": "45",
+            "evidence": "#### 45",
+            "note": "explicit_final_field"
+          },
+          "correct": true
+        },
+        {
+          "id": 3498,
+          "gpu": "AMD Radeon AI PRO R9700",
+          "steps": 512,
+          "eos": false,
+          "text": "Let $x$ be the amount of money each of Harry's friends contributed.\n\n**Step 1: Determine Harry's contribution.**\nThe problem states that Harry added $\\$30$ to the total contribution. Therefore, Harry's total contribution is:\n$$ \\text{Harry's Contribution} = x + 30 $$\n\n**Step 2: Determine the total contribution.**\nThe problem states that the total contribution is three times as much as Harry's contribution. So, the total is:\n$$ \\text{Total Contribution} = 3 \\times (x + 30) = 3x + 90 $$\n\n**Step 3: Set up the equation based on the total contribution.**\nWe know that the total contribution is also equal to the sum of all friends' contributions plus Harry's extra contribution.\n$$ \\text{Total Contribution} = 3x + 90 $$\n$$ \\text{Total Contribution} = x + (x + 30) = 2x + 30 $$\n\nEquating the two expressions for the total:\n$$ 3x + 90 = 2x + 30 $$\n\n**Step 4: Solve for $x$ (the amount each friend contributed).**\nSubtract $2x$ from both sides:\n$$ x + 90 = 30 $$\nSubtract $90$ from both sides:\n$$ x = -60 $$\n\n**Step 5: Analyze the result.**\nThe variable $x$ represents the amount each friend contributed. A negative amount of money is impossible in this context. This indicates a contradiction in the problem statement as written.\n\nLet's re-verify the interpretation of \"contribute an equal amount of money to throw him a party.\"\nUsually, in such riddles, the total contribution is the sum of everyone's share.\nLet $x$ be the friend's share.\nTotal = $3x + 90$ (Total)\nTotal = $x + (x + 30) = 2x + 30$ (Sum of friends + Harry)\nEquation: $3x + 90 = 2x + 30 \\Rightarrow x = -60$.\n\nIs it possible the problem meant Harry added $30$ to the *total* contribution, or did I misread \"contribute an equal amount of money to throw him a party\"",
+          "generated_ids_sha256": "2f0037b2f6593f4725146a5830510a44e890010de1b0b3b27a2f5bde393ff856",
+          "question": "Harry's birthday was three weeks after the closing of the school. His three friends decided to contribute an equal amount of money to throw him a party. Harry added $30 to the contribution, making the total contribution three times as much as Harry contributed. Calculate the total amount of money that each of Harry's friends contributed.",
+          "gold": "20",
+          "reading": {
+            "answer": null,
+            "evidence": "A negative amount of money is impossible in this context.",
+            "note": "The generated response disavows its intermediate solution and reaches the cap before committing to a value.",
+            "method": "manual"
+          },
+          "correct": false
+        },
+        {
+          "id": 4776,
+          "gpu": "AMD Radeon AI PRO R9700",
+          "steps": 379,
+          "eos": true,
+          "text": "Let's define the number of people going to the fair in each year as follows:\n*   Let $x$ be the number of people going to the fair this year.\n*   Let $y$ be the number of people going to the fair last year.\n*   Let $z$ be the number of people going to the fair next year.\n\nWe are given the following information:\n1.  The number of people going to the fair this year is 600.\n    $$x = 600$$\n2.  The number of people going to the fair next year is twice as many as this year.\n    $$z = 2x = 2(600) = 1200$$\n3.  The number of people going to the fair last year was 200 less than those going next year.\n    $$y = z - 200 = 1200 - 200 = 1000$$\n\nNow, we can calculate the total number of people at the fair for each year:\n*   **This year:** $x = 600$\n*   **Last year:** $y = 1000$\n*   **Next year:** $z = 1200$\n\nTo find the total number of people in the three years, we sum these values:\n$$\\text{Total} = x + y + z$$\n$$\\text{Total} = 600 + 1000 + 1200$$\n$$\\text{Total} = 2800$$\n\nThe number of people at the fair in the three years is 2800.\n\n2800 ####\n\n2800",
+          "generated_ids_sha256": "d7949cad0f086954376e7c06f570769137958583bf2c00ef7dcb4d562749040b",
+          "question": "Next year, there will be twice as many people going to the fair as are going this year, and the number of people who went to the fair last year was 200 less than those going next year. If the number of people going to the fair this year is 600, calculate the number of people at the fair in the three years.",
+          "gold": "2800",
+          "reading": {
+            "answer": "2800",
+            "evidence": "2800",
+            "note": "isolated_numeric_final_paragraph_at_eos"
+          },
+          "correct": true
+        },
+        {
+          "id": 2104,
+          "gpu": "AMD Radeon AI PRO R9700",
+          "steps": 329,
+          "eos": true,
+          "text": "To determine the total time Bill spends preparing for and cooking the five omelets, we need to break down the work into individual tasks and calculate the time for each, then sum them up.\n\n**1. Identify the tasks and their durations:**\n*   **Peppers:** 4 peppers $\\times$ 3 minutes/pepper = 12 minutes.\n*   **Onions:** 2 onions $\\times$ 4 minutes/onion = 8 minutes.\n*   **Cheese Grating:** 5 omelets $\\times$ 1 minute/omelet = 5 minutes.\n*   **Assembly and Cooking:** 5 minutes/omelet $\\times$ 5 omelets = 25 minutes.\n\n**2. Calculate the total time for each category:**\n*   **Total Pepper Time:** $12 \\text{ minutes}$\n*   **Total Onion Time:** $8 \\text{ minutes}$\n*   **Total Cheese Time:** $5 \\text{ minutes}$\n*   **Total Assembly/Cooking Time:** $25 \\text{ minutes}$\n\n**3. Sum the times to get the total preparation time:**\n$$12 + 8 + 5 + 25 = 50 \\text{ minutes}$$\n\n**4. Add the assembly and cooking time to the total preparation time:**\n$$50 \\text{ minutes (preparation)} + 25 \\text{ minutes (assembly/cooking)} = 75 \\text{ minutes}$$\n\n#### 75\n\n75",
+          "generated_ids_sha256": "0627380fe7bd0175349a0f61d47850f0e658bddf29a8680660fa33cec792c4de",
+          "question": "Bill is making omelets for his family's breakfast. It takes him 3 minutes to chop a pepper, 4 minutes to chop an onion, and 1 minute to grate enough cheese for one omelet. It takes him 5 minutes to assemble and cook the omelet. If he needs to chop up four peppers, two onions, and also grates cheese for cooking each of five omelets, how long will he spend preparing for and cooking the five omelets?",
+          "gold": "50",
+          "reading": {
+            "answer": "75",
+            "evidence": "75",
+            "note": "isolated_numeric_final_paragraph_at_eos"
+          },
+          "correct": false
+        },
+        {
+          "id": 655,
+          "gpu": "AMD Radeon AI PRO R9700",
+          "steps": 250,
+          "eos": true,
+          "text": "To find out how much money Hawkeye was left with, we need to calculate the total cost of charging the battery four times and subtract that total from the budget.\n\n**1. Identify the given values:**\n*   Cost per charge: $\\$3.5$\n*   Number of charges: $4$\n*   Total budget: $\\$20$\n\n**2. Calculate the total cost of charging:**\nMultiply the cost per charge by the number of charges:\n$$ \\text{Total Cost} = 3.5 \\times 4 $$\n$$ 3.5 \\times 4 = 14.0 $$\nSo, the total cost is $\\$14.00$.\n\n**3. Calculate the remaining money:**\nSubtract the total cost from the budget:\n$$ \\text{Remaining Money} = \\text{Total Budget} - \\text{Total Cost} $$\n$$ \\text{Remaining Money} = 20 - 14.00 $$\n$$ \\text{Remaining Money} = 6.00 $$\n\nHawkeye was left with $\\$6.00$.\n\n#### 6.00",
+          "generated_ids_sha256": "1924616e91b4d8e39a9740c6932ae1492b9ae5671284a6ee98aad3893fb57709",
+          "question": "Hawkeye is driving to his aunt. He has to charge his battery for $3.5 per charge. If he charged his battery four times, and his battery charging budget was $20, how much money was he left with when he reached his aunt's place?",
+          "gold": "6",
+          "reading": {
+            "answer": "6.00",
+            "evidence": "#### 6.00",
+            "note": "explicit_final_field"
+          },
+          "correct": true
+        },
+        {
+          "id": 6177,
+          "gpu": "AMD Radeon AI PRO R9700",
+          "steps": 512,
+          "eos": false,
+          "text": "To solve this problem, we will break it down step-by-step, calculating the number of brownies at each stage.\n\n### Step 1: Calculate the total number of brownies\nLorraine cut the brownies into 16 pieces.\n$$ \\text{Total brownies} = 16 $$\n\n### Step 2: Calculate brownies eaten by the children\nThe children ate 25% of the brownies.\n$$ 25\\% \\text{ of } 16 = 0.25 \\times 16 = 4 $$\nSo, the children ate 4 brownies.\n\n### Step 3: Calculate brownies eaten by the family after dinner\nThe family ate 50% of the remaining brownies.\nFirst, find the remaining brownies after the children's eating:\n$$ 16 - 4 = 12 \\text{ brownies} $$\nNow, calculate 50% of 12:\n$$ 50\\% \\text{ of } 12 = 0.50 \\times 12 = 6 $$\nSo, the family ate 6 brownies.\n\n### Step 4: Calculate brownies eaten by Lorraine\nLorraine ate 1 brownie after everyone went to bed.\n$$ \\text{Brownies eaten by Lorraine} = 1 $$\n\n### Step 5: Calculate the final number of brownies left over\nSubtract the total brownies eaten by everyone from the original total.\n$$ \\text{Remaining brownies} = 16 - 4 - 6 - 1 $$\n$$ \\text{Remaining brownies} = 16 - 11 = 5 $$\n\n### Final Answer\n5 brownies are left over.\n\n5 brownies are left over.\n5 brownies are left over.\n5 brownies are left over.\n5 brownies are left over.\n5 brownies are left over.\n5 brownies are left over.\n5 brownies are left over.\n5 brownies are left over.\n5 brownies are left over.\n5 brownies are left over.\n5 brownies are left over.\n5 brownies are left over.\n5 brownies are left over.\n5 brownies are left over.\n5 brownies are left over.\n5 brownies are left over.\n5 brownies are left over.",
+          "generated_ids_sha256": "1ab8459d0c607bd79931099c8aab8e23a3afacadc7387b5a018039f51d620437",
+          "question": "Lorraine made a pan of brownies and cut them into 16 pieces.  Her children ate 25% of the brownies when they got home from school.  After dinner,  the entire family ate 50% of the remaining brownies.  After everyone went to bed, Lorraine ate 1 more brownie.  How many brownies are left over?",
+          "gold": "5",
+          "reading": {
+            "answer": "5",
+            "evidence": "### Final Answer\n5 brownies are left over.",
+            "note": "The answer is stated explicitly before repetition starts.",
+            "method": "manual"
+          },
+          "correct": true
+        },
+        {
+          "id": 1721,
+          "gpu": "AMD Radeon AI PRO R9700",
+          "steps": 218,
+          "eos": true,
+          "text": "To find the total weight of the two dogs, we can break down the problem step-by-step.\n\n**Step 1: Identify the weight of Evan's dog.**\nThe problem states that Evan's dog weighs 63 pounds.\n$$Evan's dog = 63 \\text{ pounds}$$\n\n**Step 2: Calculate the weight of Ivan's dog.**\nThe problem states that Evan's dog weighs 7 times as much as Ivan's dog.\n$$Ivan's dog = Evan's dog \\div 7$$\n$$Ivan's dog = 63 \\div 7$$\n$$Ivan's dog = 9 \\text{ pounds}$$\n\n**Step 3: Calculate the total weight of both dogs.**\nTo find the total weight, add the weight of Evan's dog and Ivan's dog together.\n$$Total = Evan's dog + Ivan's dog$$\n$$Total = 63 + 9$$\n$$Total = 72 \\text{ pounds}$$\n\n#### 72",
+          "generated_ids_sha256": "eb7793cb137afeb023204986e7498d035cf02ee2657cc5bd7dfa651872fa0762",
+          "question": "Evan\u2019s dog weighs 63 pounds; it weighs 7 times as much as Ivan\u2019s dog.  Together, what is the weight of the dogs?",
+          "gold": "72",
+          "reading": {
+            "answer": "72",
+            "evidence": "#### 72",
+            "note": "explicit_final_field"
+          },
+          "correct": true
+        },
+        {
+          "id": 4347,
+          "gpu": "AMD Radeon AI PRO R9700",
+          "steps": 265,
+          "eos": true,
+          "text": "To find the total number of cutlery pieces Braelynn has, we need to calculate the total knives and total teaspoons separately and then add them together.\n\n**Step 1: Calculate the total knives**\n*   Initial knives: 24\n*   Additional knives bought: $\\frac{1}{3}$ of the initial amount.\n    *   Calculation: $24 \\times \\frac{1}{3} = 8$\n*   Total knives = Initial knives + Additional knives\n    *   Total knives = $24 + 8 = 32$\n\n**Step 2: Calculate the total teaspoons**\n*   Initial teaspoons: 24\n*   Additional teaspoons bought: $\\frac{2}{3}$ of the initial amount.\n    *   Calculation: $24 \\times \\frac{2}{3} = 16$\n*   Total teaspoons = Initial teaspoons + Additional teaspoons\n    *   Total teaspoons = $24 + 16 = 40$\n\n**Step 3: Calculate the total number of cutlery pieces**\n*   Total pieces = Total knives + Total teaspoons\n*   Total pieces = $32 + 40 = 72$\n\n#### 72",
+          "generated_ids_sha256": "1afa1535d2c9805bf4f59c5d928688bdf936ec203c6d21c4c99b318f2b1d9359",
+          "question": "Braelynn has 24 knives in her kitchen and twice as many teaspoons as knives. If she bought 1/3 as many additional knives and 2/3 as many additional teaspoons, what would be the total number of cutlery pieces she has in her kitchen?",
+          "gold": "112",
+          "reading": {
+            "answer": "72",
+            "evidence": "#### 72",
+            "note": "explicit_final_field"
+          },
+          "correct": false
+        },
+        {
+          "id": 2512,
+          "gpu": "AMD Radeon AI PRO R9700",
+          "steps": 483,
+          "eos": true,
+          "text": "To determine the cost per quart, we first need to calculate the total cost of all ingredients and divide it by the total volume of the mixture (4 quarts).\n\n**Step 1: Calculate the cost of each ingredient individually.**\n\n1.  **Eggplants:**\n    *   Quantity: 5 pounds\n    *   Price: $2.00 per pound\n    *   Total Cost: $5 \\times 2.00 = \\$10.00$\n\n2.  **Zucchini:**\n    *   Quantity: 4 pounds\n    *   Price: $2.00 per pound\n    *   Total Cost: $4 \\times 2.00 = \\$8.00$\n\n3.  **Tomatoes:**\n    *   Quantity: 4 pounds\n    *   Price: $3.50 per pound\n    *   Total Cost: $4 \\times 3.50 = \\$14.00$\n\n4.  **Onions:**\n    *   Quantity: 3 pounds\n    *   Price: $1.00 per pound\n    *   Total Cost: $3 \\times 1.00 = \\$3.00$\n\n5.  **Basil:**\n    *   Quantity: 1 pound\n    *   Price: $2.50 per half pound (which is $1.25 per full pound)\n    *   Total Cost: $1 \\times 1.25 = \\$1.25$\n\n**Step 2: Calculate the total cost of all ingredients.**\n$$ \\text{Total Cost} = 10.00 + 8.00 + 14.00 + 3.00 + 1.25 = 36.25 $$\n\n**Step 3: Calculate the cost per quart.**\n*   Total Cost: $\\$36.25$\n*   Total Volume: 4 quarts\n*   Cost per quart: $\\$36.25 \\div 4 = \\$9.0625$\n\nRounding to two decimal places (standard for currency), the cost is $\\$9.06$.\n\n#### 9.06",
+          "generated_ids_sha256": "ca977267778f68bf0df9009b18a72d5bcaa38b01fe60fb79fb113fb057fb0f24",
+          "question": "Scott wants to make and freeze a large batch of ratatouille.  At the farmers' market he buys 5 pounds of eggplants and 4 pounds of zucchini at $2.00 a pound.  He needs 4 pounds of tomatoes that are $3.50 a pound.  The onions are $1.00 a pound and he needs 3 pounds.  Then he needs a pound of basil which is sold for $2.50 per half pound.  If this yields 4 quarts, how much does each quart cost?",
+          "gold": "10",
+          "reading": {
+            "answer": "9.06",
+            "evidence": "#### 9.06",
+            "note": "explicit_final_field"
+          },
+          "correct": false
+        }
+      ]
+    },
+    "paired_w8_vs_native": {
+      "gained": [
+        3006,
+        6177
+      ],
+      "lost": [
+        2104
+      ]
+    }
+  },
+  "peak_gpu_allocated_bytes": 2939129344,
+  "weights_sha256": "04b1c301231dd422b8860db31311ab2721511346a32cb1e079c4c4e5f1fe4696"
+}

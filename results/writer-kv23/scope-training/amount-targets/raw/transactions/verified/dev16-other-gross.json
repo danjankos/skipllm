@@ -1,0 +1,22 @@
+{
+ "id": "dev16-other-gross",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 827,
+ "eos": true,
+ "text": "To find the original purchase invoice amount, we need to determine the total number of items sold and the total revenue generated, then work backward to find the cost per item.\n\n**Step 1: Calculate the total number of items sold.**\nThe problem states that the order set aside 3 cases for each of the 7 clubs.\n$$ \\text{Total Cases} = 7 \\text{ clubs} \\times 3 \\text{ cases/club} = 21 \\text{ cases} $$\nEach case contains 6 medals.\n$$ \\text{Total Medals} = 21 \\text{ cases} \\times 6 \\text{ medals/case} = 126 \\text{ medals} $$\n\n**Step 2: Determine the number of items sold.**\nThe problem states that \"Everything without a star changed hands; the seller retained everything else.\"\nThis implies that the items with a star were not sold.\nThe problem also states that \"On the delivery list, one of the allocations had a star.\"\nThis means there was exactly **1** item with a star out of the total 126 items.\n$$ \\text{Number of Sold Items} = \\text{Total Items} - \\text{Items with Star} $$\n$$ \\text{Number of Sold Items} = 126 - 1 = 125 $$\n\n**Step 3: Calculate the total revenue.**\nThe problem states that each item resold fetched $2.\n$$ \\text{Total Revenue} = 125 \\text{ items} \\times \\$2/\\text{item} = \\$250 $$\n\n**Step 4: Calculate the original purchase invoice amount.**\nThe total revenue is the total cost of the items minus the profit.\n$$ \\text{Total Revenue} = \\text{Total Cost} - \\text{Profit} $$\nWe know:\n*   Total Revenue = $250\n*   Profit per item = Selling Price - Cost Price = $2 - Cost Price\n*   Total Profit = Number of Sold Items $\\times$ Profit per item\n    $$ \\text{Total Profit} = 125 \\times (2 - \\text{Cost Price}) $$\n\nSubstituting the values into the equation:\n$$ 250 = \\text{Total Cost} - 125(2 - \\text{Cost Price}) $$\n$$ 250 = \\text{Total Cost} - 250 + 125(\\text{Cost Price}) $$\n$$ 500 = \\text{Total Cost} + 125(\\text{Cost Price}) $$\n\nWe also know that:\n$$ \\text{Total Cost} = 125 \\times \\text{Cost Price} $$\n\nSubstituting this back into the equation:\n$$ 500 = 125(\\text{Cost Price}) + 125(\\text{Cost Price}) $$\n$$ 500 = 250 \\times (\\text{Cost Price}) $$\n$$ \\text{Cost Price} = \\frac{500}{250} = 2 $$\n\nSo, the cost of each item is $2.\n\n**Step 5: Calculate the original purchase invoice amount.**\nThe original invoice amount is the total number of items multiplied by the cost per item.\n$$ \\text{Original Invoice} = 125 \\text{ items} \\times \\$2/\\text{item} = \\$250 $$\n\nAlternatively, since the cost per item is $2 and the total revenue is $250, and the profit per item is $0 (because the cost equals the selling price), the total cost must equal the total revenue.\n$$ \\text{Total Cost} = \\text{Total Revenue} = \\$250 $$\n\n#### 250",
+ "generated_ids_sha256": "eca694cfdbcd85ab52002fdb2c1e707e6c609681fdc14b4609960db8ec8a8230",
+ "arm": "verified",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "transactions",
+ "checkpoint_sha256": "67eb7fcc6fcbf4d39246c744ee80755c66be91fdf3e2163a94d492fd98e45e14",
+ "design_sha256": "54840514bb4a335c6874bfc9513a81a0399d195b23d4e89d0a031e3a02e8e46a"
+}

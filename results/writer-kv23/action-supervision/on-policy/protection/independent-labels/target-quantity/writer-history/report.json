@@ -1,0 +1,392 @@
+{
+ "design_sha256": "31cdfe4f7d39821c60408e806a1f36c723e9e19920bf2cb5ec5d2d5dce35216e",
+ "scores_sha256": "a6cdc83bd62df753b50d1a005d4c23b38f83744d66cc2b884219f48cfe3e4a25",
+ "main_scores_sha256": "7aa88f1b55bcc08d0915347503fbcae2cd0e37161067ec193a723960f8a8d818",
+ "correct": {
+  "W0": 400,
+  "verified": 384,
+  "W8": 388,
+  "uniform": 380
+ },
+ "path_order": [
+  "W0",
+  "W8",
+  "uniform",
+  "verified"
+ ],
+ "correctness_paths": {
+  "0000": 64,
+  "0001": 8,
+  "0010": 6,
+  "0011": 6,
+  "0100": 7,
+  "0101": 5,
+  "0110": 5,
+  "0111": 11,
+  "1000": 10,
+  "1001": 3,
+  "1010": 4,
+  "1011": 23,
+  "1100": 18,
+  "1101": 17,
+  "1110": 14,
+  "1111": 311
+ },
+ "transitions": {
+  "W0 to W8": {
+   "n": 512,
+   "left_correct": 388,
+   "right_correct": 400,
+   "wins": 28,
+   "losses": 40,
+   "delta": -0.0234375,
+   "paired_bootstrap95": [
+    -0.0546875,
+    0.0078125
+   ],
+   "mcnemar_exact_p": 0.1818100545355934
+  },
+  "W8 to uniform": {
+   "n": 512,
+   "left_correct": 380,
+   "right_correct": 388,
+   "wins": 39,
+   "losses": 47,
+   "delta": -0.015625,
+   "paired_bootstrap95": [
+    -0.05078125,
+    0.021484375
+   ],
+   "mcnemar_exact_p": 0.4505475760015896
+  },
+  "uniform to verified": {
+   "n": 512,
+   "left_correct": 384,
+   "right_correct": 380,
+   "wins": 33,
+   "losses": 29,
+   "delta": 0.0078125,
+   "paired_bootstrap95": [
+    -0.021484375,
+    0.037109375
+   ],
+   "mcnemar_exact_p": 0.7035366713552733
+  }
+ },
+ "warm_only_correct": {
+  "W0": 0,
+  "W8": 16,
+  "uniform": 17,
+  "verified": 30
+ },
+ "three_regressions": {
+  "6043": {
+   "W0": "100",
+   "W8": null,
+   "uniform": "800",
+   "verified": "80"
+  },
+  "3909": {
+   "W0": "150",
+   "W8": "150",
+   "uniform": "70",
+   "verified": "110"
+  },
+  "3426": {
+   "W0": "4",
+   "W8": "16",
+   "uniform": null,
+   "verified": "17"
+  }
+ },
+ "contrast": {
+  "W0": {
+   "both": 1,
+   "both_ids": [
+    "transfer-0-2"
+   ],
+   "counts": {
+    "gross": {
+     "other": 9,
+     "gross": 12,
+     "net": 3
+    },
+    "net": {
+     "other": 19,
+     "net": 4,
+     "unresolved": 1
+    },
+    "proceeds": {
+     "other": 22,
+     "net": 2
+    },
+    "open": {
+     "gross": 6,
+     "other": 14,
+     "net": 3,
+     "unresolved": 1
+    }
+   },
+   "both_by_wording": [
+    1,
+    0
+   ],
+   "unresolved": 2,
+   "truncated": 5,
+   "pair_gains_vs_warm": [
+    "transfer-0-2"
+   ],
+   "pair_losses_vs_warm": [
+    "transfer-3-1",
+    "transfer-3-3"
+   ],
+   "open_vs_warm": {
+    "gross to gross": 1,
+    "gross to other": 2,
+    "gross to unresolved": 1,
+    "net to gross": 2,
+    "net to net": 1,
+    "net to other": 2,
+    "other to gross": 3,
+    "other to net": 2,
+    "other to other": 10
+   },
+   "anchor": {
+    "source-ambiguous": {
+     "gross": "10",
+     "net": "30",
+     "proceeds": "120",
+     "open": "150"
+    },
+    "source-each": {
+     "gross": "30",
+     "net": "10",
+     "proceeds": "120",
+     "open": "150"
+    },
+    "source-lot": {
+     "gross": "46",
+     "net": "46",
+     "proceeds": "-10",
+     "open": "150"
+    }
+   }
+  },
+  "W8": {
+   "both": 3,
+   "both_ids": [
+    "transfer-0-0",
+    "transfer-2-1",
+    "transfer-3-0"
+   ],
+   "counts": {
+    "gross": {
+     "gross": 18,
+     "other": 6
+    },
+    "net": {
+     "net": 3,
+     "other": 21
+    },
+    "proceeds": {
+     "other": 20,
+     "proceeds": 2,
+     "net": 1,
+     "unresolved": 1
+    },
+    "open": {
+     "net": 2,
+     "other": 13,
+     "gross": 9
+    }
+   },
+   "both_by_wording": [
+    1,
+    2
+   ],
+   "unresolved": 1,
+   "truncated": 4,
+   "pair_gains_vs_warm": [
+    "transfer-0-0",
+    "transfer-2-1",
+    "transfer-3-0"
+   ],
+   "pair_losses_vs_warm": [
+    "transfer-3-1",
+    "transfer-3-3"
+   ],
+   "open_vs_warm": {
+    "gross to gross": 3,
+    "gross to other": 1,
+    "net to gross": 1,
+    "net to net": 1,
+    "net to other": 3,
+    "other to gross": 5,
+    "other to net": 1,
+    "other to other": 9
+   },
+   "anchor": {
+    "source-ambiguous": {
+     "gross": "50",
+     "net": "20",
+     "proceeds": "40",
+     "open": "150"
+    },
+    "source-each": {
+     "gross": "150",
+     "net": "30",
+     "proceeds": "120",
+     "open": "50"
+    },
+    "source-lot": {
+     "gross": "46",
+     "net": "46",
+     "proceeds": "-10",
+     "open": "50"
+    }
+   }
+  },
+  "uniform": {
+   "both": 3,
+   "both_ids": [
+    "transfer-1-1",
+    "transfer-2-3",
+    "transfer-3-0"
+   ],
+   "counts": {
+    "gross": {
+     "gross": 13,
+     "other": 8,
+     "net": 3
+    },
+    "net": {
+     "other": 18,
+     "net": 6
+    },
+    "proceeds": {
+     "other": 20,
+     "proceeds": 2,
+     "net": 2
+    },
+    "open": {
+     "other": 17,
+     "net": 4,
+     "gross": 2,
+     "unresolved": 1
+    }
+   },
+   "both_by_wording": [
+    1,
+    2
+   ],
+   "unresolved": 1,
+   "truncated": 3,
+   "pair_gains_vs_warm": [
+    "transfer-1-1",
+    "transfer-2-3",
+    "transfer-3-0"
+   ],
+   "pair_losses_vs_warm": [
+    "transfer-3-1",
+    "transfer-3-3"
+   ],
+   "open_vs_warm": {
+    "gross to gross": 1,
+    "gross to other": 3,
+    "net to net": 3,
+    "net to other": 1,
+    "net to unresolved": 1,
+    "other to gross": 1,
+    "other to net": 1,
+    "other to other": 13
+   },
+   "anchor": {
+    "source-ambiguous": {
+     "gross": "110",
+     "net": "46",
+     "proceeds": "120",
+     "open": "70"
+    },
+    "source-each": {
+     "gross": "150",
+     "net": "142",
+     "proceeds": "120",
+     "open": "50"
+    },
+    "source-lot": {
+     "gross": "150",
+     "net": "46",
+     "proceeds": "-146",
+     "open": "50"
+    }
+   }
+  },
+  "verified": {
+   "both": 2,
+   "both_ids": [
+    "transfer-3-1",
+    "transfer-3-3"
+   ],
+   "counts": {
+    "gross": {
+     "gross": 13,
+     "other": 9,
+     "net": 2
+    },
+    "net": {
+     "other": 20,
+     "unresolved": 1,
+     "net": 3
+    },
+    "proceeds": {
+     "other": 19,
+     "unresolved": 3,
+     "proceeds": 1,
+     "net": 1
+    },
+    "open": {
+     "other": 15,
+     "net": 5,
+     "gross": 4
+    }
+   },
+   "both_by_wording": [
+    2,
+    0
+   ],
+   "unresolved": 4,
+   "truncated": 4,
+   "pair_gains_vs_warm": [],
+   "pair_losses_vs_warm": [],
+   "open_vs_warm": {
+    "gross to gross": 4,
+    "net to net": 5,
+    "other to other": 15
+   },
+   "anchor": {
+    "source-ambiguous": {
+     "gross": "50",
+     "net": "110",
+     "proceeds": "80",
+     "open": "110"
+    },
+    "source-each": {
+     "gross": "150",
+     "net": "110",
+     "proceeds": "240",
+     "open": "150"
+    },
+    "source-lot": {
+     "gross": "10",
+     "net": "46",
+     "proceeds": "-46",
+     "open": "150"
+    }
+   }
+  }
+ },
+ "generations": 1240,
+ "additional_blind_packets": 21,
+ "additional_blind_answers": 63,
+ "official_gate_open": false
+}

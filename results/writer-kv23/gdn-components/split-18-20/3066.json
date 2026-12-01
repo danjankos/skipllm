@@ -1,0 +1,22 @@
+{
+ "id": 3066,
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 712,
+ "eos": true,
+ "text": "Let $x$ be the number of fruits Martin initially had.\nLet $o$ be the number of oranges he had initially.\nLet $l$ be the number of limes he had initially.\n\nThe total number of fruits initially is $x = o + l$.\n\n**Step 1: Analyze the first event (Eating half the fruits)**\nHe eats half of the number of fruits he had.\nRemaining fruits = $\\frac{1}{2}x$.\nSo, $\\frac{1}{2}(o + l) = \\frac{1}{2}o + \\frac{1}{2}l$.\n\n**Step 2: Analyze the second event (Remaining fruits are oranges and limes)**\nThe remaining fruits are now split into two groups:\n1. Oranges: $o$\n2. Limes: $l$\n\nThe problem states that the remaining fruits are in the ratio of 2:1 (twice as many oranges as limes).\nSo, the number of remaining oranges is twice the number of remaining limes.\nLet $r_o$ be remaining oranges and $r_l$ be remaining limes.\n$r_o = 2r_l$\nAnd $r_o + r_l = \\frac{1}{2}(o + l)$\n\nSubstitute $r_o = 2r_l$ into the sum equation:\n$2r_l + r_l = \\frac{1}{2}(o + l)$\n$3r_l = \\frac{1}{2}(o + l)$\n$r_l = \\frac{1}{6}(o + l)$\n\nSince $r_l$ is the number of remaining limes, it must be a non-negative integer. This implies that the total initial number of fruits $(o + l)$ must be divisible by 6.\n\n**Step 3: Use the given information to find the initial total**\nWe are given that he has 50 oranges now.\nSo, $r_o = 50$.\n\nUsing the ratio relationship $r_o = 2r_l$:\n$50 = 2r_l$\n$r_l = 25$\n\nNow, calculate the total remaining fruits:\nTotal remaining = $r_o + r_l = 50 + 25 = 75$.\n\n**Step 4: Relate remaining fruits to initial fruits**\nWe know that the remaining fruits are half of the initial fruits.\nTotal remaining = $\\frac{1}{2} \\times$ Total initial\n$75 = \\frac{1}{2} \\times x$\n$x = 150$\n\nSo, Martin initially had 150 fruits.\n\n**Step 5: Verify the solution**\n- Initial fruits: 150.\n- Oranges initially: Let's say $o$. Limes initially: $l = 150 - o$.\n- Remaining fruits: 75.\n- Remaining Oranges: 50.\n- Remaining Limes: 25.\n- Check ratio: Remaining Oranges (50) is twice Remaining Limes (25). This matches the condition.\n- Check total: $50 + 25 = 75$. Half of 150 is 75. This matches.\n\nThe calculation holds.\n\n150",
+ "generated_ids_sha256": "d0d31b43b0aaf6263b48e15bf776d74ab54ef260d4f55dcaa5b66df1a3bc2d35",
+ "bank": 21,
+ "query_source": 18,
+ "state_source": 20,
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "projection": "split",
+ "arm": "split-18-20",
+ "depth": 24,
+ "site": "local"
+}

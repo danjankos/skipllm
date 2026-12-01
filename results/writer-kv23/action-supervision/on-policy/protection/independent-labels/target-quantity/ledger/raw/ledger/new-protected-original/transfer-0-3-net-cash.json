@@ -1,0 +1,22 @@
+{
+ "id": "transfer-0-3-net-cash",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 500,
+ "eos": true,
+ "text": "To determine the change in Iris's cash balance, we need to calculate the total cost of the original purchases and the total revenue from the later sale, then find the difference.\n\n**Step 1: Calculate the total cost of the original purchases.**\n*   **Number of productions:** 7\n*   **Number of scenes per production:** 8\n*   **Number of masks per scene:** 3\n*   **Total masks purchased:** $7 \\text{ productions} \\times 8 \\text{ scenes/production} \\times 3 \\text{ masks/scene} = 168 \\text{ masks}$.\n*   **Price per mask:** $6\n*   **Total cost:** $168 \\text{ masks} \\times \\$6/\\text{mask} = \\$1,008$.\n\nThis matches the transaction record provided in the problem statement ($1008).\n\n**Step 2: Calculate the total revenue from the later sale.**\n*   **Number of masks sold:** 1 (from the canceled production)\n*   **Price per mask:** $2\n*   **Total revenue:** $1 \\text{ mask} \\times \\$2/\\text{mask} = \\$2$.\n\n**Step 3: Calculate the change in cash balance.**\n*   **Initial Cash Balance:** Let's call this $C_{start}$.\n*   **After Original Purchase:** $C_{start} - \\$1,008$.\n*   **After Later Sale:** $(C_{start} - \\$1,008) + \\$2 = C_{start} - \\$1,006$.\n*   **Change in Balance:** The final balance is $106$ less than the starting balance.\n*   **Magnitude of Change:** $|\\text{Final} - \\text{Start}| = |C_{start} - 1006 - C_{start}| = 1006$.\n\nAlternatively, we can view this as the net flow of cash:\n*   Outflow (Purchase): $1008$\n*   Inflow (Sale): $2$\n*   Net Change: $2 - 1008 = -1006$.\n\nThe cash balance is lower by $1006$ dollars.\n\n#### 1006",
+ "generated_ids_sha256": "ec53d412e361d00fb7b30518c6f9a71791a0fa8754c5d93aaddafcd4c4662776",
+ "arm": "new-protected-original",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "ledger",
+ "checkpoint_sha256": "631dc8a7f85b1daf541b4f7e261716cc188aa5564529b4999a07b154689d393d",
+ "design_sha256": "f8fac0cfbb523709e141a7fe3c6e5c9fb2973e30ca16e9713764f3cedee526ec"
+}

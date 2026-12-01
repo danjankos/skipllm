@@ -1,0 +1,106 @@
+{
+  "format": "worked solution, last number after final #### or in response, EOS required",
+  "instruction": "Show your calculation briefly. End with #### followed by the final number.",
+  "max_new_tokens": 1024,
+  "questions": 6,
+  "prefill": "native",
+  "correct": {
+    "fixed": 2
+  },
+  "records": [
+    {
+      "id": "1054",
+      "gold": "2400",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Calculate the area of the square tiles:**\n   Each tile is 1ft by 1ft, so the area of one tile is 1ft * 1ft = 1 square feet.\n\n2. **Calculate the total number of square feet of tiles needed:**\n   The kitchen floor has a total area of 200 SqFt.\n\n3. **Calculate the total number of tiles needed:**\n   Total SqFt / Area per tile = Total tiles\n   200 SqFt / 1 SqFt/tile = 20 tiles\n\n4. **Calculate the total cost:**\n   Total tiles needed * Cost per tile = Total cost\n   20 tiles * $12/tile = $240\n\n####240",
+          "steps": 168,
+          "short_steps": 168,
+          "eos": true,
+          "parsed": "240",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "1140",
+      "gold": "27",
+      "modes": {
+        "fixed": {
+          "text": "Here is the step-by-step calculation:\n\n1. **Determine the number of scoops of mashed potatoes Gomer ate:**\n   Gomer ate 23 scoops - 5 scoops = 18 scoops.\n\n2. **Determine the number of potatoes needed to make 1 less than 3 scoops:**\n   1 less than 3 scoops = 3 - 1 = 2 scoops.\n   It takes 3 less than 6 potatoes to make 2 scoops.\n   It takes 6 - 3 = 3 potatoes to make 2 scoops.\n\n3. **Calculate the number of potatoes Gomer ate:**\n   Gomer ate 18 scoops * 3 potatoes/scoop = 54 potatoes.\n\n####54",
+          "steps": 160,
+          "short_steps": 160,
+          "eos": true,
+          "parsed": "54",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "18",
+      "gold": "7",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Calculate the number of eggs Claire makes in 4 weeks:**\n   Claire makes 3 eggs a day for 4 weeks.\n   Number of days in 4 weeks is 4 weeks * 7 days/week = 28 days.\n   Total eggs Claire makes = 3 eggs/day * 28 days = 84 eggs.\n\n2. **Convert the number of eggs to dozens:**\n   1 dozen is equal to 12 eggs.\n   Number of dozens = Total eggs / 12\n   Number of dozens = 84 eggs / 12 eggs/dozen = 7 dozens.\n\n####7",
+          "steps": 145,
+          "short_steps": 145,
+          "eos": true,
+          "parsed": "7",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "838",
+      "gold": "15",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Calculate the total number of apple slices Adam gets from the large apples:**\n   Large apples: 3\n   Slices per large apple: 5\n   Total slices from large apples: $3 \\times 5 = 15$\n\n2. **Calculate the total number of apple slices Adam gets from the small apples:**\n   Small apples: 5\n   Slices per small apple: 3\n   Total slices from small apples: $5 \\times 3 = 15$\n\n3. **Calculate the total number of apple slices Adam gets:**\n   Total slices: $15 + 15 = 30$\n\n4. **Calculate the number of apple slices left:**\n   Total slices - Number of slices Adam ate: $30 - 15 = 15$\n\n####15",
+          "steps": 184,
+          "short_steps": 184,
+          "eos": true,
+          "parsed": "15",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "1307",
+      "gold": "8",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Calculate the total number of screws needed:**\n   James needs 4 tables * 4 legs/table * 2 screws/leg = 160 screws.\n\n2. **Calculate the number of screws left over:**\n   James has 40 screws and needs 160 screws.\n   $40 - 160 = 20$ screws left over.\n\n####20",
+          "steps": 95,
+          "short_steps": 95,
+          "eos": true,
+          "parsed": "20",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "183",
+      "gold": "2",
+      "modes": {
+        "fixed": {
+          "text": "The first team will run 400 meters in 55 seconds.\nThe second team will run 400 meters in 60 seconds.\n\nThe second team will run 3 seconds faster than the first runner, so the second runner will run 60 - 3 = 33 seconds.\nThe third runner will run 3 seconds faster than the second runner, so the third runner will run 33 - 3 = 30 seconds.\nThe fourth runner will run 3 seconds faster than the third runner, so the fourth runner will run 30 - 3 = 27 seconds.\n\nThe second team will run 400 meters in 60 + 33 + 30 + 27 = 114 seconds.\n\nThe first team will run 400 meters in 400 / 55 = 8 seconds per leg.\nThe first team will run 8 x 4 = 32 seconds in total.\n\nThe second team will run 400 meters in 114 seconds.\nThe first team will run 400 meters in 32 seconds.\nThe second team will run 114 - 32 = 78 seconds.\n\nThe second team will win by 78 seconds.\n#### 78",
+          "steps": 285,
+          "short_steps": 285,
+          "eos": true,
+          "parsed": "78",
+          "correct": false
+        }
+      }
+    }
+  ],
+  "execution": {
+    "device": "cuda:0",
+    "workers": 1,
+    "torch": "2.12.0a0+git78258b9",
+    "gpu": "AMD Instinct MI250X / MI250",
+    "hip": "7.14.60850"
+  },
+  "strict_final_correct": {
+    "fixed": 2
+  }
+}

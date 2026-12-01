@@ -1,0 +1,22 @@
+{
+ "id": 805,
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 586,
+ "eos": true,
+ "text": "To find the total number of movies shown, we need to determine how many screens are active at any given time and how many movies fit into that duration.\n\n**Step 1: Calculate the total number of screens.**\nThe movie theater has 6 screens.\n\n**Step 2: Calculate the total number of movie slots available in one hour.**\nSince the 6 screens are running back-to-back, all 6 screens are active simultaneously.\nTotal slots per hour = 6 screens/hour.\n\n**Step 3: Calculate the total number of movie slots available in the entire day.**\nThe theater is open for 8 hours.\nTotal slots = 6 screens/hour $\\times$ 8 hours = 48 movie slots.\n\n**Step 4: Calculate the total number of movies.**\nEach movie lasts 2 hours. We need to divide the total number of slots by the duration of a single movie to find the number of movies.\nTotal movies = Total slots / Duration per movie\nTotal movies = 48 / 2 = 24.\n\nAlternatively, you can calculate the number of movies per screen per hour and multiply by the number of screens:\n- Movies per screen per hour = 1 (since 1 screen runs for 1 hour).\n- Movies per screen per day = 1 hour/day $\\times$ 8 hours/day = 8 movies.\n- Total movies = 6 screens $\\times$ 8 movies/screen = 48 movies.\n\nWait, let's re-evaluate the logic in Step 4.\nIf 1 screen runs for 1 hour, and a movie is 2 hours long, then 1 screen can only show 4 movies in an 8-hour day (8 hours / 2 hours/movie = 4 movies).\nLet's re-calculate based on this specific logic to ensure accuracy.\n\n**Revised Calculation Logic:**\n1.  **Duration per screen per day**: 8 hours (open time).\n2.  **Movie duration**: 2 hours.\n3.  **Movies per screen per day**: $8 \\div 2 = 4$ movies.\n4.  **Total screens**: 6.\n5.  **Total movies**: $4 \\text{ movies/screen} \\times 6 \\text{ screens} = 24$ movies.\n\nThe previous calculation in Step 4 ($48 / 2 = 24$) was actually correct because $48$ was the total *slots* (6 screens $\\times$ 8 hours). Dividing the total slots (48) by the movie length (2) gives the count of movies.\n$48 \\div 2 = 24$.\n\nBoth methods yield 24.\n\n#### 24",
+ "generated_ids_sha256": "4a4349b2f95aca605f1ea45242bbe230cb2ffed082849137be2176d6e4746458",
+ "bank": 21,
+ "query_source": 18,
+ "state_source": 20,
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "projection": "split",
+ "arm": "split-18-20",
+ "depth": 24,
+ "site": "local"
+}

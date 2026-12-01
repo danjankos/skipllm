@@ -1,0 +1,22 @@
+{
+ "id": "dev15-other-net-definition",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 813,
+ "eos": true,
+ "text": "To find the amount of money Ari still has out of pocket, we need to calculate the total cost of the towels and subtract the total revenue from the resale.\n\n**Step 1: Calculate the total number of towels.**\nThe order set aside 6 cartons for each of the 6 hotels.\n$$ \\text{Total cartons} = 6 \\text{ hotels} \\times 6 \\text{ cartons/hotel} = 36 \\text{ cartons} $$\nEach carton contains 2 towels.\n$$ \\text{Total towels} = 36 \\text{ cartons} \\times 2 \\text{ towels/carton} = 72 \\text{ towels} $$\n\n**Step 2: Calculate the total cost of the original order.**\nEvery item on the invoice cost $8.\n$$ \\text{Total Cost} = 72 \\text{ towels} \\times \\$8/\\text{towel} = \\$576 $$\n\n**Step 3: Calculate the total revenue from the resale.**\nAri sold everything except the starred stock.\nThe problem states that \"Each allocation includes all the goods set aside for one hotel\" and \"On the delivery list, one of the allocations had a star.\"\nThis implies that the starred allocation contained 1 starred carton (and presumably 1 non-starred carton, or the star marked the specific carton within the allocation). However, the key phrase is \"A second customer bought everything except the starred stock.\"\nThis means the resale price applies to all towels *except* the ones in the starred allocation.\nSince the starred allocation was part of the original 6 cartons per hotel, and the star marked *one* of the allocations, we need to determine how many towels were in that specific starred allocation.\nThe text says \"one of the allocations had a star\". This usually implies the star marked the specific carton within that allocation.\nLet's assume the star marked the specific carton containing the star.\nTotal towels = 72.\nThe starred allocation contained 1 starred carton.\nTotal towels in starred allocation = 1 carton $\\times$ 2 towels/carton = 2 towels.\nTotal towels in non-starred allocation = Total towels - Towels in starred allocation\n$$ \\text{Non-starred towels} = 72 - 2 = 70 \\text{ towels} $$\n\nThe resale price is $5 per item.\n$$ \\text{Total Revenue} = 70 \\text{ towels} \\times \\$5/\\text{towel} = \\$350 $$\n\n**Step 4: Calculate the remaining amount out of pocket.**\nThe amount out of pocket is the total cost minus the total revenue.\n$$ \\text{Out of Pocket} = \\text{Total Cost} - \\text{Total Revenue} $$\n$$ \\text{Out of Pocket} = \\$576 - \\$350 = \\$226 $$\n\n**Alternative Verification:**\nWe can calculate the cost of the starred stock and subtract that from the total cost.\nCost of starred stock = 2 towels $\\times$ $8/towel = $16.\nRevenue from starred stock = 0 (not sold).\nCost of non-starred stock = 70 towels $\\times$ $8/towel = $560.\nRevenue from non-starred stock = 70 towels $\\times$ $5/towel = $350.\nNet loss on starred stock = Cost ($16) - Revenue ($0) = $16.\nNet loss on non-starred stock = Cost ($560) - Revenue ($350) = $210.\nTotal out of pocket = $16 + $210 = $226.\n\nBoth methods yield the same result.\n\n#### 226",
+ "generated_ids_sha256": "275cceb77099bf045682373a390aa4e2d8fef32b0bbe5d7a7ed39c1cce746d84",
+ "arm": "verified",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "local",
+ "panel": "probe",
+ "checkpoint_sha256": "67eb7fcc6fcbf4d39246c744ee80755c66be91fdf3e2163a94d492fd98e45e14",
+ "design_sha256": "57cf807f55996ba2b3c8c2cae115d54439d8e71e6ef8e7a8215377d73eec9615"
+}

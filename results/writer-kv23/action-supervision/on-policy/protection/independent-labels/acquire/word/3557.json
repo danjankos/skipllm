@@ -1,0 +1,23 @@
+{
+ "id": 3557,
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 680,
+ "eos": true,
+ "text": "To determine how many times people can jump in the pool before Jim has to clean it, we need to track the total amount of water lost and compare it to the pool's capacity.\n\n**1. Identify the given values:**\n*   **Water lost per jump:** 400 ml\n*   **Total capacity of the pool:** 2000 Liters\n*   **Condition for cleaning:** The pool must be below 80% full.\n\n**2. Convert units to be consistent:**\nThe water loss is in milliliters (ml), but the capacity is in liters (L). We need to convert the capacity to milliliters.\n$$1 \\text{ Liter} = 1000 \\text{ milliliters}$$\n$$2000 \\text{ Liters} = 2000 \\times 1000 \\text{ ml} = 2,000,000 \\text{ ml}$$\n\n**3. Calculate the maximum number of jumps allowed before the 80% threshold is reached:**\nFirst, find 80% of the total capacity. This is the point where Jim *must* clean the pool.\n$$80\\% \\text{ of } 2,000,000 \\text{ ml} = 0.80 \\times 2,000,000 = 1,600,000 \\text{ ml}$$\n\nThis means the pool can hold up to 1,600,000 ml of water before it is considered \"below 80% full\" (i.e., it has lost more than 80% of its water).\n\nNext, calculate how many jumps correspond to this amount of water loss.\n$$\\text{Number of jumps} = \\frac{\\text{Total water lost allowed}}{\\text{Water lost per jump}}$$\n$$\\text{Number of jumps} = \\frac{1,600,000 \\text{ ml}}{400 \\text{ ml/jump}}$$\n$$\\text{Number of jumps} = 4000$$\n\n**4. Verification:**\n*   If 4000 people jump in:\n    $$4000 \\times 400 \\text{ ml} = 1,600,000 \\text{ ml}$$\n*   This equals 1600 Liters.\n*   The pool is 1600 Liters out of 2000 Liters.\n*   Percentage full: $\\frac{1600}{2000} = 0.80$ or 80%.\n*   The condition is \"below 80% full\". Since 80% is not below 80%, the pool is still at the limit. Therefore, Jim does not need to clean it yet. The next jump would drop it to 79%, triggering the cleanup.\n\nSo, the pool can sustain 4000 jumps before the water level drops below the 80% threshold.\n\n#### 4000",
+ "generated_ids_sha256": "db4a38836e0a4d9e9ef7df5a534d5796e0a3485586608ec4491de77e7c41067b",
+ "student_margin": 0.125,
+ "site": "local",
+ "arm": "word",
+ "depth": 24,
+ "checked_common_prefix": 397,
+ "forced_steps": 1,
+ "changed_greedy_steps": 1,
+ "point": {
+  "at": 397,
+  "warm": 38778,
+  "teacher": 2919,
+  "teacher_margin": 0.125
+ },
+ "design_sha256": "d711da482d84d5d22d22ebab559e03933d7a41d99c329cea80037ce27bd0ecee",
+ "checkpoint_sha256": "67eb7fcc6fcbf4d39246c744ee80755c66be91fdf3e2163a94d492fd98e45e14"
+}

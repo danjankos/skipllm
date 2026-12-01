@@ -1,0 +1,30 @@
+{
+ "id": 864,
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 1024,
+ "eos": false,
+ "text": "To calculate the total number of leftover burritos, we will break down the problem into logical steps: determining the total number of burritos distributed, subtracting the ones eaten, and finally subtracting the ones remaining.\n\n**Step 1: Calculate the total number of burritos distributed.**\nThere are 50 students, and each student receives 10 burritos.\n$$ \\text{Total Distributed} = 50 \\text{ students} \\times 10 \\text{ burritos/student} = 500 \\text{ burritos} $$\n\n**Step 2: Calculate the number of burritos eaten by Mr. George.**\nMr. George ate 20 burritos.\n$$ \\text{Eaten} = 20 \\text{ burritos} $$\n\n**Step 3: Calculate the number of leftover burritos.**\nTo find the leftovers, we subtract the total number of burritos distributed (which includes both the ones given to students and the ones eaten) from the original order. Alternatively, we can subtract the eaten burritos from the total distributed.\n\nMethod A: Subtract eaten from total distributed\n$$ \\text{Leftovers} = \\text{Total Distributed} - \\text{Eaten} $$\n$$ \\text{Leftovers} = 500 - 20 = 480 $$\n\nMethod B: Subtract distributed from original order\n$$ \\text{Leftovers} = \\text{Original Order} - \\text{Total Distributed} $$\n$$ \\text{Leftovers} = 600 - 500 = 100 $$\n*(Note: This assumes the 20 burritos George ate were part of the 600 ordered. The problem states he \"ordered 600\" and then \"each student was given ten... with Mr. George eating 20\". This implies the 20 were taken from the 600.)*\n\nLet's re-verify the logic with Method B:\n1.  **Total Ordered**: 600\n2.  **Total Given to Students**: 500\n3.  **Total Eaten**: 20\n4.  **Total Consumed**: $500 + 20 = 520$\n5.  **Leftover**: $600 - 520 = 80$\n\nWait, let's re-read carefully: \"ordered 600 burritos... each student was given ten burritos, with Mr. George eating 20 of them\".\nDoes \"eating 20 of them\" mean 20 from the 500 distributed, or 20 from the original 600?\nUsually, in these word problems, \"eating 20 of them\" refers to the specific instance of eating. If the 20 were eaten *before* being distributed, they wouldn't be part of the 500 distributed. If they were eaten *after* being distributed, they are part of the 500 distributed.\n\nLet's look at the phrasing: \"each student was given ten burritos, with Mr. George eating 20 of them\".\nGrammatically, \"them\" refers to the burritos given to the students.\nScenario 1: The 20 burritos George ate were part of the 500 given to students.\n- Total given: 500\n- Eaten from distribution: 20\n- Leftover: $500 - 20 = 480$.\n\nScenario 2: The 20 burritos George ate were *not* part of the 500 (perhaps he ate some before the distribution started, or the phrasing implies he ate 20 *in addition* to the distribution, though \"eating 20 of them\" usually links to the immediate object).\nHowever, standard interpretation of \"X gave Y to Z, with A eating X of them\" implies A ate from the set Y.\nLet's assume the standard interpretation: The 20 burritos George ate were part of the 500 given to the students.\n\nCalculation:\n1.  Total burritos given to students: $50 \\times 10 = 500$.\n2.  Burritos eaten by George: 20.\n3.  Total consumed: $500 + 20 = 520$.\n4.  Original order: 600.\n5.  Leftover: $600 - 520 = 80$.\n\nLet's try the other interpretation just in case: What if the 20 burritos were *not* given to anyone?\n- Total given: 500.\n- Eaten: 20.\n-",
+ "generated_ids_sha256": "7ba00bdcc837b6c988a7351da19b325ee77abf76d791e61cc1fd862741859ef5",
+ "mode": "phase",
+ "sources": [],
+ "prefill_sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "decode_sources": [],
+ "phase_checks": {
+  "cache_and_logits_exact": true,
+  "lengths": [
+   40,
+   1,
+   1
+  ],
+  "audit_prompt_next_token": 198
+ },
+ "arm": "native-decode",
+ "depth": 24,
+ "site": "diamond"
+}

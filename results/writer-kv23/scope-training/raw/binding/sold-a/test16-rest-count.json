@@ -1,0 +1,22 @@
+{
+ "id": "test16-rest-count",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 525,
+ "eos": true,
+ "text": "To find the number of bottles that went to the resale buyer, we need to determine the total number of bottles ordered, subtract the bottles kept by the highlighted outlet, and then divide by the number of resale outlets.\n\n**Step 1: Calculate the total number of bottles ordered.**\nThe problem states that each of the 7 outlets was assigned 4 cases of 6 bottles each.\n$$ \\text{Total Bottles} = 7 \\text{ outlets} \\times 4 \\text{ cases/outlet} \\times 6 \\text{ bottles/case} $$\n$$ \\text{Total Bottles} = 7 \\times 24 = 168 \\text{ bottles} $$\n\n**Step 2: Calculate the number of bottles kept by the highlighted outlet.**\nThe highlighted outlet kept its stock. Since it kept its stock, it did not supply the buyer.\n$$ \\text{Bottles Kept} = 1 \\text{ outlet} \\times 4 \\text{ cases/outlet} \\times 6 \\text{ bottles/case} $$\n$$ \\text{Bottles Kept} = 1 \\times 24 = 24 \\text{ bottles} $$\n\n**Step 3: Calculate the number of bottles supplied to the buyer.**\nThe buyer received the total order minus the bottles kept by the highlighted outlet.\n$$ \\text{Bottles to Buyer} = \\text{Total Bottles} - \\text{Bottles Kept} $$\n$$ \\text{Bottles to Buyer} = 168 - 24 = 144 \\text{ bottles} $$\n\n**Alternative Calculation Method (using the price):**\nThe dealer paid $12 for every bottle.\n$$ \\text{Total Cost} = 168 \\text{ bottles} \\times \\$12/\\text{bottle} = \\$2016 $$\nThe resale price was $1 per item.\n$$ \\text{Total Resale Value} = 144 \\text{ bottles} \\times \\$1/\\text{bottle} = \\$144 $$\nThe profit per bottle is $12 - $1 = $11.\nTotal Profit = $144 \\times 11 = \\$1584$.\nTotal Cost = $2016$.\nThis confirms the number of bottles is correct because the cost structure is consistent.\n\n**Final Answer:**\n144",
+ "generated_ids_sha256": "5072bae2f2f149b7fa7ec4163f69bf570acfa802ad5649172dd28b4d63f04263",
+ "arm": "sold-a",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "binding",
+ "checkpoint_sha256": "aec8a7d7d4dd991bad2ad43614ab5c41362252aba5a8b091c9d7b24cd2e07813",
+ "design_sha256": "d59d9dbf20a9edee44d14cd0d069e9c69c1cd7d5a13f2370cc98cbd9c1e57fc6"
+}

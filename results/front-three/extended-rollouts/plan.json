@@ -1,0 +1,46 @@
+{
+  "source": "gsm8k-train",
+  "existing_math_rows": 4608,
+  "question_counts": {
+    "over320_unused": 13,
+    "eligible_unused": 10
+  },
+  "question_ids": [
+    237,
+    1777,
+    868,
+    4349,
+    1764,
+    4598,
+    6635,
+    7157,
+    399,
+    261,
+    1107,
+    2439,
+    6782,
+    3518,
+    2684,
+    2623,
+    4962,
+    7364,
+    5614,
+    4569,
+    3370,
+    6571,
+    5391
+  ],
+  "prompt_sha256": "467e93296775e39bd03edde24eddd8f4be10e62d5dd12417b05d82322e87903d",
+  "train_sha256": "6146bca074f4c6c5e07de7e96cc968adab3833dbdafeda21830f27558eea3d9b",
+  "instruction": "Show your calculation briefly. End with #### followed by the final number.",
+  "teacher": "original full-depth Gemma 4 E2B-IT",
+  "weights_sha256": "2db5482b20d746879bb3ef79b5203e9075a2e2b98f54ec7c2f281c1477ddc550",
+  "generation": "regenerate each previously length-limited question greedily, EOS or 1024 generated tokens",
+  "max_new_tokens": 1024,
+  "acceptance": "terminated at a model EOS and final #### field parses as gold numeric answer",
+  "original_training_length_limit": 320,
+  "parents": [
+    "6b6c0dc81acbb6a403d0081df0d661352ed33f87db780d5b02582362cbfc940c",
+    "c119edfae381694d3da005833c0196fe0a5a8173504c6663d107a974d71de09c"
+  ]
+}

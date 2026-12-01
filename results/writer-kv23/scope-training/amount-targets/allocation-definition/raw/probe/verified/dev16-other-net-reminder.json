@@ -1,0 +1,22 @@
+{
+ "id": "dev16-other-net-reminder",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 480,
+ "eos": true,
+ "text": "To find the amount of money Rosa still has to pay, we need to calculate the total cost of the original order and subtract the total amount she received from the resale.\n\n**Step 1: Calculate the total cost of the original order.**\n*   Number of clubs: 7\n*   Cases per club: 3\n*   Medals per case: 6\n*   Cost per item: $5\n\nFirst, find the total number of medals:\n$$7 \\text{ clubs} \\times 3 \\text{ cases/club} \\times 6 \\text{ medals/case} = 126 \\text{ medals}$$\n\nNext, calculate the total cost:\n$$126 \\text{ medals} \\times \\$5/\\text{medal} = \\$630$$\n\nSo, the original payment was **$630**.\n\n**Step 2: Calculate the total value of the items sold.**\n*   Total number of medals: 126\n*   Price per item: $2\n*   Items sold: \"Everything without a star changed hands\".\n\nWe need to determine how many items had a star. The problem states: \"Every item on the invoice cost $5. Each allocation has its own entry on the delivery list for the original order. On the delivery list, one of the allocations had a star.\"\n\nThis implies that out of the 126 items, exactly one allocation (which contains 18 medals) had a star. The remaining allocations did not have a star.\n*   Total allocations: 126\n*   Allocations with a star: 1\n*   Allocations without a star: $126 - 1 = 125$\n\nThe items sold are the 125 allocations without a star.\n$$125 \\text{ items} \\times \\$2/\\text{item} = \\$250$$\n\n**Step 3: Calculate the remaining amount to pay.**\n*   Total Cost: $630\n*   Total Received: $250\n*   Remaining to pay: $630 - $250 = $380\n\nRosa still has to pay **$380**.\n\n380",
+ "generated_ids_sha256": "91f0191e7a20e30a148a19e4b103387d58382f582e34d7fc4848aae9e80279b7",
+ "arm": "verified",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "probe",
+ "checkpoint_sha256": "67eb7fcc6fcbf4d39246c744ee80755c66be91fdf3e2163a94d492fd98e45e14",
+ "design_sha256": "57cf807f55996ba2b3c8c2cae115d54439d8e71e6ef8e7a8215377d73eec9615"
+}

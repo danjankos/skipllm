@@ -1,0 +1,22 @@
+{
+ "id": "train2-other-gross",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 415,
+ "eos": true,
+ "text": "To find the total amount paid to purchase the original order, we need to calculate the cost of the items that were actually bought (the allocation kept for resale) and add the cost of the items that were sold (the allocation sent to resale).\n\n**Step 1: Calculate the total number of items in the original order.**\n*   Number of clinics: 6\n*   Trays per allocation: 7\n*   Bottles per tray: 7\n*   Total items = $6 \\text{ clinics} \\times 7 \\text{ trays/clinic} \\times 7 \\text{ bottles/tray}$\n*   Total items = $6 \\times 49 = 294$ items\n\n**Step 2: Calculate the cost of the items kept for resale.**\n*   Allocation kept: 1\n*   Items per allocation: 294\n*   Purchase price per item: $15\n*   Cost of kept items = $1 \\times 294 \\times 15 = 4410$ dollars\n\n**Step 3: Calculate the cost of the items sent to resale.**\n*   Allocations sent to resale: $6 - 1 = 5$\n*   Items per allocation: 294\n*   Purchase price per item: $15\n*   Cost of resale items = $5 \\times 294 \\times 15$\n*   Calculation: $5 \\times 15 = 75$\n*   Cost of resale items = $75 \\times 294 = 22050$ dollars\n\n**Step 4: Calculate the total purchase cost.**\n*   Total Cost = Cost of kept items + Cost of resale items\n*   Total Cost = $4410 + 22050$\n*   Total Cost = $26460$ dollars\n\n#### 26460",
+ "generated_ids_sha256": "da4a5fed61a9188ee45c0c135c4779616748bbf6f04f0a3cc2148001e32998fc",
+ "arm": "three-b",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "seen",
+ "checkpoint_sha256": "2f055997553ad5e1ec53c3093cc3bd915c54ea8f7c4c8219ef9982642d2a2d38",
+ "design_sha256": "8531bfecb06786abc9db54212fef11506950e96c61c53e3eb85f5d2d9853730f"
+}

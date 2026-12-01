@@ -1,0 +1,279 @@
+{
+  "fixed_path": {
+    "students": [
+      30,
+      31,
+      32,
+      33,
+      34
+    ],
+    "boundaries": [
+      34
+    ],
+    "waves": [
+      [
+        25
+      ],
+      [
+        26
+      ],
+      [
+        27
+      ],
+      [
+        28
+      ],
+      [
+        29
+      ]
+    ],
+    "layout": "drop25-cycle",
+    "depth": 30,
+    "solution": "mixed",
+    "updates": 4982,
+    "documents_per_update": 2,
+    "data_sha256": "7e6fb273de5fb29935685a294897b2b0a796c83da00306ddb8f2f97c64668b97",
+    "anneal_updates": 2520,
+    "peak_lr": 2.5e-05,
+    "fixed_path_updates": 2462,
+    "original_weight_parity": true,
+    "seed": 46201
+  },
+  "runtime": {
+    "timestamp_utc": "2026-11-27T09:39:02.349096+00:00",
+    "host": "dd",
+    "python": "3.11.15",
+    "torch": "2.11.0+cu130",
+    "transformers": "5.12.1",
+    "cuda_runtime": "13.0",
+    "device": "cuda:0",
+    "hardware": "NVIDIA GeForce RTX 4090",
+    "attention": "sdpa",
+    "dtype": "torch.bfloat16",
+    "checkpoint": "/data/zhuoxu/hipfire/skipllm/models/gemma-4-E2B-it",
+    "weights_bytes": 10246621918,
+    "config_sha256": "1b28f3d2c3100f6c594754b81107428bd7b822a7f48272ca681dae9d2ec38330",
+    "fixed_layers": 15,
+    "shared_layers": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34
+    ],
+    "kv_donors": {
+      "sliding_attention": 13,
+      "full_attention": 14
+    },
+    "sliding_window": 512
+  },
+  "sources": {
+    "c4": {
+      "path": "/data/zhuoxu/hipfire/moetodense/data/c4/en/c4-train.00000-of-01024.json.gz",
+      "sha256": "8ef8d75b0e045dec4aa5123a671b4564466b0707086a7ed1ba8721626dfffbc9"
+    },
+    "ultrachat": {
+      "path": "/data/zhuoxu/hipfire/moetodense/data/ultrachat/data/test_sft-00000-of-00001-f7dfac4afe5b93f4.parquet",
+      "sha256": "c18fd6e77395577652bdefbc5a87044ea799e989451ecfca5c6cf977ae5c6f70"
+    },
+    "gsm8k": {
+      "path": "/srv/zhuoxu/.cache/huggingface/datasets/gsm8k/main/0.0.0/77cfb27328134481/gsm8k-test.arrow",
+      "sha256": "45965b000311d1550e5619b60b5bf31cf76edebfd8b8eddc62a876fbf8c9be95"
+    },
+    "humaneval": {
+      "path": "/srv/zhuoxu/.cache/huggingface/datasets/openai_humaneval/openai_humaneval/0.0.0/131d0dfb4ae36a5a/openai_humaneval-test.arrow",
+      "sha256": "f52943a6aa89b8d973a477910be07b0d41e31f6c3df276a61db6164910cb223d"
+    },
+    "gsm8k_train": {
+      "path": "/srv/zhuoxu/.cache/huggingface/datasets/gsm8k/main/0.0.0/77cfb27328134481/gsm8k-train.arrow",
+      "sha256": "6146bca074f4c6c5e07de7e96cc968adab3833dbdafeda21830f27558eea3d9b"
+    }
+  },
+  "documents": {
+    "evaluation": [
+      {
+        "source": "gsm8k",
+        "id": "206",
+        "tokens": 219,
+        "scored": 133,
+        "ids_sha256": "c12562605c0aa6dc17ec93f2a01598b69b0263b110d25bfba2e09ca367fb1a6a"
+      },
+      {
+        "source": "gsm8k",
+        "id": "932",
+        "tokens": 173,
+        "scored": 96,
+        "ids_sha256": "003b1c9e9d120ccdbc2900c0f0caf5ba0254f2b9d22774064f9da6d1f1192d9b"
+      },
+      {
+        "source": "gsm8k",
+        "id": "485",
+        "tokens": 99,
+        "scored": 54,
+        "ids_sha256": "47b9ff349b7e761c4e9a90afd1a7346edbd55522b8e313e5d543a314a59e410b"
+      },
+      {
+        "source": "gsm8k",
+        "id": "16",
+        "tokens": 179,
+        "scored": 117,
+        "ids_sha256": "3784874ba1dcade6e75d926ed22d40140f14829f56dbd3d31b95d8a2981a5b11"
+      },
+      {
+        "source": "gsm8k",
+        "id": "711",
+        "tokens": 175,
+        "scored": 112,
+        "ids_sha256": "a96615eb045e2ffe0c400212be072a93d8fd50309e7d5d3e359122e7e829a339"
+      },
+      {
+        "source": "gsm8k",
+        "id": "782",
+        "tokens": 185,
+        "scored": 133,
+        "ids_sha256": "1796774186d027279e61266e20304b65c28d5966f6c77f25911f7163c28fb3a8"
+      },
+      {
+        "source": "gsm8k",
+        "id": "743",
+        "tokens": 148,
+        "scored": 73,
+        "ids_sha256": "02416fcb37dee75bb742b5630c900b5898382664fbbef05276319258dd88da67"
+      },
+      {
+        "source": "gsm8k",
+        "id": "512",
+        "tokens": 134,
+        "scored": 76,
+        "ids_sha256": "598eec1a723b728915148de24b086a88c6d387379b27af32c3567ee9eeb9e9f6"
+      },
+      {
+        "source": "gsm8k",
+        "id": "581",
+        "tokens": 156,
+        "scored": 98,
+        "ids_sha256": "5db832fe4b7c4dea188de9147e8e16a950425bbcc14ba9bc4ca5994e17c4c736"
+      },
+      {
+        "source": "gsm8k",
+        "id": "190",
+        "tokens": 76,
+        "scored": 41,
+        "ids_sha256": "6fb1b52e926e146e35082b926c31827386d2b072f5546939d0776b54829ed9d8"
+      },
+      {
+        "source": "gsm8k",
+        "id": "286",
+        "tokens": 126,
+        "scored": 86,
+        "ids_sha256": "6d92c84b375fb3f4e2c3f2b69c39b3ff7671d20005ab8a099e0e68a57413f162"
+      },
+      {
+        "source": "gsm8k",
+        "id": "707",
+        "tokens": 120,
+        "scored": 62,
+        "ids_sha256": "cd37fbd06adae40af0ab59a1a9d0fcdc8e816d1110ad19fc380a73f17167b5a7"
+      },
+      {
+        "source": "humaneval",
+        "id": "HumanEval/8",
+        "tokens": 167,
+        "scored": 47,
+        "ids_sha256": "cf460e07c014c6a9c894a5c3f5ec8e3945f8bd03e265a10b79cf8393a3d76c10"
+      },
+      {
+        "source": "humaneval",
+        "id": "HumanEval/52",
+        "tokens": 110,
+        "scored": 22,
+        "ids_sha256": "57d191dcbfbcc781f58c9cd62a9ff49f31220e97ed9f055e99e7f01b227c4aed"
+      },
+      {
+        "source": "humaneval",
+        "id": "HumanEval/162",
+        "tokens": 118,
+        "scored": 26,
+        "ids_sha256": "23392764a2e7e47185d7ae78443da84b962ebab2ac45598fa963572e213fe7f3"
+      },
+      {
+        "source": "humaneval",
+        "id": "HumanEval/134",
+        "tokens": 215,
+        "scored": 45,
+        "ids_sha256": "337137d5405b5043f8969628b3a16cfe136bf3935d3de570b6cadad9523f4113"
+      },
+      {
+        "source": "humaneval",
+        "id": "HumanEval/10",
+        "tokens": 213,
+        "scored": 63,
+        "ids_sha256": "2a78a7a901fb4fa09802fa3204b839da1d543d2bc61c5599b8a493049bfcd02a"
+      },
+      {
+        "source": "humaneval",
+        "id": "HumanEval/35",
+        "tokens": 120,
+        "scored": 31,
+        "ids_sha256": "b4639b72012ab6b2dced70e11b9beb334420c75226a759605d7f0b2b563cc03d"
+      },
+      {
+        "source": "humaneval",
+        "id": "HumanEval/9",
+        "tokens": 171,
+        "scored": 67,
+        "ids_sha256": "5252d8438522dfee91781d2e2a1888bccaee8414eb5754859f42ea671608b5fb"
+      },
+      {
+        "source": "humaneval",
+        "id": "HumanEval/137",
+        "tokens": 248,
+        "scored": 98,
+        "ids_sha256": "aa87ee3eead831618c8fa46997b8d9fd809aa32074163658da3a69efe204b380"
+      },
+      {
+        "source": "humaneval",
+        "id": "HumanEval/139",
+        "tokens": 152,
+        "scored": 51,
+        "ids_sha256": "e3e7cf7e345256f0b8de36e6ae80a87676ee37828437553d545c2c87a4340227"
+      },
+      {
+        "source": "humaneval",
+        "id": "HumanEval/43",
+        "tokens": 234,
+        "scored": 50,
+        "ids_sha256": "a8822db1487ef2fb30a5ec6c37eb3748394bdc773ade6bcbc3d798da575809c1"
+      },
+      {
+        "source": "humaneval",
+        "id": "HumanEval/13",
+        "tokens": 93,
+        "scored": 20,
+        "ids_sha256": "ac46db071759ced30727e75744cfbb6eca5d101f96a931ebaef43fad1da9a4aa"
+      },
+      {
+        "source": "humaneval",
+        "id": "HumanEval/77",
+        "tokens": 145,
+        "scored": 29,
+        "ids_sha256": "156b1cf7f26a71592562af1f8f7cc607d82421b39a86071ba2dad30366adb8c5"
+      }
+    ]
+  }
+}

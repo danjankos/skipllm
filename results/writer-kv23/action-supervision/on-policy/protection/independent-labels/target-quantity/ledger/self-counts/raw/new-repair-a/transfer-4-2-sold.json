@@ -1,0 +1,23 @@
+{
+ "id": "transfer-4-2-sold",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 391,
+ "eos": true,
+ "text": "To find the total number of tickets sold in the later sale, we need to determine the number of tickets sold by each of the 4 groups and sum them up.\n\n**Step 1: Calculate the number of tickets sold by each group.**\n*   **Group Size:** Each group consists of 8 families.\n*   **People per Family:** Each family has 6 people.\n*   **Total People per Group:** $8 \\text{ families} \\times 6 \\text{ people/family} = 48 \\text{ people}$.\n*   **Tickets per Group:** Since there is one ticket per person, each group needs 48 tickets.\n*   **Group Staying Home:** One group stays home, so they do not buy tickets.\n*   **Tickets Sold by One Group:** $48 \\text{ tickets}$.\n\n**Step 2: Calculate the total tickets sold by all 4 groups.**\n*   **Number of Groups Selling Tickets:** There are 4 groups in total.\n*   **One Group Stays Home:** 1 group does not sell tickets.\n*   **Number of Groups Selling Tickets:** $4 - 1 = 3$ groups.\n*   **Total Tickets Sold:** $3 \\text{ groups} \\times 48 \\text{ tickets/group} = 144 \\text{ tickets}$.\n\n**Alternative Calculation Method (Total Capacity - Staying Home):**\n1.  Total people in all 4 groups: $4 \\times 48 = 192$ people.\n2.  People staying home: $1 \\times 48 = 48$ people.\n3.  Total tickets sold: $192 - 48 = 144$.\n\nBoth methods yield the same result.\n\n#### 144",
+ "generated_ids_sha256": "1636215eb10e247fed45b0b3b22e072086adc30f009a8d4c5fe2946ef92d4fde",
+ "arm": "new-repair-a",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "design_sha256": "8f2cf21c9aeafd167d5ca7566053871b81c9bb873b823e51c6b82ef52f7843b7",
+ "checkpoint_sha256": "237fb18d6fdf3ca8623595cbc24b519f015a8e8458966be5dcab16b34f822e0a",
+ "question": "A theater company buys $8 tickets for 4 visiting groups. Each group contains 8 families of 6 people each, with one ticket per person. One group stays home. The company resells every ticket for that group at $5 apiece. How many tickets were sold in the later sale?",
+ "predicted_counts": null
+}

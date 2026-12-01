@@ -1,0 +1,30 @@
+{
+ "id": 5905,
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 897,
+ "eos": true,
+ "text": "To find the number of dishes that include lentils, let's break down the information given and set up an algebraic equation.\n\n### 1. Define Variables\nLet the number of dishes for each category be:\n*   $B_L$: Dishes with **Beans and Lentils**\n*   $B_S$: Dishes with **Beans and Seitan**\n*   $L_S$: Dishes with **Lentils and Seitan** (only lentils)\n*   $B_S$: Dishes with **Beans and Seitan** (Wait, the problem says \"two have beans and seitan\". Let's re-read carefully).\n\nThe problem states:\n1.  \"Two have beans and lentils.\" $\\rightarrow B_L = 2$\n2.  \"Two have beans and seitan.\" $\\rightarrow B_S = 2$\n3.  \"The remaining dishes only have one kind of protein in them.\"\n    *   Let $L_S$ be dishes with only lentils.\n    *   Let $B_S$ be dishes with only beans.\n    *   Let $S_S$ be dishes with only seitan.\n    *   Note: The variable name $B_S$ is confusing because it was used for \"beans and seitan\". Let's use distinct names for clarity in the calculation steps.\n    *   Let $x$ = dishes with only lentils.\n    *   Let $y$ = dishes with only beans.\n    *   Let $z$ = dishes with only seitan.\n\nSo, the total number of dishes is:\n$$2 (B_L) + 2 (B_S) + x (Lentils only) + y (Beans only) + z (Seitan only) = 10$$\n\n### 2. Analyze the \"Remaining\" Dishes\nThe problem states: \"The remaining dishes only have one kind of protein in them. Half of the remaining dishes have only beans, and there are three times as many dishes with only beans as with only seitan.\"\n\nFirst, calculate the number of remaining dishes:\n$$Remaining = 10 - 2 - 2 = 6$$\n\nNext, apply the condition about the remaining dishes:\n*   \"Half of the remaining dishes have only beans\":\n    $$y = \\frac{1}{2} \\times 6 = 3$$\n*   \"There are three times as many dishes with only beans as with only seitan\":\n    $$y = 3z$$\n\nSince we found $y = 3$, we can solve for $z$:\n$$3 = 3z \\implies z = 1$$\n\n### 3. Calculate the Number of Dishes with Lentils\nNow we have the counts for all categories:\n*   Dishes with Beans and Lentils: $2$\n*   Dishes with Beans and Seitan: $2$\n*   Dishes with only Beans: $3$\n*   Dishes with only Seitan: $1$\n*   Dishes with only Lentils: $x$\n\nThe total number of dishes is 10.\n$$2 + 2 + 3 + 1 + x = 10$$\n$$8 + x = 10$$\n$$x = 2$$\n\nThe question asks: \"How many dishes include lentils?\"\nThis includes:\n1.  Dishes with Beans and Lentils ($2$)\n2.  Dishes with only Lentils ($x = 2$)\n\nTotal dishes with lentils = $2 + 2 = 4$.\n\n### Verification\nLet's sum everything up to ensure the total is 10.\n*   Beans + Lentils: 2\n*   Beans + Seitan: 2\n*   Only Beans: 3\n*   Only Seitan: 1\n*   Only Lentils: 2\nTotal = $2 + 2 + 3 + 1 + 2 = 10$. Correct.\n\nThe dishes with lentils are the ones containing \"Beans and Lentils\" and the ones containing \"Only Lentils\".\nCount = $2 + 2 = 4$.\n\n####\n4",
+ "generated_ids_sha256": "3d8c1ff8270cc99d298f128ea446c18914889a717f0df599722ec96a0b79ba99",
+ "bank_sources": {
+  "16": 16,
+  "17": 17,
+  "18": 18,
+  "19": 19,
+  "20": 20,
+  "21": 21,
+  "22": 22,
+  "23": 20
+ },
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22
+ ],
+ "arm": "own-gdn",
+ "depth": 24,
+ "site": "diamond"
+}

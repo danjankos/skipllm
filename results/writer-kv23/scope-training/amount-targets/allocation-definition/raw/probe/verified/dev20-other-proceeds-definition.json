@@ -1,0 +1,22 @@
+{
+ "id": "dev20-other-proceeds-definition",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 866,
+ "eos": true,
+ "text": "To find out how much money the second customer paid, we need to determine the total value of the stock that was sold and subtract the cost of the stock that was not sold.\n\n**Step 1: Calculate the total number of cups ordered.**\n*   Number of kiosks: 5\n*   Cups per tray: 4\n*   Trays per kiosk: 8\n*   Total cups = $5 \\text{ kiosks} \\times 8 \\text{ trays/kiosk} \\times 4 \\text{ cups/tray}$\n*   Total cups = $5 \\times 32 = 160$ cups.\n\n**Step 2: Calculate the total cost of the original order.**\n*   Cost per item: $7\n*   Total cost = $160 \\text{ cups} \\times \\$7/\\text{cup}$\n*   Total cost = $\\$1,120$.\n\n**Step 3: Determine the value of the stock sold by the second customer.**\nThe problem states that \"Each allocation includes all the goods set aside for one kiosk.\" This means the stock is organized by kiosk.\n*   The first customer bought everything.\n*   The second customer bought \"everything except the starred stock.\"\n*   Therefore, the second customer bought the stock for all kiosks **except** the one that had the star.\n\nWe need to find the value of the stock for the kiosk with the star.\n*   Total value of all stock = $\\$1,120$.\n*   Value of the starred stock = Total cost - Value of non-starred stock.\n*   Value of non-starred stock = Total cost - Value of starred stock.\n\nLet $V_{starred}$ be the value of the starred stock.\nLet $V_{non-starred}$ be the value of the non-starred stock.\nWe know:\n1.  $V_{starred} + V_{non-starred} = \\$1,120$\n2.  The second customer bought $V_{non-starred}$.\n\nTo find $V_{non-starred}$, we need to know the value of the starred stock.\nThe problem states: \"A second customer bought everything except the starred stock.\"\nThis implies the starred stock was sold to the first customer.\nThe first customer bought \"everything,\" which includes the starred stock.\nSo, the value of the starred stock is the same as the value of the non-starred stock.\n*   $V_{starred} = V_{non-starred}$\n\nSubstituting this into equation (1):\n*   $V_{non-starred} + V_{non-starred} = \\$1,120$\n*   $2 \\times V_{non-starred} = \\$1,120$\n*   $V_{non-starred} = \\$560$\n\nSo, the value of the stock sold to the second customer is $\\$560$.\n\n**Step 4: Calculate the revenue from the second customer.**\n*   Selling price per item: $\\$3$\n*   Number of items sold: $560$\n*   Revenue = $560 \\times \\$3$\n*   Revenue = $\\$1,680$\n\n**Calculation Summary:**\n1.  Total cups: $5 \\times 8 \\times 4 = 160$.\n2.  Total cost: $160 \\times 7 = 1120$.\n3.  Since the stock is allocated by kiosk and the second customer bought everything except the starred stock, the starred stock must have been sold to the first customer. Thus, the value of the starred stock equals the value of the non-starred stock.\n4.  Value of non-starred stock = $1120 / 2 = 560$.\n5.  Revenue from second customer = $560 \\times 3 = 1680$.\n\n1680",
+ "generated_ids_sha256": "868de26d07e5eb8f86b078887200bb0dc9fb03fee21bcd36d1d8f2820674ccae",
+ "arm": "verified",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "local",
+ "panel": "probe",
+ "checkpoint_sha256": "67eb7fcc6fcbf4d39246c744ee80755c66be91fdf3e2163a94d492fd98e45e14",
+ "design_sha256": "57cf807f55996ba2b3c8c2cae115d54439d8e71e6ef8e7a8215377d73eec9615"
+}

@@ -1,0 +1,22 @@
+{
+ "id": 6621,
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 541,
+ "eos": true,
+ "text": "To find the total number of complaints, we need to calculate the base number of complaints and then add the increases for the specific days the store was short-staffed and had a broken self-checkout.\n\n**Step 1: Calculate the base number of complaints.**\nThe problem states the store normally gets 120 complaints per day.\n$$ \\text{Base Complaints} = 120 $$\n\n**Step 2: Calculate the increase for the short-staffed days.**\nThe number of complaints increases by $1/3$rd when short-staffed.\n$$ \\text{Increase} = 120 \\times \\frac{1}{3} = 40 $$\n\n**Step 3: Calculate the increase for the broken self-checkout days.**\nThe number of complaints increases by an additional 20% when the self-checkout is broken.\n$$ \\text{Increase} = 120 \\times 0.20 = 24 $$\n\n**Step 4: Calculate the total complaints for the 3-day period.**\nThe store was short-staffed and the self-checkout was broken for 3 days. We sum the base complaints and the two types of increases.\n$$ \\text{Total Complaints} = \\text{Base} + (\\text{Short-staffed Increase} \\times 3) + (\\text{Broken Self-Checkout Increase} \\times 3) $$\nAlternatively, we can calculate the total increase for the 3 days and add the base:\n$$ \\text{Total Increase} = (40 \\times 3) + (24 \\times 3) $$\n$$ \\text{Total Increase} = 120 + 72 = 192 $$\n$$ \\text{Total Complaints} = 120 + 192 = 312 $$\n\n**Alternative Calculation Method (Summing daily totals):**\n*   **Day 1 (Short-staffed):** $120 + 40 = 160$\n*   **Day 2 (Short-staffed, Broken Self-Checkout):** $120 + 40 + 24 = 184$\n*   **Day 3 (Short-staffed, Broken Self-Checkout):** $120 + 40 + 24 = 184$\n*   **Total:** $160 + 184 + 184 = 312$\n\n#### 312",
+ "generated_ids_sha256": "f23a040589dde9affe9ce20a44a7ec47b769234504c7077581e425afae06adc4",
+ "arm": "repair-a",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "repeat768",
+ "checkpoint_sha256": "55c4efc3ebd1c46dc32de4d8b3cf6dc43cfac5eae5bbfb056236dd452905f51f",
+ "design_sha256": "f44ca3de7345b5c01ae257f4e1c8c4c44e4a677cad3632f3efa0fc665fb864c7"
+}

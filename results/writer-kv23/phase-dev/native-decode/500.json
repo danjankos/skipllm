@@ -1,0 +1,30 @@
+{
+ "id": 500,
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 551,
+ "eos": true,
+ "text": "Let's define the number of insects found by each person as a variable:\n*   Let $L$ be the number of insects found by Lily.\n*   Let $D$ be the number of insects found by David.\n*   Let $B$ be the number of insects found by Bodhi.\n\nFrom the problem, we can establish the following equations:\n1.  **Total collected**: $L + D + B = 43$\n2.  **Lily and David**: $L = D + 7$\n3.  **David and Bodhi**: $D = \\frac{1}{2}B$ (or $B = 2D$)\n\nNow, we will solve for $L$ step-by-step.\n\n**Step 1: Express all variables in terms of one variable (David's count).**\nSince $D = \\frac{1}{2}B$, we can substitute $B$ with $2D$.\nSo, $B = 2D$.\n\n**Step 2: Substitute the expressions into the total sum equation.**\nSubstitute $L = D + 7$ and $B = 2D$ into the equation $L + D + B = 43$:\n$$ (D + 7) + D + (2D) = 43 $$\n\n**Step 3: Solve for $D$.**\nCombine the $D$ terms:\n$$ D + D + 2D + 7 = 43 $$\n$$ 4D + 7 = 43 $$\n\nSubtract 7 from both sides:\n$$ 4D = 36 $$\n\nDivide by 4:\n$$ D = 9 $$\n\nSo, David found 9 insects.\n\n**Step 4: Calculate the number of insects found by Lily.**\nUsing the relationship $L = D + 7$:\n$$ L = 9 + 7 $$\n$$ L = 16 $$\n\n**Step 5: Verify the solution.**\n*   Lily found 16.\n*   David found 9.\n*   Bodhi found $2 \\times 9 = 18$.\n*   Total: $16 + 9 + 18 = 43$.\n*   Check condition: Is Lily 7 more than David? $16 - 9 = 7$. Yes.\n*   Check condition: Is David half of Bodhi? $9 = \\frac{1}{2} \\times 18$. Yes.\n\nThe calculations are consistent.\n\n#### 16",
+ "generated_ids_sha256": "1b1e326bdd6ed52ed4698ca7922b2b698bf35d8e3664873dc9dbe3970698fa91",
+ "mode": "phase",
+ "sources": [],
+ "prefill_sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "decode_sources": [],
+ "phase_checks": {
+  "cache_and_logits_exact": true,
+  "lengths": [
+   40,
+   1,
+   1
+  ],
+  "audit_prompt_next_token": 198
+ },
+ "arm": "native-decode",
+ "depth": 24,
+ "site": "local"
+}

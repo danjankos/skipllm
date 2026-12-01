@@ -1,0 +1,22 @@
+{
+ "id": "dev34-other-gross-verified-amounts",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 615,
+ "eos": true,
+ "text": "To find the total amount paid to purchase the whole original order, we need to determine the cost of the original order before any cancellations or sales occurred.\n\n**Step 1: Calculate the number of stations and radios.**\n*   Number of stations: 4\n*   Radios per station: 2\n*   Total radios in the original order = $4 \\text{ stations} \\times 2 \\text{ radios/station} = 8 \\text{ radios}$.\n\n**Step 2: Calculate the total number of crates.**\n*   Each station received 4 crates.\n*   Total crates = $4 \\text{ stations} \\times 4 \\text{ crates/station} = 16 \\text{ crates}$.\n\n**Step 3: Calculate the total number of items purchased.**\n*   Total items = Total radios $\\times$ Radios per item\n*   Total items = $8 \\text{ radios} \\times 2 \\text{ radios/item} = 16 \\text{ items}$.\n\n**Step 4: Calculate the total cost of the original order.**\n*   The problem states the purchase price was $14 per item.\n*   Total Cost = Total items $\\times$ Price per item\n*   Total Cost = $16 \\text{ items} \\times \\$14/\\text{item}$.\n\nCalculation:\n$$16 \\times 14 = 16 \\times (10 + 4) = 160 + 64 = 224$$\n\nSo, the total cost of the original order was $224.\n\n**Verification using the ledger data (Optional but good for checking):**\nThe ledger records the *entire inventory purchase cost* as $448.\nLet's see if this matches our calculation.\nThe ledger likely includes the cost of the canceled allocation.\nOriginal Cost = $224.\nCanceled Allocation Cost = Total Cost - Original Cost = $448 - $224 = $224.\nThis makes sense because the canceled allocation had the same number of items (16 items) and the same price ($14/item), so its cost is also $224.\nThe ledger records the *resale* brought in as $24.\nResale Value = $24.\nNet Profit = Resale Value - Cost = $24 - $224 = -$200.\nThis implies the company lost money on the entire order, which is consistent with the high cost per item ($14) compared to the low resale price ($1).\n\nThe question asks specifically: \"How many dollars were paid to purchase the whole original order?\"\nThis refers to the initial transaction cost, not the net profit or the ledger total including the canceled item.\n\nTotal Cost = $224.\n\n#### 224",
+ "generated_ids_sha256": "8369a7b838fe293a1d00f62281df96f75a47a7005adece38d339d61101251f84",
+ "arm": "verified",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "rewritten",
+ "checkpoint_sha256": "67eb7fcc6fcbf4d39246c744ee80755c66be91fdf3e2163a94d492fd98e45e14",
+ "design_sha256": "0289b920f8c404347f12c15515fec52b3e573e3d2253592c94568b33018c09d8"
+}

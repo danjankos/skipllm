@@ -1,0 +1,25 @@
+{
+ "id": 2549,
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 1012,
+ "eos": true,
+ "text": "To find out how many horses will get new horseshoes at the riding school, we need to determine the total number of horseshoes the blacksmith can make and then divide that by the number of horses per horse.\n\n**Step 1: Calculate the total number of horses that need horseshoes.**\n*   **Farms:** There are 2 farms, and each has 2 horses.\n    $$2 \\text{ farms} \\times 2 \\text{ horses/farm} = 4 \\text{ horses}$$\n*   **Stables:** There are 2 stables, and each has 5 horses.\n    $$2 \\text{ stables} \\times 5 \\text{ horses/stable} = 10 \\text{ horses}$$\n*   **Total horses for farms/stables:**\n    $$4 + 10 = 14 \\text{ horses}$$\n\n**Step 2: Calculate the total amount of iron used for the farm and stables.**\n*   The problem states that each horseshoe requires 2 kg of iron.\n*   The total iron available is 400 kg.\n*   First, find the maximum number of horseshoes the blacksmith can make with 400 kg of iron:\n    $$400 \\text{ kg} / 2 \\text{ kg/horseshoe} = 200 \\text{ horseshoes}$$\n*   Now, calculate the iron used for the 14 horses (farm/stable horses):\n    $$14 \\text{ horses} \\times 2 \\text{ kg/horseshoe} = 28 \\text{ kg}$$\n\n**Step 3: Calculate the remaining iron and the number of horseshoes for the riding school.**\n*   **Remaining iron:**\n    $$400 \\text{ kg (total)} - 28 \\text{ kg (for stables/farms)} = 372 \\text{ kg}$$\n*   **Horsepower for riding school:**\n    *   The riding school wants as many horseshoes as possible.\n    *   Number of horseshoes = Total remaining iron / Iron per horseshoe\n    $$372 \\text{ kg} / 2 \\text{ kg/horseshoe} = 186 \\text{ horseshoes}$$\n\n**Step 4: Calculate the number of horses at the riding school.**\n*   The riding school is asking for a specific number of horses. The problem states \"as many horseshoes as possible for *their own horses*\". This implies the riding school has a fixed number of horses, and the blacksmith is fulfilling that demand.\n*   We know the riding school is asking for a specific number of horses, not that the blacksmith is making enough for *all* horses in the world. The phrasing \"how many horses will get new horseshoes at the riding school?\" asks for the count of horses *at the riding school*.\n*   Wait, let's re-read carefully. \"The blacksmith promises to give them [the riding school] however many horseshoes he has left... If each horseshoe needs 2kg of iron, how many horses will get new horseshoes at the riding school?\"\n*   The question asks for the **number of horses at the riding school**.\n*   Let $H_{school}$ be the number of horses at the riding school.\n*   The number of horseshoes given is $H_{school}$.\n*   We calculated the number of horseshoes the blacksmith can make with the *remaining* iron: 186.\n*   Therefore, the number of horses at the riding school must be 186.\n\nLet's double check the logic.\n1.  **Total capacity of iron**: 200 horseshoes.\n2.  **Horses needing shoes for farms/stables**: 14 horses.\n3.  **Iron used for 14 horses**: 28 kg.\n4.  **Iron left for riding school**: $400 - 28 = 372$ kg.\n5.  **Horsepower for riding school**: $372 / 2 = 186$ horses.\n6.  The question asks \"how many horses will get new horseshoes at the riding school?\".\n    *   The blacksmith makes 186 horseshoes.\n    *   These 186 horseshoes are given to the horses at the riding school.\n    *   Therefore, 186 horses get new horseshoes.\n\nThe calculation holds up.\n\n#### 186",
+ "generated_ids_sha256": "39de3bbaabaa03669b8b730eda3661bf701e431fea82361869912f60a9d6eae2",
+ "mode": "ffn-source",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  "FFN19"
+ ],
+ "attention19_reader": true,
+ "ffnsource_checks": {
+  "cache_and_restoration_exact": true,
+  "ffn_once": true,
+  "writer_precedes_optional_query": true
+ },
+ "arm": "ffn19-full",
+ "depth": 24,
+ "site": "diamond"
+}

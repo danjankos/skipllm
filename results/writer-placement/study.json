@@ -1,0 +1,57 @@
+{
+  "model": "Qwen3.5-2B",
+  "seed": 271128,
+  "fixed": {
+    "W0": [],
+    "W1": [
+      16
+    ],
+    "W2": [
+      16,
+      20
+    ],
+    "W3": [
+      16,
+      18,
+      20,
+      22
+    ],
+    "W4": [
+      16,
+      18
+    ],
+    "W5": [
+      16,
+      22
+    ]
+  },
+  "W6_rule": "Choose second entry j=17..23 minimizing realized full-depth native-to-student KL on WikiText validation only. One vote per prediction. Ties choose shallower entry.",
+  "test_splits": {
+    "legacy_articles": 32,
+    "fresh_articles": 96,
+    "disjoint_math": 48
+  },
+  "e8": {
+    "sources": [
+      16,
+      20
+    ],
+    "steps": 768,
+    "tokens": 108100,
+    "arms": [
+      "kl",
+      "read",
+      "kv-hidden",
+      "aligned"
+    ],
+    "peak_lr": 6e-05,
+    "weights": {
+      "read": 1.0,
+      "kv": 0.25,
+      "hidden": 0.25
+    },
+    "trainable": "Only tail write projections: GDN K,V rows and a,b; full attention K,V. GDN query rows and all readers frozen.",
+    "loss": "Every arm computes all four terms with different coefficients, normalized MSE per branch and teacher-to-student KL. No routing; always 24 layers."
+  },
+  "data_sha256": "9ef120a40db06ecc3d03444eb15eae643f632c67cfbf46ecf19e9bb31b1343db"
+}

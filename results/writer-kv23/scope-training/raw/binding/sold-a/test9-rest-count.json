@@ -1,0 +1,22 @@
+{
+ "id": "test9-rest-count",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 466,
+ "eos": true,
+ "text": "To find the number of folders that went to the resale buyer, we need to break down the order into its constituent parts and determine the quantity for each.\n\n**Step 1: Calculate the total number of folders in the order.**\nThe problem states that each of the 6 offices was assigned 5 boxes, and each box contained 3 folders.\n$$ \\text{Total Folders} = \\text{Number of Offices} \\times \\text{Boxes per Office} \\times \\text{Folders per Box} $$\n$$ \\text{Total Folders} = 6 \\times 5 \\times 3 = 90 \\text{ folders} $$\n\n**Step 2: Determine the number of folders sent to the highlighted office.**\nThe problem states that \"One office was highlighted on the dispatch sheet.\" This implies that the shipment for this specific office was sent separately and did not go through the \"Every shipment except the one for the highlighted office\" rule.\nTherefore, the highlighted office received its full allocation.\n$$ \\text{Folders for Highlighted Office} = 5 \\text{ boxes} \\times 3 \\text{ folders/box} = 15 \\text{ folders} $$\n\n**Step 3: Calculate the number of folders sent to the second buyer.**\nThe remaining folders were sent to the second buyer. We subtract the folders for the highlighted office from the total.\n$$ \\text{Folders for Second Buyer} = \\text{Total Folders} - \\text{Folders for Highlighted Office} $$\n$$ \\text{Folders for Second Buyer} = 90 - 15 = 75 \\text{ folders} $$\n\n**Step 4: Verify the resale price calculation (Optional but good for context).**\nThe problem states the resale price was $5 per item.\n$$ \\text{Total Resale Value} = 75 \\text{ folders} \\times \\$5/\\text{folder} = \\$375 $$\nThis confirms the order was valid and the price per item is consistent with the total value, but it does not change the quantity calculation.\n\n**Conclusion:**\nThe number of folders that went to the resale buyer is 75.\n\n75",
+ "generated_ids_sha256": "a8478d12219b8b887b9236ae5e17d203521ddf48290b429cb7e426ec677944dc",
+ "arm": "sold-a",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "binding",
+ "checkpoint_sha256": "aec8a7d7d4dd991bad2ad43614ab5c41362252aba5a8b091c9d7b24cd2e07813",
+ "design_sha256": "d59d9dbf20a9edee44d14cd0d069e9c69c1cd7d5a13f2370cc98cbd9c1e57fc6"
+}

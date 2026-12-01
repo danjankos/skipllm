@@ -1,0 +1,22 @@
+{
+ "id": "dev47-other-gross",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 1177,
+ "eos": true,
+ "text": "To find the original purchase invoice amount, we need to determine the total number of items, the cost per item, and the total revenue generated.\n\n**Step 1: Calculate the total number of items in the original order.**\nThe order set aside 6 cartons for each of the 3 hotels.\nNumber of cartons per hotel = 6\nNumber of hotels = 3\nTotal cartons = $6 \\times 3 = 18$ cartons.\n\nEach carton contains 6 towels.\nTotal towels = $18 \\times 6 = 108$ towels.\n\n**Step 2: Determine the cost per item.**\nThe problem states that \"Every item on the invoice cost $10\".\nCost per item = $10.\n\n**Step 3: Calculate the total original purchase amount.**\nTotal Purchase Amount = Total items $\\times$ Cost per item\nTotal Purchase Amount = $108 \\times 10 = 1080$.\n\n**Step 4: Verify the revenue from the resale to ensure consistency (optional but good for checking).**\nThe problem states a second customer bought everything *except* the starred stock.\nThe starred stock is 1 carton (since the allocation had a star).\nNumber of starred items = 6 towels.\nNumber of non-starred items = Total towels - Starred towels = $108 - 6 = 102$.\n\nThe second customer bought 102 items.\nResale price per item = $6.\nTotal Resale Revenue = $102 \\times 6 = 612$.\n\nThe first customer bought the remaining items.\nNumber of items for first customer = Total items - Non-starred items = $108 - 102 = 6$.\nTotal Purchase Amount = $6 \\times 10 = 60$.\nTotal Resale Revenue = $6 \\times 6 = 36$.\n\nTotal Revenue = $612 + 36 = 648$.\nTotal Cost = $60 + 612 = 672$.\nWait, there is a discrepancy. The total cost calculated from the invoice ($108 \\times 10 = 1080$) does not match the total revenue ($648$). Let's re-read carefully.\n\n\"Ari paid for an order of towels for 3 hotels. The order set aside 6 cartons for each of them, with 6 towels in a carton.\"\nThis implies the *original* order had $3 \\times 6 \\times 6 = 108$ items.\n\"Every item on the invoice cost $10.\" -> Original Cost = $108 \\times 10 = 1080$.\n\n\"On the delivery list, one of the allocations had a star.\"\nThis implies the *delivery list* (which likely represents the invoice or the breakdown of the order) had a star. The star indicates the item that was *not* sold to the second customer.\nSo, 1 carton (6 items) was marked as \"starred\" (not sold).\nThe second customer bought \"everything except the starred stock\".\nItems sold = Total items - Starred items = $108 - 6 = 102$.\nRevenue from second customer = $102 \\times 6 = 612$.\n\nThe first customer bought the starred stock.\nItems sold = 6.\nRevenue from first customer = $6 \\times 6 = 36$.\n\nTotal Revenue = $612 + 36 = 648$.\nTotal Cost = $1080$.\nDifference = $1080 - 648 = 432$.\nThis difference represents the cost of the starred stock that was not sold.\nCost of starred stock = $6 \\times 10 = 60$.\nRevenue from starred stock = $6 \\times 6 = 36$.\nLoss = $60 - 36 = 24$.\nThis is a loss, not a discrepancy in the total sum. The math holds up: Total Cost ($1080$) = Total Revenue ($648$) + Loss ($24$). The question asks for the \"original purchase invoice\", which is the total cost.\n\nLet's re-read to ensure \"Every item on the invoice cost $10\" refers to the original order. Yes, \"Ari paid for an order... Every item on the invoice cost $10.\" This confirms the original cost per item is $10.\n\nCalculation summary:\n1.  **Total Items**: 3 hotels $\\times$ 6 cartons/hotel $\\times$ 6 towels/carton = 108 towels.\n2.  **Original Cost per Item**: $10.\n3.  **Original Total Invoice Amount**: $108 \\times 10 = 1080$.\n\nThe resale information confirms the structure of the order (1 carton starred, 102 unstarred) and the resale prices, but the question specifically asks for the \"original purchase invoice\" amount, which is defined by the cost of the items Ari paid for.\n\nFinal Answer Calculation:\nTotal Towels = $3 \\times 6 \\times 6 = 108$\nOriginal Cost = $108 \\times 10 = 1080$\n\n#### 1080",
+ "generated_ids_sha256": "4ba2e9454b8c33461e83386bc2205654748e5d9401ff88535985347d31e97b66",
+ "arm": "net-b",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "local",
+ "panel": "transactions",
+ "checkpoint_sha256": "db41645e2133b1ebe42a310aff72324832898790b9ed066b9a6c60a13c8cbe80",
+ "design_sha256": "54840514bb4a335c6874bfc9513a81a0399d195b23d4e89d0a031e3a02e8e46a"
+}

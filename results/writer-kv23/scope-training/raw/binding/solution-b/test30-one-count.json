@@ -1,0 +1,22 @@
+{
+ "id": "test30-one-count",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 516,
+ "eos": true,
+ "text": "To find the number of radios that went to the resale buyer, we need to determine the total number of radios purchased, subtract the number of radios kept by the unhighlighted branches, and then subtract the number of radios sold by the highlighted branch.\n\n**Step 1: Calculate the total number of radios purchased.**\nThe dealer bought radios for 8 branches.\nEach branch was assigned 4 parcels.\nEach parcel contains 7 radios.\nThe cost per radio is $15.\n\nFirst, find the total number of parcels:\n$$8 \\text{ branches} \\times 4 \\text{ parcels/branch} = 32 \\text{ parcels}$$\n\nNext, find the total number of radios:\n$$32 \\text{ parcels} \\times 7 \\text{ radios/parcel} = 224 \\text{ radios}$$\n\n**Step 2: Calculate the number of radios kept by the unhighlighted branches.**\nThe problem states that one branch was highlighted. This implies the remaining branches were unhighlighted.\nNumber of unhighlighted branches = Total branches - Highlighted branch\n$$8 - 1 = 7 \\text{ branches}$$\n\nEach of these 7 branches kept the stock for every parcel assigned to them.\nNumber of radios kept = $7 \\text{ branches} \\times 4 \\text{ parcels/branch} \\times 7 \\text{ radios/parcel}$\n$$7 \\times 4 = 28 \\text{ parcels kept}$$\n$$28 \\text{ parcels} \\times 7 \\text{ radios/parcel} = 196 \\text{ radios kept}$$\n\n**Step 3: Calculate the number of radios sold.**\nThe total number of radios is 224.\nThe number of radios sold is the total minus the number kept.\n$$224 \\text{ (Total)} - 196 \\text{ (Kept)} = 28 \\text{ radios sold}$$\n\nAlternatively, we can calculate the number of radios sold per branch and multiply by the number of highlighted branches:\nRadios per branch = $4 \\text{ parcels} \\times 7 \\text{ radios/parcel} = 28 \\text{ radios}$.\nHighlighted branches = 1.\nSold = $1 \\times 28 = 28$.\n\nBoth methods yield the same result.\n\n#### 28",
+ "generated_ids_sha256": "2448d40d8d579538f1820da34082d09def927a122e3f4bf1be79abe128c9f643",
+ "arm": "solution-b",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "local",
+ "panel": "binding",
+ "checkpoint_sha256": "d9acbf8320e9fc2b2f60121175b38d71911122ea1d8c98985da5f3decf4d70bd",
+ "design_sha256": "d59d9dbf20a9edee44d14cd0d069e9c69c1cd7d5a13f2370cc98cbd9c1e57fc6"
+}

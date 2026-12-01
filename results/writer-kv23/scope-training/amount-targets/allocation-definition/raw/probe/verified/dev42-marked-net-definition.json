@@ -1,0 +1,22 @@
+{
+ "id": "dev42-marked-net-definition",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 1094,
+ "eos": true,
+ "text": "To find the amount of money Amir still has to pay, we need to calculate the total cost of the radios and subtract the total revenue from the resale.\n\n**Step 1: Calculate the total number of radios.**\nThe order set aside 5 crates for each of the 7 stations.\n$$ \\text{Total Crates} = 5 \\times 7 = 35 \\text{ crates} $$\nEach crate contains 6 radios.\n$$ \\text{Total Radios} = 35 \\times 6 = 210 \\text{ radios} $$\n\n**Step 2: Calculate the total cost of the original order.**\nEvery item on the invoice cost $4.\n$$ \\text{Total Cost} = 210 \\times \\$4 = \\$840 $$\n\n**Step 3: Calculate the total revenue from the resale.**\nThe problem states that \"Everything with a star changed hands; the seller retained everything else.\"\nThis means Amir sold all 210 radios.\nEach item resold fetched $1.\n$$ \\text{Total Revenue} = 210 \\times \\$1 = \\$210 $$\n\n**Step 4: Calculate the remaining amount out of pocket.**\nThe amount out of pocket is the total cost minus the total revenue.\n$$ \\text{Out of Pocket} = \\text{Total Cost} - \\text{Total Revenue} $$\n$$ \\text{Out of Pocket} = \\$840 - \\$210 = \\$630 $$\n\nAlternatively, we can calculate the cost of the items that were *not* sold (the ones with stars) and subtract that from the total cost.\nThe problem states \"2 of the allocations had a star.\"\nSince each allocation corresponds to one station, there were 2 stations where the goods were retained.\nCost of retained items = $2 \\times \\$4 = \\$8$.\nRemaining cost = Total Cost - Cost of retained items\n$$ \\text{Remaining Cost} = \\$840 - \\$8 = \\$832 $$\nWait, let's re-read carefully. \"Everything with a star changed hands\". This implies the items *with* stars were sold. The items *without* stars were retained.\nSo, the items sold are the 210 - 2 = 208 items.\nRevenue from sold items = 208 * $1 = $208.\nCost of sold items = 208 * $4 = $832.\nRemaining cost = Total Cost ($840) - Revenue from sold items ($208) = $632.\n\nLet's re-evaluate the wording \"Everything with a star changed hands\".\nDoes \"changed hands\" mean sold? Yes.\nSo, 2 allocations (208 radios) were sold.\nRevenue = 208 * $1 = $208.\nTotal Cost = 210 * $4 = $840.\nAmount out of pocket = $840 - $208 = $632.\n\nLet's re-read the first sentence again to ensure no misinterpretation.\n\"Amir paid for an order of radios for 7 stations. The order set aside 5 crates for each of them, with 6 radios in a crate.\" -> Total 210 radios.\n\"Every item on the invoice cost $4.\" -> Total Cost = 210 * 4 = 840.\n\"Each allocation includes all the goods set aside for one station.\" -> 1 allocation = 1 station = 30 radios.\n\"On the delivery list, 2 of the allocations had a star.\" -> 2 allocations were kept.\n\"Everything with a star changed hands; the seller retained everything else.\" -> The 2 allocations with stars were sold. The 2 allocations without stars were kept.\n\"Each item resold fetched $1.\" -> Revenue = (Total Radios - 2) * $1 = 208 * 1 = 208.\n\"How many dollars of the original payment were still out of pocket after the resale?\" -> Total Cost - Revenue = 840 - 208 = 632.\n\nLet's double check the logic.\nTotal Cost = 210 * 4 = 840.\nSold items = 208.\nRevenue = 208 * 1 = 208.\nOut of pocket = 840 - 208 = 632.\n\nIs it possible \"Everything with a star changed hands\" implies the seller kept the stars and gave the rest? No, \"changed hands\" usually implies a transaction where the item leaves the buyer's possession. \"The seller retained everything else\" confirms the seller kept the non-star items. So the star items were sold.\n\nCalculation:\nTotal Cost = $840\nTotal Sold = 208\nRevenue = $208\nOut of Pocket = $840 - $208 = $632.\n\n#### 632",
+ "generated_ids_sha256": "bf20560a619f1b1bffa7cd1c93411bd827407fc15338b67b4a90e6e99c2ab90c",
+ "arm": "verified",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "local",
+ "panel": "probe",
+ "checkpoint_sha256": "67eb7fcc6fcbf4d39246c744ee80755c66be91fdf3e2163a94d492fd98e45e14",
+ "design_sha256": "57cf807f55996ba2b3c8c2cae115d54439d8e71e6ef8e7a8215377d73eec9615"
+}

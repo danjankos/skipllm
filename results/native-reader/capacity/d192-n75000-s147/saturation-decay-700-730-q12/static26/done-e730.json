@@ -1,0 +1,72 @@
+{
+  "config": {
+    "arm": "static26",
+    "seed": 147,
+    "entities": 75000,
+    "batch": 125,
+    "lr": 0.001,
+    "width": 192,
+    "attributes": 32,
+    "value_alphabet": 1024,
+    "nominal_bits": 24000000,
+    "packing": "queries",
+    "parent": null,
+    "heads": 12,
+    "kv_heads": 3,
+    "wsd_decay": [
+      700,
+      730
+    ]
+  },
+  "depth": 26,
+  "params": 11818944,
+  "skip": [
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29
+  ],
+  "init": "continued from results/native-reader/capacity/d192-n75000-s147/saturation-stable-q12/static26/resume-e0700.pt with its optimizer state",
+  "payload_per_entity": 320,
+  "report_fraction_of_sequences": 0.2,
+  "target_exposures": 730,
+  "world": 1,
+  "host": "dd",
+  "device": "NVIDIA GeForce RTX 4090",
+  "cuda_graphs": true,
+  "updates_per_batch": 1,
+  "weight_decay": 0.02,
+  "exposure": 730,
+  "updates": 547500,
+  "input_tokens": 2628000000,
+  "fact_targets": 1752000000,
+  "wall": 8483.43257699348,
+  "dev": {
+    "single": {
+      "correct": 6591,
+      "value_only_correct": 6591,
+      "count": 8192,
+      "nll": 0.9634888619184494,
+      "value_nll_bits": 1.388792431936024,
+      "recovered_bits": 20666898.163353544,
+      "recovered_bits_per_parameter": 1.7486247640528243
+    }
+  },
+  "test": {
+    "single": {
+      "correct": 6612,
+      "value_only_correct": 6612,
+      "count": 8192,
+      "nll": 0.9587810151278973,
+      "value_nll_bits": 1.3820236193802333,
+      "recovered_bits": 20683143.31348744,
+      "recovered_bits_per_parameter": 1.7499992650347984
+    }
+  }
+}

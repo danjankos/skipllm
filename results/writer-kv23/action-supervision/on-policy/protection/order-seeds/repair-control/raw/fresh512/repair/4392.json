@@ -1,0 +1,22 @@
+{
+ "id": 4392,
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 379,
+ "eos": true,
+ "text": "To calculate the total number of street lights, we need to break down the problem into two steps:\n1.  Calculate the number of street lights on a single road.\n2.  Calculate the total number of street lights on all roads in all neighborhoods.\n\n### Step 1: Calculate street lights on a single road\n\nThe problem states that each road has 250 street lights on each **opposite side**.\n*   A road connecting two neighborhoods has two sides (one for each neighborhood).\n*   Therefore, the number of street lights on one road is:\n    $$250 \\times 2 = 500 \\text{ lights}$$\n\n### Step 2: Calculate total street lights for all roads\n\nThe problem states there are **ten neighborhoods**.\n*   Each neighborhood has **four roads** passing through it.\n*   Since the roads pass through the neighborhoods, there are $10 \\times 4 = 40$ roads in total.\n*   We calculated in Step 1 that there are 500 street lights on each of these 40 roads.\n\nNow, we multiply the number of roads by the number of lights per road:\n$$40 \\text{ roads} \\times 500 \\text{ lights/road} = 20,000 \\text{ lights}$$\n\n### Final Calculation Summary\n1.  Lights per road: $250 \\times 2 = 500$\n2.  Total roads: $10 \\text{ neighborhoods} \\times 4 \\text{ roads/neighborhood} = 40$\n3.  Total lights: $40 \\times 500 = 20,000$\n\n#### 20000",
+ "generated_ids_sha256": "990840590514382ca0c183ee23d909549ea7ac8c8cfe2fe85f663a732fd34dc7",
+ "arm": "repair",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "fresh512",
+ "checkpoint_sha256": "f5cb3cb16e0f892a7321b6e4785083eda7107d7c7cbc59d782e5666e706a8488",
+ "design_sha256": "f44ca3de7345b5c01ae257f4e1c8c4c44e4a677cad3632f3efa0fc665fb864c7"
+}

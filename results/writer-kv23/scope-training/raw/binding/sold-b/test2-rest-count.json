@@ -1,0 +1,22 @@
+{
+ "id": "test2-rest-count",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 591,
+ "eos": true,
+ "text": "To find the number of stools that went to the resale buyer, we need to determine the total number of stools ordered, subtract the number of stools kept by the highlighted warehouse, and then divide by the number of warehouses that supplied the buyer.\n\n**Step 1: Calculate the total number of stools ordered.**\nThe problem states that each of the 5 warehouses was assigned 7 pallets of 5 stools each.\n*   Stools per warehouse = $7 \\text{ pallets} \\times 5 \\text{ stools/pallet} = 35 \\text{ stools}$.\n*   Total warehouses = 5.\n*   Total stools ordered = $5 \\text{ warehouses} \\times 35 \\text{ stools/warehouse} = 175 \\text{ stools}$.\n\n**Step 2: Calculate the number of stools kept by the highlighted warehouse.**\nThe problem states that the highlighted warehouse kept its stock.\n*   Stools kept = 35 stools (as calculated in Step 1).\n\n**Step 3: Calculate the number of stools supplied by the other warehouses.**\nThe problem states that all other warehouses supplied the buyer.\n*   Number of other warehouses = Total warehouses - Highlighted warehouse = $5 - 1 = 4$.\n*   Stools supplied = $4 \\text{ warehouses} \\times 35 \\text{ stools/warehouse} = 140 \\text{ stools}$.\n\n**Step 4: Verify the resale price (optional but good for context).**\nThe problem states the resale price was $7 per item.\n*   Total resale value = $140 \\text{ stools} \\times \\$7/\\text{stool} = \\$980$.\n*   Total cost = $175 \\text{ stools} \\times \\$8/\\text{stool} = \\$1400$.\n*   Profit = $\\$980 - \\$1400 = -\\$420$.\n*   *Note: While the profit is negative, the question asks for the quantity of stools, not the profit. The calculation of quantity relies only on the physical counts provided.*\n\n**Final Calculation:**\nThe number of stools that went to the resale buyer is the total ordered minus the ones kept.\n$$ \\text{Resale Stools} = \\text{Total Stools} - \\text{Kept Stools} $$\n$$ \\text{Resale Stools} = 175 - 35 = 140 $$\n\nAlternatively, using the number of supplying warehouses:\n$$ \\text{Resale Stools} = 4 \\text{ warehouses} \\times 35 \\text{ stools/warehouse} = 140 $$\n\n#### 140",
+ "generated_ids_sha256": "ea9e5c8bc2b5fec839e03b4fba3c50969db19c04e969ecce971b44d5b78e36b4",
+ "arm": "sold-b",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "binding",
+ "checkpoint_sha256": "1e7af6baf604d92753e50be8177d4bafc2a5f26634e55816044ab9bb9ff7649e",
+ "design_sha256": "d59d9dbf20a9edee44d14cd0d069e9c69c1cd7d5a13f2370cc98cbd9c1e57fc6"
+}

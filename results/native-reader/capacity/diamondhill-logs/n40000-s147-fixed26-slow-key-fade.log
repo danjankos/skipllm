@@ -1,0 +1,21 @@
+step 0 single 5972 context 6215/8192 | exact 0 recalled 0/1536 copied 0/512 | held-out exact 0 recalled 0/1536 copied 0/512
+/home/pc/anaconda3/envs/gemma4-cpu/lib/python3.12/site-packages/torch/autograd/graph.py:882: UserWarning: The AccumulateGrad node's stream does not match the stream of the node that produced the incoming gradient. This may incur unnecessary synchronization and break CUDA graph capture if the AccumulateGrad node's stream is the default stream. This mismatch is caused by an AccumulateGrad node created prior to the current iteration being kept alive. This can happen if the autograd graph is still being kept alive by tensors such as the loss, or if you are using DDP, which will stash a reference to the node. To resolve the mismatch, delete all references to the autograd graph or ensure that DDP initialization is performed under the same stream as subsequent forwards. If the mismatch is intentional, you can use torch.autograd.graph.set_warn_on_accumulate_grad_stream_mismatch(False) to suppress this warning. (Triggered internally at /home/pc/pytorch/torch/csrc/autograd/input_buffer.cpp:240.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+step 512 loss copy 1.371 closed 10.740 replay 1.663 single 4522 context 4726/8192 | exact 0 recalled 0/1536 copied 2/512 | held-out exact 0 recalled 0/1536 copied 6/512
+step 1024 loss copy 2.995 closed 7.030 replay 2.114 single 3930 context 4147/8192 | exact 0 recalled 0/1536 copied 380/512 | held-out exact 0 recalled 0/1536 copied 389/512
+step 1536 loss copy 0.148 closed 6.961 replay 2.367 single 3926 context 4042/8192 | exact 0 recalled 1/1536 copied 390/512 | held-out exact 0 recalled 2/1536 copied 396/512
+step 2048 loss copy 0.016 closed 6.950 replay 2.277 single 4180 context 4274/8192 | exact 0 recalled 2/1536 copied 390/512 | held-out exact 0 recalled 3/1536 copied 397/512
+step 2560 loss copy 0.008 closed 6.946 replay 2.209 single 4362 context 4344/8192 | exact 0 recalled 2/1536 copied 390/512 | held-out exact 0 recalled 1/1536 copied 397/512
+step 3072 loss copy 0.007 closed 6.943 replay 2.109 single 4397 context 4547/8192 | exact 0 recalled 0/1536 copied 390/512 | held-out exact 0 recalled 0/1536 copied 397/512
+step 3584 loss copy 0.006 closed 6.941 replay 2.063 single 4472 context 4547/8192 | exact 0 recalled 2/1536 copied 390/512 | held-out exact 0 recalled 1/1536 copied 397/512
+step 4096 loss copy 0.006 closed 6.938 replay 2.047 single 4579 context 4626/8192 | exact 0 recalled 2/1536 copied 389/512 | held-out exact 0 recalled 3/1536 copied 396/512
+step 4608 loss copy 0.005 closed 6.936 replay 2.017 single 4599 context 4740/8192 | exact 0 recalled 0/1536 copied 389/512 | held-out exact 0 recalled 2/1536 copied 397/512
+step 5120 loss copy 0.005 closed 6.934 replay 1.995 single 4688 context 4782/8192 | exact 0 recalled 0/1536 copied 389/512 | held-out exact 0 recalled 1/1536 copied 397/512
+step 5632 loss copy 0.004 closed 6.932 replay 1.976 single 4743 context 4844/8192 | exact 0 recalled 2/1536 copied 390/512 | held-out exact 0 recalled 0/1536 copied 397/512
+step 6144 loss copy 0.005 closed 6.930 replay 1.948 single 4819 context 4848/8192 | exact 0 recalled 0/1536 copied 390/512 | held-out exact 0 recalled 1/1536 copied 397/512
+step 6656 loss copy 0.005 closed 6.928 replay 1.929 single 4823 context 4910/8192 | exact 0 recalled 1/1536 copied 389/512 | held-out exact 0 recalled 2/1536 copied 397/512
+step 7168 loss copy 0.005 closed 6.926 replay 1.893 single 4858 context 5003/8192 | exact 0 recalled 2/1536 copied 390/512 | held-out exact 0 recalled 1/1536 copied 397/512
+step 7680 loss copy 0.005 closed 6.923 replay 1.870 single 4947 context 4982/8192 | exact 0 recalled 0/1536 copied 390/512 | held-out exact 0 recalled 2/1536 copied 397/512
+step 8192 loss copy 0.006 closed 6.919 replay 1.847 single 4942 context 5128/8192 | exact 0 recalled 4/1536 copied 390/512 | held-out exact 0 recalled 1/1536 copied 397/512
+
+Stopped before the key fade after the copy-mix fixed26 checkpoint passed RTX 4090 validation.

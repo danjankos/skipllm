@@ -1,0 +1,106 @@
+{
+  "format": "worked solution, last number after final #### or in response, EOS required",
+  "instruction": "Show your calculation briefly. End with #### followed by the final number.",
+  "max_new_tokens": 1024,
+  "questions": 6,
+  "prefill": "native",
+  "correct": {
+    "fixed": 1
+  },
+  "records": [
+    {
+      "id": "1233",
+      "gold": "81",
+      "modes": {
+        "fixed": {
+          "text": "Walter ate 2/5 of the apples, so he ate 2/5*60 = 24 apples.\nThe remaining number of apples is 60-24 = 36.\nWalter gave his sister 25% of the remaining number, so he gave his sister 0.25*36 = 9 apples.\nThe remaining number of apples is 36-9 = 27.\nWalter sold the remaining apples to his uncle at $3 each, so he received 27*3 = $81.\n#### 81",
+          "steps": 126,
+          "short_steps": 126,
+          "eos": true,
+          "parsed": "81",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "133",
+      "gold": "13",
+      "modes": {
+        "fixed": {
+          "text": "Here is the step-by-step calculation:\n\n1. **Calculate the total mileage on Tuesday:**\n   Walt walked 6 times as many miles as he walked on Monday.\n   Tuesday's mileage = $4 \\times 6 = 24$ miles.\n\n2. **Calculate the total mileage on Wednesday:**\n   Total mileage on Wednesday = Total mileage (Monday) + Total mileage (Tuesday) + Total mileage (Wednesday)\n   Total mileage (Wednesday) = $41$ miles + $24$ miles = $55$ miles.\n\n####55",
+          "steps": 123,
+          "short_steps": 123,
+          "eos": true,
+          "parsed": "55",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "1073",
+      "gold": "21",
+      "modes": {
+        "fixed": {
+          "text": "Here is the step-by-step calculation:\n\n1. **Calculate the total number of bananas eaten by the first monkey:**\n   The first monkey eats 10 bananas each day.\n   Total bananas eaten by the first monkey per day is $10 \\text{ bananas/day} + 4 \\text{ bananas/day} = 11 \\text{ bananas/day}$.\n\n2. **Calculate the total number of bananas eaten by the second monkey:**\n   The second monkey eats 4 more bananas than the first monkey.\n   Total bananas eaten by the second monkey per day is $11 \\text{ bananas/day} + 4 \\text{ bananas/day} = 15 \\text{ bananas/day}$.\n\n3. **Calculate the total number of bananas eaten by the third monkey per day:**\n   The third monkey eats the rest of the bananas for the day.\n   Total bananas eaten by the third monkey per day is $15 \\text{ bananas/day} + 10 \\text{ bananas/day} = 25 \\text{ bananas/day}$.\n\n####25",
+          "steps": 238,
+          "short_steps": 238,
+          "eos": true,
+          "parsed": "25",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "448",
+      "gold": "539",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Calculate the total number of sneakers sold:**\n   The salesman sold 17 sneakers for $20 on Monday.\n   The remaining number of sneakers sold to the department store is $48 - 17 = 31$ sneakers.\n\n2. **Calculate the total revenue from the sales:**\n   The sales revenue from the sneakers on Monday is $17 \\times \\$20 = \\$340$.\n   The revenue from the department store sales is $31 \\times \\$25 = \\$775$.\n\n3. **Calculate the total revenue from the sales:**\n   Total revenue = Total sales revenue + Total revenue from the department store sales\n   Total revenue = $\\$340 + \\$775 = \\$1115$.\n\n4. **Calculate the profit:**\n   Profit = Total revenue - Total sales price\n   Profit = $\\$1115 - \\$576 = \\$588$.\n\n####588",
+          "steps": 214,
+          "short_steps": 214,
+          "eos": true,
+          "parsed": "588",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "293",
+      "gold": "83",
+      "modes": {
+        "fixed": {
+          "text": "Here is the step-by-step calculation:\n\n1.  **Calculate the total points after the extra points distributed:**\n    *   Mike's points after the extra points: $21 + 1 = 22$\n    *   Jim's points after the extra points: $21 - 3 = 18$\n    *   Tony's points after the extra points: $21 \\times 2 = 42$\n    *   Total points after the extra points: $22 + 21 + 42 = 99$\n\n2.  **Calculate the total points after the extra points distributed:**\n    *   Total points after the extra points: $99$\n\n####99",
+          "steps": 160,
+          "short_steps": 160,
+          "eos": true,
+          "parsed": "99",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "1100",
+      "gold": "5",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Calculate the total lunch time:**\n   Bobby takes 30 minutes lunch per day.\n   Total lunch time = $30 \\text{ minutes} \\times 5 \\text{ days} = 150 \\text{ minutes}$\n\n2. **Calculate the total break time:**\n   Total break time = $2 \\text{ minutes/day} \\times 5 \\text{ days} = 10 \\text{ minutes}$\n\n3. **Calculate the total time added to the office:**\n   Total time = $150 \\text{ minutes} + 10 \\text{ minutes} = 160 \\text{ minutes}$\n\n4. **Convert total minutes to hours:**\n   There are 60 minutes in an hour.\n   Total hours = $160 \\text{ minutes} / 60 \\text{ minutes/hour} = 2 \\text{ hours}$\n\n####2",
+          "steps": 208,
+          "short_steps": 208,
+          "eos": true,
+          "parsed": "2",
+          "correct": false
+        }
+      }
+    }
+  ],
+  "execution": {
+    "device": "cuda:0",
+    "workers": 1,
+    "torch": "2.12.0a0+git78258b9",
+    "gpu": "AMD Instinct MI250X / MI250",
+    "hip": "7.14.60850"
+  },
+  "strict_final_correct": {
+    "fixed": 1
+  }
+}

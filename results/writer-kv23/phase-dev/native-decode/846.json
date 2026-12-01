@@ -1,0 +1,30 @@
+{
+ "id": 846,
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 387,
+ "eos": true,
+ "text": "To determine how many groups can perform, we need to calculate the total available time for the show and subtract the time required for every other event (setup, intermission, and exit).\n\n**1. Calculate the total duration of the show:**\nThe concert lasts for 2 hours.\n$$2 \\text{ hours} \\times 60 \\text{ minutes/hour} = 120 \\text{ minutes}$$\n\n**2. Calculate the time required for one full cycle (Setup + Performance + Exit):**\n*   Time to get on stage: 2 minutes\n*   Time to perform: 6 minutes\n*   Time to exit: 2 minutes\n$$2 + 6 + 2 = 10 \\text{ minutes per group}$$\n\n**3. Calculate the time required for the intermission:**\n*   Intermission: 10 minutes\n\n**4. Calculate the total time consumed by non-performing events:**\n$$10 \\text{ minutes (per group)} + 10 \\text{ minutes (intermission)} = 20 \\text{ minutes per group}$$\n\n**5. Calculate the remaining time available for groups:**\nSubtract the time for non-performing events from the total show time.\n$$120 \\text{ minutes (total)} - 20 \\text{ minutes (per group)} = 100 \\text{ minutes}$$\n\n**6. Calculate the maximum number of groups:**\nDivide the remaining time by the time required for one group.\n$$100 \\text{ minutes} / 10 \\text{ minutes per group} = 10 \\text{ groups}$$\n\nSince we cannot perform a fraction of a group, we round down to the nearest whole number.\n\n#### 10 groups can perform in the concert.",
+ "generated_ids_sha256": "3aedd81b2aa4f259144e59ccc70ea20beab51a6e79067f7129bcc3aa12feeb6d",
+ "mode": "phase",
+ "sources": [],
+ "prefill_sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "decode_sources": [],
+ "phase_checks": {
+  "cache_and_logits_exact": true,
+  "lengths": [
+   40,
+   1,
+   1
+  ],
+  "audit_prompt_next_token": 198
+ },
+ "arm": "native-decode",
+ "depth": 24,
+ "site": "diamond"
+}

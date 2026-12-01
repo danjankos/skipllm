@@ -1,0 +1,22 @@
+{
+ "id": 1310,
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 835,
+ "eos": true,
+ "text": "Let $t$ be the number of true/false questions.\nAccording to the problem, there are twice as many multiple choice problems as free response. Let $f$ be the number of free response questions.\nThen the number of multiple choice problems is $2f$.\n\nThe problem states that there are 7 more free response questions than true/false questions.\nSo, the number of free response questions is $t + 7$.\n\nWe are given the total number of problems is 45. We can set up the following equation:\n$$t + (2f) + (t + 7) = 45$$\n\nSimplify the equation:\n$$2t + 2f + 7 = 45$$\n$$2t + 2f = 38$$\nDivide the entire equation by 2:\n$$t + f = 19$$\n\nWe also know from the first part of the problem that there are twice as many multiple choice problems as free response problems ($2f$).\nSo, $2f = 45 - t - (t + 7) = 45 - 2t - 7 = 38 - 2t$.\nAlternatively, using the simplified equation $t + f = 19$, we can express $f$ in terms of $t$:\n$$f = 19 - t$$\n\nSubstitute this expression for $f$ back into the equation for the multiple choice problems ($2f$):\n$$2(19 - t) = 38 - 2t$$\n$$38 - 2t = 38 - 2t$$\nThis confirms the relationship but doesn't solve for $t$ yet. Let's go back to the specific condition: \"twice as many multiple choice problems as free response\".\nWe know $f = 19 - t$.\nSo the number of multiple choice problems is $2(19 - t) = 38 - 2t$.\n\nNow, let's look at the total count again with the specific definitions:\nTotal = (True/False) + (Free Response) + (Multiple Choice)\nTotal = $t + (t + 7) + (2(19 - t))$\nTotal = $2t + 7 + 38 - 2t$\nTotal = $45$\n\nThis equation ($45 = 45$) is an identity, meaning the number of true/false questions ($t$) can be any value that satisfies the constraints of being a positive integer. However, usually in these problems, \"twice as many multiple choice problems as free response\" implies a specific distribution where the counts are integers.\n\nLet's re-read carefully: \"There are twice as many multiple choice problems as free response\".\nLet $M$ be multiple choice, $F$ be free response, $T$ be true/false.\n$M = 2F$\n$F = T + 7$\n$T + F + M = 45$\n\nSubstitute $F$ and $M$ in terms of $T$:\n$T + (T + 7) + 2(T + 7) = 45$\n$T + T + 7 + 2T + 14 = 45$\n$4T + 21 = 45$\n$4T = 24$\n$T = 6$\n\nLet's verify the counts if $T = 6$:\nTrue/False ($T$) = 6\nFree Response ($F$) = $6 + 7 = 13$\nMultiple Choice ($M$) = $2 \\times 13 = 26$\nTotal = $6 + 13 + 26 = 45$.\nThis works perfectly.\n\nThe number of true/false questions is 6.\n\n6",
+ "generated_ids_sha256": "1c46033b593fb1d127b69bf216442227950e26252563604b35a7bf8c904fd98a",
+ "arm": "matched-a",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "local",
+ "panel": "repeat768",
+ "checkpoint_sha256": "77521f6206a1815173e4361c36d637a47c3403e852b1da723b0b4fa25f554a7f",
+ "design_sha256": "80b1cec37399a1fc019fd5d3526bd1982228d5a015a997fd190dc50e86d6d8b1"
+}

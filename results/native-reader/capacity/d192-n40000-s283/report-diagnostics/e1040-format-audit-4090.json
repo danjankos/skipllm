@@ -1,0 +1,73 @@
+{
+  "device": "NVIDIA GeForce RTX 4090",
+  "audits": [
+    {
+      "seed": 283,
+      "recipe": "split",
+      "arm": "static26",
+      "source": "results/native-reader/capacity/d192-n40000-s283/ffn1-split-fmt-multicopy/static26/e1040.safetensors",
+      "scores": {
+        "single_query": {
+          "correct": 5445,
+          "count": 8192
+        },
+        "queries_packed": {
+          "correct": 5832,
+          "count": 8192
+        },
+        "autoregressive": {
+          "correct": 5793,
+          "count": 8192
+        },
+        "statement": {
+          "correct": 5255,
+          "count": 8192
+        },
+        "copy_only_teacher": {
+          "correct": 2048,
+          "count": 2048
+        },
+        "copy_only_free": {
+          "correct": 2048,
+          "count": 2048,
+          "exact": 256,
+          "report_count": 256
+        }
+      }
+    },
+    {
+      "seed": 283,
+      "recipe": "split",
+      "arm": "full36",
+      "source": "results/native-reader/capacity/d192-n40000-s283/ffn1-split-fmt-multicopy/full36/e1040.safetensors",
+      "scores": {
+        "single_query": {
+          "correct": 7794,
+          "count": 8192
+        },
+        "queries_packed": {
+          "correct": 7911,
+          "count": 8192
+        },
+        "autoregressive": {
+          "correct": 7836,
+          "count": 8192
+        },
+        "statement": {
+          "correct": 10,
+          "count": 8192
+        },
+        "copy_only_teacher": {
+          "correct": 2048,
+          "count": 2048
+        },
+        "copy_only_free": {
+          "correct": 2048,
+          "count": 2048,
+          "exact": 256,
+          "report_count": 256
+        }
+      }
+    }
+  ]
+}

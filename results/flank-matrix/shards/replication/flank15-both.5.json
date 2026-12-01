@@ -1,0 +1,106 @@
+{
+  "format": "worked solution, last number after final #### or in response, EOS required",
+  "instruction": "Show your calculation briefly. End with #### followed by the final number.",
+  "max_new_tokens": 1024,
+  "questions": 6,
+  "prefill": "native",
+  "correct": {
+    "fixed": 4
+  },
+  "records": [
+    {
+      "id": "1229",
+      "gold": "36",
+      "modes": {
+        "fixed": {
+          "text": "In December, the price increased by 80/100 * $40 = $32.\nIn January, the price decreased by 50/100 * $32 = $16.\n#### 16",
+          "steps": 53,
+          "short_steps": 53,
+          "eos": true,
+          "parsed": "16",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "924",
+      "gold": "12",
+      "modes": {
+        "fixed": {
+          "text": "Here is the step-by-step calculation:\n\n1.  **Determine the total time spent per trip:**\n    The trip down and back takes 4 hours.\n\n2.  **Determine the total number of trips needed:**\n    The sloth needs to collect 24 berries in 8 hours.\n    Total time needed = 8 hours.\n    Total number of trips = Total time / Time per trip\n    Total number of trips = $8 \\text{ hours} / 4 \\text{ hours/trip} = 2 \\text{ trips}$.\n\n3.  **Determine the number of berries per trip:**\n    The sloth needs to collect 24 berries in 2 trips.\n    Berries per trip = Total berries / Number of trips\n    Berries per trip = $24 / 2 = 12$ berries.\n\n####12",
+          "steps": 186,
+          "short_steps": 186,
+          "eos": true,
+          "parsed": "12",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "30",
+      "gold": "109",
+      "modes": {
+        "fixed": {
+          "text": "Let $A$ be Allen's age and $D$ be Darrell's age. We know that $A+D=162$ and $A:D=7:11$.\n\nThe ratio of their ages is $7+11=18$ parts.\nSo, the fraction representing the ratio is $\\frac{7}{18}$ and the fraction representing the ratio is $\\frac{11}{18}$.\n\nLet $x$ be the age of Allen.\nDarrell's age is $x \\times \\frac{11}{18}$.\nAllen's age is $x \\times \\frac{7}{18}$.\n\nThe total age of Darrell and Allen is $x \\times \\frac{11}{18} + x \\times \\frac{7}{18} = 162$.\n$x \\times \\frac{18}{18} = 162$.\n$x = 162 \\times \\frac{11}{18}$.\n\n$x = 162 \\times \\frac{11}{18} = 9 \\times 11 = 99$.\nAllen's age is $x = 99$ years.\n\nAllen's age 10 years from now is $99+10 = 109$ years.\n#### 109",
+          "steps": 301,
+          "short_steps": 301,
+          "eos": true,
+          "parsed": "109",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "801",
+      "gold": "1240",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Calculate the number of students planted:**\n   The school has 40 classes * 25 students/class = 1000 students.\n\n2. **Calculate the number of trees planted by students:**\n   1000 students * 1 tree/student = 1000 trees.\n\n3. **Calculate the number of trees planted by teachers:**\n   Each teacher plants 2 trees.\n   40 classes * 3 teachers/class = 120 teachers.\n   120 teachers * 2 trees/teacher = 240 trees.\n\n4. **Calculate the total number of trees planted:**\n   1000 trees (from students) + 240 trees (from teachers) = 1240 trees.\n\n####1240",
+          "steps": 181,
+          "short_steps": 181,
+          "eos": true,
+          "parsed": "1240",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "297",
+      "gold": "55",
+      "modes": {
+        "fixed": {
+          "text": "Sam sold 20 crates + 15 crates + 12 crates + 18 crates = 65 crates.\nHe was off by 120 crates - 65 crates = 55 crates.\n#### 55",
+          "steps": 54,
+          "short_steps": 54,
+          "eos": true,
+          "parsed": "55",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "878",
+      "gold": "5",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Find the number of glasses Micah sold:**\n   The boys sold an equal number of glasses, so Micah sold 32 - 14 = 18 glasses.\n\n2. **Find the difference between Julie's sales and Micah's sales:**\n   Difference = Julie's sales - Micah's sales\n   Difference = 14 - 18\n   Difference = -4\n\n   ####-4",
+          "steps": 98,
+          "short_steps": 98,
+          "eos": true,
+          "parsed": "-4",
+          "correct": false
+        }
+      }
+    }
+  ],
+  "execution": {
+    "device": "cuda:0",
+    "workers": 1,
+    "torch": "2.12.0a0+git78258b9",
+    "gpu": "AMD Instinct MI250X / MI250",
+    "hip": "7.14.60850"
+  },
+  "strict_final_correct": {
+    "fixed": 4
+  }
+}

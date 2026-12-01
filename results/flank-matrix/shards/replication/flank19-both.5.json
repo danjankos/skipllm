@@ -1,0 +1,106 @@
+{
+  "format": "worked solution, last number after final #### or in response, EOS required",
+  "instruction": "Show your calculation briefly. End with #### followed by the final number.",
+  "max_new_tokens": 1024,
+  "questions": 6,
+  "prefill": "native",
+  "correct": {
+    "fixed": 2
+  },
+  "records": [
+    {
+      "id": "1229",
+      "gold": "36",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Price in December:**\n   The price increased by 80% from the initial price of $40.\n   Price in December = $40 * 1.80 = $72\n   (Alternatively, $40 * 1.80 = $72)\n\n2. ** Price in January:**\n   The price decreased by 50% from the price in December.\n   Price in January = $72 * 0.50 = $36\n\n####36",
+          "steps": 118,
+          "short_steps": 118,
+          "eos": true,
+          "parsed": "36",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "924",
+      "gold": "12",
+      "modes": {
+        "fixed": {
+          "text": "Here is the step-by-step calculation:\n\n1.  **Determine the total time spent picking berries:**\n    The sloth spends 4 hours on the trip down and up.\n    Total time spent picking berries = 8 hours - 4 hours = 4 hours.\n\n2.  **Determine the number of berries picked per trip:**\n    The sloth picks 24 berries in 8 hours.\n    Total number of berries picked per trip = 24 berries / 4 hours = 6 berries per trip.\n\n3.  **Determine the least number of berries he can pick up per trip:**\n    Since the sloth picks 6 berries per trip, the least number of berries he can pick up per trip is 6.\n\n####6",
+          "steps": 160,
+          "short_steps": 160,
+          "eos": true,
+          "parsed": "6",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "30",
+      "gold": "109",
+      "modes": {
+        "fixed": {
+          "text": "Let x be Allen's age now.\nDarrell's age now is 7x.\nThe total age of Darrell and Allen is x + 7x = 162.\nCombining like terms, we get 8x = 162.\nDividing both sides by 8, we get x = 21.\nAllen's age now is x = 21.\nAllen's age 10 years from now is 21 + 10 = 31.\n#### 31",
+          "steps": 117,
+          "short_steps": 117,
+          "eos": true,
+          "parsed": "31",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "801",
+      "gold": "1240",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Calculate the total number of students:**\n   40 classes * 25 students/class = 1000 students\n\n2. **Calculate the total number of trees planted by the students:**\n   1000 students * 1 = 1000 trees\n\n3. **Calculate the total number of trees planted by the teachers:**\n   40 classes * 3 teachers/class * 2 trees/teacher = 240 trees\n\n4. **Calculate the total number of trees planted:**\n   1000 trees + 240 trees = 1240 trees\n\n####1240",
+          "steps": 144,
+          "short_steps": 144,
+          "eos": true,
+          "parsed": "1240",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "297",
+      "gold": "55",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Calculate the total crates sold during the weekdays:**\n   Tuesday + Wednesday + Thursday = 15 + 12 + 18 = 41 crates\n2. **Calculate the total crates sold during the weekend:**\n   20 crates\n3. **Calculate the total crates sold during the week:**\n   Total crates sold = (Weekdays) + (Weekend)\n   Total crates sold = 41 + 20 = 61 crates\n4. **Calculate the difference between the target and the actual sales:**\n   Target = 120 crates\n   Actual sales = 61 crates\n   Difference = Target - Actual sales\n   Difference = 120 - 61 = 59 crates\n#### 59",
+          "steps": 169,
+          "short_steps": 169,
+          "eos": true,
+          "parsed": "59",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "878",
+      "gold": "5",
+      "modes": {
+        "fixed": {
+          "text": "Micah sold 14 glasses because Julie sold 14 glasses.\nMicah sold 2 glasses more than Julie because 14 - 14 = 2\nJulie sold 2 glasses more than Micah because 2 - 2 = 0\n#### 0",
+          "steps": 59,
+          "short_steps": 59,
+          "eos": true,
+          "parsed": "0",
+          "correct": false
+        }
+      }
+    }
+  ],
+  "execution": {
+    "device": "cuda:0",
+    "workers": 1,
+    "torch": "2.12.0a0+git78258b9",
+    "gpu": "AMD Instinct MI250X / MI250",
+    "hip": "7.14.60850"
+  },
+  "strict_final_correct": {
+    "fixed": 2
+  }
+}

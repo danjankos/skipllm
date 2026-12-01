@@ -1,0 +1,22 @@
+{
+ "id": "dev34-marked-gross-verified-amounts",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 1010,
+ "eos": true,
+ "text": "To find the total amount paid to purchase the whole original order, we need to determine the cost of the original 4 allocations and subtract the cost of the cancelled allocation.\n\n**Step 1: Calculate the cost of the original allocations.**\n*   **Number of stations:** 4\n*   **Crates per allocation:** 4\n*   **Radios per crate:** 2\n*   **Total radios per allocation:** $4 \\text{ crates} \\times 2 \\text{ radios/crate} = 8 \\text{ radios}$\n*   **Purchase price per item:** $14\n*   **Cost per allocation:** $8 \\text{ radios} \\times \\$14/\\text{radio} = \\$112$\n*   **Total cost for 4 allocations:** $4 \\text{ allocations} \\times \\$112/\\text{allocation} = \\$448$\n\n**Step 2: Calculate the cost of the cancelled allocation.**\n*   **Total radios in the cancelled allocation:** 8 (calculated in Step 1)\n*   **Resale price per item:** $1\n*   **Total resale revenue:** $8$ (given in the problem)\n*   **Cost per item:** $\\$1 / 8 = \\$0.125$\n*   **Total cost of cancelled allocation:** $8 \\text{ radios} \\times \\$0.125/\\text{radio} = \\$1.00$\n\n*Alternative check using the ledger data:*\nThe ledger states the resale brought in $8. Since the resale price is $1 per item, the number of items sold is $8 / 1 = 8$ items. The cost of these 8 items is $8 \\times 0.125 = 1$. This matches our calculation.\n\n**Step 3: Calculate the total amount paid for the original order.**\nThe problem states that the purchase price was $14 per item.\n*   **Total cost of original order:** $448$ (given in the problem)\n\nThe question asks \"How many dollars were paid to purchase the whole original order?\".\nBased on the ledger record provided in the problem statement (\"the entire inventory purchase cost $448\"), the total amount paid is $448.\n\n*Note: The problem asks for the cost of the \"whole original order\". The ledger explicitly states the purchase cost of the entire inventory was $448. While the resale of the cancelled item ($1) represents a loss, the total expenditure on the original order remains the sum of the costs of the 4 valid allocations.*\n\nCalculation verification:\nTotal Cost = (Cost of 4 allocations) - (Cost of cancelled allocation)\nTotal Cost = $448 - $1 = $447.\n\nHowever, the question asks \"How many dollars were **paid** to purchase the **whole original order**?\"\nThis phrasing usually refers to the initial expenditure. The ledger says \"the entire inventory purchase cost $448\". This $448 is the total money spent to acquire the goods before any resale occurred. The resale is a separate transaction (selling the cancelled item).\n\nLet's re-read carefully: \"The ledger records that the resale brought in $8 and that the entire inventory purchase cost $448.\"\nThe question asks for the amount paid to purchase the *whole original order*.\nThe purchase of the whole original order cost $448.\nThe resale of the cancelled item is a separate event. The $448 covers the 4 stations. The cancelled item was part of that purchase.\nIf the question meant \"What is the net profit/loss?\", it would be different. But it asks for the \"amount paid to purchase\".\nAmount paid = Total Purchase Cost = $448.\n\nLet's double check if \"purchase the whole original order\" implies the net cost after the cancellation?\nUsually, \"purchase cost\" refers to the initial outlay. The ledger explicitly states \"the entire inventory purchase cost $448\". This is the definition of the purchase price. The resale is a subsequent sale.\nTherefore, the amount paid to purchase the original order is $448.\n\nLet's consider if the question implies the cost of the *remaining* inventory? No, it says \"purchase the whole original order\".\nLet's consider if the $448 includes the cancelled item? Yes, \"entire inventory purchase cost\".\nSo, the company spent $448 to buy the radios. One of those radios (from the cancelled allocation) was sold back for $1.\nThe question asks for the dollars paid to purchase the whole original order.\nAnswer: $448.\n\n#### 448",
+ "generated_ids_sha256": "337262fd126f3e68a585ffddea12b52b3a4dedbd8e231a0011ad53cf60c5d180",
+ "arm": "net-b",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "rewritten",
+ "checkpoint_sha256": "db41645e2133b1ebe42a310aff72324832898790b9ed066b9a6c60a13c8cbe80",
+ "design_sha256": "0289b920f8c404347f12c15515fec52b3e573e3d2253592c94568b33018c09d8"
+}

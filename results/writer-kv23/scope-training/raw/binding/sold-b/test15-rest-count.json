@@ -1,0 +1,22 @@
+{
+ "id": "test15-rest-count",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 481,
+ "eos": true,
+ "text": "To find the number of folders that went to the resale buyer, we need to determine the total number of folders in the order, subtract the number of folders kept by the dealer, and then calculate the remaining amount.\n\n**Step 1: Calculate the total number of folders in the order.**\nThe problem states that each of the 5 offices was assigned 6 boxes, and each box contained 3 folders.\n$$ \\text{Total Folders} = \\text{Number of Offices} \\times \\text{Boxes per Office} \\times \\text{Folders per Box} $$\n$$ \\text{Total Folders} = 5 \\times 6 \\times 3 $$\n$$ \\text{Total Folders} = 90 $$\n\n**Step 2: Calculate the number of folders kept by the dealer.**\nThe dealer paid $8 for every folder in the entire order.\n$$ \\text{Total Cost} = \\text{Total Folders} \\times \\text{Price per Folder} $$\n$$ \\text{Total Cost} = 90 \\times 8 = 720 $$\n\nThe dealer kept the highlighted office's stock. We need to determine how many folders were in that specific office.\nThe problem states: \"One office was highlighted on the dispatch sheet.\"\nSince there were 5 offices in total, and only one was highlighted, the remaining offices (4) were not highlighted.\nThe dealer kept the stock of the highlighted office.\n$$ \\text{Folders Kept} = 1 \\times 6 \\times 3 = 18 $$\n\n**Step 3: Calculate the number of folders sold to the resale buyer.**\nThe dealer sold the remaining folders.\n$$ \\text{Sold Folders} = \\text{Total Folders} - \\text{Folders Kept} $$\n$$ \\text{Sold Folders} = 90 - 18 = 72 $$\n\nAlternatively, you can calculate the number of folders in the non-highlighted offices:\n$$ \\text{Non-Highlighted Offices} = 5 - 1 = 4 $$\n$$ \\text{Folders in Non-Highlighted Offices} = 4 \\times 6 \\times 3 = 72 $$\n\n#### 72",
+ "generated_ids_sha256": "9628ad921d2cd2b99780e730b52a33a5747601752eee21ff827af1250942e081",
+ "arm": "sold-b",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "local",
+ "panel": "binding",
+ "checkpoint_sha256": "1e7af6baf604d92753e50be8177d4bafc2a5f26634e55816044ab9bb9ff7649e",
+ "design_sha256": "d59d9dbf20a9edee44d14cd0d069e9c69c1cd7d5a13f2370cc98cbd9c1e57fc6"
+}

@@ -1,0 +1,50 @@
+[transformers] The fast path is not available because one of the required library is not installed. Falling back to torch implementation. To install follow https://github.com/fla-org/flash-linear-attention#installation and https://github.com/Dao-AILab/causal-conv1d
+Loading weights:   0%|          | 0/617 [00:00<?, ?it/s]Loading weights:   0%|          | 1/617 [00:00<01:02,  9.84it/s]Loading weights:   9%|▊         | 53/617 [00:00<00:01, 302.22it/s]Loading weights:  17%|█▋        | 104/617 [00:00<00:01, 395.57it/s]Loading weights:  25%|██▍       | 153/617 [00:00<00:01, 430.44it/s]Loading weights:  33%|███▎      | 206/617 [00:00<00:00, 465.43it/s]Loading weights:  42%|████▏     | 259/617 [00:00<00:00, 479.09it/s]Loading weights:  50%|█████     | 311/617 [00:00<00:00, 480.39it/s]Loading weights:  80%|████████  | 495/617 [00:00<00:00, 899.58it/s]Loading weights: 100%|██████████| 617/617 [00:00<00:00, 692.23it/s]
+repair {'step': 1, 'kl': 0.0, 'ce': None, 'grad': 1.660023485783313e-06}
+repair {'step': 2, 'kl': 0.0, 'ce': None, 'grad': 5.563195827562595e-06}
+repair {'step': 40, 'kl': 0.00010767701314762235, 'ce': None, 'grad': 0.041394270956516266}
+repair {'step': 80, 'kl': 0.0005727385287173092, 'ce': 0.899707019329071, 'grad': 8.972373962402344}
+repair {'step': 120, 'kl': 0.00461020739749074, 'ce': None, 'grad': 0.9845159649848938}
+repair {'step': 160, 'kl': 0.000828137737698853, 'ce': None, 'grad': 0.11276688426733017}
+repair {'step': 200, 'kl': 0.000255521823419258, 'ce': None, 'grad': 0.053631629794836044}
+repair {'step': 240, 'kl': 0.0004847235104534775, 'ce': None, 'grad': 0.03731927648186684}
+repair {'step': 280, 'kl': 0.00013560254592448473, 'ce': None, 'grad': 0.05897892639040947}
+repair {'step': 320, 'kl': 8.224738121498376e-05, 'ce': None, 'grad': 0.018040860071778297}
+repair {'step': 360, 'kl': 0.0004444420337677002, 'ce': None, 'grad': 0.045134011656045914}
+repair {'step': 400, 'kl': 0.0003622730728238821, 'ce': None, 'grad': 0.08507666736841202}
+repair {'step': 440, 'kl': 0.03878812864422798, 'ce': 0.16207779943943024, 'grad': 0.5759821534156799}
+repair {'step': 480, 'kl': 0.0011101276613771915, 'ce': None, 'grad': 0.11194955557584763}
+repair {'step': 520, 'kl': 0.0007459956686943769, 'ce': None, 'grad': 0.16892582178115845}
+repair {'step': 560, 'kl': 0.00014848829596303403, 'ce': None, 'grad': 0.04962906613945961}
+repair {'step': 600, 'kl': 0.00021774924243800342, 'ce': None, 'grad': 0.03789359703660011}
+repair {'step': 640, 'kl': 0.00042287539690732956, 'ce': None, 'grad': 0.04290947690606117}
+Traceback (most recent call last):
+  File "/data/zhuoxu/hipfire/skipllm/writer_protection_repair_control.py", line 217, in <module>
+    if arg.target not in ORDERS:
+  File "/data/zhuoxu/hipfire/skipllm/writer_protection.py", line 189, in train
+    train_sequence(
+  File "/data/zhuoxu/hipfire/skipllm/writer_fork_train.py", line 155, in train_sequence
+    save_file(
+  File "/data/zhuoxu/miniconda3/envs/aris-vllm/lib/python3.11/site-packages/safetensors/torch.py", line 323, in save_file
+    serialize_file(
+safetensors._safetensors_rust.SafetensorError: Error while serializing: I/O error: No such file or directory (os error 2) at path "/data/zhuoxu/hipfire/skipllm/results/writer-kv23/action-supervision/on-policy/protection/order-seeds/repair-control/b/.tmpa40Vrr"
+[transformers] The fast path is not available because one of the required library is not installed. Falling back to torch implementation. To install follow https://github.com/fla-org/flash-linear-attention#installation and https://github.com/Dao-AILab/causal-conv1d
+Loading weights:   0%|          | 0/617 [00:00<?, ?it/s]Loading weights:   0%|          | 1/617 [00:00<01:11,  8.57it/s]Loading weights:  10%|█         | 62/617 [00:00<00:01, 338.91it/s]Loading weights:  19%|█▉        | 117/617 [00:00<00:01, 430.64it/s]Loading weights:  27%|██▋       | 168/617 [00:00<00:00, 461.07it/s]Loading weights:  36%|███▌      | 223/617 [00:00<00:00, 490.15it/s]Loading weights:  44%|████▍     | 273/617 [00:00<00:00, 485.24it/s]Loading weights:  52%|█████▏    | 322/617 [00:00<00:00, 480.71it/s]Loading weights:  80%|████████  | 494/617 [00:00<00:00, 865.45it/s]Loading weights: 100%|██████████| 617/617 [00:00<00:00, 680.57it/s]
+repair {'step': 1, 'kl': 0.0, 'ce': None, 'grad': 1.660023485783313e-06}
+repair {'step': 2, 'kl': 0.0, 'ce': None, 'grad': 5.563195827562595e-06}
+repair {'step': 40, 'kl': 0.00018322074902243912, 'ce': None, 'grad': 0.05328773707151413}
+repair {'step': 80, 'kl': 0.0007605914724990726, 'ce': 0.8983550667762756, 'grad': 8.932734489440918}
+repair {'step': 120, 'kl': 0.0068189725279808044, 'ce': None, 'grad': 1.4108550548553467}
+repair {'step': 160, 'kl': 0.0009098758455365896, 'ce': None, 'grad': 0.12102171033620834}
+repair {'step': 200, 'kl': 0.000257864739978686, 'ce': None, 'grad': 0.053762711584568024}
+repair {'step': 240, 'kl': 0.0004324410401750356, 'ce': None, 'grad': 0.03670879080891609}
+repair {'step': 280, 'kl': 0.00012862469884566963, 'ce': None, 'grad': 0.05765918269753456}
+repair {'step': 320, 'kl': 6.762353586964309e-05, 'ce': None, 'grad': 0.03068264201283455}
+repair {'step': 360, 'kl': 0.0006059865700080991, 'ce': None, 'grad': 0.09983914345502853}
+repair {'step': 400, 'kl': 0.00027064967434853315, 'ce': None, 'grad': 0.06723105162382126}
+repair {'step': 440, 'kl': 0.038920819759368896, 'ce': 0.16213831305503845, 'grad': 0.5870696902275085}
+repair {'step': 480, 'kl': 0.0009085434721782804, 'ce': None, 'grad': 0.10000058263540268}
+repair {'step': 520, 'kl': 0.0007018058677203953, 'ce': None, 'grad': 0.16684725880622864}
+repair {'step': 560, 'kl': 0.000141031458042562, 'ce': None, 'grad': 0.05167219787836075}
+repair {'step': 600, 'kl': 0.0001246834290213883, 'ce': None, 'grad': 0.014386623166501522}
+repair {'step': 640, 'kl': 0.0003768986207433045, 'ce': None, 'grad': 0.03474414348602295}

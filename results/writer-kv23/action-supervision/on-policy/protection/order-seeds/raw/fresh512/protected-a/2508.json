@@ -1,0 +1,22 @@
+{
+ "id": 2508,
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 518,
+ "eos": true,
+ "text": "To find the total number of employees laid off across all three rounds, we need to calculate the number of people removed in each round sequentially, as the number of remaining employees decreases after each round.\n\n**Round 1:**\n*   **Initial employees:** 1000\n*   **Percentage laid off:** 10%\n*   **Calculation:** $1000 \\times 0.10 = 100$\n*   **Employees remaining:** $1000 - 100 = 900$\n\n**Round 2:**\n*   **Initial employees for this round:** 900 (the remaining employees from Round 1)\n*   **Percentage laid off:** 10%\n*   **Calculation:** $900 \\times 0.10 = 90$\n*   **Employees remaining:** $900 - 90 = 810$\n\n**Round 3:**\n*   **Initial employees for this round:** 810 (the remaining employees from Round 2)\n*   **Percentage laid off:** 10%\n*   **Calculation:** $810 \\times 0.10 = 81$\n*   **Employees remaining:** $810 - 81 = 729$\n\n**Total Calculation:**\nTo find the total number of employees laid off, we sum the number of people removed in each round:\n$$ \\text{Total Laid Off} = 100 + 90 + 81 = 271 $$\n\nAlternatively, this can be viewed as calculating the total percentage removed:\n$$ 1000 \\times 0.10 \\times (1 + 0.10 + 0.10^2) = 1000 \\times 0.10 \\times 1.21 = 1210 \\text{ (Total removed from original)} $$\nWait, the question asks for the sum of people laid off in each specific round, not the total reduction from the start.\nLet's re-verify the sum:\nRound 1: 100\nRound 2: 90\nRound 3: 81\nSum: $100 + 90 + 81 = 271$.\n\nThe calculation is correct.\n\n271",
+ "generated_ids_sha256": "7ef900e95ed8668b2469720400d8587e02b35af70df290c3e36c025721444320",
+ "arm": "protected-a",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "local",
+ "panel": "fresh512",
+ "checkpoint_sha256": "a646153b261a0edb6aebd68ead3e6aec9f0ec0c6dff79eac8a7bb6d547d7983d",
+ "design_sha256": "80b1cec37399a1fc019fd5d3526bd1982228d5a015a997fd190dc50e86d6d8b1"
+}

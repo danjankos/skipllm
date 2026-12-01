@@ -1,0 +1,20 @@
+{
+ "id": 5581,
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 1001,
+ "eos": true,
+ "text": "To find the number of students who do not wear any vision assistance, we will follow these steps:\n\n1.  **Calculate the number of students wearing glasses.**\n2.  **Calculate the number of students wearing contact lenses.**\n3.  **Identify the overlap (students wearing both).**\n4.  **Calculate the total number of students wearing at least one type of vision assistance.**\n5.  **Subtract this total from the total number of students to find those who wear none.**\n\n**Step 1: Calculate the number of students wearing glasses.**\nTotal students = 40\nPercentage wearing glasses = 25%\nNumber of students with glasses = $40 \\times 0.25 = 10$\n\n**Step 2: Calculate the number of students wearing contact lenses.**\nTotal students = 40\nPercentage wearing contact lenses = 40%\nNumber of students with contact lenses = $40 \\times 0.40 = 16$\n\n**Step 3: Identify the overlap (students wearing both).**\nThe problem states that 25% wear glasses and 40% wear contact lenses. It does not state that these groups are mutually exclusive (i.e., it doesn't say \"only 25% wear glasses and 40% wear contact lenses\"). In standard word problems of this type, unless specified as \"only,\" we assume the percentages represent the total population for each category, meaning some students wear both.\nNumber of students with both = $40 \\times 0.25 + 40 \\times 0.40 - 40$ (using the Principle of Inclusion-Exclusion)\nAlternatively, simply calculating the sum of the two groups and subtracting the intersection:\nSum of individual groups = $10 + 16 = 26$.\nIntersection = $40 \\times 0.25 + 40 \\times 0.40 - 26 = 26 - 26 = 0$.\n*Correction on logic*: The intersection is not necessarily 0. The sum of the counts (10 + 16) represents the total number of \"glasses wearers\" and \"contact lens wearers\". The number of students wearing *at least one* is the sum of the two groups minus the number of students wearing *both*.\nLet $G$ be the set of glasses wearers ($|G|=10$) and $C$ be the set of contact lens wearers ($|C|=16$).\nWe need $|G \\cup C| = |G| + |C| - |G \\cap C|$.\nWe know $|G| + |C| = 26$.\nWe know $|G| + |C| = 40 \\times 0.25 + 40 \\times 0.40 = 10 + 16 = 26$.\nWait, the sum of the percentages is $25\\% + 40\\% = 65\\%$.\nThe number of students wearing *at least one* is $40 \\times 0.65 = 26$.\nThis implies that the number of students wearing *both* is $0$.\nLet's re-read carefully: \"25% of them wear glasses and 40% of them wear contact lenses.\"\nIf 25% wear glasses, that is 10 students.\nIf 40% wear contact lenses, that is 16 students.\nTotal students = 40.\nSum of students = 26.\nSince the sum of the individual groups (26) is equal to the total number of students (40), it means there are no students left over. Therefore, every student who wears glasses also wears contact lenses, and vice versa.\nNumber of students wearing both = $10 + 16 - 26 = 0$.\n\n**Step 4: Calculate the total number of students wearing at least one type of vision assistance.**\nTotal wearing glasses = 10\nTotal wearing contact lenses = 16\nTotal wearing at least one = $10 + 16 = 26$\n(Alternatively: $40 \\times 0.25 + 40 \\times 0.40 = 10 + 16 = 26$)\n\n**Step 5: Calculate the number of students who do not wear any vision assistance.**\nTotal students = 40\nStudents wearing at least one = 26\nStudents wearing none = $40 - 26 = 14$\n\n#### 14",
+ "generated_ids_sha256": "1336992eca7d60433214e4ae704f8c5292ab2a05b04b4468a0b0324f478939ee",
+ "arm": "near-matched",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "checkpoint_sha256": "7e6d6bc2cdd66a62f2525f15cf5fb0fba8b229fe277ddca0fbf10785b8d9f325"
+}

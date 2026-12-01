@@ -1,0 +1,22 @@
+{
+ "id": "test24-rest-count",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 380,
+ "eos": true,
+ "text": "To find the number of radios that went to the resale buyer, we need to determine the total number of radios ordered, subtract the number of radios sent to the highlighted branch, and then divide by the number of branches that received the shipment.\n\n**Step 1: Calculate the total number of radios ordered.**\nEach branch received 7 parcels, and each parcel contained 4 radios.\n$$ \\text{Total Radios} = 7 \\text{ branches} \\times 7 \\text{ parcels/branch} \\times 4 \\text{ radios/parcel} $$\n$$ \\text{Total Radios} = 49 \\times 4 = 196 \\text{ radios} $$\n\n**Step 2: Calculate the number of radios sent to the highlighted branch.**\nThe problem states that every shipment except the one for the highlighted branch went to the second buyer. This implies the highlighted branch received the remaining shipment.\n$$ \\text{Radios to Highlighted Branch} = 7 \\text{ parcels} \\times 4 \\text{ radios/parcel} = 28 \\text{ radios} $$\n\n**Step 3: Calculate the number of radios sent to the resale buyer.**\nThe total number of radios is the sum of those sent to the highlighted branch and those sent to the resale buyer.\n$$ \\text{Radios to Resale Buyer} = \\text{Total Radios} - \\text{Radios to Highlighted Branch} $$\n$$ \\text{Radios to Resale Buyer} = 196 - 28 = 168 $$\n\nAlternatively, since the highlighted branch received 28 radios and the total is 196, the remaining amount is $196 - 28 = 168$.\n\n#### 168",
+ "generated_ids_sha256": "f652a83b15c4ee288a803fe5cdb0db3bb9685fe9e48401bcab251857c9011afb",
+ "arm": "sold-a",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "binding",
+ "checkpoint_sha256": "aec8a7d7d4dd991bad2ad43614ab5c41362252aba5a8b091c9d7b24cd2e07813",
+ "design_sha256": "d59d9dbf20a9edee44d14cd0d069e9c69c1cd7d5a13f2370cc98cbd9c1e57fc6"
+}

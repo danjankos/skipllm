@@ -1,0 +1,22 @@
+{
+ "id": "dev16-other-gross-verified-amounts",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 1031,
+ "eos": true,
+ "text": "To find the total amount paid to purchase the whole original order, we need to determine the total number of items purchased and multiply that by the price per item.\n\n**Step 1: Calculate the total number of items in one allocation.**\nEach allocation consists of 3 cases, and each case holds 6 medals.\n$$ \\text{Items per allocation} = 3 \\times 6 = 18 \\text{ medals} $$\n\n**Step 2: Calculate the total number of items in the original order.**\nRosa ordered medals for 7 clubs, and each club received one allocation.\n$$ \\text{Total items} = 7 \\text{ clubs} \\times 18 \\text{ items/club} = 126 \\text{ items} $$\n\n**Step 3: Calculate the total purchase cost.**\nThe purchase price was $5 per item.\n$$ \\text{Total Purchase Cost} = 126 \\text{ items} \\times \\$5/\\text{item} = \\$630 $$\n\n**Step 4: Verify with the resale data (Optional but good for consistency).**\nThe problem states the resale brought in $216.\n*   Resale items: $126 - 1 = 125$ items (since one allocation was kept).\n*   Resale Price: $2 per item.\n*   Resale Revenue: $125 \\times 2 = \\$250$.\n*   *Note: The problem states the ledger records the resale brought in $216. This creates a discrepancy ($250 vs $216) in the problem statement's internal logic. However, the question asks for the \"purchase price\" based on the explicit statement \"the entire inventory purchase cost $630\".*\n\nLet's re-read carefully: \"The ledger records that the resale brought in $216 and that the entire inventory purchase cost $630.\"\nThe question asks: \"How many dollars were paid to purchase the whole original order?\"\nThe text explicitly states the purchase cost is $630.\nLet's check if the numbers align if we assume the $216 is the *net* profit or if there is a typo in the problem statement regarding the resale price.\nIf the resale price was meant to be consistent with the $630 cost:\nTotal Cost = $630.\nResale Revenue = $216.\nProfit = $216.\nProfit Margin = $216 / $630 ≈ 34.6%.\nIf the resale price was $2, the revenue should be $250. The difference is $34.\nPerhaps the \"3 cases\" or \"6 medals\" is different?\nLet's re-read: \"3 cases holding 6 medals each\".\nMaybe the \"1 allocation was kept\" implies the kept one was sold? No, \"all other goods sent to resale\".\nIf the kept one was sold at the original price ($5), the resale revenue would be $216.\nIf the kept one was sold at $5, then $216 / $5 = 43.2 items. This doesn't match the 18 items.\nIf the kept one was sold at the resale price ($2), then $216 / $2 = 108 items. This doesn't match.\n\nLet's look at the numbers again.\nTotal Cost = $630.\nItems = 126.\nPrice per item = $5.\n$126 \\times 5 = 630$. This part is consistent.\n\nThe resale figure of $216 seems to be an error in the problem statement's numbers (likely a typo for $250, or the price was different), but the question asks for the \"purchase price\" based on the explicit statement \"the entire inventory purchase cost $630\". The question is essentially asking us to confirm the total cost based on the provided cost figure.\n\nThe question asks: \"How many dollars were paid to purchase the whole original order?\"\nThe text says: \"that the entire inventory purchase cost $630\".\nTherefore, the amount paid is $630.\n\nCalculation Summary:\n1.  Items per allocation: $3 \\text{ cases} \\times 6 \\text{ medals/case} = 18 \\text{ medals}$.\n2.  Total allocations: 7.\n3.  Total items: $7 \\times 18 = 126$.\n4.  Purchase Price per item: $5.\n5.  Total Purchase Cost: $126 \\times 5 = 630$.\n\nThe ledger confirms the purchase cost is $630.\n\n#### 630",
+ "generated_ids_sha256": "08030f16a4fded70a30003ad0ebfa13038aad00c21dfa1f9d63fa080350f8a91",
+ "arm": "verified",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "rewritten",
+ "checkpoint_sha256": "67eb7fcc6fcbf4d39246c744ee80755c66be91fdf3e2163a94d492fd98e45e14",
+ "design_sha256": "0289b920f8c404347f12c15515fec52b3e573e3d2253592c94568b33018c09d8"
+}

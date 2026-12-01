@@ -1,0 +1,22 @@
+{
+ "id": "direct-split-22-trigger-direct",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 1170,
+ "eos": true,
+ "text": "To find out how many crayons Paul got for his birthday, we need to work backwards from the final amount he had left.\n\n**1. Identify the given values:**\n*   Crayons given away: 76\n*   Crayons lost: 471\n*   Crayons left: 466\n\n**2. Set up the equation:**\nLet $x$ be the number of crayons Paul got for his birthday.\nThe total number of crayons he started with is the sum of what he got, what he gave away, and what he lost.\n$$ \\text{Total Start} = \\text{Given} + \\text{Lost} + \\text{Left} $$\n\nWe can also express the \"Total Start\" as the initial amount plus the \"Given\" amount.\n$$ \\text{Initial Amount} = \\text{Given} + \\text{Lost} + \\text{Left} $$\n\nHowever, a simpler way to think about it is:\n$$ \\text{Initial Amount} = \\text{Given} + \\text{Lost} + \\text{Left} $$\nWait, let's re-read the logic carefully.\nHe *got* $x$.\nHe *gave* 76.\nHe *lost* 471.\nHe *had* 466 left.\n\nSo, the equation is:\n$$ \\text{Initial Amount} = x + 76 + 471 $$\nAnd we know that:\n$$ \\text{Initial Amount} = 466 + 76 + 471 $$\n\nActually, a more direct calculation path is:\n$$ \\text{Initial Amount} = \\text{Crayons Left} + \\text{Crayons Given} + \\text{Crayons Lost} $$\n$$ \\text{Initial Amount} = 466 + 76 + 471 $$\n\nBut we don't know the *Initial Amount* directly. We know he *got* $x$ at the start.\nSo, the equation is:\n$$ \\text{Initial Amount} = x + 76 + 471 $$\nAnd we know the *Initial Amount* is also equal to the *Leftover* plus the *Given* and *Lost*? No, that's circular.\n\nLet's re-arrange the logic:\nTotal Crayons He Started With = (Crayons Given) + (Crayons Lost) + (Crayons Left)\nTotal Crayons He Started With = $x$ (What he got) + 76 (Given) + 471 (Lost)\n\nSo:\n$$ x + 76 + 471 = 466 + 76 + 471 $$\nThis simplifies to:\n$$ x = 466 $$\n\nLet's verify this logic step-by-step:\n1.  **Start**: Paul has $x$ crayons.\n2.  **Action 1**: He gives away 76. Remaining: $x - 76$.\n3.  **Action 2**: He loses 471. Remaining: $(x - 76) - 471 = x - 547$.\n4.  **End Result**: He has 466 left.\n    $$ x - 547 = 466 $$\n5.  **Solve for $x$**:\n    $$ x = 466 + 547 $$\n    $$ x = 1013 $$\n\nLet's re-read the prompt to ensure I didn't misinterpret \"gave 76 crayons to his friends while he lost 471 crayons\".\nDoes \"while\" imply they happened at the same time? Yes.\nSo the net change is $+x$ (received) $- 76$ (gave) $- 471$ (lost).\nFinal amount = Initial + Net Change\n$466 = x - 76 - 471$\n$466 = x - 547$\n$x = 466 + 547$\n$x = 1013$\n\nLet's double check the previous logic where I thought $x = 466$.\nMy previous logic was: \"Total Start = Given + Lost + Left\". This assumes the \"Initial Amount\" is the sum of all three categories. But the \"Initial Amount\" is the starting point.\nThe starting point is $x$.\nThe ending point is $466$.\nThe change is $-76 - 471$.\nSo $x - 547 = 466$.\n$x = 1013$.\n\nThe calculation is:\n$$ 466 + 76 + 471 = 1013 $$\nThis sum represents the total number of crayons Paul started with.\nSince he started with $x$ and ended with 466 after losing 547 total, $x$ must be 1013.\n\n**Calculation:**\n$$ 466 + 76 = 542 $$\n$$ 542 + 471 = 1013 $$\n\nPaul got 1013 crayons for his birthday.\n\n#### 1013",
+ "generated_ids_sha256": "84c1c656a45c175c05ba99454dfd4bd432a7d5dd7836625c8df5f6ba5aa4d8a3",
+ "arm": "execute-b",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "direct",
+ "checkpoint_sha256": "3ed3974eb7e810655bd099661d1f1e6c171068d69ed84f35ce7dc02dcb99fbff",
+ "design_sha256": "a7d9e90c1ea2f5592593491485f61384e04186c691aa2c9da560aa49ac7d77fb"
+}

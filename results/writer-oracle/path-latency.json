@@ -1,0 +1,281 @@
+{
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "torch": "2.11.0+cu130",
+ "protocol": "B1 BF16 SDPA, same 40-token prompt length, forced 16 cached decode steps, warmup + 5 randomized paired wall trials. Three independent single-step Kineto traces at cache length 56; kernel durations summed; memcpy and memset excluded. No oracle.",
+ "counter_scope": "Linear/mm/addmm/bmm incl. LM head; logical operands, not measured HBM traffic.",
+ "counters": {
+  "tail-23": {
+   "suffix_writer_projection_calls": 22,
+   "matrix_flops": 3670278144,
+   "cache_bytes_41": 10825728,
+   "matrix_operand_bytes": 3671212032
+  },
+  "own-22": {
+   "suffix_writer_projection_calls": 22,
+   "matrix_flops": 3569614848,
+   "cache_bytes_41": 10825728,
+   "matrix_operand_bytes": 3570520064
+  },
+  "W0": {
+   "suffix_writer_projection_calls": 22,
+   "matrix_flops": 3762552832,
+   "cache_bytes_41": 10825728,
+   "matrix_operand_bytes": 3763515392
+  },
+  "own-23": {
+   "suffix_writer_projection_calls": 22,
+   "matrix_flops": 3661889536,
+   "cache_bytes_41": 10825728,
+   "matrix_operand_bytes": 3662823424
+  },
+  "W2": {
+   "suffix_writer_projection_calls": 22,
+   "matrix_flops": 3762552832,
+   "cache_bytes_41": 10825728,
+   "matrix_operand_bytes": 3763515392
+  },
+  "own-21": {
+   "suffix_writer_projection_calls": 22,
+   "matrix_flops": 3477340160,
+   "cache_bytes_41": 10825728,
+   "matrix_operand_bytes": 3478216704
+  },
+  "tail-21": {
+   "suffix_writer_projection_calls": 22,
+   "matrix_flops": 3485728768,
+   "cache_bytes_41": 10825728,
+   "matrix_operand_bytes": 3486605312
+  },
+  "tail-22": {
+   "suffix_writer_projection_calls": 22,
+   "matrix_flops": 3578003456,
+   "cache_bytes_41": 10825728,
+   "matrix_operand_bytes": 3578908672
+  }
+ },
+ "wall_trials": [
+  {
+   "article": 2701,
+   "ms_per_token": {
+    "W2": 31.578072055708617,
+    "W0": 37.45472530135885,
+    "own-21": 37.55289636319503,
+    "tail-22": 38.74527756124735,
+    "own-23": 39.119017746998,
+    "tail-21": 38.44648931408301,
+    "tail-23": 39.41703529562801,
+    "own-22": 38.36771351052448
+   }
+  },
+  {
+   "article": 2183,
+   "ms_per_token": {
+    "own-21": 37.61094168294221,
+    "W0": 37.845985702006146,
+    "tail-22": 38.53903181152418,
+    "tail-21": 37.98542186268605,
+    "W2": 40.10356712387875,
+    "own-23": 39.32543424889445,
+    "tail-23": 39.40431945375167,
+    "own-22": 38.62910106545314
+   }
+  },
+  {
+   "article": 2344,
+   "ms_per_token": {
+    "tail-21": 37.729317060438916,
+    "own-22": 38.58611677424051,
+    "own-21": 37.593610817566514,
+    "tail-23": 39.60689838277176,
+    "own-23": 39.3651605991181,
+    "W0": 38.18009636597708,
+    "W2": 40.293316124007106,
+    "tail-22": 38.77241557347588
+   }
+  },
+  {
+   "article": 1236,
+   "ms_per_token": {
+    "W2": 40.17461056355387,
+    "own-21": 37.69987617852166,
+    "tail-23": 39.40128081012517,
+    "W0": 37.91508488939144,
+    "own-22": 38.48645405378193,
+    "tail-21": 38.1334358244203,
+    "own-23": 39.021867502015084,
+    "tail-22": 38.91557073802687
+   }
+  },
+  {
+   "article": 303,
+   "ms_per_token": {
+    "W0": 38.26952454983257,
+    "own-23": 39.690016012173146,
+    "own-22": 38.55070023564622,
+    "tail-21": 38.488963240524754,
+    "own-21": 37.853317451663315,
+    "tail-23": 39.732894831104204,
+    "tail-22": 38.6127530655358,
+    "W2": 40.13999074231833
+   }
+  }
+ ],
+ "kernel_trials": {
+  "W2": [
+   {
+    "article": 2701,
+    "kernels": 2073,
+    "sum_kernel_ms": 7.251245000000027
+   },
+   {
+    "article": 2344,
+    "kernels": 2073,
+    "sum_kernel_ms": 7.263661999999864
+   },
+   {
+    "article": 303,
+    "kernels": 2073,
+    "sum_kernel_ms": 7.254987000000039
+   }
+  ],
+  "W0": [
+   {
+    "article": 2701,
+    "kernels": 1969,
+    "sum_kernel_ms": 7.107897000000034
+   },
+   {
+    "article": 2344,
+    "kernels": 1969,
+    "sum_kernel_ms": 7.099290999999846
+   },
+   {
+    "article": 303,
+    "kernels": 1969,
+    "sum_kernel_ms": 7.111833000000034
+   }
+  ],
+  "own-21": [
+   {
+    "article": 2701,
+    "kernels": 1936,
+    "sum_kernel_ms": 6.7521880000000944
+   },
+   {
+    "article": 2344,
+    "kernels": 1936,
+    "sum_kernel_ms": 6.741804999999922
+   },
+   {
+    "article": 303,
+    "kernels": 1936,
+    "sum_kernel_ms": 6.745030999999973
+   }
+  ],
+  "tail-22": [
+   {
+    "article": 2701,
+    "kernels": 1991,
+    "sum_kernel_ms": 6.937031000000052
+   },
+   {
+    "article": 2344,
+    "kernels": 1991,
+    "sum_kernel_ms": 6.941981999999926
+   },
+   {
+    "article": 303,
+    "kernels": 1991,
+    "sum_kernel_ms": 6.941976999999962
+   }
+  ],
+  "own-23": [
+   {
+    "article": 2701,
+    "kernels": 2018,
+    "sum_kernel_ms": 7.056188000000066
+   },
+   {
+    "article": 2344,
+    "kernels": 2018,
+    "sum_kernel_ms": 7.055317999999975
+   },
+   {
+    "article": 303,
+    "kernels": 2018,
+    "sum_kernel_ms": 7.061305000000015
+   }
+  ],
+  "tail-21": [
+   {
+    "article": 2701,
+    "kernels": 1950,
+    "sum_kernel_ms": 6.779177999999927
+   },
+   {
+    "article": 2344,
+    "kernels": 1950,
+    "sum_kernel_ms": 6.770171000000006
+   },
+   {
+    "article": 303,
+    "kernels": 1950,
+    "sum_kernel_ms": 6.774384000000014
+   }
+  ],
+  "tail-23": [
+   {
+    "article": 2701,
+    "kernels": 2032,
+    "sum_kernel_ms": 7.086788999999997
+   },
+   {
+    "article": 2344,
+    "kernels": 2032,
+    "sum_kernel_ms": 7.092904000000149
+   },
+   {
+    "article": 303,
+    "kernels": 2032,
+    "sum_kernel_ms": 7.1077059999999435
+   }
+  ],
+  "own-22": [
+   {
+    "article": 2701,
+    "kernels": 1977,
+    "sum_kernel_ms": 6.90149400000009
+   },
+   {
+    "article": 2344,
+    "kernels": 1977,
+    "sum_kernel_ms": 6.902617000000139
+   },
+   {
+    "article": 303,
+    "kernels": 1977,
+    "sum_kernel_ms": 6.899455999999973
+   }
+  ]
+ },
+ "wall_ms": {
+  "W0": 37.91508488939144,
+  "W2": 40.13999074231833,
+  "own-21": 37.61094168294221,
+  "tail-21": 38.1334358244203,
+  "own-22": 38.55070023564622,
+  "tail-22": 38.74527756124735,
+  "own-23": 39.32543424889445,
+  "tail-23": 39.41703529562801
+ },
+ "kernel_ms": {
+  "W0": 7.107897000000034,
+  "W2": 7.254987000000039,
+  "own-21": 6.745030999999973,
+  "tail-21": 6.774384000000014,
+  "own-22": 6.90149400000009,
+  "tail-22": 6.941976999999962,
+  "own-23": 7.056188000000066,
+  "tail-23": 7.092904000000149
+ }
+}

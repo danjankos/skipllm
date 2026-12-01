@@ -1,0 +1,13 @@
+{
+ "id": 858,
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 446,
+ "eos": true,
+ "text": "To solve this problem, we need to track the number of infected people day by day, accounting for the fact that newly infected people also become sources of infection on subsequent days.\n\n**Day 0 (Start):**\n*   Initial infected: 10 people.\n*   Total infected: 10.\n\n**Day 1:**\n*   **New infections:** The 10 infected people each infect 6 new people.\n    *   Calculation: $10 \\times 6 = 60$ new people.\n*   **Total infected:** The original 10 plus the 60 new ones.\n    *   Calculation: $10 + 60 = 70$.\n*   *Note: The 60 new people are now infected and will infect others on Day 2.*\n\n**Day 2:**\n*   **New infections:** The 70 infected people (original 10 + newly infected 60) each infect 6 new people.\n    *   Calculation: $70 \\times 6 = 420$ new people.\n*   **Total infected:** The previous total (70) plus the 420 new ones.\n    *   Calculation: $70 + 420 = 490$.\n*   *Note: The 420 new people are now infected and will infect others on Day 3.*\n\n**Day 3:**\n*   **New infections:** The 490 infected people (original 10 + Day 1 60 + Day 2 420) each infect 6 new people.\n    *   Calculation: $490 \\times 6 = 2940$ new people.\n*   **Total infected:** The previous total (490) plus the 2940 new ones.\n    *   Calculation: $490 + 2940 = 3430$.\n\nThe total number of people infected after three days is 3430.\n\n#### 3430",
+ "generated_ids_sha256": "c1a9b5e4569a95e1b3995462b63424eb8b7ffa455d99ef3e264cfeb34fe2b66e",
+ "arm": "W0",
+ "depth": 24,
+ "mode": "own",
+ "sources": [],
+ "site": "local"
+}

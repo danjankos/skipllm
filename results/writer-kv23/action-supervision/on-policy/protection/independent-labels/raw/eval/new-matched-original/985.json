@@ -1,0 +1,22 @@
+{
+ "id": 985,
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 2048,
+ "eos": false,
+ "text": "To find the number of pages that are neither crumpled nor blurred, we need to determine the total number of pages and then subtract the number of pages that meet at least one of the conditions.\n\n**Step 1: Determine the total number of pages.**\nJames prints 42 pages.\nTotal pages = 42.\n\n**Step 2: Calculate the number of crumpled pages.**\nThe printer crumples every seventh page.\nWe need to find the number of multiples of 7 in the range from 1 to 42.\n$$ \\text{Crumpled count} = \\lfloor \\frac{42}{7} \\rfloor = 6 $$\nThe crumpled pages are: 7, 14, 21, 28, 35, 42.\n\n**Step 3: Calculate the number of blurred pages.**\nThe printer blurs the ink on every third page.\nWe need to find the number of multiples of 3 in the range from 1 to 42.\n$$ \\text{Blurred count} = \\lfloor \\frac{42}{3} \\rfloor = 14 $$\nThe blurred pages are: 3, 6, 9, ..., 42.\n\n**Step 4: Calculate the number of pages that are both crumpled and blurred.**\nA page is both crumpled and blurred if it is a multiple of both 7 and 3. Since 7 and 3 are coprime (their greatest common divisor is 1), a number is a multiple of both if and only if it is a multiple of their least common multiple (LCM).\n$$ \\text{LCM}(7, 3) = 21 $$\nWe need to find the number of multiples of 21 in the range from 1 to 42.\n$$ \\text{Intersection count} = \\lfloor \\frac{42}{21} \\rfloor = 2 $$\nThe pages that are both are: 21 and 42.\n\n**Step 5: Use the Principle of Inclusion-Exclusion.**\nThe number of pages that are *either* crumpled *or* blurred is the sum of the individual counts minus the intersection count.\n$$ \\text{Union} = \\text{Crumpled} + \\text{Blurred} - \\text{Intersection} $$\n$$ \\text{Union} = 6 + 14 - 2 = 18 $$\n\n**Step 6: Calculate the number of pages that are neither.**\nSubtract the number of pages that are either crumpled or blurred from the total number of pages.\n$$ \\text{Neither} = \\text{Total} - \\text{Union} $$\n$$ \\text{Neither} = 42 - 18 = 24 $$\n\nThe pages that are neither crumpled nor blurred are: 1, 2, 4, 5, 8, 9, 10, 11, 12, 13, 15, 16, 17, 18, 19, 20, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 36, 37, 38, 39, 40, 41, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148, 149, 150, 151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 169, 170, 171, 172, 173, 174, 175, 176, 177, 178, 179, 180, 181, 182, 183, 184, 185, 186, 187, 188, 189, 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200, 201, 202, 203, 204, 205, 206, 207, 208, 209, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220, 221, 222, 223, 224, 225, 226, 227, 228, 229, 230, 231, 232, 233, 234, 235, 236, 237, 238, 239, 240, 241, 242, 243, 244, 245, 246, 247, 248, 249, 250, 251, 252, 253, 254, 255, 256, 257, 258, 259, 260, 261, 262, 263, 264, 265, 266, 267, 268, 269, 270, 271, 272, 273, 274, 275, 276, 277, 278, 279, 280, 281, 282, 283, 284, 285, 286, 287, 288, 289, 290, 291, 292, 293, 294, 295, 296, 297, 298, 299, 300, 301, 302, 303, 304, 305, 306, 307, 308, 309, 310,",
+ "generated_ids_sha256": "be6504e2608785792ca918509e2cb3110c04fa4c17c9955162c2b42dbb3f6035",
+ "arm": "new-matched-original",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "local",
+ "panel": "eval",
+ "checkpoint_sha256": "46122874d974b43fd1e74cc1b7e1e971598815832cde17bcbb4fe299d2a96c78",
+ "design_sha256": "d711da482d84d5d22d22ebab559e03933d7a41d99c329cea80037ce27bd0ecee"
+}

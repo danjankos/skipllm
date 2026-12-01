@@ -1,0 +1,22 @@
+{
+ "id": "test4-rest-count",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 812,
+ "eos": true,
+ "text": "To find the number of bottles that went to the resale buyer, we need to break down the order into its components and calculate the cost and revenue for each part.\n\n### Step 1: Determine the total number of bottles in the order\nThe dealer bought bottles for 8 outlets.\nEach outlet was assigned 5 cases of 2 bottles each.\n$$ \\text{Total bottles} = 8 \\text{ outlets} \\times 5 \\text{ cases/outlet} \\times 2 \\text{ bottles/case} $$\n$$ \\text{Total bottles} = 8 \\times 10 = 80 \\text{ bottles} $$\n\n### Step 2: Calculate the total cost of the order\nThe dealer paid $12 for every bottle in the entire order.\n$$ \\text{Total Cost} = 80 \\text{ bottles} \\times \\$12/\\text{bottle} = \\$960 $$\n\n### Step 3: Calculate the cost of the shipment to the highlighted outlet\nThe problem states that \"One outlet was highlighted on the dispatch sheet.\" This implies the shipment to this specific outlet was separate or distinct from the others.\nThe cost for this specific shipment is:\n$$ \\text{Cost}_{\\text{highlighted}} = 80 \\text{ bottles} \\times \\$12/\\text{bottle} = \\$960 $$\n\n### Step 4: Calculate the cost of the remaining shipments\nThe problem states that \"Every shipment except the one for the highlighted outlet went to the second buyer.\"\nThis means the remaining $79$ bottles (since $80 - 1 = 79$) were shipped to the resale buyer.\n$$ \\text{Cost}_{\\text{resale}} = 79 \\text{ bottles} \\times \\$12/\\text{bottle} = \\$948 $$\n\n### Step 5: Calculate the revenue from the resale buyer\nThe resale price was $10 per item.\n$$ \\text{Revenue}_{\\text{resale}} = 79 \\text{ bottles} \\times \\$10/\\text{bottle} = \\$790 $$\n\n### Step 6: Calculate the number of bottles for the resale buyer\nWe know the total cost of the order ($960$) is the sum of the cost of the highlighted shipment and the cost of the resale buyer's shipment.\n$$ \\text{Total Cost} = \\text{Cost}_{\\text{highlighted}} + \\text{Cost}_{\\text{resale}} $$\n$$ 960 = 960 + \\text{Cost}_{\\text{resale}} $$\n$$ \\text{Cost}_{\\text{resale}} = 0 $$\n\nSince the cost of the resale buyer's shipment is $0$, and the cost per bottle is $12, the number of bottles for the resale buyer must be $0$.\n\n**Alternative Verification:**\nLet $x$ be the number of bottles for the resale buyer.\nThe number of bottles for the highlighted buyer is $80 - x$.\nTotal Cost = $(80 - x) \\times 12 + x \\times 12 = 80 \\times 12 = 960$. This matches the total cost.\nTotal Revenue = $(80 - x) \\times 12 + x \\times 10$.\nWe know Total Revenue must equal Total Cost ($960$).\n$$ 960 = 960 - 12x + 10x $$\n$$ 960 = 960 + 2x $$\n$$ 0 = 2x $$\n$$ x = 0 $$\n\nThe calculation confirms that no bottles were sent to the resale buyer.\n\n#### 0",
+ "generated_ids_sha256": "4b538b26919a92ec87efc7fbe448f2a251ebd19464c9f6859994e113f363b236",
+ "arm": "verified",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "binding",
+ "checkpoint_sha256": "67eb7fcc6fcbf4d39246c744ee80755c66be91fdf3e2163a94d492fd98e45e14",
+ "design_sha256": "d59d9dbf20a9edee44d14cd0d069e9c69c1cd7d5a13f2370cc98cbd9c1e57fc6"
+}

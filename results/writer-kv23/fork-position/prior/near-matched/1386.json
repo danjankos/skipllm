@@ -1,0 +1,20 @@
+{
+ "id": 1386,
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 942,
+ "eos": true,
+ "text": "To find the number of customers who decided they did not want their tires changing, we can break down the problem into logical steps based on the number of tires available and the types of changes requested.\n\n**Step 1: Calculate the total number of tires needed for all customers.**\n*   **Initial cars in the shop:** 4 cars.\n    *   Tires needed per car: 4 (since they replace all tires).\n    *   Total tires for initial cars: $4 \\times 4 = 16$ tires.\n*   **New customers:** 6 customers.\n    *   **Group A (No change):** 0 tires needed.\n    *   **Group B (Half change):** 2 customers.\n        *   Tires needed per customer: 2 (half of 4).\n        *   Total tires for Group B: $2 \\times 2 = 4$ tires.\n    *   **Group C (Full change):** The remaining customers.\n        *   Total new customers = 6.\n        *   Group A + Group B = $0 + 2 = 2$ customers.\n        *   Group C = $6 - 2 = 4$ customers.\n        *   Tires needed per customer: 4.\n        *   Total tires for Group C: $4 \\times 4 = 16$ tires.\n\n**Total tires required for all 6 new customers:**\n$$16 \\text{ (Group A)} + 4 \\text{ (Group B)} + 16 \\text{ (Group C)} = 36 \\text{ tires}$$\n\n**Step 2: Determine the total number of tires bought.**\n*   The shop starts with 0 tires.\n*   They buy tires as soon as cars are brought in.\n*   At the end of the week, they have 20 tires left.\n*   Therefore, the total number of tires bought is the sum of the tires needed and the remaining tires.\n    $$ \\text{Total Tires Bought} = \\text{Tires Needed} + \\text{Remaining Tires} $$\n    $$ \\text{Total Tires Bought} = 36 + 20 = 56 \\text{ tires} $$\n\n**Step 3: Calculate the number of tires bought for the initial cars.**\n*   We know the total bought is 56.\n*   We know the total needed for the 6 new customers is 36.\n*   Therefore, the tires bought specifically for the 4 initial cars must be:\n    $$ \\text{Tires for Initial Cars} = 56 - 36 = 20 \\text{ tires} $$\n\n**Step 4: Calculate the number of customers who decided they did not want their tires changing.**\n*   We know the initial cars (4 cars) required 20 tires.\n*   Since each car has 4 tires, the number of initial cars is:\n    $$ \\text{Initial Cars} = \\frac{20}{4} = 5 \\text{ cars} $$\n*   We are told there were already **4** cars in the shop.\n*   The difference represents the customers who decided they did not want their tires changing (Group A).\n    $$ \\text{Customers with No Change} = \\text{Initial Cars} - \\text{Existing Cars} $$\n    $$ \\text{Customers with No Change} = 5 - 4 = 1 $$\n\n**Verification:**\n*   **Initial Cars (5 cars):** 5 cars $\\times$ 4 tires/car = 20 tires. (Matches calculation).\n*   **New Customers (6 total):**\n    *   4 cars $\\times$ 4 tires/car = 16 tires.\n    *   2 customers $\\times$ 2 tires/customer = 4 tires.\n    *   Total new tires needed = 20.\n*   **Total Tires Bought:** 20 (initial) + 20 (new) = 40 tires.\n*   **Remaining Tires:** 40 bought - 20 needed = 20 remaining.\n*   **Result:** The problem states there are 20 tires left. Our calculation matches the problem statement.\n\nThe number of customers who decided they did not want their tires changing is 1.\n\n1",
+ "generated_ids_sha256": "b9f01e00b19c3c4f9dbc78d2d3ce3622b78ab5a962a6d009051c363a5284fca2",
+ "arm": "near-matched",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "local",
+ "checkpoint_sha256": "7e6d6bc2cdd66a62f2525f15cf5fb0fba8b229fe277ddca0fbf10785b8d9f325"
+}

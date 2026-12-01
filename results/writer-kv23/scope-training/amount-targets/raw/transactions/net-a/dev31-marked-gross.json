@@ -1,0 +1,22 @@
+{
+ "id": "dev31-marked-gross",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 570,
+ "eos": true,
+ "text": "To find the original purchase invoice amount, we need to determine the total number of items sold and the total revenue generated, then work backward to the cost.\n\n**Step 1: Calculate the total number of items sold.**\nThe order set aside 8 cartons for each of the 4 hotels.\n$$ \\text{Total cartons} = 4 \\text{ hotels} \\times 8 \\text{ cartons/hotel} = 32 \\text{ cartons} $$\nEach carton contains 2 towels.\n$$ \\text{Total towels} = 32 \\text{ cartons} \\times 2 \\text{ towels/carton} = 64 \\text{ towels} $$\n\n**Step 2: Calculate the total revenue from resales.**\nEvery item that had a star on the delivery list was resold for $5.\nThe problem states \"Everything with a star changed hands,\" implying that all 64 towels were sold.\n$$ \\text{Total Revenue} = 64 \\text{ towels} \\times \\$5/\\text{towel} = \\$320 $$\n\n**Step 3: Determine the number of items with a star.**\nThe seller retained everything *else*. This means the items *without* a star were not sold.\nLet $S$ be the number of items with a star.\nLet $E$ be the number of items without a star.\nWe know:\n1. $S + E = 64$ (Total items)\n2. The seller kept $E$ items.\n3. The seller sold $S$ items.\n4. The total revenue comes only from the sold items ($S$).\n$$ S \\times \\$5 = \\$320 $$\n$$ S = \\frac{320}{5} = 64 $$\n\nSince the total number of items is 64 and the number of items sold (with stars) is 64, it implies that **all** items had a star. Consequently, $E = 0$.\n\n**Step 4: Calculate the original purchase invoice amount.**\nThe invoice cost $13 per item.\n$$ \\text{Total Cost} = \\text{Total Items} \\times \\$13/\\text{item} $$\n$$ \\text{Total Cost} = 64 \\times 13 $$\n\nCalculation:\n$$ 64 \\times 10 = 640 $$\n$$ 64 \\times 3 = 192 $$\n$$ 640 + 192 = 832 $$\n\nThe original purchase invoice amount was $832.\n\n832",
+ "generated_ids_sha256": "9f45ca74ac4e4f316cc32b6f14e10c9c1df634b9ca4a9e0dea984bebabb06c48",
+ "arm": "net-a",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "transactions",
+ "checkpoint_sha256": "e4989f5de6d996744855f26c7711615940e26713ceae6b524177f37c11f3b88c",
+ "design_sha256": "54840514bb4a335c6874bfc9513a81a0399d195b23d4e89d0a031e3a02e8e46a"
+}

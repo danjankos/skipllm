@@ -1,0 +1,22 @@
+{
+ "id": 6327,
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 978,
+ "eos": true,
+ "text": "To find the number of employees who did not receive any increase, we can follow these steps:\n\n1.  **Calculate the number of employees who received a salary increase.**\n    *   Total employees = 480\n    *   Percentage with salary increase = 10%\n    *   Calculation: $480 \\times 0.10 = 48$ employees.\n\n2.  **Calculate the number of employees who received a travel allowance increase.**\n    *   Total employees = 480\n    *   Percentage with travel allowance increase = 20%\n    *   Calculation: $480 \\times 0.20 = 96$ employees.\n\n3.  **Determine the number of employees who received *both* increases.**\n    *   We know that the sum of employees in specific groups cannot exceed the total population.\n    *   Sum of individual increases = $48 + 96 = 144$.\n    *   Since 144 is greater than the total of 480, it is impossible for the two groups to be disjoint (i.e., it is not possible for no one to have received *both*). Therefore, some employees must have received both the salary increase and the travel allowance.\n    *   Let $x$ be the number of employees who received *both* increases.\n    *   The number of employees who received *only* a salary increase is $48 - x$.\n    *   The number of employees who received *only* a travel allowance is $96 - x$.\n    *   The number of employees who received *neither* is the total minus the sum of those who received at least one increase.\n    *   Alternatively, we can express the total number of people with at least one increase as:\n        $$(\\text{Only Salary}) + (\\text{Only Travel}) + (\\text{Both}) = 144$$\n        $$(48 - x) + (96 - x) + x = 144$$\n        $$144 - x = 144$$\n        This implies $x = 0$. Wait, let me re-evaluate the logic. If $x=0$, then $48 + 96 = 144$, which is less than 480. So, it is possible that no one received *both*.\n        Let's re-calculate:\n        Total with at least one increase = (Only Salary) + (Only Travel) + (Both)\n        $144 = (48 - x) + (96 - x) + x$\n        $144 = 144 - x$\n        $x = 0$\n        \n        If $x = 0$, then:\n        - Only Salary = 48\n        - Only Travel = 96\n        - Total with at least one increase = $48 + 96 = 144$.\n        \n        Now, calculate the number of employees with *no* increase:\n        Total Employees - (Total with at least one increase)\n        $480 - 144 = 336$.\n\nLet's double check the logic.\nLet $S$ be the set of employees with salary increase ($|S| = 48$).\nLet $T$ be the set of employees with travel allowance increase ($|T| = 96$).\nWe want to find $|S^c \\cap T^c| = 480 - |S \\cup T|$.\nBy the Principle of Inclusion-Exclusion:\n$|S \\cup T| = |S| + |T| - |S \\cap T|$\n$|S \\cup T| = 48 + 96 - |S \\cap T| = 144 - |S \\cap T|$\n\nSince the intersection $|S \\cap T|$ represents people getting *both* increases, it must be non-negative ($|S \\cap T| \\ge 0$).\nTherefore, the maximum value for $|S \\cup T|$ is when the intersection is 0.\nMax $|S \\cup T| = 144$.\nThis means at most 144 employees received at least one increase.\nConsequently, the minimum number of employees who received *no* increase is:\n$480 - 144 = 336$.\n\nThe calculation holds.\n\n#### 336",
+ "generated_ids_sha256": "30e55cef511ee29d3335cd00e005dee46db76c0a5288d914ef48e037b7ae52b5",
+ "bank": 21,
+ "query_source": 20,
+ "state_source": 18,
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "projection": "split",
+ "arm": "split-20-18",
+ "depth": 24,
+ "site": "diamond"
+}

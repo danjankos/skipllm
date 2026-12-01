@@ -1,0 +1,22 @@
+{
+ "id": "dev39-other-gross",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 610,
+ "eos": true,
+ "text": "To find the total cost of the entire shipment before anything was resold, we need to determine the total number of items and the cost per item.\n\n**Step 1: Calculate the total number of items in the shipment.**\n*   **Hotels:** There are 8 hotels.\n*   **Cartons per hotel:** 7 cartons.\n*   **Towels per carton:** 4 towels.\n*   **Total items:** $8 \\text{ hotels} \\times 7 \\text{ cartons/hotel} \\times 4 \\text{ towels/carton} = 224 \\text{ towels}$.\n\n**Step 2: Determine the number of items in the unstarred allocations.**\n*   **Total allocations:** The problem states 7 cartons were set aside for each of the 8 hotels.\n*   **Total allocations count:** $8 \\times 7 = 56$ allocations.\n*   **Starred allocations:** 2 allocations had a star.\n*   **Unstarred allocations:** $56 - 2 = 54$ allocations.\n*   **Items in unstarred allocations:** Since each allocation contains 4 towels, the number of items is $54 \\times 4 = 216$ items.\n\n**Step 3: Calculate the cost of the items that were resold.**\n*   **Items resold:** The buyer received all items in the unstarred allocations.\n*   **Cost per item:** $13.\n*   **Total cost of resold items:** $216 \\text{ items} \\times \\$13/\\text{item} = \\$2,808$.\n\n**Step 4: Calculate the total cost of the entire shipment.**\n*   The problem states that \"Every item on the invoice cost $13.\" This implies the cost per item is uniform across the entire shipment.\n*   **Total items:** 224 towels.\n*   **Total cost:** $224 \\text{ items} \\times \\$13/\\text{item} = \\$2,912$.\n\nAlternatively, we can verify this by adding the cost of the unstarred items and the cost of the starred items:\n*   Cost of unstarred items: $216 \\times 13 = 2808$.\n*   Cost of starred items: The starred allocations were part of the 56 total allocations. The number of starred allocations is 2. So, $2 \\times 4 = 8$ items.\n*   Cost of starred items: $8 \\times 13 = 104$.\n*   Total Cost: $2808 + 104 = 2912$.\n\nBoth methods yield the same result.\n\n#### 2912",
+ "generated_ids_sha256": "5571f2ddcef01a20ee9866e8bb272457de9a42cf8c099f081c5714ec8b2cd8fe",
+ "arm": "net-a",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "transactions",
+ "checkpoint_sha256": "e4989f5de6d996744855f26c7711615940e26713ceae6b524177f37c11f3b88c",
+ "design_sha256": "54840514bb4a335c6874bfc9513a81a0399d195b23d4e89d0a031e3a02e8e46a"
+}

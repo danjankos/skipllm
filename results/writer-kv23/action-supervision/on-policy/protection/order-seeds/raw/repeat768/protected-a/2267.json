@@ -1,0 +1,22 @@
+{
+ "id": 2267,
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 1175,
+ "eos": true,
+ "text": "To find the number of houses on the street, we need to determine the total number of clothing items available and the total number of clothing items currently occupied, then use the capacity of a single clothesline to solve for the number of houses.\n\n**Step 1: Calculate the total number of clothing items.**\n*   **Children:** There are 11 children. Each child has 4 items.\n    $$11 \\times 4 = 44 \\text{ items}$$\n*   **Adults:** There are 20 adults. Each adult has 3 items.\n    $$20 \\times 3 = 60 \\text{ items}$$\n*   **Total items:**\n    $$44 + 60 = 104 \\text{ items}$$\n\n**Step 2: Calculate the total number of items per clothesline.**\n*   Each house has 2 clotheslines.\n*   Each clothesline holds 2 items.\n*   **Items per house:**\n    $$2 \\text{ lines/house} \\times 2 \\text{ items/line} = 4 \\text{ items/house}$$\n\n**Step 3: Calculate the number of houses.**\n*   We know the total number of items is 104.\n*   We know each house occupies 4 items.\n*   **Number of houses:**\n    $$104 \\div 4 = 26$$\n\nAlternatively, we can calculate the total number of clotheslines first:\n*   Total items = 104\n*   Items per clothesline = 2\n*   Total clotheslines = $104 / 2 = 52$\n*   Houses = Total clotheslines / Items per house\n*   Houses = $52 / 4 = 13$? Wait, let me re-read the logic.\n\nLet's re-verify the logic.\n1.  **Total Items**: $11 \\times 4 + 20 \\times 3 = 44 + 60 = 104$. Correct.\n2.  **Items per House**: Each house has 2 lines. Each line holds 2 items. So, items per house = $2 \\times 2 = 4$. Correct.\n3.  **Number of Houses**: Total items / Items per house = $104 / 4 = 26$. Correct.\n\nLet's re-check the alternative calculation path just to be sure.\n1.  **Total Clotheslines**: Total items / Items per line = $104 / 2 = 52$ lines.\n2.  **Houses**: Total clotheslines / Items per house = $52 / 4 = 13$ houses.\n\nWait, there is a contradiction in my mental math. Let's re-calculate $104 / 4$.\n$100 / 4 = 25$.\n$4 / 4 = 1$.\n$25 + 1 = 26$.\nSo, $104 / 4 = 26$.\n\nLet's re-calculate the second path: $52 / 4$.\n$50 / 4 = 12.5$.\n$2 / 4 = 0.5$.\n$12.5 + 0.5 = 13$.\n\nWhere is the error?\nAh, the error is in the assumption that \"Total clotheslines / Items per house\" equals \"Houses\".\nLet $H$ be the number of houses.\nTotal items $T = 104$.\nItems per house $I_{house} = 4$.\nSo $H \\times 4 = 104 \\Rightarrow H = 26$.\n\nLet's look at the clothesline count again.\nIf there are 26 houses, and each has 2 lines, total lines = $26 \\times 2 = 52$.\nTotal items = $52 \\text{ lines} \\times 2 \\text{ items/line} = 104$.\nThis matches.\n\nWhy did the second calculation ($52 / 4 = 13$) seem wrong?\nBecause $52 / 4$ is calculating how many *houses* would fit if each house only had 1 line? No.\nLet's trace:\n$H = 26$.\nLines per house = 2.\nTotal lines = $26 \\times 2 = 52$.\nItems per line = 2.\nTotal items = $52 \\times 2 = 104$.\n$104 / 4 = 26$.\n\nThe calculation $52 / 4 = 13$ is incorrect because $52$ is the *total number of lines*, not the *total number of houses*.\nThe number of houses is derived from dividing total items by items per house.\n$104 / 4 = 26$.\n\nLet's double check the arithmetic one more time.\nChildren: 11 * 4 = 44.\nAdults: 20 * 3 = 60.\nTotal = 104.\nItems per house = 2 lines * 2 items/line = 4.\nHouses = 104 / 4 = 26.\n\nThe result is 26.\n\n#### 26",
+ "generated_ids_sha256": "f51eb74f211b627c750d18300866a8935be7e63f5f42f173e80ca688f255c266",
+ "arm": "protected-a",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "repeat768",
+ "checkpoint_sha256": "a646153b261a0edb6aebd68ead3e6aec9f0ec0c6dff79eac8a7bb6d547d7983d",
+ "design_sha256": "80b1cec37399a1fc019fd5d3526bd1982228d5a015a997fd190dc50e86d6d8b1"
+}

@@ -1,0 +1,311 @@
+{
+  "threshold": 0.47700315713882446,
+  "short_fraction": 0.4503067484662577,
+  "learned": {
+    "mean_layers": 33.19877300613497,
+    "agreement": 0.8938650306748466,
+    "target_nll": 2.8077857333686302,
+    "delta_target_nll": 0.13375275843459278,
+    "kl_from_full": 0.4001455507780211,
+    "target_top1": 0.6460122699386504
+  },
+  "same_pair_static": {
+    "mean_layers": 33.19877300613497,
+    "agreement": 0.8607640483269922,
+    "target_nll": 2.6185084974156383,
+    "delta_target_nll": -0.05552447751839917,
+    "kl_from_full": 0.511655815423008,
+    "target_top1": 0.647599834393468
+  },
+  "best_matched_static": {
+    "mean_layers": 33.19877300613497,
+    "agreement": 0.9462222891339547,
+    "target_nll": 2.706278214061491,
+    "delta_target_nll": 0.03224523912745347,
+    "kl_from_full": 0.10173348274042192,
+    "target_top1": 0.6995084496970155,
+    "routes": [
+      {
+        "path": "late_pair_30_32",
+        "fraction": 0.8012269938650292
+      },
+      {
+        "path": "late_single_30",
+        "fraction": 0.19877300613497084
+      }
+    ]
+  },
+  "fixed": {
+    "full": {
+      "mean_layers": 35.0,
+      "agreement": 1.0,
+      "target_nll": 2.6740329749340392,
+      "delta_target_nll": 1.7763568394002505e-15,
+      "kl_from_full": 0.0,
+      "target_top1": 0.7036809815950921
+    },
+    "stage_4": {
+      "mean_layers": 31.0,
+      "agreement": 0.69079754601227,
+      "target_nll": 2.550729298701087,
+      "delta_target_nll": -0.12330367623295047,
+      "kl_from_full": 1.1362383911982337,
+      "target_top1": 0.5791411042944785
+    },
+    "abrupt": {
+      "mean_layers": 31.0,
+      "agreement": 0.5533742331288344,
+      "target_nll": 4.207723421250887,
+      "delta_target_nll": 1.5336904463168497,
+      "kl_from_full": 2.7159249527325304,
+      "target_top1": 0.4607361963190184
+    },
+    "late_single_30": {
+      "mean_layers": 34.0,
+      "agreement": 0.9693251533742331,
+      "target_nll": 2.727143996251107,
+      "delta_target_nll": 0.05311102131706935,
+      "kl_from_full": 0.0458031054173937,
+      "target_top1": 0.7
+    },
+    "late_pair_30_32": {
+      "mean_layers": 33.0,
+      "agreement": 0.9404907975460123,
+      "target_nll": 2.7011017106698816,
+      "delta_target_nll": 0.02706873573584412,
+      "kl_from_full": 0.11560901279605859,
+      "target_top1": 0.6993865030674846
+    }
+  },
+  "stage": 4,
+  "router_parameters": 98433,
+  "training_tokens": 18432,
+  "calibration_tokens": 1565,
+  "evaluation_tokens": 1630,
+  "online": {
+    "fixed_path_logits_and_cache_equal": true,
+    "transitions": 48,
+    "full_restores": 23,
+    "trace": [
+      {
+        "sample": "206",
+        "short": [
+          false,
+          true,
+          true,
+          true,
+          false,
+          true,
+          false,
+          false,
+          false,
+          true,
+          true,
+          true,
+          false,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          true,
+          false,
+          false
+        ]
+      },
+      {
+        "sample": "HumanEval/8",
+        "short": [
+          false,
+          false,
+          false,
+          true,
+          false,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "sample": "932",
+        "short": [
+          false,
+          true,
+          false,
+          false,
+          true,
+          false,
+          true,
+          false,
+          false,
+          false,
+          true,
+          false,
+          true,
+          false,
+          false,
+          false,
+          false,
+          true,
+          false,
+          false,
+          false,
+          true,
+          false,
+          false
+        ]
+      },
+      {
+        "sample": "HumanEval/52",
+        "short": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          true,
+          true,
+          false,
+          false,
+          true,
+          false
+        ]
+      },
+      {
+        "sample": "485",
+        "short": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          false,
+          false,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "sample": "HumanEval/162",
+        "short": [
+          false,
+          false,
+          false,
+          true,
+          true,
+          false,
+          false,
+          false,
+          true,
+          false,
+          true,
+          false,
+          true,
+          true,
+          true,
+          false,
+          false,
+          true,
+          true,
+          false,
+          true,
+          true,
+          true,
+          false
+        ]
+      }
+    ],
+    "median_ms_per_token": {
+      "full": 46.734293389211714,
+      "learned": 44.963779315973326
+    },
+    "paired_speedup": 1.0359688798599098,
+    "paired_runs_ms_per_token": {
+      "full": [
+        46.87831467405582,
+        46.77277737452338,
+        46.738624262313046,
+        46.72996251611039,
+        46.74164188327268,
+        46.522900908409305,
+        46.777182122847684,
+        46.60368419717997,
+        47.09420972115671,
+        46.72576480714435,
+        46.867599012330174,
+        46.69081591154364,
+        46.46049903628106,
+        46.4168626931496,
+        46.4765444630757,
+        46.280870834986366,
+        46.76516179461032,
+        46.82589345611632
+      ],
+      "learned": [
+        45.38029661246886,
+        45.19883816828951,
+        45.065990959604584,
+        43.31154686709245,
+        43.360759290711336,
+        43.51040804370617,
+        45.645971006403364,
+        45.61646383566161,
+        45.7284432874682,
+        44.517736268145114,
+        44.545302273366936,
+        44.39099596559324,
+        46.00283313387384,
+        45.94189958879724,
+        45.97815087375542,
+        44.79557213683923,
+        44.32436391167963,
+        44.86156767234206
+      ]
+    }
+  }
+}

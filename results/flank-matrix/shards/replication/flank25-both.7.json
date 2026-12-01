@@ -1,0 +1,106 @@
+{
+  "format": "worked solution, last number after final #### or in response, EOS required",
+  "instruction": "Show your calculation briefly. End with #### followed by the final number.",
+  "max_new_tokens": 1024,
+  "questions": 6,
+  "prefill": "native",
+  "correct": {
+    "fixed": 3
+  },
+  "records": [
+    {
+      "id": "920",
+      "gold": "47",
+      "modes": {
+        "fixed": {
+          "text": "Larry has 3 cats.\nHe has 3 times as many dogs as cats: $3 \\text{ cats} \\times 3 = 9 \\text{ dogs}$.\nHe has 2 fewer rabbits than dogs: $9 \\text{ dogs} - 2 \\text{ rabbits} = 7 \\text{ rabbits}$.\nHe has a fish tank with three times the number of fish as rabbits: $7 \\text{ rabbits} \\times 3 = 21 \\text{ fish}$.\nHe has a collection of gerbils that's 1/3 the number of fish: $21 \\text{ fish} \\div 3 = 7 \\text{ gerbils}$.\nTotal number of pets is the sum of all the animals:\n$3 \\text{ cats} + 9 \\text{ dogs} + 7 \\text{ rabbits} + 21 \\text{ fish} + 7 \\text{ gerbils} = 55 \\text{ pets}$.\n####55",
+          "steps": 219,
+          "short_steps": 219,
+          "eos": true,
+          "parsed": "55",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "387",
+      "gold": "36",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n**Cost of erasers:** 6 erasers * $2/eraser = $12\n**Cost of pencils:** 8 pencils * $3/pencil = $24\n**Total cost:** $12 + $24 = $36\n\n####36",
+          "steps": 64,
+          "short_steps": 64,
+          "eos": true,
+          "parsed": "36",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "60",
+      "gold": "17",
+      "modes": {
+        "fixed": {
+          "text": "There are 25 oranges in the basket.\n20% of the oranges are unripe, which is 20/100 * 25 = 5 oranges.\nThere are 2 sour oranges.\nThere is 1 bad orange.\nThe rest are good.\nThere are 5 + 2 + 1 = 8 bad, unripe, or sour oranges.\nThe number of good oranges is 25 - 8 = 17 oranges.\n#### 17",
+          "steps": 107,
+          "short_steps": 107,
+          "eos": true,
+          "parsed": "17",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "242",
+      "gold": "3",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Number of penpals:** Mike started with 5 and stopped with 2, so he is now penpals with $5 - 2 = 3$ penpals.\n2. **Letters per penpal:** Each penpal sends 2 letters a week.\n3. **Total letters Mike responds to:** Mike responds to 3 penpals * 2 letters/penpal = 6 letters per week.\n4. **Pages per letter:** Each letter is 5 pages long.\n5. **Total pages Mike writes per week:** 6 letters * 5 pages/letter = 30 pages per week.\n6. **Time to write one page:** Mike can write a page in 6 minutes.\n7. **Total minutes spent writing:** 30 pages * 6 minutes/page = 180 minutes.\n8. **Convert minutes to hours:** 180 minutes / 60 minutes/hour = 3 hours.\n\n####3",
+          "steps": 218,
+          "short_steps": 218,
+          "eos": true,
+          "parsed": "3",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "339",
+      "gold": "160",
+      "modes": {
+        "fixed": {
+          "text": "Let $c$ be the number of cows and $p$ be the number of chickens. We know that the total number of animals is 60, so $c + p = 60$.\nWe are also told that Farmer Brown has twice as many chickens as cows, so $p = 2c$.\nSubstituting the second equation into the first equation, we get $c + 2c = 60\nCombining like terms, we get $3c = 60\nDividing both sides by 3, we get $c = 20$\nSo, the number of cows is $c = 20$.\nSubstituting this value back into the equation $p = 2c$, we get $p = 2 \\times 20 = 40$\nThe number of chickens is $p = 40$.\nCheck: $20 + 40 = 60$ animals.\nThe number of legs for the cows is 2 legs per cow, so the total number of cow legs is $2 \\times 20 = 40$.\nThe number of legs for the chickens is 4 legs per chicken, so the total number of chicken legs is $4 \\times 40 = 160$.\nThe total number of legs is $40 + 160 = 200$.\n#### 200",
+          "steps": 296,
+          "short_steps": 296,
+          "eos": true,
+          "parsed": "200",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "441",
+      "gold": "80",
+      "modes": {
+        "fixed": {
+          "text": "Elizabeth bought 1 pack of red and 2 packs of clear beads.\nElizabeth's total number of packs is 1 + 2 = 3 packs.\nElizabeth's total number of beads is 3 packs * 20 pieces/pack = 60 pieces.\n\nMargareth bought 3 packs of blue and 4 packs of red beads.\nMargareth's total number of packs is 3 + 4 = 7 packs.\nMargareth's total number of beads is 7 packs * 20 pieces/pack = 140 pieces.\n\nThe difference in the number of beads between the two sisters is 140 - 60 = 70 pieces.\n#### 70",
+          "steps": 156,
+          "short_steps": 156,
+          "eos": true,
+          "parsed": "70",
+          "correct": false
+        }
+      }
+    }
+  ],
+  "execution": {
+    "device": "cuda:0",
+    "workers": 1,
+    "torch": "2.12.0a0+git78258b9",
+    "gpu": "AMD Instinct MI250X / MI250",
+    "hip": "7.14.60850"
+  },
+  "strict_final_correct": {
+    "fixed": 3
+  }
+}

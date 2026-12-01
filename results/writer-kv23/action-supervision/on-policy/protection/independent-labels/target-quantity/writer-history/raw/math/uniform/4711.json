@@ -1,0 +1,22 @@
+{
+ "id": 4711,
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 420,
+ "eos": true,
+ "text": "To find the total time Anna spends reading, we need to determine how many chapters she skips and how many she reads, then calculate the total time in minutes and convert it to hours.\n\n**Step 1: Determine the number of chapters in the textbook.**\nThe textbook has 31 chapters.\n\n**Step 2: Identify the chapters Anna skips.**\nShe skips chapters that are divisible by 3. We need to find the count of integers between 1 and 31 (inclusive) that are divisible by 3.\nThe sequence of such numbers is: 3, 6, 9, ..., 30.\nTo find the number of terms in this sequence, we use the formula for the $n$-th term of an arithmetic progression: $n = \\frac{\\text{last term} - \\text{first term}}{\\text{common difference}} + 1$.\nHere, the first term is 3, the last term is 30, and the common difference is 3.\n$$n = \\frac{30 - 3}{3} + 1 = \\frac{27}{3} + 1 = 9 + 1 = 10$$\nSo, there are 10 chapters she skips.\n\n**Step 3: Calculate the number of chapters she reads.**\nTotal chapters - Chapters skipped = Chapters read\n$$31 - 10 = 21$$\nShe reads 21 chapters.\n\n**Step 4: Calculate the total time in minutes.**\nShe reads each chapter for 20 minutes.\n$$\\text{Total minutes} = 21 \\times 20 = 420 \\text{ minutes}$$\n\n**Step 5: Convert the total time to hours.**\nThere are 60 minutes in 1 hour.\n$$\\text{Total hours} = \\frac{420}{60} = 7 \\text{ hours}$$\n\n#### 7",
+ "generated_ids_sha256": "35d0ce33780b2fffcd71cfa7cc0527c223c75d657128967744b99af05f2c14cc",
+ "arm": "uniform",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "math",
+ "checkpoint_sha256": "2b3be8e2f091312f5d95ce627afcde4846e9e63dfcfd73e8cebe263973367374",
+ "design_sha256": "31cdfe4f7d39821c60408e806a1f36c723e9e19920bf2cb5ec5d2d5dce35216e"
+}

@@ -1,0 +1,19 @@
+{
+ "id": 947,
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 1024,
+ "eos": false,
+ "text": "To find the number of days that will pass, let's break down the problem step-by-step using algebra.\n\n**1. Define Variables and Current State**\nLet $P_{now}$ be the amount of practice Johnny has currently.\nLet $d$ be the number of days that will pass.\n\n**2. Analyze the Past State (20 days ago)**\nThe problem states that 20 days ago, he had half as much practice as he has currently.\n$$P_{20} = \\frac{1}{2} P_{now}$$\n\n**3. Analyze the Future State (in $d$ days)**\nIn $d$ days, he will have practiced for $d$ more days. Since he practices the same amount each day, the total increase in practice is $d \\times P_{now}$.\nSo, the new amount of practice will be:\n$$P_{future} = P_{now} + d \\times P_{now} = P_{now}(1 + d)$$\n\n**4. Set Up the Equation**\nThe problem asks for the number of days $d$ when the future practice is **3 times** as much as the current practice.\n$$P_{future} = 3 \\times P_{now}$$\n\nSubstitute the expression for $P_{future}$:\n$$P_{now}(1 + d) = 3 P_{now}$$\n\n**5. Solve for $d$**\nDivide both sides by $P_{now}$ (assuming $P_{now} \\neq 0$):\n$$1 + d = 3$$\n\nSubtract 1 from both sides:\n$$d = 2$$\n\n**Verification:**\n*   **Current Practice:** $P_{now}$\n*   **20 Days Ago:** $0.5 P_{now}$\n*   **20 Days Later (in 2 days):** $0.5 P_{now} + 2 P_{now} = 2.5 P_{now}$\n*   **Check Condition:** Is $2.5 P_{now}$ equal to 3 times the current practice?\n    *   $3 \\times P_{now} = 3 P_{now}$\n    *   Wait, let me re-read the logic. The question asks \"How many days will pass before Johnny has 3 times as much practice as he **does currently**?\"\n    \n    Let's re-evaluate the timeline.\n    *   **Day 0 (Current):** $P_{now}$\n    *   **Day -20 (20 days ago):** $0.5 P_{now}$\n    *   **Day $x$ (Future):** We need $P_{future} = 3 P_{now}$.\n    \n    The increase in practice over time is constant. Let the daily practice amount be $r$.\n    $P_{future} = P_{now} + r \\times x$\n    We know $P_{future} = 3 P_{now}$.\n    So, $3 P_{now} = P_{now} + r \\times x \\implies 2 P_{now} = r \\times x$.\n    \n    We also know the relationship between current and 20 days ago:\n    $P_{now} = 0.5 P_{past} + 20r$\n    $P_{now} = 0.5 P_{now} + 20r$\n    $0.5 P_{now} = 20r$\n    $P_{now} = 40r$\n    \n    Now substitute $P_{now} = 40r$ into the future equation:\n    $3 P_{now} = 3(40r) = 120r$\n    \n    The future practice is $P_{future} = P_{now} + r \\times x = 40r + rx = 120r$.\n    So, $40r + rx = 120r$\n    $rx = 80r$\n    $x = 80$ days.\n\n    Let's re-read the prompt carefully to ensure I didn't misinterpret \"3 times as much practice as he does currently\".\n    \"How many days will pass before Johnny has 3 times as much practice as he does currently?\"\n    \n    Scenario A: The 20 days ago calculation was just context to establish the *current* level.\n    Current Level = $P$.\n    20 days ago = $0.5P$.\n    We need to find $x$ such that $P + x \\times P_{daily} = 3P$.\n    From the 20-day gap: $P = ",
+ "generated_ids_sha256": "e99838f2acbf5043c2198d40a086522381602ca9894e5bbf1a861ec14011d070",
+ "arm": "W8",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "local"
+}

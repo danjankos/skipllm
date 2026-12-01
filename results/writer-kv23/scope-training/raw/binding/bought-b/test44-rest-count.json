@@ -1,0 +1,22 @@
+{
+ "id": "test44-rest-count",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 736,
+ "eos": true,
+ "text": "To find the number of stools sold to the resale buyer, we need to determine the total number of stools in the original order, subtract the number of stools kept by the dealer, and then calculate the remaining amount.\n\n**Step 1: Calculate the total number of stools in the original order.**\n*   Number of warehouses: 5\n*   Pallets per warehouse: 7\n*   Stools per pallet: 3\n*   Total stools = (Number of warehouses) $\\times$ (Pallets per warehouse) $\\times$ (Stools per pallet)\n*   Total stools = $5 \\times 7 \\times 3 = 105$ stools.\n\n**Step 2: Calculate the number of stools kept by the dealer.**\n*   The dealer paid $8 for every stool in the entire order.\n*   Total cost = $8 \\times 105 = \\$840$.\n*   The dealer kept the highlighted warehouse's stock.\n*   Number of stools in the highlighted warehouse = $7 \\times 3 = 21$ stools.\n*   Stools kept = $21$.\n\n**Step 3: Calculate the number of stools sold to the resale buyer.**\n*   The dealer sold what was left.\n*   Stools sold = (Total stools) - (Stools kept)\n*   Stools sold = $105 - 21 = 84$.\n\nAlternatively, you can calculate the number of stools sold per warehouse first:\n*   Stools per warehouse = $7 \\times 3 = 21$.\n*   Stools sold per warehouse = $21 - 21 = 0$.\n*   Total sold = $0 \\times 5 = 0$.\n\nWait, let me re-read the problem carefully. \"The dealer kept the highlighted warehouse's stock and sold what was left.\"\nIf the dealer kept the *entire* stock of the highlighted warehouse, then the number of stools sold is indeed 0.\n\nLet's re-read the phrasing: \"One warehouse was highlighted on the dispatch sheet. The dealer kept the highlighted warehouse's stock and sold what was left.\"\nThis implies the dealer kept the full 21 stools from that specific warehouse.\nTotal stools = 105.\nStools kept = 21.\nStools sold = $105 - 21 = 84$.\n\nLet's double check the calculation.\nTotal stools = $5 \\times 7 \\times 3 = 105$.\nStools in highlighted warehouse = $7 \\times 3 = 21$.\nStools remaining = $105 - 21 = 84$.\n\nThe resale price is $2 per item, but the question asks \"How many stools went to the resale buyer?\", not the total revenue. So the price is extra information not needed for the count.\n\nCalculation:\n1.  Total stools = $5 \\text{ warehouses} \\times 7 \\text{ pallets/warehouse} \\times 3 \\text{ stools/pallet} = 105$.\n2.  Stools in highlighted warehouse = $7 \\text{ pallets} \\times 3 \\text{ stools/pallet} = 21$.\n3.  Stools sold = Total stools - Stools kept = $105 - 21 = 84$.\n\n#### 84",
+ "generated_ids_sha256": "88a705761b7944b59321914b131297e7cf3319e9fd49581692a7ae29983373a8",
+ "arm": "bought-b",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "binding",
+ "checkpoint_sha256": "fb2a8360fc46404ca7172df168ff1ad1258777c9c0c1675b668f6f27e88baebc",
+ "design_sha256": "d59d9dbf20a9edee44d14cd0d069e9c69c1cd7d5a13f2370cc98cbd9c1e57fc6"
+}

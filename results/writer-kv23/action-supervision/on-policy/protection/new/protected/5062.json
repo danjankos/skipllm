@@ -1,0 +1,20 @@
+{
+ "id": 5062,
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 988,
+ "eos": true,
+ "text": "To find the number of rooms with 2 windows, we can set up an algebraic equation based on the total number of windows and the distribution of windows per room.\n\n**1. Define the variables:**\nLet $x$ be the number of rooms with 2 windows.\nLet $y$ be the number of rooms with 3 windows.\nLet $z$ be the number of rooms with 4 windows.\n\n**2. Set up the equations based on the problem statement:**\n\n*   **Total number of windows:** The sum of windows in all rooms equals 122.\n    $$2x + 3y + 4z = 122$$\n\n*   **Total number of rooms:** The sum of rooms in all categories equals the total number of rooms in the building.\n    $$x + y + z = 122$$\n\n*   **Given specific counts:**\n    *   5 rooms have 4 windows: $z = 5$\n    *   8 rooms have 3 windows: $y = 8$\n\n**3. Substitute the known values into the equations:**\n\nFirst, substitute $z = 5$ into the total room equation:\n$$x + y + 5 = 122$$\n$$x + 8 + 5 = 122$$\n$$x + 13 = 122$$\n$$x = 122 - 13$$\n$$x = 109$$\n\nSo, there are 109 rooms with 2 windows.\n\n**4. Verify with the total window equation (optional but good for checking):**\nLet's check if the total number of windows matches with $x=109, y=8, z=5$.\n$$2(109) + 3(8) + 4(5)$$\n$$= 218 + 24 + 20$$\n$$= 242 + 20$$\n$$= 262$$\n\nWait, there is a discrepancy. The calculated total windows (262) does not match the given total (122). This implies that the number of rooms with 2 windows ($x$) cannot be simply 109 based on the room count alone if the window count is fixed at 122.\n\nLet's re-evaluate the system of equations without assuming $x$ is the only unknown derived from the room count, but rather solving for $x, y, z$ simultaneously.\n\n**System of Equations:**\n1.  $2x + 3y + 4z = 122$ (Total windows)\n2.  $x + y + z = R$ (Total rooms, where $R$ is the total number of rooms)\n3.  $z = 5$\n4.  $y = 8$\n\nSubstitute $z=5$ and $y=8$ into equation (1):\n$$2x + 3(8) + 4(5) = 122$$\n$$2x + 24 + 20 = 122$$\n$$2x + 44 = 122$$\n$$2x = 122 - 44$$\n$$2x = 78$$\n$$x = 39$$\n\nNow, substitute $x=39, y=8, z=5$ into equation (2) to find the total number of rooms ($R$):\n$$39 + 8 + 5 = R$$\n$$R = 52$$\n\nThe problem states \"Every room in a building has at least two windows\".\nOur calculated values are:\n- Rooms with 2 windows: 39\n- Rooms with 3 windows: 8\n- Rooms with 4 windows: 5\n- Total rooms: 52\n- Total windows: $2(39) + 3(8) + 4(5) = 78 + 24 + 20 = 122$.\n\nAll conditions are met:\n- Total windows = 122.\n- Rooms with 4 windows = 5.\n- Rooms with 3 windows = 8.\n- Rooms with 2 windows = 39.\n- Minimum windows per room = 2.\n\nThe question asks specifically: \"how many rooms in the building have 2 windows?\"\n\nBased on the calculation:\n$$2x = 78 \\implies x = 39$$\n\n#### 39",
+ "generated_ids_sha256": "40a28629878d9fca5be5b50cbca64407d3861dd17be47c0376983496c29adf31",
+ "arm": "protected",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "checkpoint_sha256": "3f8585bfcb85ba297530def2353efdd9d60cb43ee779026c2ecfe3b60bf068fd"
+}

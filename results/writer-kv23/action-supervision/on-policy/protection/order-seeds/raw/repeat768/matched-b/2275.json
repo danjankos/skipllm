@@ -1,0 +1,22 @@
+{
+ "id": 2275,
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 619,
+ "eos": true,
+ "text": "Let's break down the problem step by step.\n\n1.  **Initial Amount**: Mary bought 6 apples.\n2.  **The Process**: For every apple Mary eats, she uses 2 of the remaining apples to plant trees.\n    *   Let $E$ be the number of apples Mary eats.\n    *   The number of apples used for planting trees is $2 \\times E$.\n3.  **The Constraint**: The total number of apples used for planting trees cannot exceed the total number of apples she bought.\n    *   Equation: $2 \\times E \\leq 6$\n4.  **Solving for $E$**:\n    *   Divide both sides by 2: $E \\leq 3$.\n    *   Since the number of apples must be a whole number, the maximum number of apples Mary could have eaten is 3.\n5.  **Verification**:\n    *   If she ate 3 apples: She uses $3 \\times 2 = 6$ apples for planting. This equals the total she bought. This is a valid scenario.\n    *   If she ate 4 apples: She would need $4 \\times 2 = 8$ apples, but she only bought 6. This is impossible.\n    *   The question asks \"How many apples did Mary eat?\" implying a specific number or the maximum possible number. In the context of such riddles, it usually asks for the maximum number of apples that can be eaten given the constraint. If she ate fewer (e.g., 2), she would have 2 left over, which is also valid. However, the standard interpretation for this type of math problem is to find the maximum number of items that satisfy the condition.\n    *   Let's re-read carefully: \"For each that Mary ate, she planted two trees from the remaining ones.\"\n    *   If she ate 3, she planted 6 trees. Remaining: 0. Valid.\n    *   If she ate 2, she planted 4 trees. Remaining: 2. Valid.\n    *   If she ate 1, she planted 2 trees. Remaining: 4. Valid.\n    *   If she ate 0, she planted 0 trees. Remaining: 6. Valid.\n    \n    Usually, in these specific logic puzzles, the answer seeks the **maximum** number of apples eaten because the phrasing \"For each that Mary ate...\" suggests a direct mapping where the number of eaten apples determines the planting. If the answer were just \"any number less than or equal to 3\", the question would be ambiguous. The most logical answer is the upper limit of the constraint.\n\n    Calculation:\n    Total apples = 6\n    Apples per tree = 2\n    Maximum trees = $6 / 2 = 3$\n    Therefore, maximum apples eaten = 3.\n\n#### 3",
+ "generated_ids_sha256": "fd07bbe7a495e2f286668d981f10bac68955353c1897c7ce0595ab4e0d7c53f4",
+ "arm": "matched-b",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "repeat768",
+ "checkpoint_sha256": "c486025efd6893304581d95f354a7ecdb87947ac108c8abb017d701a0f895a11",
+ "design_sha256": "80b1cec37399a1fc019fd5d3526bd1982228d5a015a997fd190dc50e86d6d8b1"
+}

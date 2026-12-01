@@ -1,0 +1,22 @@
+{
+ "id": "dev17-marked-gross",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 785,
+ "eos": true,
+ "text": "To find the original purchase invoice amount, we need to determine the total number of items sold and the total revenue generated, then work backward to find the cost per item.\n\n**Step 1: Calculate the total number of items sold.**\n*   **Crews:** 8\n*   **Pallets per crew:** 7\n*   **Tiles per pallet:** 6\n*   **Total items sold:** $8 \\text{ crews} \\times 7 \\text{ pallets/crew} \\times 6 \\text{ tiles/pallet}$\n    $$8 \\times 7 = 56 \\text{ pallets}$$\n    $$56 \\times 6 = 336 \\text{ items}$$\n\n**Step 2: Calculate the total revenue from sales.**\n*   **Price per item:** $6\n*   **Total revenue:** $336 \\text{ items} \\times \\$6/\\text{item}$\n    $$336 \\times 6 = 2016$$\n    The total revenue is **$2,016**.\n\n**Step 3: Determine the number of items sold at the original price.**\n*   **Total items:** 336\n*   **Items with a star:** 3\n*   **Items sold at original price:** Total items - Items with a star\n    $$336 - 3 = 333 \\text{ items}$$\n\n**Step 4: Calculate the cost per item.**\n*   **Total Revenue:** $2,016\n*   **Revenue from sold items:** $333 \\text{ items} \\times \\$6/\\text{item} = \\$2,000$\n*   **Revenue from items with a star:** The problem states \"Everything with a star changed hands; the seller retained everything else.\" This implies the items with stars were sold at the new price ($6), not the original price ($9).\n    *   Wait, let's re-read carefully: \"Everything with a star changed hands; the seller retained everything else.\"\n    *   This means the seller sold the 3 items with stars at the new price ($6).\n    *   The seller kept the remaining items (333 items) at the original price ($9).\n    *   Total Revenue = (Revenue from stars) + (Revenue from non-stars)\n    *   $2,016 = (\\text{Revenue from stars}) + (\\text{Revenue from non-stars})$\n    *   Revenue from stars = $3 \\times \\$6 = \\$18$\n    *   Revenue from non-stars = $2,016 - 18 = \\$1,998$\n    *   Number of non-star items sold = $333$\n    *   Cost per non-star item = $\\$1,998 / 333$\n    *   Calculation: $1998 / 333 = 6$.\n    *   This confirms the math is consistent. The seller sold the 3 star items at $6 each and the 333 regular items at $9 each.\n\n**Step 5: Calculate the original purchase invoice amount.**\n*   **Cost per non-star item:** $6\n*   **Number of non-star items:** 333\n*   **Total Cost (Original Invoice):** $333 \\text{ items} \\times \\$6/\\text{item}$\n    $$333 \\times 6 = 1998$$\n\nThe original purchase invoice amount was $1,998.\n\n1998",
+ "generated_ids_sha256": "92358098d53f399a006653cf0a60322e6b89750dea3566115fb1a8cf62c5e2c9",
+ "arm": "verified",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "transactions",
+ "checkpoint_sha256": "67eb7fcc6fcbf4d39246c744ee80755c66be91fdf3e2163a94d492fd98e45e14",
+ "design_sha256": "54840514bb4a335c6874bfc9513a81a0399d195b23d4e89d0a031e3a02e8e46a"
+}

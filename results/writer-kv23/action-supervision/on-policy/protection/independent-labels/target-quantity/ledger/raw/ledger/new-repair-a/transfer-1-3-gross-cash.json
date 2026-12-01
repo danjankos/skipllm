@@ -1,0 +1,22 @@
+{
+ "id": "transfer-1-3-gross-cash",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 648,
+ "eos": true,
+ "text": "To find the original purchase amount, we need to determine the total number of books sold and the total revenue generated, then work backwards to find the cost of the remaining books.\n\n### Step 1: Calculate the total number of books sold\nThe problem states that one booth closes, and the remaining 5 booths each have 7 boxes of 5 books.\n$$ \\text{Books sold} = 5 \\text{ booths} \\times 7 \\text{ boxes/booth} \\times 5 \\text{ books/box} $$\n$$ \\text{Books sold} = 5 \\times 35 = 175 \\text{ books} $$\n\n### Step 2: Calculate the total revenue from the sale\nThe transaction record confirms the later sale brought in $280.\n$$ \\text{Revenue per book} = \\frac{\\text{Total Revenue}}{\\text{Number of books sold}} $$\n$$ \\text{Revenue per book} = \\frac{280}{175} = 1.60 \\text{ dollars} $$\n\n### Step 3: Calculate the total cost of the books sold\nThe cost per book is given as $8.\n$$ \\text{Total Cost of Sold Books} = \\text{Revenue per book} \\times \\text{Number of books sold} $$\n$$ \\text{Total Cost of Sold Books} = 1.60 \\times 175 = 280 \\text{ dollars} $$\n\n### Step 4: Calculate the original purchase amount\nThe original purchase amount consists of the cost of the books sold plus the cost of the books that were not sold (the books remaining in the closed booth).\n\nFirst, let's find the cost of the books remaining in the closed booth:\n*   **Books remaining per booth**: Each booth had 7 boxes of 5 books. The closed booth had 1 box remaining.\n    $$ \\text{Remaining books per booth} = 1 \\text{ box} \\times 5 \\text{ books/box} = 5 \\text{ books} $$\n*   **Total remaining books**: Since 1 booth closed out of 6, 5 booths remain.\n    $$ \\text{Total remaining books} = 5 \\text{ booths} \\times 5 \\text{ books/booth} = 25 \\text{ books} $$\n*   **Cost of remaining books**:\n    $$ \\text{Cost of Remaining Books} = 25 \\text{ books} \\times \\$8/\\text{book} = \\$200 $$\n\nNow, add the cost of the sold books to the cost of the remaining books to get the original purchase amount:\n$$ \\text{Original Purchase Amount} = \\text{Cost of Sold Books} + \\text{Cost of Remaining Books} $$\n$$ \\text{Original Purchase Amount} = 280 + 200 = 480 $$\n\nThe bookseller paid $480 for the original purchase.\n\n480",
+ "generated_ids_sha256": "486c245d97aff40222482d8bb1f0b777760935a765ee80592faae4fc1eabfde1",
+ "arm": "new-repair-a",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "local",
+ "panel": "ledger",
+ "checkpoint_sha256": "237fb18d6fdf3ca8623595cbc24b519f015a8e8458966be5dcab16b34f822e0a",
+ "design_sha256": "f8fac0cfbb523709e141a7fe3c6e5c9fb2973e30ca16e9713764f3cedee526ec"
+}

@@ -1,0 +1,22 @@
+{
+ "id": "train14-other-proceeds-verified-amounts",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 598,
+ "eos": true,
+ "text": "To find out how many dollars the seller received from the resale, we need to determine the total number of items sold and the total revenue generated.\n\n**Step 1: Calculate the total number of items purchased.**\n*   Number of studios: 5\n*   Parcels per allocation: 5\n*   Mugs per parcel: 7\n*   Total items = $5 \\text{ studios} \\times 5 \\text{ parcels/studio} \\times 7 \\text{ mugs/parcel}$\n*   Total items = $175 \\text{ mugs}$\n\n**Step 2: Calculate the total number of items sold.**\nThe problem states that \"All goods apart from those belonging to a single allocation went to another buyer.\"\n*   There is 1 allocation belonging to a single studio (the original owner).\n*   The remaining items (Total items - 1 allocation) went to another buyer.\n*   Number of items sold = $175 - 1 = 174 \\text{ items}$.\n\n**Step 3: Calculate the total resale revenue.**\n*   Resale price per item: $2\n*   Total resale revenue = $174 \\text{ items} \\times \\$2/\\text{item}$\n*   Total resale revenue = $348$\n\n**Step 4: Verify with the ledger data (Purchase Cost vs. Resale Revenue).**\n*   Purchase cost per item: $9\n*   Total purchase cost = $1575\n*   Total items purchased = $1575 / 9 = 175$ (This matches our calculation in Step 1).\n*   The ledger states the resale brought in $280.\n*   Let's check the math: $174 \\times 2 = 348$.\n*   Wait, let's re-read the ledger statement carefully: \"The ledger records that the resale brought in $280\".\n*   If the resale brought in $280, and the price is $2/item, then the number of items sold must be $280 / 2 = 140$.\n*   Let's re-evaluate the \"allocation\" logic.\n    *   Total items = 175.\n    *   Items in the single allocation = 5 parcels * 7 mugs = 35 items.\n    *   Items sold = Total items - Items in single allocation = $175 - 35 = 140$.\n    *   Resale revenue = $140 \\times \\$2 = \\$280$.\n    *   This matches the ledger record exactly.\n\n**Conclusion:**\nThe seller received $280 from the resale.\n\n#### 280",
+ "generated_ids_sha256": "5fcda9818a54fd25a90ebaa7a48c35c8c0d6a339e31c600bacab08fcacce1d12",
+ "arm": "three-b",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "seen",
+ "checkpoint_sha256": "2f055997553ad5e1ec53c3093cc3bd915c54ea8f7c4c8219ef9982642d2a2d38",
+ "design_sha256": "0289b920f8c404347f12c15515fec52b3e573e3d2253592c94568b33018c09d8"
+}

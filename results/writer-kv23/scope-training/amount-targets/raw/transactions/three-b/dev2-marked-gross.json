@@ -1,0 +1,22 @@
+{
+ "id": "dev2-marked-gross",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 500,
+ "eos": true,
+ "text": "To find the total cost of the entire shipment, we need to determine the total number of items and the cost per item.\n\n**Step 1: Calculate the total number of items in the shipment.**\nThe problem states that the order set aside 3 crates for each of the 6 stations.\n*   Number of stations = 6\n*   Crates per station = 3\n*   Items per crate = 7\n\nTotal items = (Number of stations) $\\times$ (Crates per station) $\\times$ (Items per crate)\n$$ \\text{Total items} = 6 \\times 3 \\times 7 = 12 \\times 7 = 84 \\text{ items} $$\n\n**Step 2: Calculate the total cost of the shipment.**\nThe problem states that every item on the invoice cost $6.\n*   Cost per item = $6\n*   Total items = 84\n\nTotal Cost = (Total items) $\\times$ (Cost per item)\n$$ \\text{Total Cost} = 84 \\times 6 = 504 $$\n\n**Step 3: Verify the information about resale and the star.**\nThe problem mentions that one allocation had a star, the unstarred stock stayed in storage, and the remaining stock was resold at $4 each.\n*   Resale price = $4\n*   Total Cost = $504\n*   Total Resale Revenue = (Total items) $\\times$ ($4 - \\text{Star Cost}$)\n\nLet $x$ be the cost of the starred item.\nTotal Resale Revenue = $84 \\times 4 - 84 \\times x = 336 - 84x$.\nThe problem asks for the \"entire shipment cost before anything was resold,\" which is the original invoice cost. The resale details are likely provided to confuse or to verify if the math holds up (i.e., that the resale price is lower than the cost, which it is: $4 < $6). Since the question asks for the cost *before* anything was resold, we simply use the original invoice price.\n\nCalculation check:\n$84 \\times 6 = 504$.\n\nThe cost of the entire shipment before anything was resold is $504.\n\n504",
+ "generated_ids_sha256": "4b49d6d373f3d6666bf4f0e4e309b64539b472590589125234e757524303e889",
+ "arm": "three-b",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "transactions",
+ "checkpoint_sha256": "2f055997553ad5e1ec53c3093cc3bd915c54ea8f7c4c8219ef9982642d2a2d38",
+ "design_sha256": "54840514bb4a335c6874bfc9513a81a0399d195b23d4e89d0a031e3a02e8e46a"
+}

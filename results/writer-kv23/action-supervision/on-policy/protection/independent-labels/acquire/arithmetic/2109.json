@@ -1,0 +1,23 @@
+{
+ "id": 2109,
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 432,
+ "eos": true,
+ "text": "To find the number of mountains still intact at the end of the year, we will track the number of active volcanoes step-by-step through the three phases described in the problem.\n\n**Initial State:**\n*   Total number of active volcanoes = 200.\n\n**Phase 1: First two months**\n*   Percentage that exploded: 20%.\n*   Calculation: $200 \\times 0.20 = 40$ volcanoes exploded.\n*   Remaining volcanoes: $200 - 40 = 160$.\n\n**Phase 2: By the half of the year**\n*   Percentage that exploded from the *remaining* pool: 40%.\n*   Calculation: $160 \\times 0.40 = 64$ volcanoes exploded.\n*   Remaining volcanoes: $160 - 64 = 96$.\n\n**Phase 3: End of the year**\n*   Percentage that exploded from the *remaining* pool: 50%.\n*   Calculation: $96 \\times 0.50 = 48$ volcanoes exploded.\n*   Remaining volcanoes: $96 - 48 = 48$.\n\nThe question asks for the number of mountains **still intact** at the end of the year. This corresponds to the number of volcanoes that did not explode in any of the three phases.\n\nFinal Calculation:\n$$200 - (200 \\times 0.20) - (160 \\times 0.40) - (96 \\times 0.50)$$\n$$= 200 - 40 - 64 - 48$$\n$$= 160 - 64 - 48$$\n$$= 96 - 48$$\n$$= 48$$\n\nThere are 48 mountains still intact at the end of the year.\n\n#### 48",
+ "generated_ids_sha256": "aa08cc6ceb694da309f917516cb6414db6444aad3fa0e85d3caa7d4dee455f03",
+ "student_margin": 0.625,
+ "site": "local",
+ "arm": "arithmetic",
+ "depth": 24,
+ "checked_common_prefix": 427,
+ "forced_steps": 1,
+ "changed_greedy_steps": 1,
+ "point": {
+  "at": 427,
+  "warm": 19,
+  "teacher": 794,
+  "teacher_margin": 1.125
+ },
+ "design_sha256": "d711da482d84d5d22d22ebab559e03933d7a41d99c329cea80037ce27bd0ecee",
+ "checkpoint_sha256": "67eb7fcc6fcbf4d39246c744ee80755c66be91fdf3e2163a94d492fd98e45e14"
+}

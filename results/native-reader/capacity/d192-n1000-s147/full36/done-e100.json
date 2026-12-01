@@ -1,0 +1,70 @@
+{
+  "config": {
+    "arm": "full36",
+    "seed": 147,
+    "entities": 1000,
+    "batch": 125,
+    "lr": 0.001,
+    "width": 192,
+    "attributes": 32,
+    "value_alphabet": 1024,
+    "nominal_bits": 320000
+  },
+  "depth": 36,
+  "params": 16062144,
+  "skip": [],
+  "init": "from scratch, shared initial tensors",
+  "payload_per_entity": 320,
+  "report_fraction_of_sequences": 0.2,
+  "target_exposures": 100,
+  "world": 1,
+  "host": "dd",
+  "device": "NVIDIA GeForce RTX 4090",
+  "exposure": 100,
+  "updates": 1000,
+  "input_tokens": 7750000,
+  "fact_targets": 3200000,
+  "wall": 105.77577247517183,
+  "dev": {
+    "single": {
+      "correct": 6819,
+      "value_only_correct": 6819,
+      "count": 8192,
+      "nll": 1.2064999230206013,
+      "value_nll_bits": 1.7254852564766543,
+      "recovered_bits": 264784.4717927471,
+      "recovered_bits_per_parameter": 0.016485001740287417
+    },
+    "report": {
+      "exact": 0,
+      "all_recalled": 0,
+      "recalled": 38,
+      "copied": 0,
+      "eos": 256,
+      "count": 256,
+      "closed_total": 1536,
+      "copied_total": 512
+    }
+  },
+  "test": {
+    "single": {
+      "correct": 6860,
+      "value_only_correct": 6860,
+      "count": 8192,
+      "nll": 1.189474307000637,
+      "value_nll_bits": 1.7014612982600386,
+      "recovered_bits": 265553.23845567874,
+      "recovered_bits_per_parameter": 0.01653286376063362
+    },
+    "report": {
+      "exact": 0,
+      "all_recalled": 0,
+      "recalled": 45,
+      "copied": 0,
+      "eos": 256,
+      "count": 256,
+      "closed_total": 1536,
+      "copied_total": 512
+    }
+  }
+}

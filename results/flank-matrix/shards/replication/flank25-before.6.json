@@ -1,0 +1,106 @@
+{
+  "format": "worked solution, last number after final #### or in response, EOS required",
+  "instruction": "Show your calculation briefly. End with #### followed by the final number.",
+  "max_new_tokens": 1024,
+  "questions": 6,
+  "prefill": "native",
+  "correct": {
+    "fixed": 3
+  },
+  "records": [
+    {
+      "id": "430",
+      "gold": "132",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Calculate the cost of the utensils:**\n   $5 \\text{ utensils} \\times \\$5.00/\\text{utuasat} = \\$25.00$\n\n2. **Calculate the total cost before discount:**\n   $\\$120.00 (\\text{pot and pans}) + \\$20.00 (\\text{bowls}) + \\$25.00 (\\text{utuasat}) = \\$205.00$\n\n3. **Calculate the discount:**\n   $\\$205.00 \\times 0.20 = \\$41.00$\n\n4. **Calculate the final order price:**\n   $\\$205.00 - \\$41.00 = \\$164.00$\n\n####164.00",
+          "steps": 186,
+          "short_steps": 186,
+          "eos": true,
+          "parsed": "164.00",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "305",
+      "gold": "4",
+      "modes": {
+        "fixed": {
+          "text": "He beat 20 people * 80% = 16 people.\nSo, he lost to 20 - 16 = 4 people.\n#### 4",
+          "steps": 40,
+          "short_steps": 40,
+          "eos": true,
+          "parsed": "4",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "172",
+      "gold": "51",
+      "modes": {
+        "fixed": {
+          "text": "Sally Thirtytwo is 8 years old.\nSally Four is the same age as Sally Thirtytwo, so Sally Four is 8 years old.\nGranny Red is two times as old as Sally Four, so Granny Red is $2 \\times 8 = 16$ years old.\nSally Two is three years older than Granny Red, so Sally Two is $16 + 3 = 19$ years old.\nThe total age of the four birds is: Sally Thirtytwo + Sally Four + Granny Red + Sally Two\nTotal age = $8 + 8 + 16 + 19$\nTotal age = $24 + 27$\nTotal age = $59$ years old.\n####59",
+          "steps": 158,
+          "short_steps": 158,
+          "eos": true,
+          "parsed": "59",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "1225",
+      "gold": "3",
+      "modes": {
+        "fixed": {
+          "text": "Let $x$ be the number of cupcakes Carly made.\nThe number of brownies Carly made is 2 less than three times as many cupcakes, which is $3x-2$.\nThe total number of treats Carly made is $x + (3x-2) = 4x-2$.\nThe total number of treats that the class gets is 5 people $\\times$ 2 treats/person = 10 treats.\nThe total number of treats Carly made is equal to the total number of treats the class gets, so $4x-2 = 10$.\n$4x = 10 + 2\n$4x = 12\n$x = 3$\n#### 3",
+          "steps": 153,
+          "short_steps": 153,
+          "eos": true,
+          "parsed": "3",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "312",
+      "gold": "32",
+      "modes": {
+        "fixed": {
+          "text": "Jane is 30 - 3 = 27 years old.\nTrent is 27 + 5 = 32 years old.\n#### 32",
+          "steps": 37,
+          "short_steps": 37,
+          "eos": true,
+          "parsed": "32",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "829",
+      "gold": "14000",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1.  **First Week:** 8,000 bars\n2.  **Second Week:** $\\frac{1}{2} \\times 8,000 = 4,000$ bars\n3.  **Third Week:** $3 \\times 8,000 = 24,000$ bars\n\n**Total for the first three weeks:**\n$8,000 + 4,000 + 24,000 = 32,000$ bars\n\n**Remaining production for the fourth week:**\nTotal monthly production - Production for the first three weeks\n$50,000 - 32,000 = 18,000$ bars\n\n####18000",
+          "steps": 175,
+          "short_steps": 175,
+          "eos": true,
+          "parsed": "18000",
+          "correct": false
+        }
+      }
+    }
+  ],
+  "execution": {
+    "device": "cuda:0",
+    "workers": 1,
+    "torch": "2.12.0a0+git78258b9",
+    "gpu": "AMD Instinct MI250X / MI250",
+    "hip": "7.14.60850"
+  },
+  "strict_final_correct": {
+    "fixed": 3
+  }
+}

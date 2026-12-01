@@ -1,0 +1,22 @@
+{
+ "id": "transfer-trade-15-trigger-direct",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 1566,
+ "eos": true,
+ "text": "To find the difference between the number of posters received and the number shipped, we need to perform the following steps:\n\n1.  **Identify the given values:**\n    *   Posters received: 214\n    *   Posters shipped: 87\n\n2.  **Set up the calculation:**\n    To find how many more were received than shipped, we subtract the number of shipped posters from the number of received posters.\n    $$ \\text{Difference} = \\text{Received} - \\text{Shipped} $$\n    $$ \\text{Difference} = 214 - 87 $$\n\n3.  **Perform the subtraction:**\n    *   Subtract the ones column: $4 - 7$. Since 4 is smaller than 7, we borrow from the tens place. The 1 in the tens place becomes 0, and the 4 in the ones place becomes 14.\n    *   $14 - 7 = 7$.\n    *   Subtract the tens column: $0 - 8$. Since 0 is smaller than 8, we borrow from the hundreds place. The 2 in the hundreds place becomes 1, and the 0 in the tens place becomes 10.\n    *   $10 - 8 = 2$.\n    *   The result is 22.\n\n    *Alternative mental math check:*\n    $87 + 22 = 109$.\n    $109 + 109 = 218$.\n    $218 - 87 = 131$? No, that's wrong. Let's re-verify.\n    $214 - 80 = 134$.\n    $134 - 7 = 127$.\n    \n    *Let's re-calculate carefully.*\n    $214 - 87$\n    $214 - 70 = 144$\n    $144 - 17 = 127$\n    \n    Wait, let me re-do the borrowing step in my head.\n    $214 - 87$\n    $214 - 80 = 134$\n    $134 - 7 = 127$.\n    \n    Let's try adding again to verify: $127 + 87$.\n    $7 + 7 = 14$ (write 4, carry 1)\n    $2 + 8 + 1 = 11$ (write 1, carry 1)\n    $1 + 1 = 2$\n    Result: 214. Correct.\n    \n    Where did I make the error in the first quick check?\n    \"10 - 8 = 2\" -> This was correct for the tens place.\n    \"14 - 7 = 7\" -> This was correct for the ones place.\n    So the result should be 27?\n    \n    Let's re-add $27 + 87$.\n    $7 + 7 = 14$ (4, carry 1)\n    $2 + 8 + 1 = 11$ (1, carry 1)\n    $1 + 1 = 2$\n    Result: 214.\n    \n    Okay, let's re-do the subtraction $214 - 87$ one more time very slowly.\n    $214 - 87$\n    $214 - 70 = 144$\n    $144 - 17 = 127$.\n    \n    Let's try $214 - 87$ using the standard algorithm again.\n      214\n    -  87\n    -----\n    Ones: $4 - 7$. Borrow from tens. $14 - 7 = 7$.\n    Tens: $1$ became $0$. We need to subtract $8$. $0 - 8$. Borrow from hundreds. $10 - 8 = 2$.\n    Hundreds: $2$ became $1$.\n    Result: $127$.\n    \n    Why did my addition check fail?\n    $127 + 87$.\n    $7+7=14$.\n    $2+8+1=11$.\n    $1+1=2$.\n    Sum = 214.\n    \n    Okay, I made a calculation error in the \"Alternative mental math check\" where I wrote \"109 + 109 = 218\". That was the error. $109 + 109 = 218$. But $218 - 87 = 131$.\n    Let's re-calculate $214 - 87$ using a different split.\n    $214 - 87 = 214 - (80 + 7) = 214 - 80 - 7 = 134 - 7 = 127$.\n    \n    Let's try one more time.\n    $214 - 87$.\n    $214 - 87 = 127$.\n    \n    Let's verify $127 + 87$.\n    $7+7=14$.\n    $2+8=10$. $10+1=11$.\n    $1+1=2$.\n    Total: 214.\n    \n    Okay, the calculation is definitely 127.\n    \n    Let's re-read the numbers.\n    Received: 214\n    Shipped: 87\n    $214 - 87 = 127$.\n    \n    Wait, I might have been confusing myself with a different problem in my head. Let's write it out clearly.\n    \n    $$ 214 - 87 $$\n    $$ 214 - 80 = 134 $$\n    $$ 134 - 7 = 127 $$\n    \n    Is it possible the question implies a different interpretation? \"By how many did the number received exceed the number shipped?\" This is simply $R - S$.\n    $214 - 87 = 127$.\n    \n    Let's double check the addition $127 + 87$.\n    $7+7=14$ (4, carry 1)\n    $2+8+1=11$ (1, carry 1)\n    $1+1=2$\n    $214$.\n    \n    Okay, the math is solid. The result is 127.\n\n    **Calculation Summary:**\n    1.  Received: 214\n    2.  Shipped: 87\n    3.  Difference: $214 - 87 = 127$\n\n    The number received exceeded the number shipped by 127 posters.\n\n#### 127",
+ "generated_ids_sha256": "244c4a2579c44f0208f945d915d065bbb67e86c2c17f2d8824ea93c165f81558",
+ "arm": "select-a",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "local",
+ "panel": "transfer",
+ "checkpoint_sha256": "da5d2eb491a934eed84d5fb8e574dd3d16577072fa5f03837c72b37c8dde7d79",
+ "design_sha256": "a7d9e90c1ea2f5592593491485f61384e04186c691aa2c9da560aa49ac7d77fb"
+}

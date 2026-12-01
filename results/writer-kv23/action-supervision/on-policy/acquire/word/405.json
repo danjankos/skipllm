@@ -1,0 +1,23 @@
+{
+ "id": 405,
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 645,
+ "eos": true,
+ "text": "To determine how many boats can race, we need to calculate the total width of the river and subtract the space required for the boats and the gaps between them.\n\n**1. Identify the given values:**\n*   Width of the river ($W$): 42 feet\n*   Width of each boat ($b$): 3 feet\n*   Minimum distance between boats ($g$): 2 feet\n*   Number of boats ($n$): Unknown\n\n**2. Determine the total space required:**\nThe total space required consists of the width of the first boat, the gaps between the boats, and the width of the last boat.\n*   There are $n$ boats.\n*   There are $n - 1$ gaps between the $n$ boats.\n*   The total width occupied by the boats and gaps is:\n    $$ \\text{Total Width} = n \\times b + (n - 1) \\times g $$\n\n**3. Set up the equation:**\nThe total width of the river must be greater than or equal to the total width occupied by the boats and gaps.\n$$ W \\geq n \\times b + (n - 1) \\times g $$\n\nSubstitute the known values into the equation:\n$$ 42 \\geq 3n + 2(n - 1) $$\n\n**4. Solve for $n$:**\nFirst, expand the term with the parentheses:\n$$ 42 \\geq 3n + 2n - 2 $$\n\nCombine like terms ($3n + 2n$):\n$$ 42 \\geq 5n - 2 $$\n\nAdd 2 to both sides of the inequality:\n$$ 44 \\geq 5n $$\n\nDivide by 5:\n$$ n \\leq \\frac{44}{5} $$\n$$ n \\leq 8.8 $$\n\n**5. Interpret the result:**\nSince the number of boats ($n$) must be a whole number (you cannot have a fraction of a boat), we take the integer part of the result.\n$$ n = 8 $$\n\nLet's verify this:\n*   **8 boats:**\n    *   Boat widths: $8 \\times 3 = 24$ feet\n    *   Gaps: $7 \\times 2 = 14$ feet\n    *   Total width: $24 + 14 = 38$ feet.\n    *   $38 \\leq 42$ (Fits).\n*   **9 boats:**\n    *   Boat widths: $9 \\times 3 = 27$ feet\n    *   Gaps: $8 \\times 2 = 16$ feet\n    *   Total width: $27 + 16 = 43$ feet.\n    *   $43 > 42$ (Does not fit).\n\nTherefore, the maximum number of boats is 8.\n\n8",
+ "generated_ids_sha256": "0860fac6dd0a5e3e069fb47b511cbcf790907bed282f37997ea11cf75a7df13b",
+ "student_margin": 0.375,
+ "site": "diamond",
+ "arm": "word",
+ "depth": 24,
+ "checked_common_prefix": 442,
+ "forced_steps": 1,
+ "changed_greedy_steps": 1,
+ "point": {
+  "at": 442,
+  "warm": 4625,
+  "teacher": 1831,
+  "teacher_margin": 1.25
+ },
+ "design_sha256": "e6366c1039fe046139b32a883bcbf6217ef4cc63d115a767af07a786322a46ce",
+ "checkpoint_sha256": "67eb7fcc6fcbf4d39246c744ee80755c66be91fdf3e2163a94d492fd98e45e14"
+}

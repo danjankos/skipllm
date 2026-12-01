@@ -1,0 +1,13 @@
+{
+  "registered_utc": "2026-11-29T05:17:08.061627+00:00",
+  "model": "same locked elastic checkpoint and fresh prompt IDs as oracle-design.json",
+  "batch": 1,
+  "max_new_tokens": 8,
+  "routes": [
+    11,
+    15
+  ],
+  "decode": "enumerate both greedy predictions on every realized history, coalescing identical child tokens; stop on EOS or 8 slots; same numeric parser as free generation",
+  "optimization": "maximize final correct subject to short_slots=round_half_up(p*actual_total_slots); tie break by retention then shortest total output. Each task is a separate quota cohort. All final numeric surface forms admitted by parser are included.",
+  "limits": "offline clairvoyant batch-one frontier for the two supplied paths and capped numeric tasks, without prefill savings or a deployable selector"
+}

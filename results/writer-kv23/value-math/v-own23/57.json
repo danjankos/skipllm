@@ -1,0 +1,19 @@
+{
+ "id": 57,
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 495,
+ "eos": true,
+ "text": "To find the maximum number of boxes that can be loaded, we need to determine how many boxes fit within the remaining weight capacity of the bridge after accounting for the driver and the empty truck.\n\n**Step 1: Calculate the total weight of the driver and the empty truck.**\nThe problem states this weight is given directly:\n$$W_{driver\\_truck} = 3755 \\text{ pounds}$$\n\n**Step 2: Calculate the total weight of the boxes.**\nEach box weighs 15 pounds. Let $n$ be the number of boxes.\n$$W_{boxes} = 15 \\times n$$\n\n**Step 3: Determine the remaining weight capacity of the bridge.**\nThe bridge has a maximum capacity of 5000 pounds. We subtract the weight of the driver and truck from this limit to find out how much weight is available for the boxes.\n$$W_{available} = \\text{Capacity} - W_{driver\\_truck}$$\n$$W_{available} = 5000 - 3755$$\n$$W_{available} = 1245 \\text{ pounds}$$\n\n**Step 4: Calculate the maximum number of boxes.**\nNow, we divide the available weight by the weight of a single box to find the maximum integer number of boxes.\n$$n = \\frac{W_{available}}{\\text{Weight per box}}$$\n$$n = \\frac{1245}{15}$$\n\nPerforming the division:\n$$1245 \\div 15 = 83$$\n\nSince 83 boxes weigh exactly $83 \\times 15 = 1245$ pounds, which is less than or equal to the 1245 pounds available, this is a valid solution. Any additional box would exceed the limit.\n\n**Verification:**\n- Weight of 83 boxes: $83 \\times 15 = 1245$ lbs.\n- Total weight on truck: $3755 \\text{ (driver/truck)} + 1245 \\text{ (boxes)} = 5000$ lbs.\n- This equals the bridge's limit, so it is safe.\n\nThe maximum number of boxes is 83.\n\n#### 83",
+ "generated_ids_sha256": "59adf1c12aa3496ba0a52ec1abdd06fd9b8bbddda50202f60b91ff3057ce1ce2",
+ "arm": "v-own23",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond"
+}

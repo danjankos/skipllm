@@ -1,0 +1,106 @@
+{
+  "format": "worked solution, last number after final #### or in response, EOS required",
+  "instruction": "Show your calculation briefly. End with #### followed by the final number.",
+  "max_new_tokens": 1024,
+  "questions": 6,
+  "prefill": "native",
+  "correct": {
+    "fixed": 3
+  },
+  "records": [
+    {
+      "id": "86",
+      "gold": "22",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **First time the alarm went off:** It rang 4 times.\n2. **Second time the alarm went off:** It rang for 3 times as long as the first time.\n   * Time it rang: $4 \\text{ times} \\times 3 = 12 \\text{ times}$\n3. **Third time the alarm went off:** It rang for half as long as the second time.\n   * Time it rang: $12 \\text{ times} / 2 = 6 \\text{ times}$\n\n**Total times the alarm rang:**\nTotal times = (Times it rang the first time) + (Times it rang the second time) + (Times it rang the third time)\nTotal times = $4 + 12 + 6$\nTotal times = $28$\n\n####28",
+          "steps": 186,
+          "short_steps": 186,
+          "eos": true,
+          "parsed": "28",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "597",
+      "gold": "90",
+      "modes": {
+        "fixed": {
+          "text": "Let the smallest angle be $a$.\nThe other two angles are:\n1. Twice the smallest angle: $2a$\n2. Three times the smallest angle: $3a$\n\nThe sum of the three angles in a triangle is 180 degrees, so:\n$a + 2a + 3a = 180$\n\nCombine like terms:\n$6a = 180$\n\nSolve for $a$:\n$a = \\frac{180}{6}$\n$a = 30$ degrees\n\nThe three angles in the triangle are:\n* Smallest angle: $a = 30$ degrees\n* Second angle: $2a = 2 \\times 30 = 60$ degrees\n* Third angle: $3a = 3 \\times 30 = 90$ degrees\n\nCheck the sum of the angles:\n$30 + 60 + 90 = 180$ degrees.\nThe largest angle is $90$ degrees.\n\n####90",
+          "steps": 230,
+          "short_steps": 230,
+          "eos": true,
+          "parsed": "90",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "327",
+      "gold": "31",
+      "modes": {
+        "fixed": {
+          "text": "Oscar starts with 24 lollipops.\nHe eats 2: $24 - 2 = 22$ lollipops.\nHe gives 14 to his friends: $22 - 14 = 10$ lollipops.\nHe buys twice as many as he gave to his friends: $14 \\times 2 = 28$ lollipops.\nHe has $10 + 28 = 38$ lollipops.\nHe eats 3 more: $38 - 3 = 35$ lollipops.\nHe eats 2 more: $35 - 2 = 33$ lollipops.\n#### 33",
+          "steps": 155,
+          "short_steps": 155,
+          "eos": true,
+          "parsed": "33",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "850",
+      "gold": "70",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n**Farm X:**\nInitial goats: 55\nSold: 10\nRemaining goats: $55 - 10 = 45$\n\n**Farm Y:**\nInitial goats: 45\nSold: Twice as many as Farm X, which is $2 \\times 10 = 20$\nRemaining goats: $45 - 20 = 25$\n\n**Total goats left:**\nTotal remaining goats: $45 + 25 = 70$\n\n####70",
+          "steps": 119,
+          "short_steps": 119,
+          "eos": true,
+          "parsed": "70",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "1057",
+      "gold": "24",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Movies on Saturday:** Jill and her friends watch 4 movies every Saturday.\n2. **Movies on Sunday:** Half the number of movies on Saturday is 4 / 2 = 2 movies.\n3. **Movies per weekend:** Jill and her friends watch 4 + 2 = 6 movies every weekend.\n4. **Movies in 4 weeks:** Jill and her friends watch 6 movies per weekend for 4 weeks, so they watch 6 * 4 = 24 movies.\n\n####24",
+          "steps": 119,
+          "short_steps": 119,
+          "eos": true,
+          "parsed": "24",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "1110",
+      "gold": "60",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Total miles to hike:** 9,300 miles\n2. **Total days in June:** 30 days\n3. **Total miles Soledad will hike by walking:** 125 miles/day * 2 days/day * 30 days = 3,000 miles\n4. **Miles remaining to hike:** 9,300 miles - 3,000 miles = 6,300 miles\n5. **Miles needed per day to complete the journey:** 6,300 miles / 30 days = 210 miles/day\n6. **Miles needed per day to hike (total) - Miles needed per day to walk (total):** 210 miles/day - 125 miles/day = 75 miles/day\n\n####75",
+          "steps": 189,
+          "short_steps": 189,
+          "eos": true,
+          "parsed": "75",
+          "correct": false
+        }
+      }
+    }
+  ],
+  "execution": {
+    "device": "cuda:0",
+    "workers": 1,
+    "torch": "2.12.0a0+git78258b9",
+    "gpu": "AMD Instinct MI250X / MI250",
+    "hip": "7.14.60850"
+  },
+  "strict_final_correct": {
+    "fixed": 3
+  }
+}

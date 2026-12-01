@@ -1,0 +1,179 @@
+{
+  "format": "worked solution, last number after final #### or in response, EOS required",
+  "instruction": "Show your calculation briefly. End with #### followed by the final number.",
+  "max_new_tokens": 384,
+  "questions": 12,
+  "correct": {
+    "stage_1": 7
+  },
+  "records": [
+    {
+      "id": "206",
+      "gold": "860",
+      "modes": {
+        "stage_1": {
+          "text": "**Calculation:**\n\n* **Phase 1:** Michael rode the bike at least 5 times a week for four weeks, riding 25 km each time.\n    * Number of rides: $5 \\times 4 = 20$ rides/week $\\times 4$ weeks. (Assuming the \"at least 5 times\" means 5 times per week for the calculation).\n    * Total distance for Phase 1: $20 \\times 25 \\text{ km} \\times 4 \\text{ weeks} = 200 \\text{ km/week} \\times 4 \\text{ weeks} = 800 \\text{ km}$.\n    * (If we strictly interpret the \"at least 5 times\" as 5 times per week, the total rides are $5 \\times 4 \\times 4 = 80$ rides).\n    * *Using the interpretation of 5 rides/week:* $5 \\text{ rides/week} \\times 4 \\text{ weeks} \\times 4 \\text{ weeks} \\times 25 \\text{ km/ride} = 800 \\text{ km}$.\n\n* **Phase 2:** He rode the bike 2 times a week for 3 weeks, riding 60 km each time.\n    * Total distance for Phase 2: $2 \\text{ rides/week} \\times 3 \\text{ weeks} \\times 3 \\text{ weeks} \\times 60 \\text{ km/ride} = 6 \\text{ rides/week} \\times 3 \\text{ weeks} \\times 60 \\text{ km/ride} = 18 \\text{ rides/week} \\times 3 \\text{ weeks} \\times 6",
+          "steps": 384,
+          "short_steps": 384,
+          "eos": false,
+          "parsed": "6",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "932",
+      "gold": "24",
+      "modes": {
+        "stage_1": {
+          "text": "Maria started with:\n* 4 friends invited.\n* 2 balloons for each friend.\n* 1 balloon for herself.\n\nTotal initial balloons: $(4 \\times 2) + 1 = 8 + 1 = 9$\n\nThen her mom gave each person 3 more balloons. This means:\n* Maria (herself) got 3 more.\n* Each friend got 3 more.\n\nThe number of balloons each person received is:\n* Maria: 3 balloons.\n* Each friend: 3 balloons.\n\nTotal balloons after the mom's addition: $9 + (4 \\times 3) = 9 + 12 = 21$\n\nAlternatively, we can calculate the total balloons distributed:\n* Initial distribution: 8 balloons to friends and 1 for Maria.\n* Mom's distribution: 3 balloons to each person.\n* Total balloons distributed: $9$ (initial) $+ (4 \\times 3)$ (mom's addition) $= 9 + 12 = 21$.\n\n#### 21",
+          "steps": 233,
+          "short_steps": 233,
+          "eos": true,
+          "parsed": "21",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "485",
+      "gold": "220",
+      "modes": {
+        "stage_1": {
+          "text": "Jillian's handbag cost $20 less than 3 times as much as her shoes cost.\nIf her shoes cost $80, then:\n3 times the cost of her shoes is $3 \\times 80 = \\$240$.\nJillian's handbag cost is $20 less than $240, which is $240 - 20 = \\$220$.\n\n####220",
+          "steps": 94,
+          "short_steps": 94,
+          "eos": true,
+          "parsed": "220",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "16",
+      "gold": "230",
+      "modes": {
+        "stage_1": {
+          "text": "Here is the calculation:\n\n**Day 1:** Both trains travel 80 miles westward.\n**Day 2:** Both trains travel 150 miles northward.\n\n**Total Distance Calculation:**\n*   Distance covered by each train = 80 miles (Westward) + 150 miles (Northward) = 230 miles.\n\n#### 230",
+          "steps": 83,
+          "short_steps": 83,
+          "eos": true,
+          "parsed": "230",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "711",
+      "gold": "6",
+      "modes": {
+        "stage_1": {
+          "text": "Erin should buy 2 scoops to get a free one with the deal.\n\n**Calculation:**\n\n*   **Cost of 2 scoops:** $1.50 \\times 2 = \\$3.00$\n*   **Cost of the deal:** She would get 3 scoops (2 paid + 1 free).\n*   **Total cost for 3 scoops:** $3 \\times \\$1.50 = \\$4.50$.\n*   **Erin's budget:** She has $\\$6.00$. Since $\\$4.50$ is less than her budget, she can afford the deal.\n*   **Alternatively:** If she buys 2 scoops for $\\$3.00$, she gets 1 free, meaning she receives 3 scoops for $\\$3.00$. This is enough to cover the cost of the deal.\n\nIf she buys 2 scoops, she gets 1 free, resulting in 3 scoops for $\\$3.00$. This is the best deal she can get within her budget.\n\n####3",
+          "steps": 222,
+          "short_steps": 222,
+          "eos": true,
+          "parsed": "3",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "782",
+      "gold": "54",
+      "modes": {
+        "stage_1": {
+          "text": "Here is the calculation:\n\n**Normal Riding:** Chase and Rider ride thrice a day for 5 days.\n*   Normal riding: 3 times per day for 5 days.\n\n**Extra Riding Days:** On two other days, they ride twice the usual amount.\n*   On usual days (3 times a day):\n    *   Day 1: 3 rides\n    *   Day 2: 3 rides\n    *   Day 3: 3 rides\n    *   Day 4: 3 rides\n    *   Day 5: 3 rides\n*   On the two extra days, they ride twice the usual amount (6 rides per day).\n\n**Calculation:**\n1.  **Calculate the rides for the 5 normal days:** 3 rides per day for 5 days.\n2.  **Calculate the rides for the two extra days:** 6 rides per day for 2 days.\n3.  **Total rides:** $(3 \\times 5) + (6 \\times 2) = 15 + 12 = 27$\n\nAlternatively, if the problem implies a standard 5-day week, we calculate the total rides based on the description:\n*   5 days at 3 rides/day.\n*   2 days at 6 rides/day.\n*   Total rides: $5 \\times 3 + 2 \\times 6 = 15 + 12 = 27$\n\nIf the problem implies a standard 7-day week, we calculate based on the description provided:\n*   5 days at 3 rides/day.\n*   2 days at 6 rides/day.\n*   Total rides: $5 \\times 3 + 2 \\times 6 = 27$\n\n",
+          "steps": 384,
+          "short_steps": 384,
+          "eos": false,
+          "parsed": "27",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "743",
+      "gold": "8",
+      "modes": {
+        "stage_1": {
+          "text": "Here is the calculation:\n\n1. **Initial addition:** Mara added 3 slices to a plate that already had 2 slices.\n   $2 + 3 = 5$ slices.\n\n2. **Tripling the amount:** She tripled the number of slices she currently has.\n   $5 \\times 3 = 15$ slices.\n\n3. **Eating:** She ate 2 slices.\n   $15 - 2 = 13$ slices.\n\n4. **Theft:** Her friend stole 5 slices.\n   $13 - 5 = 8$ slices.\n\nThere were 8 cake slices remaining on the plate.\n\n####8",
+          "steps": 145,
+          "short_steps": 145,
+          "eos": true,
+          "parsed": "8",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "512",
+      "gold": "120",
+      "modes": {
+        "stage_1": {
+          "text": "Here is the calculation:\n\n1. **Calculate the total distance:**\n   Hannah runs 8 laps, and each lap is 0.25 km.\n   Total distance = $8 \\times 0.25 \\text{ km} = 2 \\text{ km}$.\n\n2. **Calculate the water needed per kilometer:**\n   Hannah needs 60 ml of water per kilometer.\n\n3. **Calculate the total water needed:**\n   Total water = Total distance $\\times$ Water per kilometer\n   Total water = $2 \\text{ km} \\times 60 \\text{ ml/km} = 120 \\text{ ml}$.\n\n#### 120",
+          "steps": 148,
+          "short_steps": 148,
+          "eos": true,
+          "parsed": "120",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "581",
+      "gold": "215",
+      "modes": {
+        "stage_1": {
+          "text": "First, convert the movie durations to minutes:\nMovie 1 duration: 1 hour and 30 minutes = 1 hour and 30 minutes.\nMovie 2 duration: 2 hours and 5 minutes.\n\nConvert hours and minutes to minutes:\n1 hour = 60 minutes.\n30 minutes = 30 minutes.\n2 hours = 2 hours.\n5 minutes = 5 minutes.\n\nConvert Movie 1 to minutes:\n1 hour and 30 minutes = 60 minutes + 30 minutes = 90 minutes.\n\nConvert Movie 2 to minutes:\n2 hours and 5 minutes = (2 * 60 minutes) + 5 minutes = 120 minutes + 5 minutes = 125 minutes.\n\nCalculate the total time in minutes:\nTotal time = Movie 1 duration + Movie 2 duration\nTotal time = 90 minutes + 125 minutes.\nTotal time = 215 minutes.\n\n####215",
+          "steps": 219,
+          "short_steps": 219,
+          "eos": true,
+          "parsed": "215",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "190",
+      "gold": "360",
+      "modes": {
+        "stage_1": {
+          "text": "Calculation:\nTime collected in minutes: 3 hours * 60 minutes/hour = 180 minutes\nPeaches collected per minute: 2 peaches/minute\nTotal peaches collected: 180 minutes * 2 peaches/minute = 360 peaches\n\n#### 360",
+          "steps": 65,
+          "short_steps": 65,
+          "eos": true,
+          "parsed": "360",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "286",
+      "gold": "90",
+      "modes": {
+        "stage_1": {
+          "text": "First, calculate the total value of Kelly's coins:\n5 quarters = $5 \\times 25 = 125$ cents\n2 dimes = $2 \\times 10 = 20$ cents\nTotal coin value = $125 + 20 = 145$ cents\n\nNext, calculate the change Kelly has left:\nTotal coin value - Cost of pop = Change\n$145 - 55 = 90$ cents\n\n####90",
+          "steps": 107,
+          "short_steps": 107,
+          "eos": true,
+          "parsed": "90",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "707",
+      "gold": "8",
+      "modes": {
+        "stage_1": {
+          "text": "Here is the calculation:\n\n1. **Calculate the water used by the city:** Colorado City uses 40% of the water from the Colorado River.\n2. **Calculate the portion used for industrial purposes:** 80% of the water used by the city is for industrial purposes.\n3. **Calculate the non-industrial portion of the city's water:**\n   If 80% is industrial, then $100\\% - 80\\% = 20\\%$ is non-industrial.\n   So, $20\\%$ of the city's water is for non-industrial purposes.\n   The amount of water used by the city for non-industrial purposes is $20\\%$ of $40\\%$.\n   Calculation: $0.20 \\times 0.40 = 0.08$ (or $8\\%$).\n   Alternatively, we can calculate the percentage of the city's water used for non-industrial purposes and multiply by the city's total usage percentage:\n   $0.20 \\times 0.40 = 0.08$.\n   $0.08$ is $8\\%$ of the total river water.\n\n**Wait, let's re-read the question to ensure the calculation is correct:**\n\n* City uses 40% of the river water.\n* 80% of that water is industrial.\n* We need the non-industrial portion of the city's usage.\n* Non-industrial usage = $100\\% - 80\\% = 20\\%$ of the city's usage.\n* Non-industrial usage = $20\\%$ of $40\\%$.\n* $0.20 \\times 0.40 = 0.08$.\n*",
+          "steps": 384,
+          "short_steps": 384,
+          "eos": false,
+          "parsed": "0.08",
+          "correct": false
+        }
+      }
+    }
+  ]
+}

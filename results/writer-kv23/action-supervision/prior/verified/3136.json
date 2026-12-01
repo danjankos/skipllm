@@ -1,0 +1,20 @@
+{
+ "id": 3136,
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 796,
+ "eos": true,
+ "text": "To find the greatest number of balloons Mark can buy, we need to determine the combination of small, medium, and extra large bags that maximizes the total number of balloons while staying within his budget of $24.\n\n**1. Define the Variables and Costs:**\nLet $x$ be the number of small bags ($\\$4$ each).\nLet $y$ be the number of medium bags ($\\$6$ each).\nLet $z$ be the number of extra large bags ($\\$12$ each).\n\nThe cost equation is:\n$$4x + 6y + 12z \\leq 24$$\n\n**2. Define the Variables and Balloon Counts:**\nSmall bags contain 50 balloons.\nMedium bags contain 75 balloons.\nExtra large bags contain 200 balloons.\n\nThe total number of balloons $B$ is:\n$$B = 50x + 75y + 200z$$\n\n**3. Analyze the Constraints:**\nSince the cost of the extra large bags ($12) is the highest, they provide the most balloons per dollar compared to the other options. To maximize the total count, we should prioritize buying extra large bags.\n\nLet's test the maximum possible number of extra large bags ($z$) he can afford:\n*   If $z = 2$: Cost = $2 \\times 12 = 24$. Remaining budget = $0$.\n    *   $x = 0, y = 0$.\n    *   Total balloons = $2 \\times 200 = 400$.\n*   If $z = 1$: Cost = $12$. Remaining budget = $12$.\n    *   He can buy 3 small bags ($3 \\times 4 = 12$) or 2 medium bags ($2 \\times 6 = 12$).\n    *   Option A (3 small): $1 \\times 200 + 3 \\times 50 = 200 + 150 = 350$.\n    *   Option B (2 medium): $1 \\times 200 + 2 \\times 75 = 200 + 150 = 350$.\n    *   Option C (1 small, 1 medium): $1 \\times 200 + 1 \\times 50 + 1 \\times 75 = 200 + 125 = 325$.\n*   If $z = 0$: Cost = $0$. Remaining budget = $24$.\n    *   He can buy 6 small bags ($6 \\times 4 = 24$).\n    *   Total balloons = $6 \\times 50 = 300$.\n    *   Or 4 medium bags ($4 \\times 6 = 24$).\n    *   Total balloons = $4 \\times 75 = 300$.\n\n**4. Compare Results:**\nComparing the scenarios:\n*   2 Extra Large bags: 400 balloons.\n*   1 Extra Large bag: 350 balloons.\n*   0 Extra Large bags: 300 balloons.\n\nThe maximum number of balloons is achieved when he buys the two extra large bags.\n\n**Calculation Summary:**\n*   Cost of 2 Extra Large bags: $2 \\times \\$12 = \\$24$.\n*   Number of balloons: $2 \\times 200 = 400$.\n\nThe greatest number of balloons he can buy is 400.\n\n400",
+ "generated_ids_sha256": "72fe20bc50fa2f298d7348027163d653e632fa04f0c33f10ef48b60ae885fe6c",
+ "arm": "verified",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "checkpoint_sha256": "67eb7fcc6fcbf4d39246c744ee80755c66be91fdf3e2163a94d492fd98e45e14"
+}

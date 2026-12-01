@@ -1,0 +1,22 @@
+{
+ "id": "dev31-marked-proceeds-verified-amounts",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 1037,
+ "eos": true,
+ "text": "To find the total amount the seller received from the resale, we need to determine the number of items sold and then multiply that by the resale price per item.\n\n**Step 1: Calculate the total number of towels purchased.**\n*   Number of hotels: 4\n*   Cartons per hotel: 8\n*   Towels per carton: 2\n*   Total towels = $4 \\times 8 \\times 2 = 64$ towels.\n\n**Step 2: Calculate the total number of items sold.**\n*   The problem states that \"One allocation was chosen for resale, with all other goods kept.\"\n*   This implies that only 1 allocation (which contains 64 towels) was sold.\n*   Number of items sold = 64.\n\n**Step 3: Calculate the total resale revenue.**\n*   Resale price per item: $5\n*   Total resale revenue = $64 \\text{ items} \\times \\$5/\\text{item} = \\$320$.\n\n**Step 4: Verify with the ledger data (Optional but good for consistency).**\n*   Total inventory cost: $832\n*   Total cost of goods sold (resale revenue): $320\n*   Gross profit = $832 - 320 = 512$.\n*   The ledger records the resale brought in $80. Wait, let me re-read the prompt carefully.\n\n*\"The ledger records that the resale brought in $80 and that the entire inventory purchase cost $832.\"*\n\nThere is a discrepancy in the problem statement provided.\n1.  My calculation based on the \"1 allocation sold\" rule yields a resale value of $320.\n2.  The ledger says the resale brought in $80.\n\nLet's re-read the setup to see if I missed a detail about the allocation size.\n\"Ari ordered towels for 4 hotels. Each received an allocation of 8 cartons holding 2 towels each.\"\nTotal towels = $4 \\times 8 \\times 2 = 64$.\nResale price = $5.\nIf 1 allocation is sold, revenue is $64 \\times 5 = 320$.\nIf the ledger says $80, then the number of items sold must be $80 / 5 = 16$.\n\nIs it possible the problem implies that the *total* inventory value is $832, and the *resale* value is $80?\nLet's check the math on the inventory cost.\nIf 16 items were sold, the cost of goods sold would be $16 \\times 13 = 208$.\nTotal inventory cost = $208 + \\text{Remaining Cost} = 832$.\nRemaining Cost = $624$.\nRemaining items = $64 - 16 = 48$.\nRemaining Cost per item = $624 / 48 = 13$. This matches the purchase price.\nSo, mathematically, if the resale value is $80, then 16 items were sold.\n\nHowever, the text says \"One allocation was chosen for resale\".\nAn allocation of 8 cartons holds $8 \\times 2 = 16$ towels.\nIf 1 allocation is sold, the revenue should be $16 \\times 5 = 80$.\nAh, I see my error in Step 3.\nTotal towels = 64.\n1 Allocation = 16 towels.\nResale Price = $5.\nResale Revenue = $16 \\times 5 = 80$.\n\nThe ledger confirms this: \"The resale brought in $80\".\nThe ledger also confirms the total inventory cost is $832.\nThe question asks: \"How many dollars did the seller receive from this resale?\"\n\nThe answer is explicitly stated in the ledger record and calculated correctly from the allocation size.\n\n**Calculation Summary:**\n1.  **Determine the size of the resale allocation:**\n    *   4 hotels $\\times$ 8 cartons/hotel $\\times$ 2 towels/carton = 64 towels total.\n    *   1 allocation = 1/4 of the total = $64 / 4 = 16$ towels.\n    *   Alternatively: 8 cartons $\\times$ 2 towels = 16 towels per allocation.\n\n2.  **Calculate the resale revenue:**\n    *   Number of items sold = 16 towels.\n    *   Resale price per item = $5.\n    *   Total resale revenue = $16 \\times 5 = 80$.\n\nThe ledger explicitly states the resale brought in $80.\n\n#### 80",
+ "generated_ids_sha256": "ade39e4a8e4d20d1f9546ce91470e0b2ac82be104effc4c01f65c8015dca18ee",
+ "arm": "verified",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "rewritten",
+ "checkpoint_sha256": "67eb7fcc6fcbf4d39246c744ee80755c66be91fdf3e2163a94d492fd98e45e14",
+ "design_sha256": "0289b920f8c404347f12c15515fec52b3e573e3d2253592c94568b33018c09d8"
+}

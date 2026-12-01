@@ -1,0 +1,14 @@
+{
+ "id": 5062,
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 594,
+ "eos": true,
+ "text": "To find the number of rooms with 2 windows, we can set up an algebraic equation based on the total number of windows and the distribution given.\n\n**1. Define the variables:**\nLet $x$ be the number of rooms with 2 windows.\nLet $y$ be the number of rooms with 3 windows.\nLet $z$ be the number of rooms with 4 windows.\n\n**2. Identify the given information:**\n*   **Total number of windows:** 122\n*   **Rooms with 4 windows ($z$):** 5\n*   **Rooms with 3 windows ($y$):** 8\n*   **Constraint:** Every room has at least 2 windows.\n*   **Constraint:** Every room has at most 4 windows.\n\n**3. Formulate the equation:**\nThe total number of windows is the sum of the windows in each type of room.\n$$ (\\text{Windows per room with 2 windows}) \\times x + (\\text{Windows per room with 3 windows}) \\times y + (\\text{Windows per room with 4 windows}) \\times z = \\text{Total Windows} $$\n\nSubstituting the known values:\n$$ 2x + 3(8) + 4(5) = 122 $$\n\n**4. Solve for $x$:**\nFirst, calculate the windows contributed by the rooms with 3 and 4 windows:\n$$ 3 \\times 8 = 24 $$\n$$ 4 \\times 5 = 20 $$\n\nNow, substitute these back into the equation:\n$$ 2x + 24 + 20 = 122 $$\n$$ 2x + 44 = 122 $$\n\nSubtract 44 from both sides:\n$$ 2x = 122 - 44 $$\n$$ 2x = 78 $$\n\nDivide by 2:\n$$ x = 39 $$\n\n**5. Verify the constraints:**\n*   **Total rooms:** $39 (\\text{with 2 windows}) + 8 (\\text{with 3 windows}) + 5 (\\text{with 4 windows}) = 52$ rooms.\n*   **Minimum windows per room:** The rooms with 2 windows have exactly 2 windows, which satisfies \"at least two\".\n*   **Maximum windows per room:** The rooms have 3 or 4 windows, which satisfies \"maximum of 4\".\n*   **Total windows:** $39 \\times 2 + 8 \\times 3 + 5 \\times 4 = 78 + 24 + 20 = 122$.\n\nThe calculation holds true.\n\n#### 39",
+ "generated_ids_sha256": "2f834d7ede3e0032826d219444e6770b4fc59278d0f1ec4a340455363ca4e7cb",
+ "arm": "W0",
+ "depth": 24,
+ "mode": "own",
+ "sources": [],
+ "site": "diamond",
+ "checkpoint_sha256": null
+}

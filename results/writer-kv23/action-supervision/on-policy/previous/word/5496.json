@@ -1,0 +1,23 @@
+{
+ "id": 5496,
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 324,
+ "eos": true,
+ "text": "To find the total number of people currently on the trolley, we need to track the number of people entering and leaving at each stop.\n\n**Step 1: Analyze the first stop**\n*   People picked up: 10\n*   People on the trolley at this point: $10$\n\n**Step 2: Analyze the second stop**\n*   People getting off: 3\n*   People getting on: \"twice as many people from the 1st stop got on\".\n    *   Calculation: $10 \\times 2 = 20$\n*   Net change: $+20$ (on) and $-3$ (off)\n*   New total: $10 - 3 + 20 = 27$\n\n**Step 3: Analyze the third stop**\n*   People getting off: 18\n*   People getting on: 2\n*   Net change: $+2$ (on) and $-18$ (off)\n*   New total: $27 + 2 - 18 = 11$\n\n**Final Calculation Summary:**\n1.  Start: 10\n2.  After Stop 2: $10 - 3 + 20 = 27$\n3.  After Stop 3: $27 - 18 + 2 = 11$\n\nThere are 11 people currently on the trolley.\n\n11",
+ "generated_ids_sha256": "2038e8e58ae44311ce83388a141f53da6646ad954fa1a8c253e078a8545e6e0c",
+ "student_margin": 0.125,
+ "site": "local",
+ "arm": "word",
+ "depth": 24,
+ "checked_common_prefix": 53,
+ "forced_steps": 1,
+ "changed_greedy_steps": 1,
+ "point": {
+  "at": 53,
+  "warm": 10342,
+  "teacher": 8586,
+  "teacher_margin": 0.875
+ },
+ "design_sha256": "e6366c1039fe046139b32a883bcbf6217ef4cc63d115a767af07a786322a46ce",
+ "checkpoint_sha256": "67eb7fcc6fcbf4d39246c744ee80755c66be91fdf3e2163a94d492fd98e45e14"
+}

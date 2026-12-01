@@ -1,0 +1,22 @@
+{
+ "id": "test47-rest-count",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 961,
+ "eos": true,
+ "text": "To find the number of gears that went to the resale buyer, we need to determine the total number of gears ordered, subtract the gears sent to the highlighted workshop, and then divide by the number of buyers.\n\n**Step 1: Calculate the total number of gears ordered.**\n*   Number of workshops: 8\n*   Bins per workshop: 7\n*   Gears per bin: 3\n*   Total gears = $8 \\text{ workshops} \\times 7 \\text{ bins/workshop} \\times 3 \\text{ gears/bin}$\n*   Total gears = $8 \\times 21 = 168$ gears.\n\n**Step 2: Calculate the number of gears sent to the highlighted workshop.**\n*   The problem states that \"One workshop was highlighted on the dispatch sheet.\"\n*   This implies that the shipment for this specific workshop was sent to the *second* buyer (the resale buyer), as the text says \"Every shipment except the one for the highlighted workshop went to the second buyer.\"\n*   Therefore, the highlighted workshop received the full allocation.\n*   Gears for highlighted workshop = 168 gears.\n\n**Step 3: Calculate the number of gears sent to the resale buyer.**\n*   Total gears = 168\n*   Gears for highlighted workshop = 168\n*   Gears for resale buyer = Total gears - Gears for highlighted workshop\n*   Gears for resale buyer = $168 - 168 = 0$.\n\n**Alternative Interpretation Check:**\nDoes \"Every shipment except the one for the highlighted workshop went to the second buyer\" mean the highlighted workshop was sent to the *first* buyer?\n*   If the highlighted workshop went to the first buyer, then the resale buyer would receive: (Total - Highlighted).\n*   However, the phrasing \"Every shipment except the one for the highlighted workshop went to the second buyer\" explicitly states that the *highlighted* shipment did *not* go to the second buyer. It implies the highlighted shipment went to the first buyer (or was ignored/distributed differently).\n*   Regardless of who the highlighted workshop went to, the question asks \"How many gears went to the resale buyer?\".\n*   If the highlighted workshop went to the resale buyer, the count is 0.\n*   If the highlighted workshop went to the *other* buyer (the first buyer), the count is also 0.\n*   In either logical scenario based on the text \"Every shipment except the one for the highlighted workshop went to the second buyer\", the highlighted shipment is the *only* one that did *not* go to the second buyer. Therefore, the highlighted shipment must have gone to the first buyer.\n*   Consequently, the second buyer received *only* the shipments for the other 7 workshops.\n\nLet's re-read carefully: \"Every shipment except the one for the highlighted workshop went to the second buyer.\"\n*   Set of all shipments = {Shipment 1, Shipment 2, ..., Shipment 8}\n*   Condition: For all $i \\in \\{1, ..., 8\\}$, if $i \\neq \\text{Highlighted}$, then Shipment $i \\to$ Resale Buyer.\n*   This implies: If $i = \\text{Highlighted}$, then Shipment $i \\to$ NOT Resale Buyer.\n*   Therefore, Shipment $\\text{Highlighted} \\to$ First Buyer (or similar).\n*   The Resale Buyer received shipments for workshops 2, 3, 4, 5, 6, 7, and 8.\n*   Number of workshops for Resale Buyer = 7.\n*   Total gears = 168.\n*   Gears for Resale Buyer = $7 \\times 21 = 147$.\n\n**Calculation:**\n1.  **Total Gears**: $8 \\times 7 \\times 3 = 168$.\n2.  **Workshops for Resale Buyer**: Since the highlighted workshop is the *only* one excluded from the resale buyer's shipments, the resale buyer received shipments for the remaining $8 - 1 = 7$ workshops.\n3.  **Gears for Resale Buyer**: $7 \\text{ workshops} \\times 7 \\text{ bins} \\times 3 \\text{ gears/bin} = 147 \\text{ gears}$.\n\n#### 147",
+ "generated_ids_sha256": "5d281e1b485983caf488045184c5e97f8d45c182cd6ddb814ca435777af25faa",
+ "arm": "bought-a",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "local",
+ "panel": "binding",
+ "checkpoint_sha256": "dceef33110ebbe77803983f3851e19ed96bfdac09ed01f31264d1967bc2fb63f",
+ "design_sha256": "d59d9dbf20a9edee44d14cd0d069e9c69c1cd7d5a13f2370cc98cbd9c1e57fc6"
+}

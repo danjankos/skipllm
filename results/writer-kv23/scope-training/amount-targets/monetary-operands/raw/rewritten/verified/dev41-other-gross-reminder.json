@@ -1,0 +1,22 @@
+{
+ "id": "dev41-other-gross-reminder",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 594,
+ "eos": true,
+ "text": "To determine the total amount paid to purchase the original order, we need to calculate the cost of the items that were actually purchased and sold, as well as the cost of the item that was canceled.\n\n**Step 1: Calculate the total number of items in the original order.**\n*   Number of crews: 6\n*   Items per allocation: 4\n*   Total allocations: 6 crews $\\times$ 4 items/crew = 24 items\n*   Items per pallet: 4 items/pallet\n*   Total items per allocation: 24 items / 4 items/pallet = 6 pallets per allocation\n*   Total items in the original order: 6 allocations $\\times$ 6 items/pallet = 36 items\n\n**Step 2: Calculate the total number of items remaining in inventory.**\n*   One allocation was canceled.\n*   Remaining allocations: 6 - 1 = 5 allocations\n*   Items remaining per allocation: 6 items/pallet\n*   Total items remaining: 5 allocations $\\times$ 6 items/pallet = 30 items\n\n**Step 3: Calculate the number of items sold.**\n*   Total items in original order: 36\n*   Items remaining: 30\n*   Items sold: $36 - 30 = 6$ items\n\n**Step 4: Calculate the total cost of the original order.**\n*   Purchase price per item: $13\n*   Total cost: 36 items $\\times$ $13/item = $468\n\n**Step 5: Verify the calculation using the ledger entries (Optional but good for consistency).**\nThe problem states the ledger records the resale receipt and the inventory purchase.\n*   Resale Price per item: $9\n*   Items sold: 6\n*   Resale Revenue: $9 \\times 6 = $54\n*   Cost of Goods Sold (COGS) = Total Cost - Resale Revenue\n*   $468 - $54 = $414\n*   The remaining inventory value would be $30 items $\\times$ $13/item = $390.\n*   The difference between the total cost ($468) and the remaining inventory value ($390) is $78.\n*   $78 / 6 sold = $13 per item. This confirms the cost per item is consistent.\n\nThe question asks specifically for the **total amount paid to purchase the whole original order**. This is the total cost of the 36 items before any cancellations or sales occurred.\n\nCalculation:\n$$36 \\text{ items} \\times \\$13/\\text{item} = \\$468$$\n\n#### 468",
+ "generated_ids_sha256": "c2cf27216cca5c37731bf99075c49d2dffd600181c3ef99b494885a7eeb7338c",
+ "arm": "verified",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "rewritten",
+ "checkpoint_sha256": "67eb7fcc6fcbf4d39246c744ee80755c66be91fdf3e2163a94d492fd98e45e14",
+ "design_sha256": "0289b920f8c404347f12c15515fec52b3e573e3d2253592c94568b33018c09d8"
+}

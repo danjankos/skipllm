@@ -1,0 +1,22 @@
+{
+ "id": "dev11-other-gross",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 1113,
+ "eos": true,
+ "text": "To find the original purchase invoice amount, we need to determine the total number of items Nina bought and the cost per item.\n\n**Step 1: Calculate the total number of bulbs.**\nNina bought bulbs for 8 gardens.\nEach garden received 4 sacks.\nEach sack contained 6 bulbs.\n\nTotal bulbs = (Number of gardens) $\\times$ (Sacks per garden) $\\times$ (Bulbs per sack)\nTotal bulbs = $8 \\times 4 \\times 6$\nTotal bulbs = $192$\n\n**Step 2: Determine the number of items sold.**\nThe problem states that \"Everything without a star changed hands; the seller retained everything else.\"\nThis implies that the items with the star were not sold.\nWe need to find the number of items with the star.\nThe problem states that \"one of the allocations had a star.\"\nIn the context of a delivery list allocation for 192 items, if \"one of the allocations\" refers to a specific allocation unit (like a specific sack or a specific batch) containing the star, and the seller kept the *rest* of the allocations, we need to interpret the phrasing carefully.\n\nHowever, let's re-read the specific constraint: \"Every item on the invoice cost $15.\" This suggests the invoice covers the total quantity.\n\"One of the allocations had a star.\"\nIf there is only *one* allocation with a star, and the seller kept *everything else*, then the seller kept $192 - 1 = 191$ items.\nThe items sold are the ones *without* a star.\nNumber of items sold = $192 - 1 = 191$.\n\nLet's verify if \"one of the allocations\" could mean something else. If the star was on the invoice line item, and the seller kept the line item, then the seller kept 192 items. But the text says \"Everything *without* a star changed hands\". If the star was on the invoice, the item *with* the star is the one retained. If there is only *one* allocation with a star, then 192 items were retained.\nBut the text says \"Everything *without* a star changed hands\". If the seller kept the item with the star, then the items without the star were sold.\nCase A: There is 1 allocation with a star. Seller keeps it. Sold = 191.\nCase B: There are multiple allocations with stars? The text says \"one of the allocations\". Singular.\nCase C: The star was on the invoice, so the seller kept the item with the star. The items *without* the star were sold.\nIn both interpretations (whether the star was on the invoice or not, as long as there is exactly one star), the number of items sold is the total minus the number of items with the star.\nTotal items = 192.\nItems with star = 1.\nItems sold = $192 - 1 = 191$.\n\n**Step 3: Calculate the original purchase price.**\nThe problem states: \"Every item on the invoice cost $15.\"\nThis implies the invoice price is equal to the number of items multiplied by the unit price.\nOriginal Purchase Price = (Total items) $\\times$ ($15 per item)\nOriginal Purchase Price = $192 \\times 15$\n\nCalculation:\n$192 \\times 15 = 192 \\times (10 + 5) = 1920 + 960 = 2880$.\n\nAlternatively:\n$192 \\times 15 = 192 \\times 3 \\times 5 = 576 \\times 5 = 2880$.\n\n**Step 4: Verify the resale price (optional but good for consistency check).**\nThe problem states: \"Each item resold fetched $4.\"\nResale Revenue = (Items sold) $\\times$ ($4 per item)\nResale Revenue = $191 \\times 4 = 764$.\n\nThe question asks for the \"dollar amount on the original purchase invoice\".\nBased on the calculation:\nTotal items = 192.\nUnit cost = $15.\nTotal cost = $192 \\times 15 = 2880$.\n\nThe logic holds:\n1.  Total bulbs = $8 \\times 4 \\times 6 = 192$.\n2.  Items sold = Total - Items with star.\n3.  \"One of the allocations had a star\" implies 1 item with a star.\n4.  Items sold = $192 - 1 = 191$.\n5.  Original Invoice Amount = $192 \\times 15 = 2880$.\n\nThe resale price information ($4) is likely a distractor or used to calculate the profit, but the question specifically asks for the \"original purchase invoice\" amount.\n\nFinal Calculation:\n$192 \\times 15 = 2880$.\n\n#### 2880",
+ "generated_ids_sha256": "0d8fb92fb67bc7bc59a3cfb06184d5136390db9fa5c59fba7e20c48d64b0c7f5",
+ "arm": "three-a",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "local",
+ "panel": "transactions",
+ "checkpoint_sha256": "7ac23fa38fcbcb1f35b58b4bcec07ffe560d0e61f29f62db0e9fbc8157c9681d",
+ "design_sha256": "54840514bb4a335c6874bfc9513a81a0399d195b23d4e89d0a031e3a02e8e46a"
+}

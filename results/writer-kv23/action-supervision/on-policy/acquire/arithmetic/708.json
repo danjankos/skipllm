@@ -1,0 +1,23 @@
+{
+ "id": 708,
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 872,
+ "eos": true,
+ "text": "To find the total time required to fill the tub, we need to calculate the net rate at which water enters the tub and then determine how many full cycles of opening and closing are needed to reach the target volume.\n\n### Step 1: Calculate the Net Flow Rate per Cycle\nThe water flow cycle consists of two phases:\n1.  **Opening the tap:** The flow rate is $12$ liters/minute.\n2.  **Closing the tap:** The flow rate is $0$ liters/minute.\n\nThe problem states that the cap lets $1$ liter of water escape per minute. This loss occurs during the time the tap is open.\n\nLet's analyze the net change in water level for one full cycle (1 minute open + 1 minute closed):\n*   **Water added:** $12 \\text{ L/min} \\times 1 \\text{ min} = 12 \\text{ L}$.\n*   **Water lost:** $1 \\text{ L/min} \\times 1 \\text{ min} = 1 \\text{ L}$.\n*   **Net change per cycle:** $12 \\text{ L} - 1 \\text{ L} = 11 \\text{ L}$.\n\nSo, every full cycle of 2 minutes, the tub gains $11$ liters.\n\n### Step 2: Determine the Number of Cycles Needed\nThe total capacity of the tub is $120$ liters. We need to find out how many full cycles are required to get close to or exceed this volume.\n\nLet $n$ be the number of full cycles.\n$$11n \\le 120$$\n$$n \\le \\frac{120}{11}$$\n$$n \\le 10.909...$$\n\nSince we cannot complete a partial cycle in the context of \"full cycles\" that contribute to the net gain, we must round down to the nearest whole number.\n$$n = 10$$\n\nThis means 10 full cycles will fill the tub partially.\n*   Water filled by 10 cycles: $10 \\times 11 = 110$ liters.\n*   Remaining capacity: $120 - 110 = 10$ liters.\n\n### Step 3: Calculate the Time for the Remaining Volume\nAfter 10 full cycles (20 minutes), the tub contains $110$ liters. We need to fill the remaining $10$ liters.\n\nThe flow rate while the tap is open is $12$ liters/minute.\nTime required for the remaining volume:\n$$\\text{Time} = \\frac{\\text{Remaining Volume}}{\\text{Flow Rate}} = \\frac{10 \\text{ L}}{12 \\text{ L/min}} = \\frac{5}{6} \\text{ minutes}$$\n\n### Step 4: Calculate Total Time\nTotal Time = (Time for 10 full cycles) + (Time for remaining volume)\n$$\\text{Total Time} = 20 \\text{ minutes} + \\frac{5}{6} \\text{ minutes}$$\n$$\\text{Total Time} = 20 \\frac{5}{6} \\text{ minutes}$$\n\nConverting to a decimal:\n$$\\frac{5}{6} \\approx 0.8333...$$\n$$\\text{Total Time} \\approx 20.8333... \\text{ minutes}$$\n\nThe question asks \"How long does it take\", which usually implies the exact value or a rounded decimal. Since the inputs are integers, providing the fraction or a rounded decimal is appropriate. Let's provide the exact fraction and the decimal approximation.\n\nTotal Time = $20 \\frac{5}{6}$ minutes or approximately $20.83$ minutes.\n\n#### Final Answer\nThe tub takes $20 \\frac{5}{6}$ minutes (or approximately $20.83$ minutes) to fill.\n\n20 5/6",
+ "generated_ids_sha256": "f8f27752a408ae7cc857dcc1956d4b3d7c584a810c7b2a72bd2e5f8bc97087f9",
+ "student_margin": 0.5,
+ "site": "diamond",
+ "arm": "arithmetic",
+ "depth": 24,
+ "checked_common_prefix": 441,
+ "forced_steps": 1,
+ "changed_greedy_steps": 1,
+ "point": {
+  "at": 441,
+  "warm": 7354,
+  "teacher": 9,
+  "teacher_margin": 0.125
+ },
+ "design_sha256": "e6366c1039fe046139b32a883bcbf6217ef4cc63d115a767af07a786322a46ce",
+ "checkpoint_sha256": "67eb7fcc6fcbf4d39246c744ee80755c66be91fdf3e2163a94d492fd98e45e14"
+}

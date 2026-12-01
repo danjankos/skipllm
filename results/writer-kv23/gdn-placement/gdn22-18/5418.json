@@ -1,0 +1,28 @@
+{
+ "id": 5418,
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 554,
+ "eos": true,
+ "text": "To find out how many days ago there were less than 50 zombies, we need to work backwards from the current number of zombies (480) using the rule that the number of zombies doubles every day.\n\n**Step 1: Understand the relationship between days and population.**\nLet $N$ be the number of zombies on a specific day.\nLet $D$ be the number of days ago from today.\nThe formula is:\n$$N = 2^{D} \\times (\\text{current population})$$\nWait, the problem states the number of zombies **doubled every day**. This implies an exponential growth model where the population at time $t$ (relative to the start of the doubling cycle) is $2^t$.\nLet's rephrase: If today is Day 0 with 480 zombies, then:\n- Day -1 had $480 / 2 = 240$ zombies.\n- Day -2 had $240 / 2 = 120$ zombies.\n- Day -3 had $120 / 2 = 60$ zombies.\n- Day -4 had $60 / 2 = 30$ zombies.\n\nThe question asks for the number of days ago when the population was **less than 50**.\n\n**Step 2: Trace the population backwards day by day.**\n\n*   **Today (Day 0):** 480 zombies.\n*   **Yesterday (Day -1):** $480 / 2 = 240$ zombies. (Greater than 50)\n*   **Two days ago (Day -2):** $240 / 2 = 120$ zombies. (Greater than 50)\n*   **Three days ago (Day -3):** $120 / 2 = 60$ zombies. (Greater than 50)\n*   **Four days ago (Day -4):** $60 / 2 = 30$ zombies. (Less than 50)\n\n**Step 3: Verify the condition.**\nOn Day -3, the population was 60. Since $60 \\ge 50$, this day does not satisfy the condition \"less than 50\".\nOn Day -4, the population was 30. Since $30 < 50$, this is the first time the condition was met.\n\nTherefore, 4 days ago, the number of zombies was 30, which is less than 50.\n\n#### 4\n\n4 days ago",
+ "generated_ids_sha256": "04fa186cead266222fda09c1572a17c4a275c5a026f9b10ae547c8fef67edf53",
+ "bank_sources": {
+  "16": 16,
+  "17": 17,
+  "18": 18,
+  "19": 19,
+  "20": 20,
+  "21": 20,
+  "22": 18,
+  "23": 20
+ },
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "arm": "gdn22-18",
+ "depth": 24,
+ "site": "diamond"
+}

@@ -1,0 +1,13 @@
+{
+ "id": 5418,
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 621,
+ "eos": true,
+ "text": "To solve this problem, we need to work backwards from the current number of zombies to find the specific day when the count was less than 50.\n\n**1. Define the variables and the growth rule:**\n*   Let $N$ be the number of zombies on a given day.\n*   The number of zombies doubles every day.\n*   Current number of zombies ($N_{today}$) = 480.\n*   We are looking for the number of days ago ($d$) such that the number of zombies on that day ($N_{d}$) was less than 50.\n*   The relationship is: $N_{today} = N_{d} \\times 2^d$.\n\n**2. Set up the inequality:**\nWe need to find the largest integer $d$ such that:\n$$480 = N_d \\times 2^d$$\n$$N_d = \\frac{480}{2^d}$$\n\nWe require $N_d < 50$.\n$$\\frac{480}{2^d} < 50$$\n\n**3. Solve for $d$:**\nDivide both sides by 50:\n$$\\frac{480}{50} < 2^d$$\n$$9.6 < 2^d$$\n\nNow, we need to find the smallest integer $d$ that satisfies this inequality. We can test powers of 2:\n*   If $d = 1$: $2^1 = 2$. Is $9.6 < 2$? No.\n*   If $d = 2$: $2^2 = 4$. Is $9.6 < 4$? No.\n*   If $d = 3$: $2^3 = 8$. Is $9.6 < 8$? No.\n*   If $d = 4$: $2^4 = 16$. Is $9.6 < 16$? Yes.\n\nSo, the smallest integer $d$ is 4. This means 4 days ago, the number of zombies was less than 50.\n\n**4. Verification:**\nLet's calculate the zombie count 4 days ago:\n$$N_4 = \\frac{480}{2^4} = \\frac{480}{16} = 30$$\nIs $30 < 50$? Yes.\n\nLet's check the count 3 days ago to ensure it was still greater than or equal to 50:\n$$N_3 = \\frac{480}{2^3} = \\frac{480}{8} = 60$$\nIs $60 < 50$? No.\n\nTherefore, the number of zombies was less than 50 exactly 4 days ago.\n\n#### 4",
+ "generated_ids_sha256": "05470a647c2ee9f40b21061d79d61f3d6a2eb4bf14ab82e050a22d9dadfcf679",
+ "arm": "W0",
+ "depth": 24,
+ "mode": "own",
+ "sources": [],
+ "site": "diamond"
+}

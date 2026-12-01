@@ -1,0 +1,49 @@
+{
+  "steps": 1024,
+  "batch": 12,
+  "seq": 256,
+  "input_tokens": 3145728,
+  "stream_tokens": 3158016,
+  "counts": {
+    "c4": 1349935,
+    "arithmetic": 463810,
+    "tracking": 598250,
+    "passkey": 746021
+  },
+  "data_seed": 4619,
+  "model_seed": 12891,
+  "drop_seed": 4381,
+  "width": 768,
+  "depth": 36,
+  "writer_layers": 18,
+  "final_layers": 3,
+  "train_skip_lengths": [
+    0,
+    0,
+    0,
+    4,
+    7,
+    9,
+    11,
+    13
+  ],
+  "eval_skip_lengths": [
+    0,
+    7,
+    11,
+    13,
+    15
+  ],
+  "primary_skip": 11,
+  "sha256": {
+    "stream.npy": "afcf0ff3f313f895678c7495e3794df5ea9ce4f58af97ba39c396217a17501c8",
+    "tokenizer.json": "b77be314c32f4dd1cab88018fba4778f562f6964bbce74093306d63bff7c5079",
+    "eval.json": "dd721fd679d7f1152deaef0102888757623f18b33e0c143f319d41d544032da5"
+  },
+  "eval": "C4 validation, per-byte NLL; unseen synthetic prompts; 96 per task; exact greedy number",
+  "c4_sources": [
+    "c4-train.00000-of-01024.json.gz",
+    "c4-train.00001-of-01024.json.gz",
+    "c4-validation.00000-of-00008.json.gz"
+  ]
+}

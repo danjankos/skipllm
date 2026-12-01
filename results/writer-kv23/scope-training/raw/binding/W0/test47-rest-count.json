@@ -1,0 +1,16 @@
+{
+ "id": "test47-rest-count",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 858,
+ "eos": true,
+ "text": "To find the number of gears that went to the resale buyer, we need to break down the total number of gears, the distribution to the first buyer, and the remaining gears.\n\n### Step 1: Calculate the total number of gears in the order\nThe problem states that there are 8 workshops, and each workshop has 7 bins of 3 gears.\n$$ \\text{Total Gears} = 8 \\text{ workshops} \\times 7 \\text{ bins/workshop} \\times 3 \\text{ gears/bin} $$\n$$ \\text{Total Gears} = 8 \\times 21 = 168 \\text{ gears} $$\n\n### Step 2: Calculate the number of gears sent to the second buyer\nThe problem states that every shipment except the one for the highlighted workshop went to the second buyer.\n*   Total shipments = 8\n*   Highlighted shipment = 1\n*   Shipments to the second buyer = $8 - 1 = 7$\n\nEach shipment contains 21 gears.\n$$ \\text{Gears to Second Buyer} = 7 \\text{ shipments} \\times 21 \\text{ gears/shipment} $$\n$$ \\text{Gears to Second Buyer} = 147 \\text{ gears} $$\n\n### Step 3: Calculate the number of gears sent to the resale buyer\nThe resale buyer received the remaining gears.\n$$ \\text{Gears to Resale Buyer} = \\text{Total Gears} - \\text{Gears to Second Buyer} $$\n$$ \\text{Gears to Resale Buyer} = 168 - 147 $$\n$$ \\text{Gears to Resale Buyer} = 21 $$\n\nAlternatively, since the highlighted shipment (1 workshop) went to the first buyer, and the remaining 7 workshops went to the second buyer, the resale buyer received exactly the gears from the 7 highlighted workshops.\n$$ \\text{Gears to Resale Buyer} = 7 \\text{ workshops} \\times 21 \\text{ gears/workshop} = 147 \\text{ gears} $$\n\nWait, let me re-read the logic carefully.\n1.  **Total Gears**: $8 \\times 7 \\times 3 = 168$.\n2.  **Highlighted Workshop**: 1 workshop.\n3.  **Second Buyer**: \"Every shipment except the one for the highlighted workshop went to the second buyer.\"\n    *   This means the 7 other workshops went to the second buyer.\n    *   Gears for Second Buyer = $7 \\text{ workshops} \\times 21 \\text{ gears} = 147$.\n4.  **Resale Buyer**: The remaining gears.\n    *   Remaining Gears = Total - Second Buyer\n    *   Remaining Gears = $168 - 147 = 21$.\n\nLet's double check the wording \"Every shipment except the one for the highlighted workshop went to the second buyer.\"\n*   There are 8 workshops.\n*   Workshop 1 is highlighted.\n*   Workshops 2 through 8 (7 workshops) go to the second buyer.\n*   The gears for Workshops 2 through 8 are the ones sent to the second buyer.\n*   Therefore, the gears sent to the resale buyer are the ones from the highlighted workshop.\n*   Highlighted Workshop Gears = $1 \\text{ workshop} \\times 21 \\text{ gears} = 21$.\n\nThe calculation holds up.\n\n### Final Calculation Summary\n1.  **Total Gears**: $8 \\times 7 \\times 3 = 168$\n2.  **Gears to Second Buyer**: $7 \\text{ (other workshops)} \\times 21 = 147$\n3.  **Gears to Resale Buyer**: $168 - 147 = 21$\n\n#### 21",
+ "generated_ids_sha256": "286f50ff010b68d4068ce229669e34684039e7d0d8dc31d19fabd5bbba069c8e",
+ "arm": "W0",
+ "depth": 24,
+ "mode": "own",
+ "sources": [],
+ "site": "local",
+ "panel": "binding",
+ "checkpoint_sha256": null,
+ "design_sha256": "d59d9dbf20a9edee44d14cd0d069e9c69c1cd7d5a13f2370cc98cbd9c1e57fc6"
+}

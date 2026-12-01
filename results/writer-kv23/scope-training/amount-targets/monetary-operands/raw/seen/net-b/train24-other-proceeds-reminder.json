@@ -1,0 +1,22 @@
+{
+ "id": "train24-other-proceeds-reminder",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 627,
+ "eos": true,
+ "text": "To determine how many dollars the seller received from the resale, we need to calculate the total number of items sold and multiply that by the resale price per item.\n\n**Step 1: Calculate the total number of items purchased.**\n*   **Number of shops:** 4\n*   **Items per allocation:** 7 cases\n*   **Items per case:** 4 globes\n*   **Total items per allocation:** $7 \\times 4 = 28$ items\n*   **Total items for all shops:** $4 \\text{ shops} \\times 28 \\text{ items/shop} = 112$ items\n\n**Step 2: Calculate the total number of items sold.**\nThe problem states that \"All goods apart from those belonging to a single allocation went to another buyer.\" This implies that the allocation belonging to a single shop was not sold to itself (or was sold separately, but the phrasing \"went to another buyer\" suggests the bulk of the inventory was transferred). However, looking at the wording carefully: \"All goods *apart from* those belonging to a single allocation went to another buyer.\"\nThis means:\n*   The allocation for Shop A (1 allocation) is kept by the seller (or not sold).\n*   The allocations for Shops B, C, and D (3 allocations) are sold to another buyer.\n\nLet's re-read to ensure we don't miss a sale of the single allocation. \"All goods apart from those belonging to a single allocation went to another buyer.\"\nThis implies the seller retains the goods from the single allocation. Therefore, the number of items sold is the total items minus the items in the single allocation.\n\n*   **Total items:** 112\n*   **Items in single allocation:** 28\n*   **Items sold:** $112 - 28 = 84$ items\n\n*Alternative interpretation check:* Could \"went to another buyer\" mean the seller sold the single allocation to someone else? No, \"apart from those... went to another buyer\" implies the exception (the single allocation) did *not* go to another buyer. So the seller keeps the single allocation.\n\n**Step 3: Calculate the total resale revenue.**\n*   **Resale price per item:** $2\n*   **Number of items sold:** 84\n*   **Total resale revenue:** $84 \\times 2 = 168$\n\n**Calculation Summary:**\n1.  Total items = $4 \\times 7 \\times 4 = 112$\n2.  Items kept = $1 \\times 7 \\times 4 = 28$\n3.  Items sold = $112 - 28 = 84$\n4.  Resale income = $84 \\times 2 = 168$\n\nThe seller received $168 from the resale.\n\n#### 168",
+ "generated_ids_sha256": "867f7a7b35c61dad158062b6f3e60725cee25455336150ec435366c2c331b917",
+ "arm": "net-b",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "local",
+ "panel": "seen",
+ "checkpoint_sha256": "db41645e2133b1ebe42a310aff72324832898790b9ed066b9a6c60a13c8cbe80",
+ "design_sha256": "0289b920f8c404347f12c15515fec52b3e573e3d2253592c94568b33018c09d8"
+}

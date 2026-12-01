@@ -1,0 +1,144 @@
+{
+  "model": "/media/990Pro/skipllmDATA/models/Qwen3.5-0.8B-Base",
+  "revision": "dc7cdfe2ee4154fa7e30f5b51ca41bfa40174e68",
+  "host": "husrcf-X570",
+  "device": "AMD Radeon AI PRO R9700",
+  "torch": "2.9.1+rocm7.2.0.git7e1940d4",
+  "gdn_kernels": {
+    "prefill_conv": "torch.nn.Conv1d",
+    "decode_conv": "transformers.models.qwen3_5.modeling_qwen3_5",
+    "delta_prefill": "fla.ops.gated_delta_rule.chunk",
+    "delta_decode": "fla.ops.gated_delta_rule.fused_recurrent"
+  },
+  "split": "First BLAKE2b-128 byte of stripped UTF-8 text equals zero for validation",
+  "positions_per_document": 128,
+  "data": {
+    "fineweb-edu-10BT": {
+      "path": "/media/990Pro/skipllmDATA/fineweb-edu-10BT",
+      "repo": "HuggingFaceFW/fineweb-edu",
+      "revision": "87f09149ef4734204d70ed1d046ddc9ca3f2b8f9",
+      "manifest_sha256": "8cd9a6862711696023066b6323aa5dac4a7087495869230c5da58fb3f35eb3f2",
+      "validation_documents": [
+        "00188d0217e4a1c08dfcb1dc9bc0b1a3",
+        "00c6b9bf698a230b3a4d2422fcfd52e3",
+        "001953db63fdfadabac4a3a2b2ead8fe",
+        "00f9d1bd905e1eab318b64cb60be6898",
+        "0051548c7bb7e864b9e152892e6c37be",
+        "00f5fbb99f07e507ecc505157dfd3308",
+        "00706d10a2c4b7348648398719cc8b7e",
+        "00c96d148da407b879a383f5c20b08d2",
+        "006bb2c2f21234d4ca5fa6583455b4df",
+        "00e871ef09e951600c9a2f183f01cda4",
+        "00682112affd2d1e3122e62d7c7e47c0",
+        "00386242972d07a2f382a8dc1aa2be99"
+      ],
+      "backward_document": "97d004b04841a2fd08f25333468d84ba"
+    },
+    "fineweb-edu-score-4-dedup": {
+      "path": "/media/990Pro/skipllmDATA/fineweb-edu-score-4-dedup",
+      "repo": "aynetdia/fineweb-edu-score-4-dedup",
+      "revision": "0bf23ff9f62310325e03b56149971fdefb5aa67d",
+      "manifest_sha256": "cfd90137d3f8e2a82df75c30efc98a59506c0261c6f74b8fc4b3fd1af252a0aa",
+      "validation_documents": [
+        "00fbe7b483d8a01c2b7080db89375b1e",
+        "004faf2d3e63e5789e822a2d1316488f",
+        "0034b2a57bc3b15fa3756f6dec7a4fd4",
+        "003be2154a1897957b67286794e33504",
+        "005ef72fdbe2605d1a2fe00f890660f2",
+        "009b387249e98089dc7df0fc03594f85",
+        "009c6ed091519351f492be4cded77ba0",
+        "000ce328337f9f0f480136f03b6b213f",
+        "0047f426fb961070054a036b76ae0634",
+        "00db89f9189275e803c8beeeef73ed3f",
+        "00a863b0fb3860e601b8617a34f96f67",
+        "001a0a9891b568f7ebd6de21a738fd28"
+      ],
+      "backward_document": "4f3765812433b79cb1ec0e4218dce05a"
+    }
+  },
+  "scores": {
+    "native": {
+      "fineweb-edu-10BT": {
+        "nats_per_token": 2.8489554723103843,
+        "positions": 1536
+      },
+      "fineweb-edu-score-4-dedup": {
+        "nats_per_token": 2.5072023471196494,
+        "positions": 1536
+      }
+    },
+    "native_source_bridge": {
+      "fineweb-edu-10BT": {
+        "nats_per_token": 2.8489554723103843,
+        "positions": 1536
+      },
+      "fineweb-edu-score-4-dedup": {
+        "nats_per_token": 2.5072023471196494,
+        "positions": 1536
+      }
+    },
+    "w8_full": {
+      "fineweb-edu-10BT": {
+        "nats_per_token": 2.9562708536783853,
+        "positions": 1536
+      },
+      "fineweb-edu-score-4-dedup": {
+        "nats_per_token": 2.607793311278025,
+        "positions": 1536
+      }
+    },
+    "early16_full": {
+      "fineweb-edu-10BT": {
+        "nats_per_token": 3.1026350259780884,
+        "positions": 1536
+      },
+      "fineweb-edu-score-4-dedup": {
+        "nats_per_token": 2.730133136113485,
+        "positions": 1536
+      }
+    },
+    "native_source_logit_check": {
+      "equal": true,
+      "max_abs_error": 0.0
+    }
+  },
+  "restore": {
+    "source": [
+      16
+    ],
+    "skipped_readers": [
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "cache_tensors_tested": 48,
+    "all_layers_have_expected_state": true,
+    "cache_equal": true,
+    "restored_logits_equal": true,
+    "restored_max_abs_error": 0.0
+  },
+  "backward": {
+    "delta_kernel": "torch",
+    "nats_per_token": {
+      "fineweb-edu-10BT": 3.6268842220306396,
+      "fineweb-edu-score-4-dedup": 3.0794646739959717
+    },
+    "trainable_parameters": 166037440,
+    "parameters_with_gradient": 166037440,
+    "all_gradients_finite": true,
+    "grad_norms": {
+      "gdn_qkv_writer16": 1.3896793127059937,
+      "attention_k_writer23": 1.039772868156433,
+      "attention_v_writer23": 1.8096271753311157,
+      "ffn_reader22": 3.89371919631958
+    }
+  },
+  "peak_gpu_allocated_bytes": 2939129344,
+  "native_backward_attempt": {
+    "kernel": "chunk_bwd_kernel_dqkwg",
+    "result": "HIP illegal memory access on X570 at sequence length 129",
+    "successful_fallback": "transformers torch_chunk_gated_delta_rule"
+  }
+}

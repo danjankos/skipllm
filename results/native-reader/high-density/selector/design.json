@@ -1,0 +1,30 @@
+{
+  "sizes_per_task": {
+    "fit": 2048,
+    "cal": 256,
+    "test": 256
+  },
+  "seeds": {
+    "fit": 347821,
+    "cal": 437819,
+    "test": 715763
+  },
+  "tasks": [
+    "arithmetic",
+    "tracking",
+    "passkey-16",
+    "passkey-128",
+    "passkey-512"
+  ],
+  "base_step": 5760,
+  "target_short_fraction": 0.7,
+  "candidate_skip": 15,
+  "cap": 8,
+  "confirmation": "same disjoint 256 fresh prompts/task for all cases, B1, greedy, per model paired; no ranking during serving",
+  "probe": "Writer normalized width -> 64 SiLU -> predicted log KL(short || full). Train on frozen short-greedy histories with both logits; affine scalar threshold fit only on calibration.",
+  "comparison": "full, static skip15, learned threshold, random at .70 and task/slot-matched random from calibration",
+  "structural": "3 equal 1280-update continuations on shards 20:60, common early weights, same minibatches. Promote half/all short draws to full. Primary endpoints full+skip15 paired dev and fresh, 90/96 tracking target. Higher full rate costs more training FLOPs.",
+  "selection": "follow up initial online selector and one structural model: choose largest positive tracking gap full minus short among partial schedules with >=90/96 full tracking and >=82/96 full math and each retrieval on old dev; otherwise best eligible full tracking, ties prefer two-thirds. Full-only is a diagnostic control.",
+  "timing": "actual 768 trained checkpoint B1 free generation, same full Writer prompt prefill and final-position Readers for all paths, paired shuffled repeats. 4096/5120 width synthetic BF16 lag separately, exact schedule replay. Includes scalar sync and real branch.",
+  "precision": "FP32 probe on normalized BF16 Writer output; no task, position or later logits at deployment"
+}

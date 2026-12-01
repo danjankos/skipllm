@@ -1,0 +1,26 @@
+{
+  "added_utc": "2026-11-27T06:03:45.961580+00:00",
+  "reason": "exploratory; fixed32 scored 81/96, binary selector 82/96. Test staged restoration at same mean depth.",
+  "arms": [
+    "tiered",
+    "tiered-periodic"
+  ],
+  "per_8": {
+    "29": 2,
+    "32": 4,
+    "35": 2
+  },
+  "fixed32_path": "native 25-29, compressed 30-34",
+  "selector": "use existing rank score from layer25; prefer 29 below calibration quartile 1, 35 above quartile 3, otherwise 32; if preferred quota exhausted choose nearest available depth (middle tie decided by calibrated median).",
+  "periodic_sequence": [
+    32,
+    29,
+    32,
+    35,
+    32,
+    29,
+    32,
+    35
+  ],
+  "panel": "same 96; not independently confirmed"
+}

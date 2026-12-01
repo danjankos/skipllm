@@ -1,0 +1,22 @@
+{
+ "id": "test17-rest-count",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 367,
+ "eos": true,
+ "text": "To find the number of gears that went to the resale buyer, we need to determine the total number of gears in the original order and subtract the number of gears excluded by the highlighted workshop.\n\n**Step 1: Calculate the total number of gears in the original order.**\n*   There are 5 workshops.\n*   Each workshop has 5 bins.\n*   Each bin contains 4 gears.\n*   Total bins = $5 \\text{ workshops} \\times 5 \\text{ bins/workshop} = 25 \\text{ bins}$.\n*   Total gears = $25 \\text{ bins} \\times 4 \\text{ gears/bin} = 100 \\text{ gears}$.\n\n**Step 2: Calculate the number of gears excluded.**\n*   The problem states that one workshop was highlighted.\n*   This highlighted workshop's allocation was excluded.\n*   The highlighted workshop has 5 bins.\n*   Excluded gears = $5 \\text{ bins} \\times 4 \\text{ gears/bin} = 20 \\text{ gears}$.\n\n**Step 3: Calculate the number of gears for the resale buyer.**\n*   The resale buyer received everything except the highlighted workshop.\n*   Resale gears = Total gears - Excluded gears\n*   Resale gears = $100 - 20 = 80$.\n\nAlternatively, you can calculate the remaining bins:\n*   Remaining bins = Total bins (25) - Highlighted bins (5) = 20 bins.\n*   Resale gears = $20 \\text{ bins} \\times 4 \\text{ gears/bin} = 80$.\n\n#### 80",
+ "generated_ids_sha256": "de6b3c7fe58c3350104816506a42aac8323bc9a54dcfeabbb1c5718be51f4257",
+ "arm": "bought-b",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "binding",
+ "checkpoint_sha256": "fb2a8360fc46404ca7172df168ff1ad1258777c9c0c1675b668f6f27e88baebc",
+ "design_sha256": "d59d9dbf20a9edee44d14cd0d069e9c69c1cd7d5a13f2370cc98cbd9c1e57fc6"
+}

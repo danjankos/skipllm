@@ -1,0 +1,23 @@
+{
+ "id": 3400,
+ "gpu": "AMD Radeon AI PRO R9700",
+ "steps": 678,
+ "eos": true,
+ "text": "Let's define the variables for the weights each person can lift:\n*   Let $R$ be the weight Rodney can lift.\n*   Let $O$ be the weight Roger can lift.\n*   Let $N$ be the weight Ron can lift.\n\nFrom the problem, we have the following equations:\n1.  **Combined weight:** $R + O + N = 239$\n2.  **Rodney and Roger:** $R = 2 \\times O$ (Rodney can lift twice as much as Roger)\n3.  **Roger and Ron:** $O = 4N - 7$ (Roger can lift 7 pounds less than 4 times the amount that Ron can lift)\n\nWe need to find the value of $R$.\n\n**Step 1: Express all variables in terms of $N$.**\nFrom equation (2), substitute $R$ with $2O$:\n$$R = 2O$$\n\nFrom equation (3), we have $O$ in terms of $N$:\n$$O = 4N - 7$$\n\nNow, substitute the expression for $O$ into the expression for $R$:\n$$R = 2(4N - 7)$$\n$$R = 8N - 14$$\n\n**Step 2: Substitute the expressions for $R$ and $O$ into the combined weight equation.**\nThe equation is $R + O + N = 239$.\nSubstitute $R = 8N - 14$ and $O = 4N - 7$:\n$$(8N - 14) + (4N - 7) + N = 239$$\n\n**Step 3: Solve for $N$.**\nCombine like terms:\n$$8N + 4N + N - 14 - 7 = 239$$\n$$13N - 21 = 239$$\n\nAdd 21 to both sides:\n$$13N = 260$$\n\nDivide by 13:\n$$N = 20$$\n\nSo, Ron can lift 20 pounds.\n\n**Step 4: Calculate the weight Rodney can lift ($R$).**\nUsing the expression $R = 8N - 14$:\n$$R = 8(20) - 14$$\n$$R = 160 - 14$$\n$$R = 146$$\n\n**Step 5: Verify the result.**\n*   If Ron lifts 20 lbs ($N=20$):\n    *   Roger lifts $4(20) - 7 = 80 - 7 = 73$ lbs ($O=73$).\n    *   Rodney lifts $2 \\times 73 = 146$ lbs ($R=146$).\n*   Check the total: $146 + 73 + 20 = 239$.\n*   The sum matches the given total.\n\nRodney can lift 146 pounds.\n\n#### 146",
+ "generated_ids_sha256": "64685f5603b3d5e3b98d9b287789d817e5f411b139bd6ad8915851b5d887ecd8",
+ "student_margin": 0.0,
+ "site": "x570",
+ "arm": "arithmetic",
+ "depth": 24,
+ "checked_common_prefix": 672,
+ "forced_steps": 1,
+ "changed_greedy_steps": 1,
+ "point": {
+  "at": 672,
+  "warm": 16,
+  "teacher": 794,
+  "teacher_margin": 1.5
+ },
+ "design_sha256": "d711da482d84d5d22d22ebab559e03933d7a41d99c329cea80037ce27bd0ecee",
+ "checkpoint_sha256": "67eb7fcc6fcbf4d39246c744ee80755c66be91fdf3e2163a94d492fd98e45e14"
+}

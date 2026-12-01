@@ -1,0 +1,28 @@
+{
+ "id": 3151,
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 1086,
+ "eos": true,
+ "text": "To find the initial amount of money Jason had, we can work backwards from the final amount he has left.\n\n**Step 1: Determine the remaining money after buying DVDs.**\nJason was left with **$130**. This is the amount he had after spending on DVDs.\n\n**Step 2: Determine the remaining money before buying DVDs.**\nHe spent 2/5 of the remaining money on DVDs and an additional $8.\nLet $R_{prev}$ be the remaining money before the DVD purchase.\nThe equation for the remaining money is:\n$$R_{prev} - \\frac{2}{5}R_{prev} - 8 = 130$$\nCombine the fractions:\n$$\\frac{3}{5}R_{prev} - 8 = 130$$\nAdd 8 to both sides:\n$$\\frac{3}{5}R_{prev} = 138$$\nMultiply both sides by 5 to clear the denominator:\n$$3R_{prev} = 690$$\nDivide by 3:\n$$R_{prev} = 230$$\nSo, he had **$230** before buying the DVDs.\n\n**Step 3: Determine the remaining money before buying books.**\nHe spent 2/5 of the remaining money on DVDs and an additional $8. We just found that the remaining money *before* the DVD purchase was $230.\nLet $R_{before}$ be the remaining money before the book purchase.\nThe equation is:\n$$R_{before} - \\frac{2}{5}R_{before} - 8 = 230$$\nCombine the fractions:\n$$\\frac{3}{5}R_{before} - 8 = 230$$\nAdd 8 to both sides:\n$$\\frac{3}{5}R_{before} = 238$$\nMultiply both sides by 5:\n$$3R_{before} = 1190$$\nDivide by 3:\n$$R_{before} = \\frac{1190}{3}$$\n$$R_{before} = 396.66...$$\n\n*Wait, let me re-read the problem statement carefully to ensure I didn't misinterpret \"remaining money\".*\n\n\"Jason spent 1/4 of his money and an additional $10 on some books. He then spent 2/5 of the remaining money...\"\n\nLet $M$ be the initial money.\n1. **After Books:**\n   Spent: $\\frac{1}{4}M + 10$\n   Remaining ($R_1$) = $M - (\\frac{1}{4}M + 10) = \\frac{3}{4}M - 10$\n\n2. **After DVDs:**\n   Spent: $\\frac{2}{5}R_1 + 8$\n   Remaining ($R_2$) = $R_1 - (\\frac{2}{5}R_1 + 8) = \\frac{3}{5}R_1 - 8$\n\n3. **Final Amount:**\n   $R_2 = 130$\n\nLet's re-solve the equation with $R_2 = 130$:\n$$\\frac{3}{5}R_1 - 8 = 130$$\n$$\\frac{3}{5}R_1 = 138$$\n$$R_1 = 138 \\times \\frac{5}{3} = 46 \\times 5 = 230$$\nSo, the remaining money *after* the books was indeed $230.\n\nNow, go back to the first step to find the initial money $M$:\n$$R_1 = \\frac{3}{4}M - 10$$\nSubstitute $R_1 = 230$:\n$$230 = \\frac{3}{4}M - 10$$\nAdd 10 to both sides:\n$$240 = \\frac{3}{4}M$$\nMultiply both sides by $\\frac{4}{3}$:\n$$M = 240 \\times \\frac{4}{3}$$\n$$M = 80 \\times 4$$\n$$M = 320$$\n\nLet's verify the calculation forward:\n1. Start with **$320**.\n2. Spend 1/4 of $320 ($80) + $10 = $90.\n3. Remaining after books: $320 - 90 = $230.\n4. Spend 2/5 of $230 ($92) + $8 = $100.\n5. Remaining after DVDs: $230 - 100 = $130.\nThis matches the problem statement.\n\nThe initial amount of money was $320.\n\n320",
+ "generated_ids_sha256": "071174e448e69aadd34011843c6539db0de345f877df8eb4de0cf9379ff7992a",
+ "bank_sources": {
+  "16": 16,
+  "17": 17,
+  "18": 18,
+  "19": 19,
+  "20": 20,
+  "21": 18,
+  "22": 20,
+  "23": 20
+ },
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "arm": "gdn21-18",
+ "depth": 24,
+ "site": "local"
+}

@@ -1,0 +1,22 @@
+{
+ "id": "direct-recover-05-trigger-direct",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 1101,
+ "eos": true,
+ "text": "To find out how many bottle caps Danny had at first, we need to work backward from the total number of caps he has now.\n\n**Step 1: Identify the known values.**\n*   Caps thrown away (discarded): 86\n*   Caps found (new): 44\n*   Total caps in the current collection: 115\n\n**Step 2: Calculate the number of caps he had before throwing any away.**\nTo find the starting amount, we add the caps he found to the caps he threw away. This represents the total number of caps in his collection *before* he threw the old ones away.\n$$ \\text{Caps before throwing away} = \\text{Caps found} + \\text{Caps thrown away} $$\n$$ \\text{Caps before throwing away} = 44 + 86 = 130 $$\n\n**Step 3: Calculate the number of caps he had at first.**\nNow that we know he had 130 caps in his collection before he threw away the 86 old ones, we subtract the number of old ones to find the original total.\n$$ \\text{Caps at first} = \\text{Caps before throwing away} - \\text{Caps thrown away} $$\n$$ \\text{Caps at first} = 130 - 86 = 44 $$\n\n**Alternative Method (Algebraic):**\nLet $x$ be the number of bottle caps at first.\nHe threw away 86, so he had $x - 86$ left.\nHe found 44 new ones.\nThe total is now $x - 86 + 44 = 115$.\nSolving for $x$:\n$$ x - 42 = 115 $$\n$$ x = 115 + 42 $$\n$$ x = 157 $$\n\n*Wait, let me re-read the problem carefully.*\n\"He threw away 86 of the old ones... while he found 44 bottle caps new ones. Now he has 115 bottle caps in his collection.\"\n\nLet's re-calculate the subtraction logic in Step 3.\nIf he had 130 caps (found + thrown away), and he threw away 86, the remaining caps are $130 - 86 = 44$.\nThe problem states he has 115 caps *now*.\nThis implies the 115 caps include the 44 new ones he found, plus the remaining old ones he kept.\nSo, $115 = 44 (\\text{new}) + \\text{remaining old ones}$.\nTherefore, $\\text{remaining old ones} = 115 - 44 = 71$.\nThe total at first was the remaining old ones plus the ones thrown away.\nTotal at first = $71 + 86 = 157$.\n\nLet's re-evaluate my first calculation in Step 3.\nIn Step 3, I calculated: $130 - 86 = 44$. This is correct for the number of caps *remaining* after throwing away.\nHowever, the final total given is 115.\nSo, the equation is:\n$(\\text{Original Total} - 86) + 44 = 115$\n$\\text{Original Total} - 42 = 115$\n$\\text{Original Total} = 115 + 42 = 157$.\n\nMy initial calculation in Step 3 ($130 - 86 = 44$) was finding the number of caps *remaining* in the collection, not the original total. The question asks for the original total.\nSo, the correct calculation is adding the discarded amount back to the final total.\nFinal Total = (Caps Found) + (Caps Remaining) + (Caps Discarded)\nOr simply: Final Total + Discarded = Original Total.\n$115 + 86 = 201$? No, that's wrong logic.\n\nLet's trace the flow again.\n1. Start with $X$.\n2. Throw away 86. Remaining: $X - 86$.\n3. Find 44. Total now: $(X - 86) + 44 = 115$.\n4. Solve for $X$.\n   $X - 42 = 115$\n   $X = 115 + 42$\n   $X = 157$.\n\nLet's try the other way to verify.\nTotal in hand now = 115.\nThis 115 consists of the 44 new ones he found, and the old ones he kept.\nSo, Old ones kept = $115 - 44 = 71$.\nTotal at first = Old ones kept + Old ones thrown away.\nTotal at first = $71 + 86 = 157$.\n\nThe calculation holds up.\n\n#### 157",
+ "generated_ids_sha256": "3400b2b76ae998f52b6c0f1cb95f27249160fc2b6fe9d6b0ee7c366f816999db",
+ "arm": "W8",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "direct",
+ "checkpoint_sha256": null,
+ "design_sha256": "a7d9e90c1ea2f5592593491485f61384e04186c691aa2c9da560aa49ac7d77fb"
+}

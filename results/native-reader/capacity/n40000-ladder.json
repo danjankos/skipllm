@@ -1,0 +1,470 @@
+{
+  "protocol": "Teacher-forced recall when the statement format is moved step by step toward the report format.\n\nFor each pre-training mother checkpoint, 512 report-pool entities x 8 attributes. Every sequence is\n[BOS REPORT HI LO STYLE <k prompt pairs> START body(8 fields) EOS]; the body uses report syntax.\n  k=0            : statement layout over the 8 report attributes\n  k=1,2,4,8 blank: the first k prompt pairs show (attribute, BLANK)\n  k=8 true       : all prompt values are the true table values (a copy would also be correct)\n  k=8 report     : the real report prompt, 6 BLANK and 2 random supplied values (cap.make_report)\nReports value-slot accuracy and mean cross-entropy over the 1,024 values, on the slots whose prompt\nvalue is BLANK or absent. Uniform guessing is ln(1024) = 6.93 nats. Writes ladder.json next to the\ncheckpoint list given on the command line.\n",
+  "uniform_ce": 6.931471805599453,
+  "results": {
+    "s147/static26/ffn1-split-fmt-multicopy": {
+      "path": "results/native-reader/capacity/d192-n40000-s147/ffn1-split-fmt-multicopy/static26/e1040.safetensors",
+      "k0_blank": {
+        "correct": 3076,
+        "count": 4096,
+        "ce": 1.3901503086090088
+      },
+      "k1_blank": {
+        "correct": 4,
+        "count": 4096,
+        "ce": 22.67803955078125,
+        "listed_fields": {
+          "correct": 0,
+          "count": 512,
+          "ce": 21.884782791137695
+        }
+      },
+      "k2_blank": {
+        "correct": 4,
+        "count": 4096,
+        "ce": 22.3635311126709,
+        "listed_fields": {
+          "correct": 0,
+          "count": 1024,
+          "ce": 22.344371795654297
+        }
+      },
+      "k4_blank": {
+        "correct": 2,
+        "count": 4096,
+        "ce": 22.486276626586914,
+        "listed_fields": {
+          "correct": 1,
+          "count": 2048,
+          "ce": 22.592815399169922
+        }
+      },
+      "k8_blank": {
+        "correct": 3,
+        "count": 4096,
+        "ce": 22.97229766845703,
+        "listed_fields": {
+          "correct": 3,
+          "count": 4096,
+          "ce": 22.97229766845703
+        }
+      },
+      "k8_true_values": {
+        "correct": 4096,
+        "count": 4096,
+        "ce": 0.00044869643170386553
+      },
+      "k8_report": {
+        "correct": 4,
+        "count": 3072,
+        "ce": 22.77606773376465
+      }
+    },
+    "s147/full36/ffn1-ref-fmt-multicopy": {
+      "path": "results/native-reader/capacity/d192-n40000-s147/ffn1-ref-fmt-multicopy/full36/e1040.safetensors",
+      "k0_blank": {
+        "correct": 4037,
+        "count": 4096,
+        "ce": 0.0802534744143486
+      },
+      "k1_blank": {
+        "correct": 2,
+        "count": 4096,
+        "ce": 25.285465240478516,
+        "listed_fields": {
+          "correct": 0,
+          "count": 512,
+          "ce": 25.449081420898438
+        }
+      },
+      "k2_blank": {
+        "correct": 3,
+        "count": 4096,
+        "ce": 25.303329467773438,
+        "listed_fields": {
+          "correct": 0,
+          "count": 1024,
+          "ce": 25.557491302490234
+        }
+      },
+      "k4_blank": {
+        "correct": 5,
+        "count": 4096,
+        "ce": 25.010501861572266,
+        "listed_fields": {
+          "correct": 2,
+          "count": 2048,
+          "ce": 25.03115463256836
+        }
+      },
+      "k8_blank": {
+        "correct": 3,
+        "count": 4096,
+        "ce": 24.828163146972656,
+        "listed_fields": {
+          "correct": 3,
+          "count": 4096,
+          "ce": 24.828163146972656
+        }
+      },
+      "k8_true_values": {
+        "correct": 4096,
+        "count": 4096,
+        "ce": 0.00041097975918091834
+      },
+      "k8_report": {
+        "correct": 7,
+        "count": 3072,
+        "ce": 24.62526512145996
+      }
+    },
+    "s147/full36/ffn1-split-fmt-multicopy": {
+      "path": "results/native-reader/capacity/d192-n40000-s147/ffn1-split-fmt-multicopy/full36/e1040.safetensors",
+      "k0_blank": {
+        "correct": 3975,
+        "count": 4096,
+        "ce": 0.15751421451568604
+      },
+      "k1_blank": {
+        "correct": 6,
+        "count": 4096,
+        "ce": 25.279434204101562,
+        "listed_fields": {
+          "correct": 1,
+          "count": 512,
+          "ce": 24.720809936523438
+        }
+      },
+      "k2_blank": {
+        "correct": 2,
+        "count": 4096,
+        "ce": 25.7248477935791,
+        "listed_fields": {
+          "correct": 0,
+          "count": 1024,
+          "ce": 25.15349006652832
+        }
+      },
+      "k4_blank": {
+        "correct": 1,
+        "count": 4096,
+        "ce": 25.860095977783203,
+        "listed_fields": {
+          "correct": 1,
+          "count": 2048,
+          "ce": 25.921323776245117
+        }
+      },
+      "k8_blank": {
+        "correct": 2,
+        "count": 4096,
+        "ce": 25.993228912353516,
+        "listed_fields": {
+          "correct": 2,
+          "count": 4096,
+          "ce": 25.993228912353516
+        }
+      },
+      "k8_true_values": {
+        "correct": 4095,
+        "count": 4096,
+        "ce": 0.0004930408322252333
+      },
+      "k8_report": {
+        "correct": 2,
+        "count": 3072,
+        "ce": 25.853897094726562
+      }
+    },
+    "s211/static26/ffn1-split-fmt-multicopy": {
+      "path": "results/native-reader/capacity/d192-n40000-s211/ffn1-split-fmt-multicopy/static26/e1040.safetensors",
+      "k0_blank": {
+        "correct": 3316,
+        "count": 4096,
+        "ce": 0.9419653415679932
+      },
+      "k1_blank": {
+        "correct": 6,
+        "count": 4096,
+        "ce": 17.04634666442871,
+        "listed_fields": {
+          "correct": 0,
+          "count": 512,
+          "ce": 16.99904441833496
+        }
+      },
+      "k2_blank": {
+        "correct": 5,
+        "count": 4096,
+        "ce": 16.962413787841797,
+        "listed_fields": {
+          "correct": 2,
+          "count": 1024,
+          "ce": 17.177385330200195
+        }
+      },
+      "k4_blank": {
+        "correct": 5,
+        "count": 4096,
+        "ce": 17.462846755981445,
+        "listed_fields": {
+          "correct": 4,
+          "count": 2048,
+          "ce": 17.500736236572266
+        }
+      },
+      "k8_blank": {
+        "correct": 2,
+        "count": 4096,
+        "ce": 20.848167419433594,
+        "listed_fields": {
+          "correct": 2,
+          "count": 4096,
+          "ce": 20.848167419433594
+        }
+      },
+      "k8_true_values": {
+        "correct": 4096,
+        "count": 4096,
+        "ce": 0.0005066408775746822
+      },
+      "k8_report": {
+        "correct": 0,
+        "count": 3072,
+        "ce": 23.021804809570312
+      }
+    },
+    "s211/full36/ffn1-ref-fmt-multicopy": {
+      "path": "results/native-reader/capacity/d192-n40000-s211/ffn1-ref-fmt-multicopy/full36/e1040.safetensors",
+      "k0_blank": {
+        "correct": 4,
+        "count": 4096,
+        "ce": 6.931136131286621
+      },
+      "k1_blank": {
+        "correct": 3,
+        "count": 4096,
+        "ce": 11.037139892578125,
+        "listed_fields": {
+          "correct": 1,
+          "count": 512,
+          "ce": 9.319563865661621
+        }
+      },
+      "k2_blank": {
+        "correct": 0,
+        "count": 4096,
+        "ce": 13.91985034942627,
+        "listed_fields": {
+          "correct": 0,
+          "count": 1024,
+          "ce": 17.621610641479492
+        }
+      },
+      "k4_blank": {
+        "correct": 4,
+        "count": 4096,
+        "ce": 14.497286796569824,
+        "listed_fields": {
+          "correct": 3,
+          "count": 2048,
+          "ce": 16.068904876708984
+        }
+      },
+      "k8_blank": {
+        "correct": 1,
+        "count": 4096,
+        "ce": 17.017377853393555,
+        "listed_fields": {
+          "correct": 1,
+          "count": 4096,
+          "ce": 17.017377853393555
+        }
+      },
+      "k8_true_values": {
+        "correct": 4096,
+        "count": 4096,
+        "ce": 0.0004884262452833354
+      },
+      "k8_report": {
+        "correct": 2,
+        "count": 3072,
+        "ce": 17.02056121826172
+      }
+    },
+    "s211/full36/ffn1-split-fmt-multicopy": {
+      "path": "results/native-reader/capacity/d192-n40000-s211/ffn1-split-fmt-multicopy/full36/e1040.safetensors",
+      "k0_blank": {
+        "correct": 3740,
+        "count": 4096,
+        "ce": 0.4354811906814575
+      },
+      "k1_blank": {
+        "correct": 2,
+        "count": 4096,
+        "ce": 22.14833641052246,
+        "listed_fields": {
+          "correct": 0,
+          "count": 512,
+          "ce": 22.666736602783203
+        }
+      },
+      "k2_blank": {
+        "correct": 2,
+        "count": 4096,
+        "ce": 21.880802154541016,
+        "listed_fields": {
+          "correct": 0,
+          "count": 1024,
+          "ce": 22.27107810974121
+        }
+      },
+      "k4_blank": {
+        "correct": 1,
+        "count": 4096,
+        "ce": 22.051101684570312,
+        "listed_fields": {
+          "correct": 0,
+          "count": 2048,
+          "ce": 22.30427360534668
+        }
+      },
+      "k8_blank": {
+        "correct": 2,
+        "count": 4096,
+        "ce": 21.614788055419922,
+        "listed_fields": {
+          "correct": 2,
+          "count": 4096,
+          "ce": 21.614788055419922
+        }
+      },
+      "k8_true_values": {
+        "correct": 4096,
+        "count": 4096,
+        "ce": 0.0006073908880352974
+      },
+      "k8_report": {
+        "correct": 3,
+        "count": 3072,
+        "ce": 21.491039276123047
+      }
+    },
+    "s283/static26/ffn1-split-fmt-multicopy": {
+      "path": "results/native-reader/capacity/d192-n40000-s283/ffn1-split-fmt-multicopy/static26/e1040.safetensors",
+      "k0_blank": {
+        "correct": 2749,
+        "count": 4096,
+        "ce": 1.5738542079925537
+      },
+      "k1_blank": {
+        "correct": 9,
+        "count": 4096,
+        "ce": 16.85857391357422,
+        "listed_fields": {
+          "correct": 0,
+          "count": 512,
+          "ce": 16.369380950927734
+        }
+      },
+      "k2_blank": {
+        "correct": 14,
+        "count": 4096,
+        "ce": 16.378124237060547,
+        "listed_fields": {
+          "correct": 7,
+          "count": 1024,
+          "ce": 16.663448333740234
+        }
+      },
+      "k4_blank": {
+        "correct": 3,
+        "count": 4096,
+        "ce": 15.026388168334961,
+        "listed_fields": {
+          "correct": 2,
+          "count": 2048,
+          "ce": 15.988883018493652
+        }
+      },
+      "k8_blank": {
+        "correct": 3,
+        "count": 4096,
+        "ce": 15.206480026245117,
+        "listed_fields": {
+          "correct": 3,
+          "count": 4096,
+          "ce": 15.206480026245117
+        }
+      },
+      "k8_true_values": {
+        "correct": 4095,
+        "count": 4096,
+        "ce": 0.0007047386607155204
+      },
+      "k8_report": {
+        "correct": 3,
+        "count": 3072,
+        "ce": 16.484439849853516
+      }
+    },
+    "s283/full36/ffn1-split-fmt-multicopy": {
+      "path": "results/native-reader/capacity/d192-n40000-s283/ffn1-split-fmt-multicopy/full36/e1040.safetensors",
+      "k0_blank": {
+        "correct": 3,
+        "count": 4096,
+        "ce": 6.928698539733887
+      },
+      "k1_blank": {
+        "correct": 3,
+        "count": 4096,
+        "ce": 16.665788650512695,
+        "listed_fields": {
+          "correct": 0,
+          "count": 512,
+          "ce": 16.90607452392578
+        }
+      },
+      "k2_blank": {
+        "correct": 5,
+        "count": 4096,
+        "ce": 20.333484649658203,
+        "listed_fields": {
+          "correct": 1,
+          "count": 1024,
+          "ce": 19.49666404724121
+        }
+      },
+      "k4_blank": {
+        "correct": 4,
+        "count": 4096,
+        "ce": 22.20484733581543,
+        "listed_fields": {
+          "correct": 2,
+          "count": 2048,
+          "ce": 22.32776641845703
+        }
+      },
+      "k8_blank": {
+        "correct": 4,
+        "count": 4096,
+        "ce": 22.253719329833984,
+        "listed_fields": {
+          "correct": 4,
+          "count": 4096,
+          "ce": 22.253719329833984
+        }
+      },
+      "k8_true_values": {
+        "correct": 4096,
+        "count": 4096,
+        "ce": 0.00026291218819096684
+      },
+      "k8_report": {
+        "correct": 0,
+        "count": 3072,
+        "ce": 22.705074310302734
+      }
+    }
+  }
+}

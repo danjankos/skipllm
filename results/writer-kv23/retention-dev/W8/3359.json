@@ -1,0 +1,19 @@
+{
+ "id": 3359,
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 966,
+ "eos": true,
+ "text": "To determine how many large pizzas Ben needs to order, let's break down the problem step by step.\n\n**1. Calculate the total number of slices required:**\n*   Ben has 2 brothers.\n*   Each brother eats 12 slices.\n*   Total slices needed = $2 \\times 12 = 24$ slices.\n\n**2. Determine the number of slices in the small pizza:**\n*   The problem states that a small pizza has 8 slices.\n\n**3. Calculate the number of small pizzas needed:**\n*   Number of small pizzas = $\\frac{\\text{Total slices needed}}{\\text{Slices per small pizza}}$\n*   Number of small pizzas = $\\frac{24}{8} = 3$ small pizzas.\n\n**4. Calculate the number of large pizzas needed:**\n*   The problem states that they order 1 small pizza.\n*   Total slices from 1 small pizza = 8 slices.\n*   Remaining slices to be covered by large pizzas = $24 - 8 = 16$ slices.\n*   Number of large pizzas = $\\frac{\\text{Remaining slices}}{\\text{Slices per large pizza}}$\n*   Number of large pizzas = $\\frac{16}{14}$.\n\n*Wait, let's re-read the constraint carefully.*\n\"If they order 1 small pizza, how many large pizzas do they need to order?\"\n\nThis phrasing is slightly ambiguous. Does it mean:\nA) They order 1 small pizza *in addition* to the large ones? Or is the \"1 small pizza\" the *only* pizza they order?\nB) They order a total of $X$ small pizzas and $Y$ large pizzas, and the total number of small pizzas is fixed at 1?\n\nLet's re-evaluate based on standard word problem logic. Usually, \"If they order 1 small pizza\" implies the quantity of small pizzas is fixed at 1.\nLet's test the math with **1 small pizza**:\n*   Slices from 1 small pizza = 8.\n*   Total needed = 24.\n*   Slices needed from large pizzas = $24 - 8 = 16$.\n*   Large pizzas needed = $16 / 14 = 1.14$.\n*   Since you can't order a fraction of a pizza, they would need to round up to 2 large pizzas.\n*   Total slices = $8 + (2 \\times 14) = 8 + 28 = 36$.\n*   This covers 36 slices, which is more than 24.\n\nLet's test the math with **0 small pizzas** (just large ones):\n*   Total needed = 24.\n*   Large pizzas needed = $24 / 14 = 1.71$.\n*   Round up to 2 large pizzas.\n*   Total slices = 28.\n\nLet's re-read the specific sentence: \"If they order 1 small pizza, how many large pizzas do they need to order?\"\nThis implies the order consists of **1 small pizza** and some number of large pizzas.\nTotal slices = (1 small) + (Large count $\\times$ 14).\nWe need Total Slices $\\ge$ 24.\n$8 + 14L \\ge 24$\n$14L \\ge 16$\n$L \\ge 1.14$\nSo, $L$ must be at least 2.\n\nTherefore, if they order 1 small pizza, they must order 2 large pizzas to ensure they have enough food.\n\n**Calculation Summary:**\n1.  **Total Slices Needed**: $2 \\text{ brothers} \\times 12 \\text{ slices/brother} = 24 \\text{ slices}$.\n2.  **Slices in 1 Small Pizza**: 8 slices.\n3.  **Slices Needed from Large Pizzas**: $24 - 8 = 16$ slices.\n4.  **Large Pizzas Needed**: $16 \\div 14 = 1.14...$\n5.  **Rounding Up**: Since they cannot order partial pizzas, they need to round up to the next whole number. $1.14... \\rightarrow 2$.\n\nSo, they need 2 large pizzas.\n\n#### 2\n2 large pizzas.",
+ "generated_ids_sha256": "adb996baf5c5976ea054a168284560a81e9c0ea778340284ef87d7f6d1318ca1",
+ "arm": "W8",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond"
+}

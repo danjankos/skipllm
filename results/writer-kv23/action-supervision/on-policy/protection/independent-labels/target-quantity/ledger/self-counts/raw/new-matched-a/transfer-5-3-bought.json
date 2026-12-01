@@ -1,0 +1,23 @@
+{
+ "id": "transfer-5-3-bought",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 286,
+ "eos": true,
+ "text": "To find the total number of cans bought, we need to determine the number of jobs completed and the number of jobs canceled, then calculate the total capacity based on the original plan.\n\n**Step 1: Determine the number of jobs completed.**\nBen orders paint for 5 jobs in total.\nOne job is canceled.\nNumber of completed jobs = $5 - 1 = 4$ jobs.\n\n**Step 2: Calculate the number of cans allocated to each completed job.**\nEach job uses 6 crates.\nEach crate holds 2 cans.\nNumber of cans per job = $6 \\text{ crates/job} \\times 2 \\text{ cans/crate} = 12 \\text{ cans/job}$.\n\n**Step 3: Calculate the total number of cans bought.**\nSince 4 jobs were completed, we multiply the cans per job by the number of completed jobs.\nTotal cans bought = $4 \\text{ jobs} \\times 12 \\text{ cans/job} = 48 \\text{ cans}$.\n\nThe problem states that Ben sells the cans allocated to the canceled job, but the question asks for the number of cans bought *before* any were sold. Therefore, we only count the cans from the completed jobs.\n\n$$4 \\times (6 \\times 2) = 48$$\n\n48",
+ "generated_ids_sha256": "2f7e235a0088feeb83126ece5740febaec74d1d7e8a8d80d033986410895f556",
+ "arm": "new-matched-a",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "local",
+ "design_sha256": "8f2cf21c9aeafd167d5ca7566053871b81c9bb873b823e51c6b82ef52f7843b7",
+ "checkpoint_sha256": "8ee79f6a95baba178117876a32f1fe2f89f78d406845c02273682261d4a57fac",
+ "question": "Ben orders paint for 5 jobs. Each job uses 6 crates, each holding 2 cans. The supplier charges $15 per can. One job is canceled and Ben sells the cans allocated to that job for $2 each. How many cans were bought altogether in the original purchase, before any were sold?",
+ "predicted_counts": null
+}

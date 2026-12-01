@@ -1,0 +1,16 @@
+{
+  "arm": "fixed36",
+  "source": "results/native-reader/capacity/d192-n40000-s147/ffn1-ref-wsdstable/full36/e1040.safetensors",
+  "start_exposure": 1040,
+  "steps": 3072,
+  "batch": 128,
+  "lr": 0.0001,
+  "final_lr": 1.0000000000000002e-06,
+  "weight_decay": 0.01,
+  "schedule": "48-step warmup, cosine to 1%",
+  "replay_every": 4,
+  "curriculum": "copy-only <=384, hidden 2/4/6 for 385-704, then 6",
+  "params": 8099520,
+  "host": "dd",
+  "device": "NVIDIA GeForce RTX 4090"
+}

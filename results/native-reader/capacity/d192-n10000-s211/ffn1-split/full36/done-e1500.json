@@ -1,0 +1,57 @@
+{
+  "config": {
+    "arm": "full36",
+    "seed": 211,
+    "entities": 10000,
+    "batch": 125,
+    "lr": 0.001,
+    "width": 192,
+    "attributes": 32,
+    "value_alphabet": 1024,
+    "nominal_bits": 3200000,
+    "packing": "queries",
+    "parent": null,
+    "updates_per_batch": 2,
+    "weight_decay": 0.01
+  },
+  "depth": 36,
+  "params": 8099520,
+  "skip": [],
+  "init": "from scratch, shared initial tensors",
+  "payload_per_entity": 320,
+  "report_fraction_of_sequences": 0.2,
+  "target_exposures": 1500,
+  "world": 1,
+  "host": "dd",
+  "device": "NVIDIA GeForce RTX 4090",
+  "cuda_graphs": true,
+  "updates_per_batch": 2,
+  "weight_decay": 0.01,
+  "exposure": 1500,
+  "updates": 300000,
+  "input_tokens": 720000000,
+  "fact_targets": 480000000,
+  "wall": 8555.062191855162,
+  "dev": {
+    "single": {
+      "correct": 8137,
+      "value_only_correct": 8137,
+      "count": 8192,
+      "nll": 0.03778969921404496,
+      "value_nll_bits": 0.05401390876828851,
+      "recovered_bits": 3182715.549194148,
+      "recovered_bits_per_parameter": 0.3929511315725065
+    }
+  },
+  "test": {
+    "single": {
+      "correct": 8133,
+      "value_only_correct": 8133,
+      "count": 8192,
+      "nll": 0.03668475593440235,
+      "value_nll_bits": 0.052521600526992854,
+      "recovered_bits": 3183193.0878313626,
+      "recovered_bits_per_parameter": 0.3930100904536766
+    }
+  }
+}

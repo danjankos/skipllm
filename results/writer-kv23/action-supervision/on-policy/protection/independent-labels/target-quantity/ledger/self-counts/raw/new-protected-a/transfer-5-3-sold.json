@@ -1,0 +1,23 @@
+{
+ "id": "transfer-5-3-sold",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 677,
+ "eos": true,
+ "text": "To find the number of cans sold, we need to determine the total number of cans originally ordered and subtract the number of cans used for the canceled job.\n\n**Step 1: Calculate the number of cans per job.**\nEach job uses 6 crates, and each crate holds 2 cans.\n$$ \\text{Cans per job} = 6 \\text{ crates/job} \\times 2 \\text{ cans/crate} = 12 \\text{ cans/job} $$\n\n**Step 2: Calculate the total number of cans ordered.**\nBen orders paint for 5 jobs.\n$$ \\text{Total cans ordered} = 5 \\text{ jobs} \\times 12 \\text{ cans/job} = 60 \\text{ cans} $$\n\n**Step 3: Calculate the number of cans used for the canceled job.**\nThe problem states that one job is canceled. This job still requires the same amount of paint as the other jobs.\n$$ \\text{Cans used for canceled job} = 12 \\text{ cans} $$\n\n**Step 4: Calculate the number of cans sold.**\nThe cans allocated to the canceled job are sold for $2 each.\n$$ \\text{Cans sold} = \\text{Total cans ordered} - \\text{Cans used for canceled job} $$\n$$ \\text{Cans sold} = 60 - 12 = 48 $$\n\nAlternatively, you can calculate the number of cans sold per job first:\n$$ \\text{Cans sold per job} = 12 \\text{ (total per job)} - 12 \\text{ (used per job)} = 0 $$\nSince there is 1 canceled job, the total sold is $0 \\times 1 = 0$?\n*Correction on logic*: The question asks \"How many cans were **sold** in the later sale?\".\nThe scenario is:\n1.  **Original Order**: 5 jobs $\\times$ 12 cans/job = 60 cans.\n2.  **Cancellation**: 1 job is canceled. The cans for this job are *not* used for the job, but they are *sold* to Ben.\n3.  **Calculation**:\n    *   Total cans in the original order: 60.\n    *   Cans used for the canceled job: 12.\n    *   Cans sold: Total ordered - Cans used = $60 - 12 = 48$.\n\nLet's re-read carefully: \"One job is canceled and Ben sells the cans allocated to that job for $2 each.\"\nThis implies the cans that were *intended* for the canceled job are now sold.\nTotal cans ordered = 60.\nCans used for the canceled job = 12.\nCans remaining for the other 4 jobs = $60 - 12 = 48$.\nThese 48 cans are sold.\n\nCalculation:\n$$ 5 \\times 6 \\times 2 = 60 $$\n$$ 60 - 12 = 48 $$\n\n#### 48",
+ "generated_ids_sha256": "c7f122cba018fd9d94047251b2efb278f5ed4a9b4f31977ff2c2b4cebd517e52",
+ "arm": "new-protected-a",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "local",
+ "design_sha256": "8f2cf21c9aeafd167d5ca7566053871b81c9bb873b823e51c6b82ef52f7843b7",
+ "checkpoint_sha256": "c31c4508872fc600a3160d697b502601b8c6d792f057da3f297090a528bebc49",
+ "question": "Ben orders paint for 5 jobs. Each job uses 6 crates, each holding 2 cans. The supplier charges $15 per can. One job is canceled and Ben sells the cans allocated to that job for $2 each. How many cans were sold in the later sale?",
+ "predicted_counts": null
+}

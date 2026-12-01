@@ -1,0 +1,17 @@
+{
+ "id": 4382,
+ "arm": "W11",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19
+ ],
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 1024,
+ "eos": false,
+ "text": "To find the total number of pink roses, we need to calculate the number of pink roses in each of the 10 rows and then sum them up.\n\n**Step 1: Analyze the first row (Row 1)**\n*   **Total roses in Row 1:** 20\n*   **Red roses:** The problem states that 1/2 of the roses are red.\n    $$20 \\times \\frac{1}{2} = 10 \\text{ red roses}$$\n*   **Remaining roses after removing reds:**\n    $$20 - 10 = 10 \\text{ roses}$$\n*   **White roses:** The remaining 10 are white.\n    $$10 \\times \\frac{3}{5} = 6 \\text{ white roses}$$\n*   **Pink roses:** The rest of the remaining roses are pink.\n    $$10 - 6 = 4 \\text{ or } 10 \\times \\frac{2}{5} = 4 \\text{ pink roses}$$\n    *(Alternatively, since 1/2 are red and 3/5 are white, the remaining fraction is $1 - \\frac{1}{2} - \\frac{3}{5} = \\frac{10}{10} - \\frac{5}{10} - \\frac{6}{10} = \\frac{-1}{10}$. Wait, let's re-calculate the fractions carefully.)*\n\nLet's re-calculate the fractions for clarity:\n*   Total = 20\n*   Red = $20 \\times \\frac{1}{2} = 10$\n*   Remaining = $20 - 10 = 10$\n*   White = $10 \\times \\frac{3}{5} = 6$\n*   Pink = Remaining - White = $10 - 6 = 4$\n*   Check sum: $10 + 6 + 4 = 20$. Correct.\n\nSo, **Row 1 has 4 pink roses.**\n\n**Step 2: Analyze the remaining rows (Rows 2 through 10)**\nThe problem states: \"In **each** row, there are 20 roses...\"\nThis implies that every single one of the 10 rows has the exact same distribution of colors.\n\n*   **Pink roses per row:** 4 (as calculated in Step 1).\n\n**Step 3: Calculate the total number of pink roses**\nSince there are 10 identical rows, we multiply the number of pink roses in one row by 10.\n\n$$ \\text{Total Pink Roses} = 10 \\times 4 = 40 $$\n\n**Alternative Calculation Method (Using Fractions Directly):**\n1.  **Red Fraction:** $1/2$\n2.  **White Fraction:** $3/5$\n2.  **Pink Fraction:** $1 - \\frac{1}{2} - \\frac{3}{5} = \\frac{10}{10} - \\frac{5}{10} - \\frac{6}{10} = \\frac{-1}{10}$? No, wait.\n    Let's re-sum the fractions: $\\frac{1}{2} + \\frac{3}{5} = \\frac{5}{10} + \\frac{6}{10} = \\frac{11}{10}$.\n    This is greater than 1. This means the problem statement \"1/2 of these roses are red, 3/5 of the *remaining* are white\" is mathematically impossible if we add the fractions directly.\n    \n    Let's re-read carefully: \"1/2 of these roses are red, 3/5 of the remaining are white\".\n    My previous calculation was correct:\n    - Start with 20.\n    - 1/2 are Red = 10.\n    - Remaining = 10.\n    - 3/5 of *remaining* (10) are White = 6.\n    - Remaining = 4.\n    \n    Let's check the sum of the *original* fractions if we were to sum them blindly: $1/2 + 3/5 = 11/10$. This is impossible. The \"remaining\" logic is the key.\n    \n    Let's re-verify the \"remaining\" logic.\n    Total = 20.\n    Red = 10.\n    Leftover = 10.\n    White = 3/5 of 10 = 6.\n    Pink = Leftover - White = 10 - 6 =",
+ "generated_ids_sha256": "336f98062d23d4d5133c993a2ca4a5f298cb9d3998769d910c90007dc163a8bb"
+}

@@ -1,0 +1,25 @@
+{
+ "id": 395,
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 556,
+ "eos": true,
+ "text": "To find the rate at which new elephants entered the park, we can set up a linear equation based on the net change in the elephant population.\n\n### Step 1: Define the Variables and Given Information\n*   **Initial Population ($P_{start}$):** 30,000 elephants.\n*   **Exodus Rate ($R_{out}$):** 2,880 elephants/hour.\n*   **Exodus Duration ($D_{out}$):** 4 hours.\n*   **Influx Duration ($D_{in}$):** 7 hours.\n*   **Final Population ($P_{end}$):** 28,980 elephants.\n*   **Unknown Rate ($R_{in}$):** The rate at which new elephants entered (in elephants/hour).\n\n### Step 2: Formulate the Equation\nThe final population is equal to the initial population plus the total number of new elephants minus the total number of elephants that left.\n\n$$P_{end} = P_{start} + (R_{in} \\times D_{in}) - (R_{out} \\times D_{out})$$\n\n### Step 3: Substitute the Values and Solve for $R_{in}$\nSubstitute the known values into the equation:\n\n$$28,980 = 30,000 + (R_{in} \\times 7) - (2,880 \\times 4)$$\n\nFirst, calculate the total number of elephants that left:\n$$2,880 \\times 4 = 11,520$$\n\nNow, substitute this back into the equation:\n$$28,980 = 30,000 + 7R_{in} - 11,520$$\n\nNext, combine the constant numbers on the right side:\n$$28,980 = 18,480 + 7R_{in}$$\n\nSubtract 18,480 from both sides to isolate the term with the unknown rate:\n$$28,980 - 18,480 = 7R_{in}$$\n$$10,500 = 7R_{in}$$\n\nDivide by 7 to solve for $R_{in}$:\n$$R_{in} = \\frac{10,500}{7}$$\n$$R_{in} = 1,500$$\n\n### Conclusion\nThe new elephants entered the park at a rate of 1,500 elephants per hour.\n\n1,500",
+ "generated_ids_sha256": "70d16d616ae417751f76b0ea39a9f47c7085af5067d77ebba70652c6e8aff3a5",
+ "mode": "ffn-source",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  "FFN19"
+ ],
+ "attention19_reader": true,
+ "ffnsource_checks": {
+  "cache_and_restoration_exact": true,
+  "ffn_once": true,
+  "writer_precedes_optional_query": true
+ },
+ "arm": "ffn19-full",
+ "depth": 24,
+ "site": "diamond"
+}

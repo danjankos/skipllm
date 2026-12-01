@@ -1,0 +1,20 @@
+{
+ "id": 846,
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 489,
+ "eos": true,
+ "text": "To determine how many groups can perform, we need to calculate the total available time for the show and subtract the time required for every single group to enter, perform, and exit.\n\n**Step 1: Calculate the total duration of one full cycle (Group + Intermission + Group).**\nThe problem states that the show is 2 hours long.\n*   Total time available = 2 hours = $2 \\times 60 = 120$ minutes.\n\nThe sequence for each group involves:\n1.  Getting on stage: 2 minutes\n2.  Performing: 6 minutes\n3.  Exiting the stage: 2 minutes\n4.  Intermission: 10 minutes\n\nTotal time per group cycle = $2 + 6 + 2 + 10 = 20$ minutes.\n\n**Step 2: Calculate the total time required for all groups.**\nLet $n$ be the number of groups.\nThe total time consumed by $n$ groups is $20n$ minutes.\n\n**Step 3: Determine the maximum number of groups ($n$).**\nWe set up the inequality where the total time for the groups plus the intermission fits within the 120-minute window.\n$$20n + 10 \\leq 120$$\n\nSubtract 10 from both sides:\n$$20n \\leq 110$$\n\nDivide by 20:\n$$n \\leq \\frac{110}{20}$$\n$$n \\leq 5.5$$\n\nSince the number of groups must be a whole number, we take the integer part of the result. Therefore, the maximum number of groups is 5.\n\n**Verification:**\n*   5 groups: $5 \\times 20 = 100$ minutes for groups. $100 + 10$ (intermission) = 110 minutes. (Fits in 120)\n*   6 groups: $6 \\times 20 = 120$ minutes for groups. $120 + 10$ (intermission) = 130 minutes. (Exceeds 120)\n\nThe calculation is correct.\n\n#### 5",
+ "generated_ids_sha256": "9a64cc0f20def0a128c266f46d523acf6c9705769122dd07131c87a73a472698",
+ "arm": "joint-v",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "joint_checkpoint_sha256": "ded91a11f7eeed70434510dd527d19aa4c4a494bcec5e938cf282d652a889d40",
+ "site": "diamond"
+}

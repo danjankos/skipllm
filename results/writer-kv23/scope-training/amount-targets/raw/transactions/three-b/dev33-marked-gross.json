@@ -1,0 +1,22 @@
+{
+ "id": "dev33-marked-gross",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 582,
+ "eos": true,
+ "text": "To find the original purchase invoice amount, we need to determine the total number of tiles ordered and the cost per tile.\n\n**Step 1: Calculate the total number of tiles ordered.**\n*   Number of crews: 8\n*   Tiles per pallet per crew: 3\n*   Tiles per pallet: 2\n*   Total tiles per crew = $3 \\text{ tiles/pallet} \\times 2 \\text{ tiles/pallet} = 6 \\text{ tiles}$.\n*   Total tiles for all crews = $8 \\text{ crews} \\times 6 \\text{ tiles/crew} = 48 \\text{ tiles}$.\n\n**Step 2: Determine the cost per tile.**\n*   Total cost of the order: $12 \\times 48 = 576$.\n*   Number of items on the invoice: 48.\n*   Cost per item = $\\frac{576}{48} = 12$.\n*   (This confirms the problem statement that \"Every item on the invoice cost $12\").\n\n**Step 3: Calculate the revenue from the resale.**\n*   Number of starred allocations: 2\n*   Cost per item: $12\n*   Resale price per item: $5\n*   Revenue per starred item = $5 - $12 = -$7.\n*   Total resale revenue = $2 \\times (-7) = -\\$14$.\n\n**Step 4: Calculate the original purchase invoice amount.**\n*   Let $X$ be the original purchase invoice amount.\n*   The invoice amount consists of the cost of the tiles plus the cost of the stars.\n*   $X = (\\text{Cost of 48 tiles}) + (\\text{Cost of 2 stars})$\n*   $X = 576 + (2 \\times 12)$\n*   $X = 576 + 24$\n*   $X = 600$\n\nAlternatively, using the resale logic:\n*   Total Revenue = (Revenue from starred items) + (Revenue from non-starred items)\n*   Total Revenue = $2 \\times 5 + (48 - 2) \\times 12$\n*   Total Revenue = $10 + 46 \\times 12$\n*   Total Revenue = $10 + 552 = 562$.\n*   Original Invoice = Total Revenue + Cost of Stars\n*   Original Invoice = $562 + 24 = 600$.\n\nThe dollar amount on the original purchase invoice was $600.\n\n#### 600",
+ "generated_ids_sha256": "970b5697e79bc8ea1b48ca4cae4473e9bc416c112c35f8f1328a4547d0f70767",
+ "arm": "three-b",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "local",
+ "panel": "transactions",
+ "checkpoint_sha256": "2f055997553ad5e1ec53c3093cc3bd915c54ea8f7c4c8219ef9982642d2a2d38",
+ "design_sha256": "54840514bb4a335c6874bfc9513a81a0399d195b23d4e89d0a031e3a02e8e46a"
+}

@@ -1,0 +1,22 @@
+{
+ "id": "test2-one-count",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 1141,
+ "eos": true,
+ "text": "To find the number of stools that went to the resale buyer, we need to determine the total number of stools ordered, subtract the number of stools sold to the highlighted warehouse, and then calculate the remaining stock based on the resale price.\n\n**Step 1: Calculate the total number of stools ordered.**\nThe problem states that each of the 5 warehouses was assigned 7 pallets of 5 stools each.\n*   Stools per warehouse = $7 \\text{ pallets} \\times 5 \\text{ stools/pallet} = 35 \\text{ stools}$.\n*   Total warehouses = 5.\n*   Total stools ordered = $5 \\text{ warehouses} \\times 35 \\text{ stools/warehouse} = 175 \\text{ stools}$.\n\n**Step 2: Calculate the number of stools sold to the highlighted warehouse.**\nThe problem states that the highlighted warehouse supplied the buyer.\n*   Stools supplied to highlighted warehouse = 35 stools.\n\n**Step 3: Calculate the number of stools remaining for resale.**\nThe remaining stock is the total ordered minus the stock sold to the highlighted warehouse.\n*   Remaining stools = $175 - 35 = 140 \\text{ stools}$.\n\n**Step 4: Calculate the number of stools sold at the resale price.**\nThe dealer paid $8 for every stool in the entire order. This means the total cost of the order is $8 \\times 175$.\nThe resale price is $7 per item.\n*   Total Cost = $8 \\times 175 = 140$.\n*   Resale Price per item = $7.\n*   Number of stools sold at resale = $\\frac{\\text{Total Cost}}{\\text{Resale Price per item}} = \\frac{140}{7}$.\n*   Number of stools sold at resale = 20.\n\n**Alternative Verification Method:**\nThe dealer paid $8 for every stool. The resale price is $7.\nThe difference in cost per stool is $8 - $7 = $1.\nThis $1 represents the profit per stool.\nTotal Profit = Total Cost - (Resale Price $\\times$ Quantity Sold)\n$140 - (7 \\times \\text{Quantity Sold}) = 140$\n$7 \\times \\text{Quantity Sold} = 0$\nWait, this logic is flawed. The \"Total Cost\" calculated as $8 \\times 175$ is the *purchase* cost. The *resale* revenue is $7 \\times \\text{Quantity Sold}$.\nThe dealer's profit comes from the difference between the purchase price and the resale price.\nLet $Q$ be the number of stools sold at resale.\nTotal Revenue = $7Q$.\nTotal Cost = $8 \\times 175 = 140$.\nProfit = Total Revenue - Total Cost.\nWe don't know the profit amount, so we must rely on the inventory flow.\nInventory Flow:\nTotal Stools = 175.\nSold to Highlighted Warehouse = 35.\nRemaining Stock = 140.\nThese 140 stools are sold at the resale price of $7.\nTherefore, the number of stools sold at resale is simply the remaining stock.\nNumber of stools sold at resale = 140.\n\nLet's re-read carefully: \"The dealer paid $8 for every stool in the entire order.\"\nThis implies the total purchase price is $8 \\times 175 = 140$.\n\"The resale price was $7 per item.\"\n\"How many stools went to the resale buyer?\"\nThe \"resale buyer\" is the buyer of the remaining stock.\nThe remaining stock is $175 - 35 = 140$.\nSince the dealer sold the remaining stock at the resale price, the number of stools going to the resale buyer is the remaining stock.\n\nCalculation:\n1.  **Total Stools Ordered**: $5 \\text{ warehouses} \\times 7 \\text{ pallets/warehouse} \\times 5 \\text{ stools/pallet} = 175 \\text{ stools}$.\n2.  **Stools Sold to Highlighted Warehouse**: 35 stools.\n3.  **Stools Remaining for Resale**: $175 - 35 = 140 \\text{ stools}$.\n4.  **Stools Sold at Resale Price**: The remaining 140 stools are sold at the resale price of $7. Thus, 140 stools went to the resale buyer.\n\nThe calculation is straightforward because the \"cost per stool\" ($8) is the total purchase price, and the \"resale price\" ($7) is the selling price. The number of items sold at the resale price is determined solely by the inventory remaining after the highlighted warehouse's shipment.\n\n$$ \\text{Total Stools} = 5 \\times 7 \\times 5 = 175 $$\n$$ \\text{Stools to Highlighted} = 7 \\times 5 = 35 $$\n$$ \\text{Stools to Resale} = 175 - 35 = 140 $$\n\n#### 140",
+ "generated_ids_sha256": "a37a61f82664fc787ac0d33807f2535838b3699a2cd76f24baffb372f68cad5b",
+ "arm": "solution-a",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "binding",
+ "checkpoint_sha256": "601321c5023339ef696c6c6561564a8a4e8f2cc4bb419a78d020c4acb5af1554",
+ "design_sha256": "d59d9dbf20a9edee44d14cd0d069e9c69c1cd7d5a13f2370cc98cbd9c1e57fc6"
+}

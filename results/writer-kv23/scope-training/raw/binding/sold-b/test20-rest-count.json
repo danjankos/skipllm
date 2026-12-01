@@ -1,0 +1,22 @@
+{
+ "id": "test20-rest-count",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 618,
+ "eos": true,
+ "text": "To find the number of stools that went to the resale buyer, we need to determine the total number of stools in the order, subtract the number of stools kept by the dealer, and then calculate the remaining amount.\n\n**Step 1: Calculate the total number of stools in the order.**\n*   Number of warehouses: 5\n*   Pallets per warehouse: 8\n*   Stools per pallet: 7\n*   Total stools = (Number of warehouses) $\\times$ (Pallets per warehouse) $\\times$ (Stools per pallet)\n*   Total stools = $5 \\times 8 \\times 7$\n*   Total stools = $40 \\times 7 = 280$\n\n**Step 2: Calculate the number of stools kept by the dealer.**\n*   The dealer paid for every stool in the entire order, so the total cost is based on 280 stools.\n*   The dealer kept the stock from the **highlighted** warehouse.\n*   Number of highlighted warehouses: 1\n*   Stools kept = (Number of highlighted warehouses) $\\times$ (Pallets per warehouse) $\\times$ (Stools per pallet)\n*   Stools kept = $1 \\times 8 \\times 7$\n*   Stools kept = $56$\n\n**Step 3: Calculate the number of stools sold to the resale buyer.**\n*   The dealer sold what was left after keeping the highlighted warehouse's stock.\n*   Stools sold = (Total stools) - (Stools kept)\n*   Stools sold = $280 - 56$\n*   Stools sold = $224$\n\nAlternatively, you can calculate the number of stools per warehouse first:\n*   Stools per warehouse = $8 \\times 7 = 56$\n*   Stools sold per warehouse = $56 - 56 = 0$\n*   Total sold = $0 \\times 5$ warehouses = 0.\n*   *Correction on logic*: The dealer kept the highlighted warehouse's stock. The resale buyer buys the *remaining* stock.\n    *   Total Stools = 280.\n    *   Stools kept = 56.\n    *   Remaining = $280 - 56 = 224$.\n\nLet's re-verify the \"sold what was left\" part.\nThe dealer bought 280 stools.\nThe dealer kept 56 stools (from the 1 highlighted warehouse).\nThe dealer sold the remaining $280 - 56 = 224$ stools.\n\nThe resale price is $3 per item, but this is extra information not needed to find the quantity.\n\nCalculation:\n$$280 - 56 = 224$$\n\n#### 224",
+ "generated_ids_sha256": "af2f319365e7012ddb3e3dd95dd0872feab3c3250ab0e5e21200c60b51815510",
+ "arm": "sold-b",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "local",
+ "panel": "binding",
+ "checkpoint_sha256": "1e7af6baf604d92753e50be8177d4bafc2a5f26634e55816044ab9bb9ff7649e",
+ "design_sha256": "d59d9dbf20a9edee44d14cd0d069e9c69c1cd7d5a13f2370cc98cbd9c1e57fc6"
+}

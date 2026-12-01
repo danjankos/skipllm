@@ -1,0 +1,22 @@
+{
+ "id": "dev17-marked-gross",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 877,
+ "eos": true,
+ "text": "To find the original purchase invoice amount, we need to determine the total number of items sold and the total revenue generated, then work backward to find the cost per item.\n\n**Step 1: Calculate the total number of items sold.**\n*   **Crews:** 8\n*   **Pallets per crew:** 7\n*   **Tiles per pallet:** 6\n*   **Total items per crew:** $7 \\times 6 = 42$ tiles\n*   **Total items sold:** $8 \\text{ crews} \\times 42 \\text{ items/crew} = 336$ items\n\n**Step 2: Calculate the total revenue.**\n*   **Items sold:** 336\n*   **Price per item:** $6\n*   **Total Revenue:** $336 \\times 6 = 2,016$ dollars\n\n**Step 3: Calculate the total cost.**\n*   **Total Revenue:** $2,016\n*   **Profit per item:** The problem states that \"Everything with a star changed hands; the seller retained everything else.\" This implies that items *without* a star were sold at a loss (or the seller kept them), while items *with* a star were sold at the full price.\n*   **Cost per item with a star:** $9\n*   **Cost per item without a star:** $0 (since the seller retained them, they were not sold for money).\n*   **Total Cost:** We need to find the number of items with stars ($N_{star}$) and the number of items without stars ($N_{no\\_star}$).\n    *   $N_{star} + N_{no\\_star} = 336$\n    *   $N_{star} \\times 9 + N_{no\\_star} \\times 0 = 2,016$\n    *   $9 \\times N_{star} = 2,016$\n    *   $N_{star} = 2,016 / 9 = 224$ items\n*   **Number of items without a star:** $336 - 224 = 112$ items.\n*   **Total Cost:** $224 \\times 9 = 2,016$ dollars.\n\n**Step 4: Calculate the original purchase invoice amount.**\n*   **Total Cost:** $2,016\n*   **Cost per item with a star:** $9\n*   **Number of items with a star:** 224\n*   **Original Invoice Amount:** $2,016 / 9 = 224$ dollars.\n\n**Verification:**\nIf the invoice was $224 per item:\n*   Total items: 336\n*   Items with star (224): Cost $224 \\times 9 = 2,016$. Revenue = $2,016 \\times 6 = 12,096$.\n*   Items without star (112): Cost $112 \\times 9 = 1,008$. Revenue = $0$.\n*   Total Revenue: $12,096$.\n*   Total Cost: $2,016 + 1,008 = 3,024$.\n*   Profit: $12,096 - 3,024 = 9,072$.\n*   Profit per item: $9,072 / 336 = 27$.\n*   Profit per item with star: $27 - 9 = 18$.\n*   Profit per item without star: $0 - 0 = 0$.\n*   This matches the condition that items with stars were sold for $6 (which is $9 - 3$) and items without stars were lost. The calculation holds.\n\nThe original purchase invoice amount was $224.\n\n224",
+ "generated_ids_sha256": "60a66bcd75c79ff136a66dddb7c2d7ec2e1743551f5bb839b3fbbf660533cb85",
+ "arm": "three-a",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "transactions",
+ "checkpoint_sha256": "7ac23fa38fcbcb1f35b58b4bcec07ffe560d0e61f29f62db0e9fbc8157c9681d",
+ "design_sha256": "54840514bb4a335c6874bfc9513a81a0399d195b23d4e89d0a031e3a02e8e46a"
+}

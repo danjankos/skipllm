@@ -1,0 +1,23 @@
+{
+ "id": 2504,
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 315,
+ "eos": true,
+ "text": "Let $x$ be the number of wipes in the container in the morning.\n\nHere is the step-by-step breakdown of the changes throughout the day:\n1.  **Morning Start**: $x$ wipes.\n2.  **After 1st Refill**: She uses 20 wipes, so she has $x - 20$. Then she adds 10 wipes.\n    *   Current amount: $(x - 20) + 10 = x - 10$.\n3.  **After 2nd Refill**: She uses 20 wipes again, so she has $(x - 10) - 20 = x - 30$. Then she adds 10 wipes.\n    *   Current amount: $(x - 30) + 10 = x - 20$.\n4.  **Nighttime End**: She has 60 wipes left.\n\nWe can set up the equation based on the final amount:\n$$x - 20 = 60$$\n\nNow, solve for $x$:\n$$x = 60 + 20$$\n$$x = 80$$\n\nTo verify:\n*   Start with 80.\n*   Use 20, add 10 $\\rightarrow$ 70.\n*   Use 20, add 10 $\\rightarrow$ 60.\n*   The result matches the nighttime amount.\n\n80",
+ "generated_ids_sha256": "c51799bc5892dbdf84dfb7676411020c259a0bbbe621205340ef954307d89d48",
+ "student_margin": 0.875,
+ "site": "diamond",
+ "arm": "word",
+ "depth": 24,
+ "checked_common_prefix": 185,
+ "forced_steps": 1,
+ "changed_greedy_steps": 1,
+ "point": {
+  "at": 185,
+  "warm": 5836,
+  "teacher": 48739,
+  "teacher_margin": 0.25
+ },
+ "design_sha256": "e6366c1039fe046139b32a883bcbf6217ef4cc63d115a767af07a786322a46ce",
+ "checkpoint_sha256": "67eb7fcc6fcbf4d39246c744ee80755c66be91fdf3e2163a94d492fd98e45e14"
+}

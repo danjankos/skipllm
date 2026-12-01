@@ -1,0 +1,22 @@
+{
+ "id": "direct-trade-03-trigger-equation",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 932,
+ "eos": true,
+ "text": "To find the difference between the number of cakes bought and the number of cakes sold, we follow the steps outlined in the problem:\n\n1.  **Identify the values**:\n    *   Cakes bought: 171\n    *   Cakes sold: 109\n\n2.  **Set up the subtraction**:\n    The problem asks to calculate $171 - 109$.\n\n3.  **Perform the calculation**:\n    *   Subtract the ones place: $1 - 9$. Since 1 is smaller than 9, we borrow from the tens place. The 7 becomes a 6, and the 1 becomes 11.\n    *   $11 - 9 = 2$.\n    *   Subtract the tens place: $6 - 10$. Since 6 is smaller than 10, we borrow from the hundreds place. The 1 becomes 0, and the 6 becomes 16.\n    *   $16 - 10 = 6$.\n    *   The result is 60.\n\n    Alternatively, using standard column subtraction:\n      171\n    - 109\n    -----\n        62  (Wait, let's re-calculate carefully)\n\n    *Re-calculation*:\n    $1 - 9 = 11 - 9 = 2$ (ones place)\n    $6 - 10 = 16 - 10 = 6$ (tens place)\n    $0 - 0 = 0$ (hundreds place)\n    Result: 60.\n\n    Let's double check with addition to verify: $60 + 109 = 169$.\n    $169 - 109 = 60$.\n    $171 - 109 = 62$? No.\n    Let's do it again very slowly.\n    $171 - 100 = 71$\n    $71 - 9 = 62$.\n\n    **Correction on previous mental math**:\n    $171 - 109$:\n    $171 - 100 = 71$\n    $71 - 9 = 62$.\n\n    Let's re-verify the borrowing method:\n      171\n    - 109\n    -----\n    Ones: $1 - 9$. Borrow from 7. 7 becomes 6. 1 becomes 11. $11 - 9 = 2$.\n    Tens: $6 - 0 = 6$.\n    Hundreds: $1 - 1 = 0$.\n    Result: 62.\n\n    My previous quick check ($16-10=6$) was correct for the tens place, but I mistakenly thought $16-10=6$ resulted in a 6 in the tens place of the final number, which is correct. Wait, let's look at the digits again.\n    $171 - 109$.\n    $171 - 100 = 71$.\n    $71 - 9 = 62$.\n    \n    Let's re-read the borrowing step.\n    $171 - 109$.\n    $1 - 9$ needs a borrow. The 7 turns into 6. The 1 turns into 11. $11 - 9 = 2$.\n    Now the number is $66$ (since the 7 became 6).\n    $66 - 100 = 6$.\n    So the result is $62$.\n\n    Let's try one more time to be absolutely sure.\n    $109 + 60 = 169$.\n    $169 + 2 = 171$.\n    Yes, $109 + 62 = 171$.\n\n    So the calculation is correct.\n\n    **Final Calculation**:\n    $171 - 109 = 62$\n\n6.  **Final Answer Formulation**:\n    The baker bought 62 more cakes than he sold.\n\n62",
+ "generated_ids_sha256": "44e809eb3664f7b6652f8fa0f030cfa8a77b33d7a6913df8d3e034fc0af33fcd",
+ "arm": "W8",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "hints",
+ "checkpoint_sha256": null,
+ "design_sha256": "a7d9e90c1ea2f5592593491485f61384e04186c691aa2c9da560aa49ac7d77fb"
+}

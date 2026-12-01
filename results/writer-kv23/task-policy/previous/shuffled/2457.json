@@ -1,0 +1,20 @@
+{
+ "id": 2457,
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 585,
+ "eos": true,
+ "text": "To find the number of days until the colony reaches one-fourth of its initial number, we can set up a linear equation based on the given information.\n\n### 1. Identify the Given Values\n*   **Initial number of bees ($N_0$):** 80,000\n*   **Daily loss rate ($R$):** 1200 bees per day\n*   **Target number of bees ($N_{target}$):** One-fourth of the initial number\n\n### 2. Calculate the Target Number\nFirst, we determine how many bees the colony needs to lose to reach the target.\n$$N_{target} = \\frac{1}{4} \\times N_0$$\n$$N_{target} = \\frac{1}{4} \\times 80,000 = 20,000$$\n\nSo, the colony needs to lose $80,000 - 20,000 = 60,000$ bees in total.\n\n### 3. Set Up the Equation\nLet $d$ be the number of days. The total number of bees lost after $d$ days is $1200d$.\nWe can express the remaining number of bees as:\n$$N_{remaining} = N_0 - (1200 \\times d)$$\n\nWe want to find $d$ when $N_{remaining} = N_{target}$.\n$$80,000 - 1200d = 20,000$$\n\nAlternatively, we can think of it as the number of days required to lose the *difference* between the initial amount and the target amount.\n$$\\text{Days} = \\frac{\\text{Total Loss Needed}}{\\text{Daily Loss Rate}}$$\n$$\\text{Days} = \\frac{80,000 - 20,000}{1200}$$\n\n### 4. Perform the Calculation\n$$\\text{Days} = \\frac{60,000}{1200}$$\n$$\\text{Days} = \\frac{600}{12}$$\n$$\\text{Days} = 50$$\n\n### 5. Verification\n*   After 50 days, the total loss is $50 \\times 1200 = 60,000$ bees.\n*   The remaining bees are $80,000 - 60,000 = 20,000$.\n*   One-fourth of 80,000 is indeed 20,000.\n\nThe calculation is correct.\n\n50",
+ "generated_ids_sha256": "f65678dc9cb7da5ddde51d19e3664f6339e6ba4f6586bf129eea253d3309552a",
+ "arm": "shuffled",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "local",
+ "checkpoint_sha256": "23263fcb820d543d3e7684aaf1738f9980d4efb3b312b4e39a535822ac91dcd9"
+}

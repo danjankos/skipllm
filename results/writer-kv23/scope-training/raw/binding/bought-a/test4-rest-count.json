@@ -1,0 +1,22 @@
+{
+ "id": "test4-rest-count",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 971,
+ "eos": true,
+ "text": "To find the number of bottles that went to the resale buyer, we need to break down the order into its components and calculate the cost and revenue for each part.\n\n### Step 1: Determine the total number of bottles in the order\nThe dealer bought bottles for 8 outlets.\nEach outlet was assigned 5 cases.\nEach case contains 2 bottles.\n\nTotal bottles = (Number of outlets) $\\times$ (Bottles per case per outlet) $\\times$ (Cases per outlet)\n$$ \\text{Total Bottles} = 8 \\times 5 \\times 2 = 80 \\text{ bottles} $$\n\n### Step 2: Calculate the total cost of the order\nThe dealer paid $12 for every bottle in the entire order.\n$$ \\text{Total Cost} = 80 \\text{ bottles} \\times \\$12/\\text{bottle} = \\$960 $$\n\n### Step 3: Analyze the shipment distribution\nThe problem states that \"Every shipment except the one for the highlighted outlet went to the second buyer.\"\nThis implies:\n1.  There was 1 shipment for the highlighted outlet.\n2.  There were 7 shipments for the second buyer.\n\nWe need to determine how many bottles were in each shipment.\nThe total number of bottles is 80.\nIf the highlighted outlet had 1 shipment, and the remaining 7 shipments went to the second buyer, we need to know the size of the shipments to solve for the number of bottles in the highlighted shipment.\n\nLet's re-read carefully: \"Each outlet was assigned 5 cases of 2 bottles each.\"\nThis means every single outlet has 10 bottles.\nThe dealer bought 8 outlets.\nTotal bottles = 80.\n\nThe text says \"Every shipment except the one for the highlighted outlet went to the second buyer.\"\nThis phrasing suggests that the shipments were grouped by outlet.\n-   **Shipment 1 (Highlighted Outlet):** Contains the bottles for Outlet 1.\n-   **Shipment 2 through 8 (Second Buyer):** Contains the bottles for Outlets 2 through 8.\n\nLet's verify the number of bottles per shipment:\n-   **Highlighted Shipment:** 10 bottles (1 outlet $\\times$ 5 cases $\\times$ 2 bottles/case).\n-   **Second Buyer Shipment (7 shipments):** $7 \\times 10 = 70$ bottles.\n\nTotal bottles check: $10 + 70 = 80$. This matches.\n\n### Step 4: Calculate the cost of the highlighted shipment\nThe highlighted shipment contains 10 bottles.\nThe dealer paid $12 per bottle.\n$$ \\text{Cost of Highlighted Shipment} = 10 \\text{ bottles} \\times \\$12/\\text{bottle} = \\$120 $$\n\n### Step 5: Calculate the cost of the second buyer's shipment\nThe second buyer received 70 bottles.\n$$ \\text{Cost of Second Buyer Shipment} = 70 \\text{ bottles} \\times \\$12/\\text{bottle} = \\$840 $$\n\n### Step 6: Calculate the total cost for the second buyer\nThe second buyer received the bottles for 7 outlets.\n$$ \\text{Total Cost for Second Buyer} = \\$840 $$\n\n### Step 7: Calculate the total revenue for the second buyer\nThe resale price was $10 per item.\nThe second buyer received 70 bottles.\n$$ \\text{Revenue} = 70 \\text{ bottles} \\times \\$10/\\text{bottle} = \\$700 $$\n\n### Step 8: Calculate the number of bottles for the second buyer\nWe know the total cost for the second buyer is $840 and the revenue is $700.\nThe number of bottles is the total cost divided by the cost per bottle.\n$$ \\text{Number of Bottles} = \\frac{\\text{Total Cost}}{\\text{Cost per Bottle}} $$\n$$ \\text{Number of Bottles} = \\frac{840}{12} = 70 $$\n\nAlternatively, using the revenue:\n$$ \\text{Number of Bottles} = \\frac{\\text{Revenue}}{\\text{Resale Price}} $$\n$$ \\text{Number of Bottles} = \\frac{700}{10} = 70 $$\n\nBoth methods yield the same result.\n\n#### Final Answer\n70",
+ "generated_ids_sha256": "ec22cf8acabeb3f40203109a1ce21d9cc63449684ca36521ec317fe805816256",
+ "arm": "bought-a",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "binding",
+ "checkpoint_sha256": "dceef33110ebbe77803983f3851e19ed96bfdac09ed01f31264d1967bc2fb63f",
+ "design_sha256": "d59d9dbf20a9edee44d14cd0d069e9c69c1cd7d5a13f2370cc98cbd9c1e57fc6"
+}

@@ -1,0 +1,22 @@
+{
+ "id": "dev34-other-gross-verified-amounts",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 455,
+ "eos": true,
+ "text": "To find the total amount paid to purchase the whole original order, we need to determine the cost of the items that were actually purchased and sold, and then add the cost of the item that was canceled.\n\n**Step 1: Calculate the number of items in each allocation.**\n*   Each allocation holds 2 radios.\n*   There are 4 allocations.\n*   Total items in the original order = $4 \\text{ allocations} \\times 2 \\text{ items/allocation} = 8 \\text{ items}$.\n\n**Step 2: Calculate the cost of the items in the canceled allocation.**\n*   The purchase price is $14 per item.\n*   The canceled allocation contains 2 items.\n*   Cost of canceled items = $2 \\text{ items} \\times \\$14/\\text{item} = \\$28$.\n\n**Step 3: Calculate the cost of the items in the remaining allocations.**\n*   The ledger states the entire inventory purchase cost was $448.\n*   This total includes the cost of the canceled items ($28) plus the cost of the remaining items.\n*   Let $C_{remaining}$ be the cost of the remaining items.\n*   Equation: $C_{remaining} + \\$28 = \\$448$.\n*   $C_{remaining} = \\$448 - \\$28 = \\$420$.\n\n**Step 4: Calculate the total cost of the original order.**\n*   The total cost is the sum of the cost of the canceled items and the cost of the remaining items.\n*   Total Cost = Cost of canceled items + Cost of remaining items\n*   Total Cost = $\\$28 + \\$420 = \\$448$.\n\n*Alternative Verification:*\nThe ledger explicitly states the \"entire inventory purchase cost\" is $448. Since the canceled allocation was part of the original order, the total cost of the original order is exactly the amount recorded in the ledger.\n\n**Conclusion:**\nThe total amount paid to purchase the whole original order is $448.\n\n#### 448",
+ "generated_ids_sha256": "558dec08f9dcaebb6c23c08d109c04124e6de5a556627bbe24c1041315d36b75",
+ "arm": "three-b",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "rewritten",
+ "checkpoint_sha256": "2f055997553ad5e1ec53c3093cc3bd915c54ea8f7c4c8219ef9982642d2a2d38",
+ "design_sha256": "0289b920f8c404347f12c15515fec52b3e573e3d2253592c94568b33018c09d8"
+}

@@ -1,0 +1,7 @@
+{
+  "primary": "Compare the named-table and fading-intermediate curriculum against the prior fresh-map curriculum, starting from the same warm weights. Both independent depths and both data seeds. Same exact maps, starts, rounds, prompt lengths, supervised slots, optimizer resets, updates and input-token budget.",
+  "held_out": {"dev_split":831529,"test_split":651743,"test_maps":256,"primary_free_cells":["8/light","8/heavy","24/light","24/heavy"],"free_baselines":["return initial state","previous training recipe"],"first_state":["independent named A,B,C,D,E","unhinted chain of 1,2,3,4,5"],"test_checkpoint":4608},
+  "diagnosis": "The first digit after the initial output delimiter receives no worked history. Free generation scores final numeric state and all intermediate states, with no forced completion. Repeated conditions and both training seeds share maps. Bootstrap pairs by map.",
+  "schedule": "0-895 all named table lookups. 896-2399 emphasize two hops, 2400-3199 three, 3200-4095 up to five. A hint slot emits one intermediate lookup as an output digit. Hint rates fade within each stage. No hint slots in final 512 updates. Continue 12% independent named lookups.",
+  "scope": "The 8-state model remains the primary test. Progress to larger state spaces and longer trajectories if unhinted first two-hop accuracy beats random reliably in both data seeds for a fixed depth. No selector training in this comparison."
+}

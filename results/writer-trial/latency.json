@@ -1,0 +1,113 @@
+{
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "count_scope": "aten linear/mm/bmm/addmm only, includes LM head. Operand bytes count logical inputs per op, not physical HBM transfers.",
+  "generation": "Forced identical sequences. Native or converted prefill excluded, B1; warmup per arm. GDN torch fallback.",
+  "counters": {
+    "compact24": {
+      "executed_matrix_flops": 3762552832,
+      "matrix_operand_bytes": 3763515392,
+      "cache_tensor_bytes_at_41": 10825728
+    },
+    "spread24": {
+      "executed_matrix_flops": 3762552832,
+      "matrix_operand_bytes": 3763515392,
+      "cache_tensor_bytes_at_41": 10825728
+    },
+    "compact20": {
+      "executed_matrix_flops": 3385065472,
+      "matrix_operand_bytes": 3385913344,
+      "cache_tensor_bytes_at_41": 10825728
+    },
+    "native": {
+      "executed_matrix_flops": 3762552832,
+      "matrix_operand_bytes": 3763515392,
+      "cache_tensor_bytes_at_41": 10825728
+    },
+    "compact16": {
+      "executed_matrix_flops": 3007578112,
+      "matrix_operand_bytes": 3008311296,
+      "cache_tensor_bytes_at_41": 10825728
+    },
+    "spread20": {
+      "executed_matrix_flops": 3385065472,
+      "matrix_operand_bytes": 3385913344,
+      "cache_tensor_bytes_at_41": 10825728
+    }
+  },
+  "records": [
+    {
+      "article": 2974,
+      "decode_ms_per_token": {
+        "compact20": 27.876735432073474,
+        "spread20": 27.532752967090346,
+        "compact24": 30.22662046714686,
+        "spread24": 29.90741877874825,
+        "compact16": 24.94582069630269,
+        "native": 28.679372058832087
+      }
+    },
+    {
+      "article": 2824,
+      "decode_ms_per_token": {
+        "compact20": 27.414650190621614,
+        "spread24": 30.095571346464567,
+        "spread20": 27.375553996535018,
+        "compact16": 25.600782289984636,
+        "native": 28.669005318079144,
+        "compact24": 30.163309755153023
+      }
+    },
+    {
+      "article": 802,
+      "decode_ms_per_token": {
+        "compact16": 25.03767046437133,
+        "compact24": 29.733274917816743,
+        "native": 28.04363693576306,
+        "compact20": 27.84378062642645,
+        "spread20": 27.60293688334059,
+        "spread24": 29.82051121944096
+      }
+    },
+    {
+      "article": 890,
+      "decode_ms_per_token": {
+        "spread20": 27.407499321270734,
+        "spread24": 29.81627509871032,
+        "compact24": 30.255842473707162,
+        "compact16": 25.318553030956537,
+        "compact20": 27.55158266518265,
+        "native": 28.550668037496507
+      }
+    },
+    {
+      "article": 3324,
+      "decode_ms_per_token": {
+        "spread20": 27.538191570783965,
+        "compact16": 25.561195507179946,
+        "compact20": 27.815705849207006,
+        "compact24": 29.894382241764106,
+        "spread24": 30.296918121166527,
+        "native": 28.163934941403568
+      }
+    },
+    {
+      "article": 3124,
+      "decode_ms_per_token": {
+        "compact16": 25.133155286312103,
+        "compact20": 27.73852724931203,
+        "native": 28.59908049867954,
+        "compact24": 30.28160528629087,
+        "spread24": 29.88720659050159,
+        "spread20": 27.446728825452738
+      }
+    }
+  ],
+  "median_ms": {
+    "native": 28.574874268088024,
+    "compact16": 25.22585415863432,
+    "compact20": 27.777116549259517,
+    "spread20": 27.48974089627154,
+    "compact24": 30.19496511114994,
+    "spread24": 29.89731268462492
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "seed": 147,
+  "device": "NVIDIA GeForce RTX 4090",
+  "scores": {
+    "fixed26": {
+      "run": "results/native-reader/capacity/d192-n40000-s147/report-dynamic-fmt-multicopy/fixed26-from-e1040-lr0.0003-s24000-keyed-sample-trigger2.5-decay4096-graph",
+      "regular": {
+        "exact": 13,
+        "all_recalled": 55,
+        "recalled": 1001,
+        "copied": 256,
+        "eos": 256,
+        "count": 256,
+        "deep_steps": 0,
+        "steps": 8448,
+        "closed_total": 1536,
+        "copied_total": 512,
+        "deep_fraction": 0.0
+      },
+      "prompted_copy_override": {
+        "exact": 55,
+        "all_recalled": 55,
+        "recalled": 1002,
+        "copied": 512,
+        "eos": 256,
+        "count": 256,
+        "deep_steps": 0,
+        "steps": 8448,
+        "closed_total": 1536,
+        "copied_total": 512,
+        "deep_fraction": 0.0
+      }
+    },
+    "fixed36": {
+      "run": "results/native-reader/capacity/d192-n40000-s147/report-dynamic-fmt-multicopy/fixed36-from-e1040-lr0.0003-s24000-keyed-sample-trigger2.5-decay4096-graph",
+      "regular": {
+        "exact": 0,
+        "all_recalled": 242,
+        "recalled": 1520,
+        "copied": 1,
+        "eos": 256,
+        "count": 256,
+        "deep_steps": 8449,
+        "steps": 8449,
+        "closed_total": 1536,
+        "copied_total": 512,
+        "deep_fraction": 1.0
+      },
+      "prompted_copy_override": {
+        "exact": 239,
+        "all_recalled": 239,
+        "recalled": 1518,
+        "copied": 510,
+        "eos": 256,
+        "count": 256,
+        "deep_steps": 8449,
+        "steps": 8449,
+        "closed_total": 1536,
+        "copied_total": 512,
+        "deep_fraction": 1.0
+      }
+    }
+  },
+  "protocol": "Override copy-value positions using the prompt if the model generated the matching field identifier. Other tokens follow autoregressive decoding."
+}

@@ -1,0 +1,22 @@
+{
+ "id": 1971,
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 999,
+ "eos": true,
+ "text": "To calculate the monthly wage for each employee, we need to work backwards from the final wage distribution to the initial revenue, applying the tax and expense percentages in reverse order.\n\n### Step 1: Define the Variables\nLet $R$ be the monthly revenue.\n$R = \\$400,000$\n\nLet $W$ be the monthly wage per employee.\nNumber of employees ($N$) = 10\n\n### Step 2: Set Up the Equation\nThe problem states the following deductions are made sequentially from the remaining amount:\n1.  **Tax**: 10% of the original revenue.\n2.  **Marketing**: 5% of the remaining amount (after tax).\n3.  **Operational Costs**: 20% of the remaining amount (after tax and marketing).\n4.  **Employee Wages**: 15% of the remaining amount (after tax, marketing, and operational costs).\n\nThe final amount remaining after all deductions is the total wages paid to the 10 employees.\nTotal Wages = $10 \\times W$\n\nThe equation representing the flow of money is:\n$$ \\text{Revenue} - (\\text{Tax} + \\text{Marketing} + \\text{Operational Costs} + \\text{Wages}) = \\text{Total Wages} $$\n\nAlternatively, we can express the total deduction as a percentage of the original revenue:\n$$ \\text{Total Deduction Percentage} = 100\\% - (\\text{Tax} + \\text{Marketing} + \\text{Operational Costs} + \\text{Wage Percentage}) $$\n\nLet's calculate the specific percentages of the original revenue ($R$) that are deducted:\n*   **Tax**: $10\\%$ of $R$\n*   **Marketing**: $5\\%$ of $(R - 10\\% \\text{ of } R)$\n*   **Operational Costs**: $20\\%$ of $(R - 10\\% \\text{ of } R - 5\\% \\text{ of } (R - 10\\% \\text{ of } R))$\n*   **Wages**: $15\\%$ of $(R - \\text{Tax} - \\text{Marketing} - \\text{Operational Costs})$\n\n### Step 3: Calculate the Deduction Amounts\n\n1.  **Tax**:\n    $$ 0.10 \\times 400,000 = 40,000 $$\n\n2.  **Marketing**:\n    Remaining after tax = $400,000 - 40,000 = 360,000$\n    $$ 0.05 \\times 360,000 = 18,000 $$\n\n3.  **Operational Costs**:\n    Remaining after tax and marketing = $360,000 - 18,000 = 342,000$\n    $$ 0.20 \\times 342,000 = 68,400 $$\n\n4.  **Wages**:\n    Remaining after tax, marketing, and operational costs = $342,000 - 68,400 = 273,600$\n    This remaining amount represents the total wages for 10 employees.\n    $$ \\text{Total Wages} = 273,600 $$\n\n### Step 4: Calculate the Wage per Employee\nNow, divide the total wages by the number of employees:\n$$ \\text{Wage per employee} = \\frac{273,600}{10} $$\n$$ \\text{Wage per employee} = 27,360 $$\n\n### Verification\nLet's verify the calculation by working forward from the wage:\n*   Start with $27,360 \\times 10 = 273,600$ (Total Wages)\n*   Add Operational Costs back: $273,600 + 68,400 = 342,000$\n*   Add Marketing back: $342,000 + 18,000 = 360,000$\n*   Add Tax back: $360,000 + 40,000 = 400,000$ (Revenue)\n\nThe calculation is correct.\n\n#### 27360",
+ "generated_ids_sha256": "cece0bf455159611822a64796e6fa3de34a0744fa46d1e31523cb0b48fb24819",
+ "arm": "verified",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "local",
+ "panel": "fresh512",
+ "checkpoint_sha256": "67eb7fcc6fcbf4d39246c744ee80755c66be91fdf3e2163a94d492fd98e45e14",
+ "design_sha256": "80b1cec37399a1fc019fd5d3526bd1982228d5a015a997fd190dc50e86d6d8b1"
+}

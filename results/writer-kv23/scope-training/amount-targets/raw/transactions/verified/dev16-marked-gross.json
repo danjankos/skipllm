@@ -1,0 +1,22 @@
+{
+ "id": "dev16-marked-gross",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 1054,
+ "eos": true,
+ "text": "To find the original purchase invoice amount, we need to determine the total number of items sold and the total revenue generated, then work backward to find the cost per item.\n\n**Step 1: Calculate the total number of items sold.**\nThe problem states that the order set aside 3 cases for each of the 7 clubs.\n*   Number of clubs = 7\n*   Cases per club = 3\n*   Medals per case = 6\n\nTotal items = (Number of clubs) $\\times$ (Cases per club) $\\times$ (Medals per case)\n$$ \\text{Total items} = 7 \\times 3 \\times 6 = 126 \\text{ items} $$\n\n**Step 2: Calculate the total revenue from the resale.**\nThe problem states that every item on the invoice cost $5 and was resold for $2.\n*   Selling price per item = $2\n*   Total items sold = 126\n\nTotal Revenue = (Total items) $\\times$ (Selling price per item)\n$$ \\text{Total Revenue} = 126 \\times 2 = 252 \\text{ dollars} $$\n\n**Step 3: Calculate the original purchase invoice amount.**\nThe seller retained everything except the items with a star. This means the seller made a profit on the items with the star, but the cost of the items without the star was covered by the revenue from the items with the star.\n\nLet $C$ be the cost of one item ($5).\nLet $S$ be the selling price of one item ($2).\nLet $N$ be the number of items with a star.\nLet $M$ be the number of items without a star.\n\nWe know:\n1.  $N + M = 126$\n2.  The seller's profit comes from the $N$ items. The seller sold the $N$ items for $2 each, covering their cost of $5 each, and made a profit of $2 each on those $N$ items.\n3.  The seller's total revenue is $252.\n4.  The seller's total cost is $5 \\times 126 = 630$.\n\nThe relationship between Revenue, Cost, and Profit is:\n$$ \\text{Revenue} = \\text{Cost} + \\text{Profit} $$\n$$ 252 = 630 + \\text{Profit} $$\n$$ \\text{Profit} = 252 - 630 = -378 $$\n\nThis negative profit indicates a loss on the entire batch. However, let's re-read the logic carefully. \"Everything with a star changed hands; the seller retained everything else.\"\nThis implies the seller sold the $N$ items (with stars) and kept the $M$ items (without stars).\nThe seller's total income is $252.\nThe seller's total cost is $630.\nThe seller lost $378.\n\nThe loss is distributed between the items with stars and the items without stars.\nLet $P_{star}$ be the profit/loss on an item with a star.\nLet $P_{no\\_star}$ be the profit/loss on an item without a star.\nWe know $P_{star} = 2 - 5 = -3$ (Loss of $3 per item with a star).\nWe know $P_{no\\_star} = 2 - 5 = -3$ (Loss of $3 per item without a star).\n\nThe total loss is the sum of the losses on all items:\n$$ \\text{Total Loss} = (N \\times P_{star}) + (M \\times P_{no\\_star}) $$\n$$ -378 = (N \\times -3) + (M \\times -3) $$\n$$ -378 = -3(N + M) $$\n$$ -378 = -3(126) $$\n$$ -378 = -378 $$\n\nThe math checks out perfectly. The loss is uniform across all items. The specific number of stars ($N$) does not affect the final invoice amount, as long as the total number of items is correct.\n\n**Step 4: Calculate the original invoice amount.**\nThe original invoice amount is the total cost of all items.\n$$ \\text{Original Invoice} = \\text{Total Cost} $$\n$$ \\text{Original Invoice} = 126 \\times 5 = 630 \\text{ dollars} $$\n\nAlternatively, using the revenue and profit logic:\n$$ \\text{Original Invoice} = \\text{Revenue} + \\text{Total Loss} $$\n$$ \\text{Original Invoice} = 252 + 378 = 630 $$\n\nBoth methods yield the same result.\n\n#### 630",
+ "generated_ids_sha256": "3323df7e2775bdb8ff5bdf1475570e42ada1b290e4401119a150f8d4ce8fbd0a",
+ "arm": "verified",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "transactions",
+ "checkpoint_sha256": "67eb7fcc6fcbf4d39246c744ee80755c66be91fdf3e2163a94d492fd98e45e14",
+ "design_sha256": "54840514bb4a335c6874bfc9513a81a0399d195b23d4e89d0a031e3a02e8e46a"
+}

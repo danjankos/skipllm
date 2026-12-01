@@ -1,0 +1,22 @@
+{
+ "id": 985,
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 813,
+ "eos": true,
+ "text": "To find the number of pages that are neither crumpled nor blurred, we need to determine the total number of pages and then subtract the number of pages that meet at least one of the conditions.\n\n**Step 1: Determine the total number of pages.**\nJames prints 42 pages.\nTotal pages = 42.\n\n**Step 2: Calculate the number of crumpled pages.**\nThe printer crumples every seventh page.\nWe need to find the number of multiples of 7 in the range from 1 to 42.\n$$ \\text{Crumpled count} = \\lfloor \\frac{42}{7} \\rfloor = 6 $$\nThe crumpled pages are: 7, 14, 21, 28, 35, 42.\n\n**Step 3: Calculate the number of blurred pages.**\nThe printer blurs the ink on every third page.\nWe need to find the number of multiples of 3 in the range from 1 to 42.\n$$ \\text{Blurred count} = \\lfloor \\frac{42}{3} \\rfloor = 14 $$\nThe blurred pages are: 3, 6, 9, 12, 15, 18, 21, 24, 27, 30, 33, 36, 39, 42.\n\n**Step 4: Calculate the number of pages that are both crumpled and blurred.**\nWe need to find the number of pages that are multiples of both 7 and 3. Since 7 and 3 are coprime (their greatest common divisor is 1), a number is a multiple of both if and only if it is a multiple of their least common multiple (LCM).\n$$ \\text{LCM}(7, 3) = 21 $$\nWe need to find the number of multiples of 21 in the range from 1 to 42.\n$$ \\text{Intersection count} = \\lfloor \\frac{42}{21} \\rfloor = 2 $$\nThe overlapping pages are: 21 and 42.\n\n**Step 5: Apply the Principle of Inclusion-Exclusion.**\nThe number of pages that are either crumpled or blurred is the sum of the individual counts minus the intersection count.\n$$ \\text{Union Count} = (\\text{Crumpled}) + (\\text{Blurred}) - (\\text{Both}) $$\n$$ \\text{Union Count} = 6 + 14 - 2 = 18 $$\n\n**Step 6: Calculate the number of pages that are neither.**\nSubtract the union count from the total number of pages.\n$$ \\text{Neither Count} = \\text{Total} - \\text{Union Count} $$\n$$ \\text{Neither Count} = 42 - 18 = 24 $$\n\nThe pages that are neither crumpled nor blurred are: 1, 2, 4, 5, 8, 9, 10, 11, 13, 14, 15, 16, 17, 19, 20, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42.\nCounting them confirms the result: 24.\n\n#### 24",
+ "generated_ids_sha256": "2fa2939988511a0d2505098b5943fae7bcbe82eb3504f13ea53485be9ff3e423",
+ "arm": "three-b",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "local",
+ "panel": "gsm",
+ "checkpoint_sha256": "2f055997553ad5e1ec53c3093cc3bd915c54ea8f7c4c8219ef9982642d2a2d38",
+ "design_sha256": "54840514bb4a335c6874bfc9513a81a0399d195b23d4e89d0a031e3a02e8e46a"
+}

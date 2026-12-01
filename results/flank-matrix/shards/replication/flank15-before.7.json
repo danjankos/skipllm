@@ -1,0 +1,106 @@
+{
+  "format": "worked solution, last number after final #### or in response, EOS required",
+  "instruction": "Show your calculation briefly. End with #### followed by the final number.",
+  "max_new_tokens": 1024,
+  "questions": 6,
+  "prefill": "native",
+  "correct": {
+    "fixed": 5
+  },
+  "records": [
+    {
+      "id": "920",
+      "gold": "47",
+      "modes": {
+        "fixed": {
+          "text": "Larry has 3 cats and 3 times as many dogs as cats.\nDogs = 3 * 3 = 9 dogs\nTotal dogs = 9 dogs\nHe has 2 fewer rabbits than dogs.\nRabbits = 9 - 2 = 7 rabbits\nHe has a fish tank with three times the number of fish as rabbits.\nFish = 3 * 7 = 21 fish\nHe also has a collection of gerbils that's 1/3 the number of fish he has.\nGerbils = 21 / 3 = 7 gerbils\nTotal pets = Cats + Dogs + Rabbits + Fish + Gerbils\nTotal pets = 3 + 9 + 7 + 21 + 7\nTotal pets = 47\n\n####47",
+          "steps": 175,
+          "short_steps": 175,
+          "eos": true,
+          "parsed": "47",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "387",
+      "gold": "36",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Cost of 6 erasers:** $2 \\times 6 = \\$12$\n2. **Cost of 8 pencils:** $3 \\times 8 = \\$24$\n3. **Total cost:** $\\$12 + \\$24 = \\$36$\n\n####36",
+          "steps": 72,
+          "short_steps": 72,
+          "eos": true,
+          "parsed": "36",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "60",
+      "gold": "17",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Total oranges:** 25\n2. **Unripe oranges:** 20% of 25 = 0.20 * 25 = 5\n3. **Sour oranges:** 2 oranges\n4. **Total bad oranges:** 1 (This is the number of bad oranges)\n5. **Total good oranges:** Total oranges - Bad oranges - Unripe oranges - Sour oranges\n   * Good oranges = 25 - 1 - 5 - 2\n   * Good oranges = 17\n\nAlternatively, we can calculate the number of good oranges from the total oranges:\n   * Good oranges = 25 - 1 - 5 - 2 = 17\n\n####17",
+          "steps": 163,
+          "short_steps": 163,
+          "eos": true,
+          "parsed": "17",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "242",
+      "gold": "3",
+      "modes": {
+        "fixed": {
+          "text": "Here is the step-by-step calculation:\n\n1. **Calculate the total number of letters Mike writes:**\n   Mike was penpals with 5 people, and he stopped penpals with 2, so he has 5-2 = 3 remaining penpals.\n   He writes 2 letters per person, so he writes $3 \\times 2 = 6$ letters.\n\n2. **Calculate the total number of pages Mike writes:**\n   Each letter is 5 pages long, so he writes $6 \\times 5 = 30$ pages.\n\n3. **Calculate the total time spent writing:**\n   Mike can write a page every 6 minutes, so he writes 30 pages in total.\n   Time per page = 6 minutes/page.\n   Total time spent writing = $30 \\times 6 = 180$ minutes.\n\n4. **Convert the total time to hours:**\n   There are 60 minutes in an hour.\n   Total hours = $180 \\text{ minutes} / 60 \\text{ minutes/hour} = 3$ hours.\n\n####3",
+          "steps": 249,
+          "short_steps": 249,
+          "eos": true,
+          "parsed": "3",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "339",
+      "gold": "160",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Find the number of cows:**\n   Total animals = 60\n   Number of cows = Total animals / 2\n   Number of cows = $60 / 2 = 30$ cows.\n\n2. **Find the number of chickens:**\n   Number of chickens = Total animals - Number of cows\n   Number of chickens = $60 - 30 = 30$ chickens.\n\n3. **Calculate the total number of legs:**\n   Number of legs per animal = 2 legs (chickens) + 4 legs (cows)\n   Total legs = (Number of legs per animal) * (Number of animals)\n   Total legs = $2 \\times 30 + 4 \\times 30 = 60 + 120 = 180$ legs.\n\nAlternatively, we can calculate the total number of legs from the number of legs per animal:\nTotal legs = $2 \\times 30 + 4 \\times 30 = 150 + 120 = 270$\n(Wait, we can also calculate the number of legs per animal from the number of animals is: $2 \\times 30 + 4 \\times 30 = 180$.\n(Let's re-check the calculation for the number of animals:\nNumber of cows = 30\nNumber of chickens = 30\nTotal animals = 30 + 30 = 60.\nTotal legs = $30 \\times 2 + 30 \\times 4 = 60 + 120 = 180$.\n\n####180",
+          "steps": 369,
+          "short_steps": 369,
+          "eos": true,
+          "parsed": "180",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "441",
+      "gold": "80",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n**1. Calculate the total number of beads Elizabeth has:**\nElizabeth's total beads = (Number of packs of red beads) + (Number of packs of clear beads)\nElizabeth's total beads = 1 pack + 2 packs = 3 packs\nElizabeth's total beads = 3 packs $\\times$ 20 pieces/pack = 60 pieces\n\n**2. Calculate the total number of beads Margareth has:**\nMargareth's total beads = (Number of packs of blue beads) + (Number of packs of red beads)\nMargareth's total beads = 3 packs + 4 packs = 7 packs\nMargareth's total beads = 7 packs $\\times$ 20 pieces/pack = 140 pieces\n\n**3. Calculate the difference in beads:**\nDifference = (Margareth's total beads) - (Elizabeth's total beads)\nDifference = 140 pieces - 60 pieces = 80 pieces\n\nAlternatively, we can calculate the difference in packs:\nDifference in packs = 7 packs - 3 packs = 4 packs\nDifference in beads = 4 packs $\\times$ 20 pieces/pack = 80 pieces\n\n####80",
+          "steps": 269,
+          "short_steps": 269,
+          "eos": true,
+          "parsed": "80",
+          "correct": true
+        }
+      }
+    }
+  ],
+  "execution": {
+    "device": "cuda:0",
+    "workers": 1,
+    "torch": "2.12.0a0+git78258b9",
+    "gpu": "AMD Instinct MI250X / MI250",
+    "hip": "7.14.60850"
+  },
+  "strict_final_correct": {
+    "fixed": 5
+  }
+}

@@ -1,0 +1,175 @@
+{
+  "device": "NVIDIA GeForce RTX 4090",
+  "audits": [
+    {
+      "seed": 147,
+      "recipe": "split",
+      "arm": "static26",
+      "source": "results/native-reader/capacity/d192-n40000-s147/ffn1-split-fmt-multicopy/static26/e1040.safetensors",
+      "scores": {
+        "single_query": {
+          "correct": 5924,
+          "count": 8192
+        },
+        "queries_packed": {
+          "correct": 6375,
+          "count": 8192
+        },
+        "autoregressive": {
+          "correct": 6408,
+          "count": 8192
+        },
+        "statement": {
+          "correct": 6037,
+          "count": 8192
+        },
+        "copy_only_teacher": {
+          "correct": 2048,
+          "count": 2048
+        },
+        "copy_only_free": {
+          "correct": 2048,
+          "count": 2048,
+          "exact": 256,
+          "report_count": 256
+        }
+      }
+    },
+    {
+      "seed": 147,
+      "recipe": "ref",
+      "arm": "full36",
+      "source": "results/native-reader/capacity/d192-n40000-s147/ffn1-ref-fmt-multicopy/full36/e1040.safetensors",
+      "scores": {
+        "single_query": {
+          "correct": 8129,
+          "count": 8192
+        },
+        "queries_packed": {
+          "correct": 8153,
+          "count": 8192
+        },
+        "autoregressive": {
+          "correct": 8148,
+          "count": 8192
+        },
+        "statement": {
+          "correct": 8037,
+          "count": 8192
+        },
+        "copy_only_teacher": {
+          "correct": 2048,
+          "count": 2048
+        },
+        "copy_only_free": {
+          "correct": 2048,
+          "count": 2048,
+          "exact": 256,
+          "report_count": 256
+        }
+      }
+    },
+    {
+      "seed": 211,
+      "recipe": "split",
+      "arm": "static26",
+      "source": "results/native-reader/capacity/d192-n40000-s211/ffn1-split-fmt-multicopy/static26/e1040.safetensors",
+      "scores": {
+        "single_query": {
+          "correct": 6583,
+          "count": 8192
+        },
+        "queries_packed": {
+          "correct": 6734,
+          "count": 8192
+        },
+        "autoregressive": {
+          "correct": 6700,
+          "count": 8192
+        },
+        "statement": {
+          "correct": 6169,
+          "count": 8192
+        },
+        "copy_only_teacher": {
+          "correct": 2048,
+          "count": 2048
+        },
+        "copy_only_free": {
+          "correct": 2048,
+          "count": 2048,
+          "exact": 256,
+          "report_count": 256
+        }
+      }
+    },
+    {
+      "seed": 211,
+      "recipe": "ref",
+      "arm": "full36",
+      "source": "results/native-reader/capacity/d192-n40000-s211/ffn1-ref-fmt-multicopy/full36/e1040.safetensors",
+      "scores": {
+        "single_query": {
+          "correct": 5688,
+          "count": 8192
+        },
+        "queries_packed": {
+          "correct": 7332,
+          "count": 8192
+        },
+        "autoregressive": {
+          "correct": 7171,
+          "count": 8192
+        },
+        "statement": {
+          "correct": 12,
+          "count": 8192
+        },
+        "copy_only_teacher": {
+          "correct": 2048,
+          "count": 2048
+        },
+        "copy_only_free": {
+          "correct": 2048,
+          "count": 2048,
+          "exact": 256,
+          "report_count": 256
+        }
+      }
+    },
+    {
+      "seed": 211,
+      "recipe": "split",
+      "arm": "full36",
+      "source": "results/native-reader/capacity/d192-n40000-s211/ffn1-split-fmt-multicopy/full36/e1040.safetensors",
+      "scores": {
+        "single_query": {
+          "correct": 7624,
+          "count": 8192
+        },
+        "queries_packed": {
+          "correct": 7805,
+          "count": 8192
+        },
+        "autoregressive": {
+          "correct": 7800,
+          "count": 8192
+        },
+        "statement": {
+          "correct": 7330,
+          "count": 8192
+        },
+        "copy_only_teacher": {
+          "correct": 2046,
+          "count": 2048
+        },
+        "copy_only_free": {
+          "correct": 2046,
+          "count": 2048,
+          "exact": 254,
+          "report_count": 256
+        }
+      }
+    }
+  ]
+}

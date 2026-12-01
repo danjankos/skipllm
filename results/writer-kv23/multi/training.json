@@ -1,0 +1,122 @@
+{
+ "arm": "multi",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "depth": 24,
+ "steps": 768,
+ "positions": 108100,
+ "data_sha256": "4df2c8169993274bc9fd1f125afa218cb22912d09be732133f81bbd1af9e9b0a",
+ "parameters": 54919168,
+ "scope": {
+  "16_in_proj_qkv": 8388608,
+  "16_in_proj_a": 32768,
+  "16_in_proj_b": 32768,
+  "17_in_proj_qkv": 8388608,
+  "17_in_proj_a": 32768,
+  "17_in_proj_b": 32768,
+  "18_in_proj_qkv": 8388608,
+  "18_in_proj_a": 32768,
+  "18_in_proj_b": 32768,
+  "19_k_proj": 1048576,
+  "19_v_proj": 1048576,
+  "20_in_proj_qkv": 8388608,
+  "20_in_proj_a": 32768,
+  "20_in_proj_b": 32768,
+  "21_in_proj_qkv": 8388608,
+  "21_in_proj_a": 32768,
+  "21_in_proj_b": 32768,
+  "22_in_proj_qkv": 8388608,
+  "22_in_proj_a": 32768,
+  "22_in_proj_b": 32768,
+  "23_k_proj": 1048576,
+  "23_v_proj": 1048576
+ },
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "gpu_seconds": 332.8351976838894,
+ "time_scope": "One exclusive GPU; synchronized wall time from first teacher step through last optimizer step including source audits; excludes loading, checkpoint IO and evaluation.",
+ "peak_allocated_bytes": 6804844032,
+ "source_audit": [
+  {
+   "step": 1,
+   "actual_w8_source_matches_k_and_v_inputs": true,
+   "same_entry_as_native_on_this_example": true
+  },
+  {
+   "step": 768,
+   "actual_w8_source_matches_k_and_v_inputs": true,
+   "same_entry_as_native_on_this_example": false
+  }
+ ],
+ "history": [
+  {
+   "step": 1,
+   "kl": 0.2730853259563446,
+   "grad_norm": 6.291234970092773
+  },
+  {
+   "step": 64,
+   "kl": 0.03870939835906029,
+   "grad_norm": 1.0794541835784912
+  },
+  {
+   "step": 128,
+   "kl": 0.03463777154684067,
+   "grad_norm": 1.6449404954910278
+  },
+  {
+   "step": 192,
+   "kl": 0.03583308681845665,
+   "grad_norm": 1.311972975730896
+  },
+  {
+   "step": 256,
+   "kl": 0.019696218892931938,
+   "grad_norm": 0.3551884591579437
+  },
+  {
+   "step": 320,
+   "kl": 0.011687378399074078,
+   "grad_norm": 0.2193428874015808
+  },
+  {
+   "step": 384,
+   "kl": 0.012010091915726662,
+   "grad_norm": 0.23810094594955444
+  },
+  {
+   "step": 448,
+   "kl": 0.013082978315651417,
+   "grad_norm": 0.27780628204345703
+  },
+  {
+   "step": 512,
+   "kl": 0.014680908061563969,
+   "grad_norm": 0.5343601703643799
+  },
+  {
+   "step": 576,
+   "kl": 0.00936827715486288,
+   "grad_norm": 0.25778308510780334
+  },
+  {
+   "step": 640,
+   "kl": 0.015246986411511898,
+   "grad_norm": 0.4716649651527405
+  },
+  {
+   "step": 704,
+   "kl": 0.02966843731701374,
+   "grad_norm": 0.5485286116600037
+  },
+  {
+   "step": 768,
+   "kl": 0.019566642120480537,
+   "grad_norm": 0.637539803981781
+  }
+ ]
+}

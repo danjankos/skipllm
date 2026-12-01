@@ -1,0 +1,22 @@
+{
+ "id": "train2-marked-proceeds-verified-amounts",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 1017,
+ "eos": true,
+ "text": "To find out how many dollars the seller received from the resale, we need to determine the total value of the items sold and subtract the cost of the items kept.\n\n**Step 1: Calculate the total number of items purchased.**\n*   Number of clinics: 6\n*   Trays per allocation: 7\n*   Bottles per tray: 7\n*   Total items = $6 \\times 7 \\times 7 = 294$ items.\n\n**Step 2: Calculate the total cost of the inventory.**\n*   Purchase price per item: $15\n*   Total cost = $294 \\times 15 = 4410$ dollars.\n*   (This matches the ledger record provided in the problem).\n\n**Step 3: Calculate the total value of the items kept.**\n*   The problem states that \"all other goods kept.\"\n*   Total items kept = Total items - Items sold\n*   Items sold = 294\n*   Items kept = $294 - 294 = 0$?\n*   *Correction/Re-reading the problem:* The problem states \"One allocation was chosen for resale, with all other goods kept.\" This implies that the *entire* inventory was sold, not that only a portion was kept. The phrase \"all other goods kept\" likely refers to the fact that the *other* allocations (if there were multiple) were kept, but in this specific case of 6 clinics, the entire inventory was sold.\n*   Let's re-read carefully: \"Kim ordered bottles for 6 clinics... One allocation was chosen for resale, with all other goods kept.\"\n    *   If there were 6 clinics, and one allocation was chosen for resale, does that mean 5 were kept? Or does it mean the *entire* inventory was sold because the resale price was higher?\n    *   Let's look at the numbers. Total Cost = $4410. Resale Price = $2.\n    *   If the resale price was $2 per item, and the total resale revenue is $98, then the number of items sold is $98 / 2 = 49$ items.\n    *   If 49 items were sold out of 294, then $294 - 49 = 245$ items were kept.\n    *   Does the text support keeping 245 items? \"One allocation was chosen for resale, with all other goods kept.\" This phrasing is slightly ambiguous. It could mean \"One allocation [of the total inventory] was chosen for resale, and the remaining allocations were kept.\"\n    *   Let's assume the standard interpretation for such word problems: The inventory consists of 294 items. The seller sold 49 items (based on the revenue). The remaining items (245) were kept. The phrase \"all other goods kept\" confirms that the non-resale items were not sold.\n    *   So, Items Sold = 49. Items Kept = 245.\n\n**Step 4: Calculate the resale revenue.**\n*   Resale Price per item: $2\n*   Number of items sold: 49\n*   Total Resale Revenue = $49 \\times 2 = 98$ dollars.\n*   (This matches the ledger record provided in the problem).\n\n**Step 5: Calculate the net profit (or total received from resale).**\n*   The question asks: \"How many dollars did the seller receive from this resale?\"\n*   This refers to the revenue generated from the sold items.\n*   Total Resale Revenue = $98.\n\nLet's double-check the logic.\n1.  **Total Inventory**: $6 \\text{ clinics} \\times 7 \\text{ trays} \\times 7 \\text{ bottles} = 294 \\text{ bottles}$.\n2.  **Cost**: $294 \\times \\$15 = \\$4410$. (Matches ledger).\n3.  **Resale Revenue**: The ledger says the resale brought in $98.\n4.  **Items Sold**: $98 / \\$2/\\text{item} = 49 \\text{ items}$.\n5.  **Items Kept**: $294 - 49 = 245 \\text{ items}$.\n6.  **Verification of \"All other goods kept\"**: The 245 items kept represent the \"other goods\" relative to the single allocation sold. The phrasing holds up.\n\nThe question asks for the amount received from the resale.\nAmount = Resale Revenue = $98.\n\n#### 98",
+ "generated_ids_sha256": "5c45ba4ad283b2def825adc493fc4007d1c3efeaaeaa0fc8317aaba8fa710c26",
+ "arm": "net-b",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "seen",
+ "checkpoint_sha256": "db41645e2133b1ebe42a310aff72324832898790b9ed066b9a6c60a13c8cbe80",
+ "design_sha256": "0289b920f8c404347f12c15515fec52b3e573e3d2253592c94568b33018c09d8"
+}

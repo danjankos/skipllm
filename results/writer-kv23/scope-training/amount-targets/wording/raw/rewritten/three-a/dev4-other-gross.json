@@ -1,0 +1,22 @@
+{
+ "id": "dev4-other-gross",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 514,
+ "eos": true,
+ "text": "To find the total amount paid to purchase the original order, we need to calculate the cost of the items that were actually bought (the allocation kept) and add the cost of the items that were sold (the resale allocation).\n\n**Step 1: Calculate the cost of the items kept for resale.**\n*   **Number of items kept:** The problem states \"One allocation was kept\". Since there were 4 kiosks and 8 trays per allocation, there are 4 allocations in total. Therefore, 1 allocation was kept.\n*   **Trays kept:** 1 allocation $\\times$ 8 trays/allocation = 8 trays.\n*   **Cups kept:** 8 trays $\\times$ 7 cups/tray = 56 cups.\n*   **Purchase price per item:** $15.\n*   **Cost of kept items:** $56 \\text{ cups} \\times \\$15/\\text{cup} = \\$840$.\n\n**Step 2: Calculate the cost of the items sold.**\n*   **Number of items sold:** The total number of allocations is 4. One was kept, so $4 - 1 = 3$ allocations were sent to resale.\n*   **Trays sold:** 3 allocations $\\times$ 8 trays/allocation = 24 trays.\n*   **Cups sold:** 24 trays $\\times$ 7 cups/tray = 168 cups.\n*   **Purchase price per item:** $15.\n*   **Cost of sold items:** $168 \\text{ cups} \\times \\$15/\\text{cup} = \\$2,520$.\n\n**Step 3: Calculate the total purchase cost.**\n*   **Total Cost:** Cost of kept items + Cost of sold items\n*   **Total Cost:** $\\$840 + \\$2,520 = \\$3,360$.\n\nAlternatively, you can calculate the total number of items purchased first:\n*   Total items = $4 \\text{ kiosks} \\times 8 \\text{ trays/kiosk} \\times 7 \\text{ cups/tray} = 224 \\text{ cups}$.\n*   Total Cost = $224 \\text{ cups} \\times \\$15/\\text{cup} = \\$3,360$.\n\n#### 3360",
+ "generated_ids_sha256": "5f199593891aef18ac816f5e0f0e6aaaadb0e25db972320dd35e28101b1bfee5",
+ "arm": "three-a",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "rewritten",
+ "checkpoint_sha256": "7ac23fa38fcbcb1f35b58b4bcec07ffe560d0e61f29f62db0e9fbc8157c9681d",
+ "design_sha256": "8531bfecb06786abc9db54212fef11506950e96c61c53e3eb85f5d2d9853730f"
+}

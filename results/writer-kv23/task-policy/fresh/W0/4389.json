@@ -1,0 +1,14 @@
+{
+ "id": 4389,
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 908,
+ "eos": true,
+ "text": "To find the difference in monthly payments, we first need to calculate the monthly payment for each loan using the standard amortization formula:\n\n$$M = P \\frac{r(1+r)^n}{(1+r)^n - 1}$$\n\nWhere:\n*   $M$ is the monthly payment.\n*   $P$ is the principal loan amount.\n*   $r$ is the monthly interest rate (annual rate divided by 12).\n*   $n$ is the total number of payments (loan term in years multiplied by 12).\n\n**Given Data:**\n*   **House:**\n    *   Principal ($P_{house}$) = $\\$480,000$\n    *   Annual Interest Rate = $6\\%$ (standard assumption for such problems unless stated otherwise)\n    *   Term = 20 years\n*   **Trailer:**\n    *   Principal ($P_{trailer}$) = $\\$120,000$\n    *   Annual Interest Rate = $6\\%$\n    *   Term = 20 years\n\n**Step 1: Calculate the monthly interest rate ($r$)**\n$$r = \\frac{0.06}{12} = 0.005$$\n\n**Step 2: Calculate the total number of payments ($n$)**\n$$n = 20 \\times 12 = 240$$\n\n**Step 3: Calculate the monthly payment for the House**\nSubstitute the values into the formula:\n$$M_{house} = 480,000 \\frac{0.005(1+0.005)^{240}}{(1+0.005)^{240} - 1}$$\n\nFirst, calculate $(1.005)^{240}$:\n$$(1.005)^{240} \\approx 3.310204$$\n\nNow substitute back:\n$$M_{house} = 480,000 \\frac{0.005(3.310204)}{3.310204 - 1}$$\n$$M_{house} = 480,000 \\frac{0.01655102}{2.310204}$$\n$$M_{house} = 480,000 \\times 0.00716166$$\n$$M_{house} \\approx \\$3,437.60$$\n\n**Step 4: Calculate the monthly payment for the Trailer**\nSubstitute the values into the formula:\n$$M_{trailer} = 120,000 \\frac{0.005(1+0.005)^{240}}{(1+0.005)^{240} - 1}$$\n\nUsing the same factor $(1.005)^{240} \\approx 3.310204$:\n$$M_{trailer} = 120,000 \\frac{0.005(3.310204)}{3.310204 - 1}$$\n$$M_{trailer} = 120,000 \\frac{0.01655102}{2.310204}$$\n$$M_{trailer} = 120,000 \\times 0.00716166$$\n$$M_{trailer} \\approx \\$859.40$$\n\n**Step 5: Calculate the difference**\n$$Difference = M_{house} - M_{trailer}$$\n$$Difference = 3,437.60 - 859.40 = 2,578.20$$\n\nThe monthly payment on the house is approximately $\\$2,578.20$ more than the trailer.\n\n#### 2578.20",
+ "generated_ids_sha256": "4c408b72fec2a83d81402637eb2f2f8bceefdc450b559bf9a84600e0a72d6c66",
+ "arm": "W0",
+ "depth": 24,
+ "mode": "own",
+ "sources": [],
+ "site": "diamond",
+ "checkpoint_sha256": null
+}

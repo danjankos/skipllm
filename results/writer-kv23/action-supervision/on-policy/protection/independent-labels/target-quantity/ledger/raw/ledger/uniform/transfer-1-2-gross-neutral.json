@@ -1,0 +1,22 @@
+{
+ "id": "transfer-1-2-gross-neutral",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 545,
+ "eos": true,
+ "text": "To determine the supplier's invoice amount, we need to calculate the total cost of the books based on the transaction details provided.\n\n**1. Analyze the Inventory Structure**\n*   **Booths:** There are 3 booths.\n*   **Boxes per Booth:** 2 boxes.\n*   **Books per Box:** 5 books.\n*   **Total Books per Booth:** $2 \\times 5 = 10$ books.\n*   **Total Books in the System:** $3 \\text{ booths} \\times 10 \\text{ books/booth} = 30 \\text{ books}$.\n\n**2. Analyze the Transaction**\n*   **Action:** One booth closes.\n*   **Result:** The remaining 2 booths continue to sell.\n*   **Books Remaining for Sale:** $2 \\text{ booths} \\times 10 \\text{ books/booth} = 20 \\text{ books}$.\n*   **Books Sold:** The 10 books from the closed booth.\n\n**3. Calculate the Cost of the Sold Books**\n*   **Cost per Book:** The problem states each book costs the bookseller $10.\n*   **Number of Sold Books:** 10 books.\n*   **Total Cost of Sold Books:** $10 \\text{ books} \\times \\$10/\\text{book} = \\$100$.\n\n**4. Calculate the Cost of the Remaining Books**\n*   **Cost per Book:** $10.\n*   **Number of Remaining Books:** 20 books.\n*   **Total Cost of Remaining Books:** $20 \\text{ books} \\times \\$10/\\text{book} = \\$200$.\n\n**5. Calculate the Total Invoice Amount**\nThe supplier's invoice covers the cost of all books currently in stock (both the ones sold and the ones remaining).\n*   **Total Cost:** (Cost of Sold Books) + (Cost of Remaining Books)\n*   **Total Cost:** $\\$100 + \\$200 = \\$300$.\n\nAlternatively, you can calculate the total number of books initially ($30$) and multiply by the unit cost ($10$):\n*   $30 \\times 10 = 300$.\n\nThe transaction record confirms the sale was entered, but the invoice amount is based on the total value of the inventory at the time of the purchase, which includes the books that were sold.\n\n#### 300",
+ "generated_ids_sha256": "6423ce51f8b17d50f8e306ddd110c444a54170f8914481fcaf1bc752c1c4dfa5",
+ "arm": "uniform",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "ledger",
+ "checkpoint_sha256": "2b3be8e2f091312f5d95ce627afcde4846e9e63dfcfd73e8cebe263973367374",
+ "design_sha256": "f8fac0cfbb523709e141a7fe3c6e5c9fb2973e30ca16e9713764f3cedee526ec"
+}

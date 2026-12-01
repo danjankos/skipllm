@@ -1,0 +1,22 @@
+{
+ "id": "dev16-other-gross",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 537,
+ "eos": true,
+ "text": "To find the total amount paid to purchase the original order, we need to calculate the cost of the items that were actually bought (the allocation kept for resale) and the cost of the items that were sold (the allocation sent to resale).\n\n**Step 1: Calculate the total number of items in the original order.**\n*   Number of clubs: 7\n*   Cases per club: 3\n*   Medals per case: 6\n*   Total items = $7 \\text{ clubs} \\times 3 \\text{ cases/club} \\times 6 \\text{ medals/case}$\n*   Total items = $7 \\times 18 = 126$ medals.\n\n**Step 2: Calculate the cost of the items kept for resale.**\n*   Number of allocations kept: 1\n*   Items per allocation: 18 (3 cases $\\times$ 6 medals)\n*   Total items kept = 18\n*   Purchase price per item: $5\n*   Cost of kept items = $18 \\times \\$5 = \\$90$.\n\n**Step 3: Calculate the cost of the items sent to resale.**\n*   Number of allocations sent to resale: $7 \\text{ total} - 1 \\text{ kept} = 6$\n*   Items per allocation: 18\n*   Total items sent to resale = $6 \\times 18 = 108$ medals.\n*   Purchase price per item: $5\n*   Cost of sent items = $108 \\times \\$5 = \\$540$.\n\n**Step 4: Calculate the total amount paid.**\n*   Total Cost = (Cost of kept items) + (Cost of sent items)\n*   Total Cost = $\\$90 + \\$540 = \\$630$.\n\nAlternatively, you can calculate the total cost of all items first and subtract the revenue from the resale:\n*   Total items: 126\n*   Total purchase cost: $126 \\times 5 = 630$.\n*   Total resale revenue: $108 \\text{ items} \\times 2 = 216$.\n*   Net profit/loss: $630 - 216 = 414$.\n*   Total amount paid = Total purchase cost = $630$.\n\nThe total amount paid to purchase the whole original order was $630.\n\n630",
+ "generated_ids_sha256": "0c7422a208531f3e2e288a69cd7f3625424d5e5994001f172df83deb72e5d2c1",
+ "arm": "verified",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "rewritten",
+ "checkpoint_sha256": "67eb7fcc6fcbf4d39246c744ee80755c66be91fdf3e2163a94d492fd98e45e14",
+ "design_sha256": "8531bfecb06786abc9db54212fef11506950e96c61c53e3eb85f5d2d9853730f"
+}

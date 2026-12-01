@@ -1,0 +1,22 @@
+{
+ "id": 344,
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 384,
+ "eos": true,
+ "text": "To find the initial number of marbles, we can work backwards from the final amount using the given percentages.\n\n**Step 1: Analyze the final stage (The Sewer)**\nArchie has 20 marbles left after losing half of the remaining ones down a sewer.\nThis means the 20 remaining marbles represent the first half of the group.\nTo find the total before this loss, we divide the remaining amount by 0.5 (or multiply by 2):\n$$20 \\div 0.5 = 40$$\nSo, before losing to the sewer, he had 40 marbles.\n\n**Step 2: Analyze the first stage (The Street)**\nHe lost 60% of his marbles into the street. This means the remaining 40 marbles represent the first half of the group (since $100\\% - 60\\% = 40\\%$).\nTo find the total before this loss, we divide the remaining amount by the remaining percentage (0.4):\n$$40 \\div 0.4 = 100$$\nSo, before losing to the street, he had 100 marbles.\n\n**Verification:**\n1.  Start with 100 marbles.\n2.  Lose 60% to the street: $100 \\times 0.60 = 60$ lost. Remaining: $100 - 60 = 40$.\n3.  Lose half (50%) to the sewer: $40 \\times 0.50 = 20$ lost. Remaining: $40 - 20 = 20$.\nThe calculation matches the final number given.\n\n#### 100",
+ "generated_ids_sha256": "ec48625c0334ed74d72f9f05c7e9b927936e20047146abf3824ef50ee90bf169",
+ "arm": "three-b",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "local",
+ "panel": "gsm",
+ "checkpoint_sha256": "2f055997553ad5e1ec53c3093cc3bd915c54ea8f7c4c8219ef9982642d2a2d38",
+ "design_sha256": "54840514bb4a335c6874bfc9513a81a0399d195b23d4e89d0a031e3a02e8e46a"
+}

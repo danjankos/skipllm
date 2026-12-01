@@ -1,0 +1,23 @@
+{
+ "id": 738,
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 286,
+ "eos": true,
+ "text": "To find out how much of the fence still needs to be whitewashed, we will track the remaining length of the fence after each friend works.\n\n**Initial State:**\nThe total length of the fence is 100 feet.\n\n**Step 1: Ben's work**\nBen whitewashed 10 feet.\nRemaining length = $100 - 10 = 90$ feet.\n\n**Step 2: Billy's work**\nBilly whitewashed a fifth of the *remaining* fence.\nRemaining length after Ben = 90 feet.\nAmount whitewashed by Billy = $\\frac{1}{5} \\times 90 = 18$ feet.\nRemaining length = $90 - 18 = 72$ feet.\n\n**Step 3: Johnny's work**\nJohnny whitewashed a third of the *fence that was left after that* (which is the 72 feet).\nRemaining length after Billy = 72 feet.\nAmount whitewashed by Johnny = $\\frac{1}{3} \\times 72 = 24$ feet.\nRemaining length = $72 - 24 = 48$ feet.\n\n**Conclusion**\nAfter all three friends have finished, 48 feet of the fence remain.\n\n48",
+ "generated_ids_sha256": "363235a4603a28230086238a14f078f702d2b17f6a1627fcecb724c1752762b9",
+ "student_margin": 0.125,
+ "site": "local",
+ "arm": "arithmetic",
+ "depth": 24,
+ "checked_common_prefix": 193,
+ "forced_steps": 1,
+ "changed_greedy_steps": 1,
+ "point": {
+  "at": 193,
+  "warm": 9,
+  "teacher": 1238,
+  "teacher_margin": 0.125
+ },
+ "design_sha256": "e6366c1039fe046139b32a883bcbf6217ef4cc63d115a767af07a786322a46ce",
+ "checkpoint_sha256": "67eb7fcc6fcbf4d39246c744ee80755c66be91fdf3e2163a94d492fd98e45e14"
+}

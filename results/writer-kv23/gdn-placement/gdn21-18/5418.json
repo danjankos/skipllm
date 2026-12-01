@@ -1,0 +1,28 @@
+{
+ "id": 5418,
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 680,
+ "eos": true,
+ "text": "To solve this problem, we need to work backwards from the current number of zombies to find the specific day when the population was less than 50.\n\n**Step 1: Define the variables and the growth pattern.**\n*   Let $N$ be the number of zombies on a given day.\n*   The number of zombies doubles every day.\n*   Current number of zombies ($N_{today}$) = 480.\n*   We are looking for the number of days ago ($D$) such that the number of zombies on that day was less than 50.\n*   The formula relating the current number to the number of days ago is:\n    $$N_{today} = N_{day\\_ago} \\times 2^D$$\n    Or, solving for the number of zombies on the day ago:\n    $$N_{day\\_ago} = \\frac{N_{today}}{2^D}$$\n\n**Step 2: Set up the inequality.**\nWe want to find the largest integer $D$ such that the number of zombies on that day was strictly less than 50.\n$$\\frac{480}{2^D} < 50$$\n\n**Step 3: Solve for $2^D$.**\nDivide both sides by 50:\n$$\\frac{480}{50} < 2^D$$\n$$9.6 < 2^D$$\n\n**Step 4: Determine the value of $D$.**\nWe need to find the smallest integer $D$ where $2^D > 9.6$. Let's test powers of 2:\n*   If $D = 1$: $2^1 = 2$ (Too small)\n*   If $D = 2$: $2^2 = 4$ (Too small)\n*   If $D = 3$: $2^3 = 8$ (Too small)\n*   If $D = 4$: $2^4 = 16$ (Greater than 9.6)\n\nSo, the minimum number of days ago required to drop below 50 is 4 days.\n\n**Step 5: Verify the timeline.**\nLet's calculate the zombie count for each day going back from today:\n*   **Today (Day 0):** 480 zombies\n*   **Yesterday (Day -1):** $480 / 2 = 240$\n*   **Two days ago (Day -2):** $240 / 2 = 120$\n*   **Three days ago (Day -3):** $120 / 2 = 60$\n*   **Four days ago (Day -4):** $60 / 2 = 30$\n\nThe question asks for the number of days ago when there were **less than 50** zombies.\n*   3 days ago: 60 zombies (Not less than 50)\n*   4 days ago: 30 zombies (Less than 50)\n\nTherefore, the event occurred 4 days ago.\n\n#### 4",
+ "generated_ids_sha256": "50b4f12519d246c446caef5afef9125bd9552b279b3f726a860d698a703b1d47",
+ "bank_sources": {
+  "16": 16,
+  "17": 17,
+  "18": 18,
+  "19": 19,
+  "20": 20,
+  "21": 18,
+  "22": 20,
+  "23": 20
+ },
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "arm": "gdn21-18",
+ "depth": 24,
+ "site": "diamond"
+}

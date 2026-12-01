@@ -1,0 +1,23 @@
+{
+ "id": 1501,
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 620,
+ "eos": true,
+ "text": "To find the remaining weight of the tractor trailer, we will calculate the weight removed at each store step-by-step.\n\n**Step 1: Calculate the weight removed at the first store.**\nThe total initial weight is 50,000 pounds.\n10% of the total weight is removed.\n$$ \\text{Weight removed} = 50,000 \\times 0.10 = 5,000 \\text{ pounds} $$\n\n**Step 2: Calculate the remaining weight after the first store.**\nSubtract the weight removed from the initial total.\n$$ \\text{Remaining weight} = 50,000 - 5,000 = 45,000 \\text{ pounds} $$\n\n**Step 3: Calculate the weight removed at the second store.**\n20% of the *remaining* load (45,000 pounds) is removed.\n$$ \\text{Weight removed} = 45,000 \\times 0.20 = 9,000 \\text{ pounds} $$\n\n**Step 4: Calculate the final remaining weight.**\nSubtract the second store's removal from the remaining weight after the first store.\n$$ \\text{Final weight} = 45,000 - 9,000 = 36,000 \\text{ pounds} $$\n\nAlternatively, you can calculate the remaining percentage directly:\n- After the first store: $100\\% - 10\\% = 90\\%$ remains.\n- After the second store: $90\\% \\times 90\\% = 81\\%$ remains.\n- Final weight: $50,000 \\times 0.81 = 40,000$? Wait, let me re-calculate the percentage logic.\n  - Remaining after Store 1: $50,000 \\times (1 - 0.10) = 50,000 \\times 0.9 = 45,000$.\n  - Remaining after Store 2: $45,000 \\times (1 - 0.20) = 45,000 \\times 0.8 = 36,000$.\n  - My previous mental check on percentages was slightly off in the thought trace above ($90\\% \\times 90\\% = 81\\%$), but the subtraction method is correct. $45,000 \\times 0.8 = 36,000$.\n\nLet's re-verify the subtraction:\n$45,000 - 9,000 = 36,000$.\n\nThe calculation holds.\n\n36000",
+ "generated_ids_sha256": "e6d971c47235b8b833c6a636289725fdd3e441e94985b5116257b901ac7a4013",
+ "student_margin": 0.5,
+ "site": "local",
+ "arm": "arithmetic",
+ "depth": 24,
+ "checked_common_prefix": 76,
+ "forced_steps": 1,
+ "changed_greedy_steps": 1,
+ "point": {
+  "at": 76,
+  "warm": 15,
+  "teacher": 11,
+  "teacher_margin": 4.125
+ },
+ "design_sha256": "d711da482d84d5d22d22ebab559e03933d7a41d99c329cea80037ce27bd0ecee",
+ "checkpoint_sha256": "67eb7fcc6fcbf4d39246c744ee80755c66be91fdf3e2163a94d492fd98e45e14"
+}

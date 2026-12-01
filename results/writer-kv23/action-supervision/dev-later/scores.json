@@ -1,0 +1,1056 @@
+{
+ "scope": "dev; secondary diagnostics, no parameters trained on these labels",
+ "groups": {
+  "recover": {
+   "n": 40,
+   "first_changed": 15,
+   "paired_n": 31,
+   "median_distance_paired": 33,
+   "paired_within_32": {
+    "n": 15,
+    "left_correct": 6,
+    "right_correct": 4,
+    "wins": 3,
+    "losses": 1,
+    "delta": 0.13333333333333333,
+    "paired_bootstrap95": [
+     -0.13333333333333333,
+     0.4
+    ],
+    "mcnemar_exact_p": 0.625
+   },
+   "sites": {
+    "arithmetic": {
+     "available": 34,
+     "changed": 13,
+     "new_beyond_first": 9,
+     "median_position": 148.5
+    },
+    "word": {
+     "available": 31,
+     "changed": 4,
+     "new_beyond_first": 4,
+     "median_position": 172
+    }
+   },
+   "any_site_changed": 25,
+   "paired_math_vs_word": {
+    "n": 31,
+    "left_correct": 12,
+    "right_correct": 4,
+    "wins": 9,
+    "losses": 1,
+    "delta": 0.25806451612903225,
+    "paired_bootstrap95": [
+     0.0967741935483871,
+     0.45161290322580644
+    ],
+    "mcnemar_exact_p": 0.021484375
+   }
+  },
+  "preserve": {
+   "n": 24,
+   "first_changed": 9,
+   "paired_n": 18,
+   "median_distance_paired": 14.0,
+   "paired_within_32": {
+    "n": 13,
+    "left_correct": 8,
+    "right_correct": 12,
+    "wins": 0,
+    "losses": 4,
+    "delta": -0.3076923076923077,
+    "paired_bootstrap95": [
+     -0.5384615384615384,
+     -0.07692307692307693
+    ],
+    "mcnemar_exact_p": 0.125
+   },
+   "sites": {
+    "arithmetic": {
+     "available": 18,
+     "changed": 6,
+     "new_beyond_first": 3,
+     "median_position": 186.0
+    },
+    "word": {
+     "available": 18,
+     "changed": 1,
+     "new_beyond_first": 0,
+     "median_position": 159.5
+    }
+   },
+   "any_site_changed": 12,
+   "paired_math_vs_word": {
+    "n": 18,
+    "left_correct": 12,
+    "right_correct": 17,
+    "wins": 0,
+    "losses": 5,
+    "delta": -0.2777777777777778,
+    "paired_bootstrap95": [
+     -0.5,
+     -0.1111111111111111
+    ],
+    "mcnemar_exact_p": 0.0625
+   }
+  }
+ },
+ "paired_effect_on_correctness": {
+  "all_paired": {
+   "n": 49,
+   "left_correct": 18,
+   "right_correct": 5,
+   "wins": 14,
+   "losses": 1,
+   "delta": 0.2653061224489796,
+   "paired_bootstrap95": [
+    0.12244897959183673,
+    0.40816326530612246
+   ],
+   "mcnemar_exact_p": 0.0009765625
+  },
+  "within_32": {
+   "n": 28,
+   "left_correct": 11,
+   "right_correct": 5,
+   "wins": 7,
+   "losses": 1,
+   "delta": 0.21428571428571427,
+   "paired_bootstrap95": [
+    0.03571428571428571,
+    0.39285714285714285
+   ],
+   "mcnemar_exact_p": 0.0703125
+  },
+  "both_before_last_32_answer_tokens": {
+   "n": 36,
+   "left_correct": 13,
+   "right_correct": 3,
+   "wins": 11,
+   "losses": 1,
+   "delta": 0.2777777777777778,
+   "paired_bootstrap95": [
+    0.1111111111111111,
+    0.4444444444444444
+   ],
+   "mcnemar_exact_p": 0.00634765625
+  }
+ },
+ "rows": {
+  "arithmetic": {
+   "2783": {
+    "answer": "12",
+    "correct": true,
+    "key": "50da2995039a45fa",
+    "group": "preserve",
+    "changed": false,
+    "position": 147,
+    "eos": true
+   },
+   "1925": {
+    "answer": "2.2",
+    "correct": false,
+    "key": "e01216f22044b0d4",
+    "group": "preserve",
+    "changed": true,
+    "position": 35,
+    "eos": true
+   },
+   "6116": {
+    "answer": "1920",
+    "correct": true,
+    "key": "10ee3446f1aab7f4",
+    "group": "recover",
+    "changed": true,
+    "position": 289,
+    "eos": true
+   },
+   "6996": {
+    "answer": "5",
+    "correct": true,
+    "key": "b6f292e9d43cf17c",
+    "group": "preserve",
+    "changed": false,
+    "position": 44,
+    "eos": true
+   },
+   "7288": {
+    "answer": "100",
+    "correct": true,
+    "key": "3a1acdd4196272b1",
+    "group": "recover",
+    "changed": true,
+    "position": 51,
+    "eos": true
+   },
+   "5472": {
+    "answer": "147",
+    "correct": false,
+    "key": "15643ebf097e8ee0",
+    "group": "recover",
+    "changed": false,
+    "position": 33,
+    "eos": true
+   },
+   "6036": {
+    "answer": "10",
+    "correct": true,
+    "key": "927666b5072a9382",
+    "group": "recover",
+    "changed": true,
+    "position": 101,
+    "eos": true
+   },
+   "4765": {
+    "answer": "117",
+    "correct": true,
+    "key": "79b08dd8fbc7eeeb",
+    "group": "preserve",
+    "changed": false,
+    "position": 53,
+    "eos": true
+   },
+   "789": {
+    "answer": "39",
+    "correct": true,
+    "key": "29cfc0415ebd229c",
+    "group": "preserve",
+    "changed": false,
+    "position": 231,
+    "eos": true
+   },
+   "5696": {
+    "answer": "56",
+    "correct": false,
+    "key": "b21cdc3f0a741d08",
+    "group": "preserve",
+    "changed": true,
+    "position": 1772,
+    "eos": false
+   },
+   "5882": {
+    "answer": "35",
+    "correct": false,
+    "key": "53cf2df69f8b7229",
+    "group": "recover",
+    "changed": false,
+    "position": 100,
+    "eos": true
+   },
+   "4193": {
+    "answer": "224",
+    "correct": false,
+    "key": "d7bf52c5bd0a2dc8",
+    "group": "recover",
+    "changed": false,
+    "position": 252,
+    "eos": true
+   },
+   "5926": {
+    "answer": "9400",
+    "correct": true,
+    "key": "48ac217c0a62b63c",
+    "group": "recover",
+    "changed": true,
+    "position": 48,
+    "eos": true
+   },
+   "2113": {
+    "answer": "120",
+    "correct": false,
+    "key": "d3c2384365248987",
+    "group": "recover",
+    "changed": false,
+    "position": 125,
+    "eos": true
+   },
+   "4936": {
+    "answer": "3",
+    "correct": false,
+    "key": "b4894599c61c63f7",
+    "group": "preserve",
+    "changed": true,
+    "position": 195,
+    "eos": true
+   },
+   "4115": {
+    "answer": "2",
+    "correct": true,
+    "key": "6fb9264e8953ff8e",
+    "group": "recover",
+    "changed": true,
+    "position": 131,
+    "eos": true
+   },
+   "1170": {
+    "answer": "15",
+    "correct": false,
+    "key": "1fa56c1ce1ff2c49",
+    "group": "preserve",
+    "changed": true,
+    "position": 34,
+    "eos": true
+   },
+   "3408": {
+    "answer": "7.20",
+    "correct": false,
+    "key": "6274116f577c0923",
+    "group": "recover",
+    "changed": false,
+    "position": 280,
+    "eos": true
+   },
+   "1603": {
+    "answer": "2340",
+    "correct": true,
+    "key": "5668dce82685deae",
+    "group": "recover",
+    "changed": true,
+    "position": 79,
+    "eos": true
+   },
+   "5133": {
+    "answer": "198",
+    "correct": true,
+    "key": "64d90b45094ee031",
+    "group": "recover",
+    "changed": true,
+    "position": 131,
+    "eos": true
+   },
+   "6382": {
+    "answer": "255",
+    "correct": true,
+    "key": "0499edb1d07b7a45",
+    "group": "preserve",
+    "changed": false,
+    "position": 554,
+    "eos": true
+   },
+   "588": {
+    "answer": "40",
+    "correct": true,
+    "key": "ea88dadd76208245",
+    "group": "recover",
+    "changed": true,
+    "position": 72,
+    "eos": true
+   },
+   "2011": {
+    "answer": "240",
+    "correct": false,
+    "key": "72254bd127d10ada",
+    "group": "recover",
+    "changed": false,
+    "position": 398,
+    "eos": true
+   },
+   "5538": {
+    "answer": "405",
+    "correct": true,
+    "key": "b63a56c5b2161b98",
+    "group": "preserve",
+    "changed": false,
+    "position": 83,
+    "eos": true
+   },
+   "6481": {
+    "answer": "1152",
+    "correct": true,
+    "key": "2c207023a38a1ffa",
+    "group": "preserve",
+    "changed": false,
+    "position": 216,
+    "eos": true
+   },
+   "5488": {
+    "answer": "655502",
+    "correct": true,
+    "key": "2f2d57a90a62ca48",
+    "group": "preserve",
+    "changed": false,
+    "position": 400,
+    "eos": true
+   },
+   "4810": {
+    "answer": "4800",
+    "correct": false,
+    "key": "ce4bb08e20f84e18",
+    "group": "preserve",
+    "changed": true,
+    "position": 318,
+    "eos": true
+   },
+   "5367": {
+    "answer": "95",
+    "correct": true,
+    "key": "4db66616e16ff766",
+    "group": "preserve",
+    "changed": false,
+    "position": 125,
+    "eos": true
+   },
+   "6629": {
+    "answer": "65",
+    "correct": false,
+    "key": "bd92bbcd982fcd8d",
+    "group": "preserve",
+    "changed": true,
+    "position": 263,
+    "eos": true
+   },
+   "1949": {
+    "answer": "11.50",
+    "correct": false,
+    "key": "f8ed80829ce91ab5",
+    "group": "recover",
+    "changed": false,
+    "position": 104,
+    "eos": true
+   },
+   "211": {
+    "answer": "7200",
+    "correct": true,
+    "key": "005755692f7bf6de",
+    "group": "recover",
+    "changed": true,
+    "position": 74,
+    "eos": true
+   },
+   "4306": {
+    "answer": "230",
+    "correct": false,
+    "key": "1391714af3bd9395",
+    "group": "recover",
+    "changed": false,
+    "position": 284,
+    "eos": true
+   },
+   "5871": {
+    "answer": "144",
+    "correct": false,
+    "key": "6af7abb6f1b40c51",
+    "group": "recover",
+    "changed": false,
+    "position": 161,
+    "eos": true
+   },
+   "4243": {
+    "answer": "18000",
+    "correct": false,
+    "key": "5197d658ef5549f3",
+    "group": "recover",
+    "changed": false,
+    "position": 190,
+    "eos": true
+   },
+   "6042": {
+    "answer": "28",
+    "correct": true,
+    "key": "04b839ca9d9889a3",
+    "group": "preserve",
+    "changed": false,
+    "position": 246,
+    "eos": true
+   },
+   "4797": {
+    "answer": "7.50",
+    "correct": false,
+    "key": "dfcb9f3ef8f0ce5a",
+    "group": "recover",
+    "changed": false,
+    "position": 278,
+    "eos": true
+   },
+   "3606": {
+    "answer": "330",
+    "correct": true,
+    "key": "eedf4f5bb192b4c7",
+    "group": "recover",
+    "changed": true,
+    "position": 107,
+    "eos": true
+   },
+   "4663": {
+    "answer": "39.00",
+    "correct": true,
+    "key": "4c11228727a348b3",
+    "group": "preserve",
+    "changed": false,
+    "position": 73,
+    "eos": true
+   },
+   "4725": {
+    "answer": "4",
+    "correct": false,
+    "key": "709ea09acd2de9ff",
+    "group": "recover",
+    "changed": false,
+    "position": 172,
+    "eos": true
+   },
+   "121": {
+    "answer": "6",
+    "correct": true,
+    "key": "e6375d486d4136f7",
+    "group": "preserve",
+    "changed": false,
+    "position": 177,
+    "eos": true
+   },
+   "7283": {
+    "answer": "10.5",
+    "correct": false,
+    "key": "7de7a13fc000159d",
+    "group": "recover",
+    "changed": false,
+    "position": 100,
+    "eos": true
+   },
+   "6083": {
+    "answer": "-1",
+    "correct": false,
+    "key": "e5b3ab6212966b19",
+    "group": "recover",
+    "changed": false,
+    "position": 205,
+    "eos": true
+   },
+   "3525": {
+    "answer": "29",
+    "correct": false,
+    "key": "1d963c067411dd27",
+    "group": "recover",
+    "changed": false,
+    "position": 221,
+    "eos": true
+   },
+   "1130": {
+    "answer": "17",
+    "correct": false,
+    "key": "a0724da693c10743",
+    "group": "recover",
+    "changed": false,
+    "position": 308,
+    "eos": true
+   },
+   "2365": {
+    "answer": "148",
+    "correct": false,
+    "key": "ebffcc63920a7edc",
+    "group": "recover",
+    "changed": false,
+    "position": 242,
+    "eos": true
+   },
+   "5935": {
+    "answer": "870/11",
+    "correct": false,
+    "key": "892a709844798712",
+    "group": "recover",
+    "changed": false,
+    "position": 408,
+    "eos": true
+   },
+   "1196": {
+    "answer": "360",
+    "correct": false,
+    "key": "c7afb55db512b9a1",
+    "group": "recover",
+    "changed": false,
+    "position": 315,
+    "eos": true
+   },
+   "1868": {
+    "answer": "4090",
+    "correct": false,
+    "key": "3082eff58b5811b1",
+    "group": "recover",
+    "changed": false,
+    "position": 191,
+    "eos": true
+   },
+   "6137": {
+    "answer": "234",
+    "correct": false,
+    "key": "c1b58202cb8e1800",
+    "group": "recover",
+    "changed": false,
+    "position": 25,
+    "eos": true
+   },
+   "7436": {
+    "answer": "1230",
+    "correct": true,
+    "key": "6ce8b409a9f6157d",
+    "group": "recover",
+    "changed": true,
+    "position": 111,
+    "eos": true
+   },
+   "1709": {
+    "answer": "2000",
+    "correct": true,
+    "key": "357c845cf23be3ee",
+    "group": "recover",
+    "changed": true,
+    "position": 136,
+    "eos": true
+   },
+   "483": {
+    "answer": "36",
+    "correct": true,
+    "key": "08aa974785ef57d6",
+    "group": "recover",
+    "changed": true,
+    "position": 174,
+    "eos": true
+   }
+  },
+  "word": {
+   "2783": {
+    "answer": "12",
+    "correct": true,
+    "key": "4735e5cad07da100",
+    "group": "preserve",
+    "changed": false,
+    "position": 144,
+    "eos": true
+   },
+   "1925": {
+    "answer": "11",
+    "correct": true,
+    "key": "ffa8128b32ccabcf",
+    "group": "preserve",
+    "changed": false,
+    "position": 115,
+    "eos": true
+   },
+   "6116": {
+    "answer": "192",
+    "correct": false,
+    "key": "8b10eb8a6876c26c",
+    "group": "recover",
+    "changed": false,
+    "position": 234,
+    "eos": true
+   },
+   "6996": {
+    "answer": "5",
+    "correct": true,
+    "key": "26e5a3a7a919fb52",
+    "group": "preserve",
+    "changed": false,
+    "position": 41,
+    "eos": true
+   },
+   "7288": {
+    "answer": "100",
+    "correct": true,
+    "key": "fc2d602bf0655102",
+    "group": "recover",
+    "changed": true,
+    "position": 35,
+    "eos": true
+   },
+   "6036": {
+    "answer": null,
+    "correct": false,
+    "key": "a0f02ed735071260",
+    "group": "recover",
+    "changed": false,
+    "position": 78,
+    "eos": false
+   },
+   "4765": {
+    "answer": "117",
+    "correct": true,
+    "key": "dd0b5ab8e8ca4dfe",
+    "group": "preserve",
+    "changed": false,
+    "position": 43,
+    "eos": true
+   },
+   "789": {
+    "answer": "39",
+    "correct": true,
+    "key": "d5f13e1aef68e47b",
+    "group": "preserve",
+    "changed": false,
+    "position": 227,
+    "eos": true
+   },
+   "5696": {
+    "answer": "49",
+    "correct": true,
+    "key": "734d846a9eb583b2",
+    "group": "preserve",
+    "changed": false,
+    "position": 1763,
+    "eos": false
+   },
+   "5882": {
+    "answer": "44",
+    "correct": false,
+    "key": "bc96aec3a72941bf",
+    "group": "recover",
+    "changed": false,
+    "position": 109,
+    "eos": true
+   },
+   "4193": {
+    "answer": "224",
+    "correct": false,
+    "key": "8dc7334cca7fd0ef",
+    "group": "recover",
+    "changed": false,
+    "position": 191,
+    "eos": true
+   },
+   "5926": {
+    "answer": "302200",
+    "correct": false,
+    "key": "e2e43bba4062d20f",
+    "group": "recover",
+    "changed": false,
+    "position": 145,
+    "eos": true
+   },
+   "2113": {
+    "answer": "120",
+    "correct": false,
+    "key": "ce2ef57843265f12",
+    "group": "recover",
+    "changed": false,
+    "position": 185,
+    "eos": true
+   },
+   "4936": {
+    "answer": "4",
+    "correct": true,
+    "key": "f3656b2466ee3730",
+    "group": "preserve",
+    "changed": false,
+    "position": 176,
+    "eos": true
+   },
+   "4115": {
+    "answer": "2",
+    "correct": true,
+    "key": "7a7a40f4e6855aa1",
+    "group": "recover",
+    "changed": true,
+    "position": 99,
+    "eos": true
+   },
+   "1170": {
+    "answer": "7",
+    "correct": true,
+    "key": "5f1ab06312b40e85",
+    "group": "preserve",
+    "changed": false,
+    "position": 23,
+    "eos": true
+   },
+   "3408": {
+    "answer": "6.00",
+    "correct": false,
+    "key": "070ae4cae06bbaee",
+    "group": "recover",
+    "changed": false,
+    "position": 244,
+    "eos": true
+   },
+   "1603": {
+    "answer": "3510",
+    "correct": false,
+    "key": "e4553925de049d36",
+    "group": "recover",
+    "changed": false,
+    "position": 87,
+    "eos": true
+   },
+   "5133": {
+    "answer": "238",
+    "correct": false,
+    "key": "4a1406237f9ea6ed",
+    "group": "recover",
+    "changed": false,
+    "position": 172,
+    "eos": true
+   },
+   "6382": {
+    "answer": "255",
+    "correct": true,
+    "key": "ceb891ea43707d9c",
+    "group": "preserve",
+    "changed": false,
+    "position": 317,
+    "eos": true
+   },
+   "2011": {
+    "answer": "240",
+    "correct": false,
+    "key": "d5a9e82f2927a4d1",
+    "group": "recover",
+    "changed": false,
+    "position": 382,
+    "eos": true
+   },
+   "5538": {
+    "answer": "405",
+    "correct": true,
+    "key": "519417777c460aba",
+    "group": "preserve",
+    "changed": false,
+    "position": 66,
+    "eos": true
+   },
+   "6481": {
+    "answer": "1152",
+    "correct": true,
+    "key": "4422b083c926d02f",
+    "group": "preserve",
+    "changed": false,
+    "position": 229,
+    "eos": true
+   },
+   "5488": {
+    "answer": "655502",
+    "correct": true,
+    "key": "ec0a6ebeb68f44da",
+    "group": "preserve",
+    "changed": false,
+    "position": 511,
+    "eos": true
+   },
+   "4810": {
+    "answer": "400",
+    "correct": true,
+    "key": "e41dcd4c860ba909",
+    "group": "preserve",
+    "changed": false,
+    "position": 303,
+    "eos": true
+   },
+   "5367": {
+    "answer": "95",
+    "correct": true,
+    "key": "19379cef0665d077",
+    "group": "preserve",
+    "changed": false,
+    "position": 79,
+    "eos": true
+   },
+   "6629": {
+    "answer": "53",
+    "correct": false,
+    "key": "2f2e7833103fac34",
+    "group": "preserve",
+    "changed": true,
+    "position": 237,
+    "eos": true
+   },
+   "1949": {
+    "answer": "9.40",
+    "correct": false,
+    "key": "04b2d8a61c49dbd9",
+    "group": "recover",
+    "changed": false,
+    "position": 132,
+    "eos": true
+   },
+   "211": {
+    "answer": "3960",
+    "correct": false,
+    "key": "26d11f8be0c245c7",
+    "group": "recover",
+    "changed": false,
+    "position": 185,
+    "eos": true
+   },
+   "5871": {
+    "answer": "144",
+    "correct": false,
+    "key": "8f0c2026a5e27432",
+    "group": "recover",
+    "changed": false,
+    "position": 96,
+    "eos": true
+   },
+   "4243": {
+    "answer": "18000",
+    "correct": false,
+    "key": "4284f435b93aeaac",
+    "group": "recover",
+    "changed": false,
+    "position": 175,
+    "eos": true
+   },
+   "6042": {
+    "answer": "28",
+    "correct": true,
+    "key": "a8ca9496b96d48a2",
+    "group": "preserve",
+    "changed": false,
+    "position": 153,
+    "eos": true
+   },
+   "4797": {
+    "answer": "7.50",
+    "correct": false,
+    "key": "a22df6aabca401cf",
+    "group": "recover",
+    "changed": false,
+    "position": 273,
+    "eos": true
+   },
+   "3606": {
+    "answer": "465",
+    "correct": false,
+    "key": "b626a601a05bdde1",
+    "group": "recover",
+    "changed": false,
+    "position": 165,
+    "eos": true
+   },
+   "4663": {
+    "answer": "39.00",
+    "correct": true,
+    "key": "ac310cb7cd635d06",
+    "group": "preserve",
+    "changed": false,
+    "position": 84,
+    "eos": true
+   },
+   "4725": {
+    "answer": "4000000",
+    "correct": false,
+    "key": "e5241b62c6aa5dc9",
+    "group": "recover",
+    "changed": false,
+    "position": 211,
+    "eos": true
+   },
+   "121": {
+    "answer": "6",
+    "correct": true,
+    "key": "018d39c3a7daddd1",
+    "group": "preserve",
+    "changed": false,
+    "position": 166,
+    "eos": true
+   },
+   "7283": {
+    "answer": "56",
+    "correct": false,
+    "key": "b6403a755f41515c",
+    "group": "recover",
+    "changed": false,
+    "position": 85,
+    "eos": true
+   },
+   "6083": {
+    "answer": "-1",
+    "correct": false,
+    "key": "2c1472599dd9634c",
+    "group": "recover",
+    "changed": false,
+    "position": 143,
+    "eos": true
+   },
+   "3525": {
+    "answer": "29",
+    "correct": false,
+    "key": "b493a89d4891ccb0",
+    "group": "recover",
+    "changed": false,
+    "position": 191,
+    "eos": true
+   },
+   "1130": {
+    "answer": null,
+    "correct": false,
+    "key": "1ae6419be6ff2e5c",
+    "group": "recover",
+    "changed": false,
+    "position": 409,
+    "eos": false
+   },
+   "2365": {
+    "answer": "1148",
+    "correct": false,
+    "key": "dc1542c0a008129b",
+    "group": "recover",
+    "changed": false,
+    "position": 275,
+    "eos": true
+   },
+   "5935": {
+    "answer": "79",
+    "correct": false,
+    "key": "f78e86f8e123ea99",
+    "group": "recover",
+    "changed": false,
+    "position": 272,
+    "eos": true
+   },
+   "1196": {
+    "answer": "320",
+    "correct": false,
+    "key": "c7625dabcfc3914d",
+    "group": "recover",
+    "changed": false,
+    "position": 232,
+    "eos": true
+   },
+   "1868": {
+    "answer": "4090",
+    "correct": false,
+    "key": "949975b26eb3d37c",
+    "group": "recover",
+    "changed": false,
+    "position": 188,
+    "eos": true
+   },
+   "6137": {
+    "answer": "2340",
+    "correct": true,
+    "key": "23c5a409c006f30f",
+    "group": "recover",
+    "changed": true,
+    "position": 32,
+    "eos": true
+   },
+   "7436": {
+    "answer": "15",
+    "correct": false,
+    "key": "9bc09a4a132db995",
+    "group": "recover",
+    "changed": false,
+    "position": 30,
+    "eos": true
+   },
+   "1709": {
+    "answer": "2500",
+    "correct": false,
+    "key": "d66c899aac7b4f41",
+    "group": "recover",
+    "changed": false,
+    "position": 130,
+    "eos": true
+   },
+   "483": {
+    "answer": "36",
+    "correct": true,
+    "key": "5570af75ccd40b74",
+    "group": "recover",
+    "changed": true,
+    "position": 164,
+    "eos": true
+   }
+  }
+ },
+ "supplemental_pairs": []
+}

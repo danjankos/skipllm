@@ -1,0 +1,351 @@
+{
+  "gpu": "AMD Instinct MI250X / MI250",
+  "seed": 92732,
+  "description": "12 training prompts, sequential batch-one greedy, path prefill, synchronized compute incl EOS, max 1024; tokenization and model load excluded",
+  "summary": {
+    "full35": {
+      "median_decode_ms_per_step": 48.65374229045095,
+      "total_seconds": 196.73761200996523,
+      "total_steps": 4003,
+      "median_paired_question_speedup_vs_full": 1.0
+    },
+    "static32": {
+      "median_decode_ms_per_step": 45.04290566518051,
+      "total_seconds": 164.00792277896835,
+      "total_steps": 3592,
+      "median_paired_question_speedup_vs_full": 1.0951508169128763
+    },
+    "drop30-cycle": {
+      "median_decode_ms_per_step": 42.85911313029367,
+      "total_seconds": 222.61447335401317,
+      "total_steps": 5148,
+      "median_paired_question_speedup_vs_full": 1.2102600488504607
+    }
+  },
+  "records": [
+    {
+      "train_id": "4112",
+      "prompt_tokens": 88,
+      "modes": {
+        "drop30-cycle": {
+          "steps": 131,
+          "eos": true,
+          "total_seconds": 5.6767157900030725,
+          "prefill_seconds": 0.048456194999744184,
+          "decode_ms_per_step": 42.963813702315484
+        },
+        "full35": {
+          "steps": 136,
+          "eos": true,
+          "total_seconds": 6.706707851990359,
+          "prefill_seconds": 0.0516485330008436,
+          "decode_ms_per_step": 48.934259698452315
+        },
+        "static32": {
+          "steps": 111,
+          "eos": true,
+          "total_seconds": 5.0339503699942725,
+          "prefill_seconds": 0.04689376399619505,
+          "decode_ms_per_step": 44.92843789187457
+        }
+      }
+    },
+    {
+      "train_id": "2569",
+      "prompt_tokens": 64,
+      "modes": {
+        "static32": {
+          "steps": 152,
+          "eos": true,
+          "total_seconds": 6.902077688995632,
+          "prefill_seconds": 0.05358927200722974,
+          "decode_ms_per_step": 45.05584484860791
+        },
+        "drop30-cycle": {
+          "steps": 1024,
+          "eos": false,
+          "total_seconds": 44.15232365099655,
+          "prefill_seconds": 0.044517165995785035,
+          "decode_ms_per_step": 43.07402977050856
+        },
+        "full35": {
+          "steps": 306,
+          "eos": true,
+          "total_seconds": 14.827453395992052,
+          "prefill_seconds": 0.051570134004577994,
+          "decode_ms_per_step": 48.287200202573445
+        }
+      }
+    },
+    {
+      "train_id": "3697",
+      "prompt_tokens": 91,
+      "modes": {
+        "full35": {
+          "steps": 286,
+          "eos": true,
+          "total_seconds": 13.740518805003376,
+          "prefill_seconds": 0.05163771800289396,
+          "decode_ms_per_step": 47.863220583917766
+        },
+        "static32": {
+          "steps": 287,
+          "eos": true,
+          "total_seconds": 12.966549323988147,
+          "prefill_seconds": 0.04715335099899676,
+          "decode_ms_per_step": 45.01531697905627
+        },
+        "drop30-cycle": {
+          "steps": 236,
+          "eos": true,
+          "total_seconds": 10.095718565993593,
+          "prefill_seconds": 0.04446178900252562,
+          "decode_ms_per_step": 42.5900710889452
+        }
+      }
+    },
+    {
+      "train_id": "139",
+      "prompt_tokens": 110,
+      "modes": {
+        "full35": {
+          "steps": 158,
+          "eos": true,
+          "total_seconds": 7.651930603999062,
+          "prefill_seconds": 0.05333910800982267,
+          "decode_ms_per_step": 48.09235124043823
+        },
+        "drop30-cycle": {
+          "steps": 117,
+          "eos": true,
+          "total_seconds": 4.960246407004888,
+          "prefill_seconds": 0.04485831499914639,
+          "decode_ms_per_step": 42.01186403423711
+        },
+        "static32": {
+          "steps": 84,
+          "eos": true,
+          "total_seconds": 3.8048084619949805,
+          "prefill_seconds": 0.04714983499434311,
+          "decode_ms_per_step": 44.73403127381711
+        }
+      }
+    },
+    {
+      "train_id": "3742",
+      "prompt_tokens": 122,
+      "modes": {
+        "static32": {
+          "steps": 1024,
+          "eos": false,
+          "total_seconds": 47.2723628560052,
+          "prefill_seconds": 0.050915210013045,
+          "decode_ms_per_step": 46.114694966789216
+        },
+        "drop30-cycle": {
+          "steps": 1024,
+          "eos": false,
+          "total_seconds": 44.70942523999838,
+          "prefill_seconds": 0.044829802005551755,
+          "decode_ms_per_step": 43.61776898241487
+        },
+        "full35": {
+          "steps": 1024,
+          "eos": false,
+          "total_seconds": 51.0169589179859,
+          "prefill_seconds": 0.054284072990412824,
+          "decode_ms_per_step": 49.76823715331591
+        }
+      }
+    },
+    {
+      "train_id": "6123",
+      "prompt_tokens": 152,
+      "modes": {
+        "drop30-cycle": {
+          "steps": 446,
+          "eos": true,
+          "total_seconds": 19.51742026399006,
+          "prefill_seconds": 0.046455737989163026,
+          "decode_ms_per_step": 43.656871134531166
+        },
+        "static32": {
+          "steps": 363,
+          "eos": true,
+          "total_seconds": 16.942206431995146,
+          "prefill_seconds": 0.048381578002590686,
+          "decode_ms_per_step": 46.53946240769299
+        },
+        "full35": {
+          "steps": 560,
+          "eos": true,
+          "total_seconds": 27.959956300997874,
+          "prefill_seconds": 0.0559661700099241,
+          "decode_ms_per_step": 49.82855380533562
+        }
+      }
+    },
+    {
+      "train_id": "2722",
+      "prompt_tokens": 84,
+      "modes": {
+        "static32": {
+          "steps": 280,
+          "eos": true,
+          "total_seconds": 12.690510690008523,
+          "prefill_seconds": 0.04777716699754819,
+          "decode_ms_per_step": 45.152619725039195
+        },
+        "drop30-cycle": {
+          "steps": 296,
+          "eos": true,
+          "total_seconds": 12.635275560009177,
+          "prefill_seconds": 0.045279105004738085,
+          "decode_ms_per_step": 42.53377180744743
+        },
+        "full35": {
+          "steps": 243,
+          "eos": true,
+          "total_seconds": 11.863557482996839,
+          "prefill_seconds": 0.05156745499698445,
+          "decode_ms_per_step": 48.60901246090475
+        }
+      }
+    },
+    {
+      "train_id": "1245",
+      "prompt_tokens": 66,
+      "modes": {
+        "static32": {
+          "steps": 231,
+          "eos": true,
+          "total_seconds": 10.476838054994005,
+          "prefill_seconds": 0.049938520998694,
+          "decode_ms_per_step": 45.13809322075892
+        },
+        "drop30-cycle": {
+          "steps": 308,
+          "eos": true,
+          "total_seconds": 13.173858932001167,
+          "prefill_seconds": 0.04497290500148665,
+          "decode_ms_per_step": 42.62625333441455
+        },
+        "full35": {
+          "steps": 222,
+          "eos": true,
+          "total_seconds": 10.873154691013042,
+          "prefill_seconds": 0.05141707700386178,
+          "decode_ms_per_step": 48.74656582887018
+        }
+      }
+    },
+    {
+      "train_id": "7210",
+      "prompt_tokens": 70,
+      "modes": {
+        "static32": {
+          "steps": 253,
+          "eos": true,
+          "total_seconds": 11.431500520993723,
+          "prefill_seconds": 0.04870843200478703,
+          "decode_ms_per_step": 44.99127307900765
+        },
+        "full35": {
+          "steps": 238,
+          "eos": true,
+          "total_seconds": 11.65338905499084,
+          "prefill_seconds": 0.05102885499945842,
+          "decode_ms_per_step": 48.7494126050058
+        },
+        "drop30-cycle": {
+          "steps": 163,
+          "eos": true,
+          "total_seconds": 7.0138998230104335,
+          "prefill_seconds": 0.04493057601212058,
+          "decode_ms_per_step": 42.75441255827186
+        }
+      }
+    },
+    {
+      "train_id": "5125",
+      "prompt_tokens": 60,
+      "modes": {
+        "static32": {
+          "steps": 177,
+          "eos": true,
+          "total_seconds": 8.025370244999067,
+          "prefill_seconds": 0.0481192509905668,
+          "decode_ms_per_step": 45.06921465541525
+        },
+        "full35": {
+          "steps": 194,
+          "eos": true,
+          "total_seconds": 9.446199919999344,
+          "prefill_seconds": 0.05148123699473217,
+          "decode_ms_per_step": 48.4263849639413
+        },
+        "drop30-cycle": {
+          "steps": 171,
+          "eos": true,
+          "total_seconds": 7.400228926999262,
+          "prefill_seconds": 0.04519816700485535,
+          "decode_ms_per_step": 43.01187578944097
+        }
+      }
+    },
+    {
+      "train_id": "4802",
+      "prompt_tokens": 81,
+      "modes": {
+        "drop30-cycle": {
+          "steps": 208,
+          "eos": true,
+          "total_seconds": 8.884001540005556,
+          "prefill_seconds": 0.04515631899994332,
+          "decode_ms_per_step": 42.4944481779116
+        },
+        "static32": {
+          "steps": 219,
+          "eos": true,
+          "total_seconds": 9.907380603995989,
+          "prefill_seconds": 0.04954256099881604,
+          "decode_ms_per_step": 45.012959100443716
+        },
+        "full35": {
+          "steps": 225,
+          "eos": true,
+          "total_seconds": 11.007975803993759,
+          "prefill_seconds": 0.05081957699439954,
+          "decode_ms_per_step": 48.69847211999715
+        }
+      }
+    },
+    {
+      "train_id": "3520",
+      "prompt_tokens": 99,
+      "modes": {
+        "drop30-cycle": {
+          "steps": 1024,
+          "eos": false,
+          "total_seconds": 44.39535865400103,
+          "prefill_seconds": 0.046978317011962645,
+          "decode_ms_per_step": 43.308965172840885
+        },
+        "full35": {
+          "steps": 411,
+          "eos": true,
+          "total_seconds": 19.989809181002784,
+          "prefill_seconds": 0.052306636003777385,
+          "decode_ms_per_step": 48.50973855230902
+        },
+        "static32": {
+          "steps": 411,
+          "eos": true,
+          "total_seconds": 18.554367531003663,
+          "prefill_seconds": 0.047051307003130205,
+          "decode_ms_per_step": 45.02996648175312
+        }
+      }
+    }
+  ]
+}

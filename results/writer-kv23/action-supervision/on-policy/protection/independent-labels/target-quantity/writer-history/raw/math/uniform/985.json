@@ -1,0 +1,22 @@
+{
+ "id": 985,
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 466,
+ "eos": true,
+ "text": "To find the number of pages that are neither crumpled nor blurred, we need to determine the total number of pages and then subtract the number of pages that meet at least one of the conditions.\n\n**Step 1: Calculate the total number of pages.**\nJames prints 42 pages.\nTotal pages = 42.\n\n**Step 2: Calculate the number of crumpled pages.**\nThe printer crumples every seventh page.\nNumber of crumpled pages = $42 \\div 7 = 6$.\n\n**Step 3: Calculate the number of blurred pages.**\nThe printer blurs the ink on every third page.\nNumber of blurred pages = $42 \\div 3 = 14$.\n\n**Step 4: Calculate the number of pages that are both crumpled and blurred.**\nWe need to find the intersection of the two sets (pages divisible by 7 AND pages divisible by 3).\nThe pages that are both crumpled and blurred are the multiples of the least common multiple (LCM) of 7 and 3.\nSince 7 and 3 are coprime, their LCM is $7 \\times 3 = 21$.\nWe need to find how many multiples of 21 are in the range of 1 to 42.\nNumber of (crumpled AND blurred) pages = $42 \\div 21 = 2$.\nThese are pages 21 and 42.\n\n**Step 5: Calculate the number of pages that are either crumpled or blurred (using the Principle of Inclusion-Exclusion).**\nFormula: $|A \\cup B| = |A| + |B| - |A \\cap B|$\nNumber of (crumpled OR blurred) pages = $6 + 14 - 2 = 18$.\n\n**Step 6: Calculate the number of pages that are neither crumpled nor blurred.**\nSubtract the number of affected pages from the total number of pages.\nNeither = Total - (Crumpled OR Blurred)\nNeither = $42 - 18 = 24$.\n\n#### 24",
+ "generated_ids_sha256": "bd9fb92bae03bbdaa374d56fddb66c11dd6862ecc0bdc25d62b1f04df51cae2a",
+ "arm": "uniform",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "local",
+ "panel": "math",
+ "checkpoint_sha256": "2b3be8e2f091312f5d95ce627afcde4846e9e63dfcfd73e8cebe263973367374",
+ "design_sha256": "31cdfe4f7d39821c60408e806a1f36c723e9e19920bf2cb5ec5d2d5dce35216e"
+}

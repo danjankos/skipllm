@@ -1,0 +1,106 @@
+{
+  "format": "worked solution, last number after final #### or in response, EOS required",
+  "instruction": "Show your calculation briefly. End with #### followed by the final number.",
+  "max_new_tokens": 1024,
+  "questions": 6,
+  "prefill": "native",
+  "correct": {
+    "fixed": 5
+  },
+  "records": [
+    {
+      "id": "460",
+      "gold": "84",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Calculate the total value of the cans and bottles:**\n   * Value of cans: 3 cans $\\times$ 2 cents/can = 6 cents\n   * Value of bottles: 5 bottles $\\times$ 3 cents/bottle = 15 cents\n   * Total value: 6 cents + 15 cents = 21 cents\n\n2. **Calculate the total earnings over four weeks:**\n   * Total earnings per week: 21 cents\n   * Total earnings over four weeks: 21 cents $\\times$ 4 weeks = 84 cents\n\n####84",
+          "steps": 136,
+          "short_steps": 136,
+          "eos": true,
+          "parsed": "84",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "1155",
+      "gold": "13",
+      "modes": {
+        "fixed": {
+          "text": "The second song is 60% longer than the first song, which is 5 minutes.\nThe second song is 5 * 1.6 = 8 minutes long.\nThe total time is the sum of the two songs: 5 + 8 = 13 minutes.\n#### 13",
+          "steps": 67,
+          "short_steps": 67,
+          "eos": true,
+          "parsed": "13",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "984",
+      "gold": "342",
+      "modes": {
+        "fixed": {
+          "text": "Here is the step-by-step calculation:\n\n1. **Determine the number of plants needed:**\n   The flower bed is 111 feet long.\n   The width of the plants is 12 inches (12/12 = 1 foot).\n   The space between the plants is 1.5 feet.\n   The total number of plants needed is the number of spaces between them (111 feet / 1.5 feet) or the number of plants (111 / 1.5).\n   (111 / 1.5) = 74 plants.\n   (111 / 1.5) = 74 plants.\n\n2. **Calculate the total cost:**\n   Pat needs to purchase 17 plants already, and she needs to buy 74 plants in total.\n   Total plants needed = 74 plants.\n   Total plants to buy = 74 - 17 = 57 plants.\n   Total cost = (57 plants) * ($6 per plant) = $342.\n\n####342",
+          "steps": 241,
+          "short_steps": 241,
+          "eos": true,
+          "parsed": "342",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "516",
+      "gold": "375",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Calculate the total time in minutes:**\n   5 rounds * 3 minutes/round = 15 minutes\n\n2. **Calculate the total punches thrown:**\n   Total time (minutes) * Punches per minute = 15 minutes * 25 punches/minute = 375 punches\n\n####375",
+          "steps": 77,
+          "short_steps": 77,
+          "eos": true,
+          "parsed": "375",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "357",
+      "gold": "2",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Calculate the cost of the mini-golf:**\n   Cost per round = $5\n   Number of rounds = Number of friends $\\times$ $5 = 5 \\times 5 = $25\n   (This is the total cost for the mini-golf, as it is a multiple of the number of friends).\n\n2. **Calculate the cost of the arcade tokens:**\n   Cost per token = $5\n   Total tokens needed = $5 \\times 5 = $25 tokens\n   Total cost for tokens = $25 \\times 5 = $125\n\n3. **Calculate the total cost of the party:**\n   Total cost = (Cost of mini-golf) + (Cost of arcade tokens) + (Cost of go-karts)\n   Total cost = $25 + $125 + $10 = $160\n\n4. **Determine the maximum number of friends:**\n   Maximum number of friends = Total cost - (Total cost of the party)\n   Maximum number of friends = $160 - $90 = $70\n\n5. **Calculate the total number of go-karts:**\n   Total go-karts = Number of friends $\\times$ 2 rides = $10 \\times 2 = $20 rides\n\n6. **Calculate the number of friends that can be invited:**\n   Number of friends = Total cost - (Total cost of the party)\n   Number of friends = $160 - $90 = $70\n\n####70",
+          "steps": 338,
+          "short_steps": 338,
+          "eos": true,
+          "parsed": "70",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "78",
+      "gold": "6",
+      "modes": {
+        "fixed": {
+          "text": "Here is the step-by-step calculation:\n\n**1. Calculate the cost of 18 flowers using the first package:**\n*   **Cost per package of 3:** $2.50\n*   **Number of packages of 3:** $18 \\text{ flowers} / 3 \\text{ flowers per package} = 6$ packages.\n*   **Total cost of 6 packages:** $6 \\times \\$2.50 = \\$15.00$\n\n**2. Calculate the cost of 18 flowers using the second package:**\n*   **Cost per package of 2:** $1.00\n*   **Number of packages of 2:** $18 \\text{ flowers} / 2 \\text{ flowers per package} = 9$ packages.\n*   **Total cost of 9 packages:** $9 \\times \\$1.00 = \\$9.00$\n\n**3. Calculate the savings:**\n*   **Savings:** Total cost of the better price ($\\$9.00$) - Total cost of the first price ($\\$15.00$)\n*   **Savings:** $\\$9.00 - \\$15.00 = \\$6.00$\n\n####6",
+          "steps": 272,
+          "short_steps": 272,
+          "eos": true,
+          "parsed": "6",
+          "correct": true
+        }
+      }
+    }
+  ],
+  "execution": {
+    "device": "cuda:0",
+    "workers": 1,
+    "torch": "2.12.0a0+git78258b9",
+    "gpu": "AMD Instinct MI250X / MI250",
+    "hip": "7.14.60850"
+  },
+  "strict_final_correct": {
+    "fixed": 5
+  }
+}

@@ -1,0 +1,22 @@
+{
+ "id": "dev14-other-proceeds",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 743,
+ "eos": true,
+ "text": "To find out how much money came in from the second customer, we need to determine the total cost of the posters and the total revenue from the resale.\n\n**Step 1: Calculate the total number of posters.**\nThe order set aside 3 boxes for each of the 6 museums.\n$$ \\text{Total boxes} = 6 \\text{ museums} \\times 3 \\text{ boxes/museum} = 18 \\text{ boxes} $$\nEach box contains 3 posters.\n$$ \\text{Total posters} = 18 \\text{ boxes} \\times 3 \\text{ posters/box} = 54 \\text{ posters} $$\n\n**Step 2: Calculate the total cost of the posters.**\nEvery item on the invoice cost $5.\n$$ \\text{Total Cost} = 54 \\text{ posters} \\times \\$5/\\text{poster} = \\$270 $$\n\n**Step 3: Determine the number of posters sold by the second customer.**\nThe second customer bought \"everything except the starred stock.\"\nThe problem states that \"2 of the allocations had a star.\"\nSince the allocations were made for 6 museums, there are 6 distinct allocations (or 6 sets of boxes).\nIf 2 allocations had a star, then $6 - 2 = 4$ allocations did not have a star.\nTherefore, the second customer bought 4 allocations.\n$$ \\text{Posters sold} = 4 \\text{ allocations} \\times 3 \\text{ posters/box} \\times 3 \\text{ boxes/allocation} = 36 \\text{ posters} $$\n*(Alternatively, you can calculate the total posters and subtract the starred ones: $54 - (2 \\times 3) = 54 - 6 = 48$? Wait, let's re-read carefully.)*\n\nLet's re-evaluate the \"allocations\" vs \"posters\" logic.\nThe text says: \"The order set aside 3 boxes for each of them [6 museums], with 3 posters in a box.\"\nThis implies 6 allocations.\n\"2 of the allocations had a star.\"\nThis means 2 allocations were removed.\nThe second customer bought \"everything except the starred stock.\"\nSo the second customer bought the remaining allocations.\nRemaining allocations = $6 - 2 = 4$.\nPosters bought = $4 \\text{ allocations} \\times 3 \\text{ posters/box} \\times 3 \\text{ boxes/allocation} = 36$ posters.\n\n*Self-Correction/Verification*: Does \"2 of the allocations\" mean 2 specific boxes or 2 specific sets?\n\"2 of the allocations\" usually refers to the groups (the 6 museums). So 2 groups were removed.\nTotal posters = 54.\nStarred posters = 2 allocations * 3 boxes/alloc * 3 posters/box = 18 posters.\nNon-starred posters = 54 - 18 = 36 posters.\nThis matches the calculation above.\n\n**Step 4: Calculate the revenue from the second customer.**\nEach item resold fetched $1.\n$$ \\text{Revenue} = 36 \\text{ posters} \\times \\$1/\\text{poster} = \\$36 $$\n\n**Conclusion:**\nThe second customer bought 36 posters and sold them for $36.\n\n#### 36",
+ "generated_ids_sha256": "9449b99db49d190306dd15d519759e54f40d63bb24d4f0ca276ab99ff87b96b9",
+ "arm": "net-a",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "transactions",
+ "checkpoint_sha256": "e4989f5de6d996744855f26c7711615940e26713ceae6b524177f37c11f3b88c",
+ "design_sha256": "54840514bb4a335c6874bfc9513a81a0399d195b23d4e89d0a031e3a02e8e46a"
+}

@@ -1,0 +1,22 @@
+{
+ "id": "dev15-marked-gross-verified-amounts",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 603,
+ "eos": true,
+ "text": "To find the total amount paid to purchase the whole original order, we need to determine the number of cartons in the marked allocation and then calculate the total cost based on the purchase price per item.\n\n**Step 1: Calculate the total number of items sold.**\nThe ledger states that the resale brought in $60.\nThe resale price per item is $5.\n$$ \\text{Total Items Sold} = \\frac{\\text{Resale Revenue}}{\\text{Resale Price per Item}} $$\n$$ \\text{Total Items Sold} = \\frac{60}{5} = 12 \\text{ items} $$\n\n**Step 2: Determine the number of items in the marked allocation.**\nWe know the following about the inventory:\n*   Total items purchased = $6 \\text{ hotels} \\times 6 \\text{ cartons/hotel} \\times 2 \\text{ items/carton} = 72 \\text{ items}$.\n*   Total items sold = 12 items.\n*   The marked allocation was the *only* one sold.\n*   Therefore, the marked allocation contained all the items sold.\n\n$$ \\text{Items in Marked Allocation} = 12 \\text{ items} $$\n\n**Step 3: Calculate the number of items in the unmarked allocation.**\n$$ \\text{Unmarked Items} = \\text{Total Items} - \\text{Marked Items} $$\n$$ \\text{Unmarked Items} = 72 - 12 = 60 \\text{ items} $$\n\n**Step 4: Calculate the total number of cartons in the original order.**\nSince each allocation holds 6 cartons:\n$$ \\text{Total Cartons} = \\text{Total Items} / \\text{Items per Carton} $$\n$$ \\text{Total Cartons} = 72 / 2 = 36 \\text{ cartons} $$\n\n**Step 5: Calculate the total number of items in the original order.**\n$$ \\text{Total Items} = \\text{Total Cartons} \\times \\text{Items per Carton} $$\n$$ \\text{Total Items} = 36 \\times 2 = 72 \\text{ items} $$\n(This matches our initial calculation of $6 \\times 6 \\times 2$).\n\n**Step 6: Calculate the total purchase cost.**\nThe purchase price is $8 per item.\n$$ \\text{Total Purchase Cost} = \\text{Total Items} \\times \\text{Purchase Price per Item} $$\n$$ \\text{Total Purchase Cost} = 72 \\times 8 = 576 $$\n\nThe problem states that the entire inventory purchase cost $576, which confirms our calculation.\n\n#### 576",
+ "generated_ids_sha256": "3a34cf994a8e9d191371750d7f3fe2cc01c66b20042715878794b5e6688175f8",
+ "arm": "net-a",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "local",
+ "panel": "rewritten",
+ "checkpoint_sha256": "e4989f5de6d996744855f26c7711615940e26713ceae6b524177f37c11f3b88c",
+ "design_sha256": "0289b920f8c404347f12c15515fec52b3e573e3d2253592c94568b33018c09d8"
+}

@@ -1,0 +1,12 @@
+step 0 single 5780 context 7209/8192 | exact 0 recalled 0/1536 copied 0/512 | held-out exact 0 recalled 0/1536 copied 0/512
+step 512 loss copy 0.741 closed 8.340 replay 0.904 single 4447 context 5629/8192 | exact 0 recalled 0/1536 copied 334/512 | held-out exact 0 recalled 0/1536 copied 318/512
+Traceback (most recent call last):
+  File "/data/zhuoxu/hipfire/skipllm/native_reader_capacity_dynamic.py", line 434, in <module>
+    train(args)
+  File "/data/zhuoxu/hipfire/skipllm/native_reader_capacity_dynamic.py", line 385, in train
+    with curve.open("a") as f:
+         ^^^^^^^^^^^^^^^
+  File "/data/zhuoxu/miniconda3/envs/aris-vllm/lib/python3.11/pathlib.py", line 1044, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'results/native-reader/capacity/d192-n40000-s211/report-dynamic-fmt-multicopy/fixed36-from-e1040-lr0.0003-s12000/curve.jsonl'

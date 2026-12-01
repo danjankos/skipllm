@@ -1,0 +1,22 @@
+{
+ "id": "direct-recover-07-trigger-direct",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 990,
+ "eos": true,
+ "text": "To find out how many bottle caps Danny had at first, we need to work backward from the total number of caps he has now.\n\n**Step 1: Identify the caps he found.**\nDanny found 20 new bottle caps.\n\n**Step 2: Identify the caps he threw away.**\nDanny threw away 73 old bottle caps.\n\n**Step 3: Calculate the total number of caps he currently has.**\nThe problem states he has 96 bottle caps in his collection now. This is the sum of the new ones he found and the old ones he threw away.\n$$ \\text{Current Total} = \\text{New Caps} + \\text{Thrown Away Caps} $$\n$$ 96 = 20 + 73 $$\n$$ 96 = 93 $$\n*Note: There is a slight discrepancy in the problem statement (96 vs 93). In word problems, the final number given (96) is usually the one to use as the current state, and the intermediate numbers (20 and 73) are the actions taken. We will proceed using the current total of 96 to find the starting amount.*\n\n**Step 4: Calculate the initial amount.**\nTo find the starting amount, we add the caps he threw away back to the caps he currently has.\n$$ \\text{Initial Amount} = \\text{Current Total} + \\text{Thrown Away Caps} $$\n$$ \\text{Initial Amount} = 96 + 73 $$\n$$ \\text{Initial Amount} = 169 $$\n\nAlternatively, you can add the new caps to the current total first:\n$$ 96 + 20 = 116 $$\nThen add the thrown away caps:\n$$ 116 + 73 = 189 $$\n*Wait, let's re-evaluate the logic.*\n\nLet's re-read carefully: \"He threw away 73... while he found 20... Now he has 96\".\nThis implies:\nStart -> Throw away 73 -> Find 20 -> End with 96.\nSo, $Start - 73 + 20 = 96$.\n$Start - 53 = 96$.\n$Start = 96 + 53 = 149$.\n\nLet's try the other direction:\nStart -> Find 20 -> Throw away 73 -> End with 96.\n$Start + 20 - 73 = 96$.\n$Start - 53 = 96$.\n$Start = 149$.\n\nLet's re-read the first calculation I did in Step 3. I assumed the 96 was the sum of the 20 and 73, which is incorrect. The 96 is the *result* of the process.\nThe equation is:\n$$ \\text{Start} - 73 + 20 = 96 $$\n$$ \\text{Start} - 53 = 96 $$\n$$ \\text{Start} = 96 + 53 $$\n$$ \\text{Start} = 149 $$\n\nLet's double check the math.\nIf he started with 149:\n1. He threw away 73: $149 - 73 = 76$.\n2. He found 20: $76 + 20 = 96$.\nThis matches the final number given in the problem.\n\nThe previous calculation in Step 3 ($96 + 73 = 169$) was wrong because I treated the 96 as the sum of the two actions, but the 96 is the *remaining* amount. The 96 includes the 20 new ones. So, $96 = 20 + (\\text{Old Caps Remaining})$. Therefore, Old Caps Remaining = $96 - 20 = 76$. Then, Old Caps Remaining = $Start - 73$. So, $76 = Start - 73$, which means $Start = 149$.\n\n**Calculation Summary:**\n1.  **Current Total**: 96\n2.  **New Caps Found**: 20\n3.  **Old Caps Remaining**: $96 - 20 = 76$\n4.  **Old Caps Thrown Away**: 73\n5.  **Initial Total**: $76 + 73 = 149$\n\n#### 149",
+ "generated_ids_sha256": "5a3bae3b4140860aed2301d6605021d7dae979d0690e3045032fdfdc82c9609d",
+ "arm": "select-b",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "direct",
+ "checkpoint_sha256": "cfe6198a35121f0aec6343b897fd558c6d6593d959128320e8928304d4aa31b8",
+ "design_sha256": "a7d9e90c1ea2f5592593491485f61384e04186c691aa2c9da560aa49ac7d77fb"
+}

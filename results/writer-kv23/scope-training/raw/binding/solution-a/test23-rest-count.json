@@ -1,0 +1,22 @@
+{
+ "id": "test23-rest-count",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 404,
+ "eos": true,
+ "text": "To find the number of gears that went to the resale buyer, we need to determine the total number of gears in the order and then subtract the number of gears sent to the highlighted workshop.\n\n**Step 1: Calculate the total number of gears in the order.**\n*   Number of workshops: 8\n*   Bins per workshop: 6\n*   Gears per bin: 4\n*   Total gears = (Number of workshops) $\\times$ (Bins per workshop) $\\times$ (Gears per bin)\n*   Total gears = $8 \\times 6 \\times 4 = 192$ gears.\n\n**Step 2: Calculate the number of gears sent to the highlighted workshop.**\n*   The problem states that every shipment except the one for the highlighted workshop went to the second buyer.\n*   This implies that the shipment for the highlighted workshop was sent to the highlighted workshop.\n*   Number of gears for the highlighted workshop = (Bins per workshop) $\\times$ (Gears per bin)\n*   Highlighted workshop gears = $6 \\times 4 = 24$ gears.\n\n**Step 3: Calculate the number of gears sent to the resale buyer.**\n*   The resale buyer received all shipments except the one for the highlighted workshop.\n*   Resale buyer gears = (Total gears) - (Gears for the highlighted workshop)\n*   Resale buyer gears = $192 - 24 = 168$ gears.\n\nAlternatively, you can calculate the number of gears per workshop sent to the resale buyer:\n*   Gears per workshop sent to resale = $6 \\times 4 = 24$.\n*   Number of workshops sent to resale = $8 - 1 = 7$.\n*   Total resale gears = $7 \\times 24 = 168$.\n\n#### 168",
+ "generated_ids_sha256": "a575869951aef73407301dd8ded81b66434cc97a77d2bd2950e1b2ff652ecbee",
+ "arm": "solution-a",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "local",
+ "panel": "binding",
+ "checkpoint_sha256": "601321c5023339ef696c6c6561564a8a4e8f2cc4bb419a78d020c4acb5af1554",
+ "design_sha256": "d59d9dbf20a9edee44d14cd0d069e9c69c1cd7d5a13f2370cc98cbd9c1e57fc6"
+}

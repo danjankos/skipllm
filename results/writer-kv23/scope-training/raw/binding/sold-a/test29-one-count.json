@@ -1,0 +1,22 @@
+{
+ "id": "test29-one-count",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 742,
+ "eos": true,
+ "text": "To find the number of gears that went to the resale buyer, we need to determine the total number of gears in the order and subtract the number of gears sold to the highlighted workshop.\n\n**Step 1: Calculate the total number of gears in the order.**\n*   Number of workshops: 8\n*   Gears per workshop: 8 bins $\\times$ 4 gears/bin = 32 gears\n*   Total gears = Number of workshops $\\times$ Gears per workshop\n*   Total gears = $8 \\times 32 = 256$ gears\n\n**Step 2: Calculate the number of gears sold to the highlighted workshop.**\n*   The problem states that one workshop was highlighted.\n*   This workshop received 8 bins of 4 gears each.\n*   Gears sold to highlighted workshop = $8 \\times 4 = 32$ gears.\n\n**Step 3: Calculate the number of gears sold to the resale buyer.**\n*   The dealer paid $8 for every gear in the entire order.\n*   Total cost = $8 \\times 256 = 2048$ dollars.\n*   The resale price was $5 per item.\n*   Number of gears sold = Total Cost / Resale Price\n*   Number of gears sold = $2048 / 5 = 409.6$\n\nSince you cannot sell a fraction of a gear, we round to the nearest whole number.\n$409.6 \\approx 410$ gears.\n\n*Alternative Calculation Method (using unit prices):*\n*   Total gears = 256.\n*   Cost per gear = $8 / 256 = $0.03125.\n*   Resale price per gear = $5.\n*   Number of gears sold = $5 / 0.03125 = 1600$? No, wait.\n    *   Let's re-verify the cost per gear.\n    *   Total Cost = $8 \\times 256 = 2048$.\n    *   Resale Price = $5$.\n    *   Count = $2048 / 5 = 409.6$.\n    *   Rounding to the nearest integer gives 410.\n\nLet's double check the logic.\nTotal gears = 256.\nSold to highlighted = 32.\nRemaining gears = $256 - 32 = 224$.\nIf the dealer sold the remaining 224 gears at $5 each, the total revenue would be $224 \\times 5 = 1120$.\nThe total cost was $2048$.\nThe difference is $2048 - 1120 = 928$.\nThis implies the dealer made a profit, but the question asks \"How many gears went to the resale buyer?\".\nThe phrase \"The dealer kept the stock for every unhighlighted workshop and sold what was left\" implies the resale buyer bought the remaining inventory.\nThe calculation $2048 / 5 = 409.6$ represents the theoretical number of items if the price were exactly $5. Since you can't sell 0.6 of a gear, the integer number of gears sold is 410.\n\nFinal Answer: 410\n\n#### 410",
+ "generated_ids_sha256": "b76a62cc70ce643ae48e013af82e519c4db57a1ea892d5e0c599dba63e95f841",
+ "arm": "sold-a",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "binding",
+ "checkpoint_sha256": "aec8a7d7d4dd991bad2ad43614ab5c41362252aba5a8b091c9d7b24cd2e07813",
+ "design_sha256": "d59d9dbf20a9edee44d14cd0d069e9c69c1cd7d5a13f2370cc98cbd9c1e57fc6"
+}

@@ -1,0 +1,22 @@
+{
+ "id": "test30-one-count",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 542,
+ "eos": true,
+ "text": "To find the number of radios that went to the resale buyer, we need to determine the total number of radios purchased, subtract the number of radios kept by the unhighlighted branches, and then subtract the number of radios sold by the highlighted branch.\n\n**Step 1: Calculate the total number of radios purchased.**\nThe dealer bought radios for 8 branches.\nEach branch was assigned 4 parcels.\nEach parcel contained 7 radios.\nTotal radios = (Number of branches) $\\times$ (Parcels per branch) $\\times$ (Radios per parcel)\n$$ \\text{Total radios} = 8 \\times 4 \\times 7 $$\n$$ \\text{Total radios} = 32 \\times 7 = 224 $$\n\n**Step 2: Calculate the number of radios kept by the unhighlighted branches.**\nThe problem states that one branch was highlighted. This implies the remaining branches were unhighlighted.\nNumber of unhighlighted branches = $8 - 1 = 7$.\nEach unhighlighted branch kept 4 parcels.\nTotal radios kept = (Number of unhighlighted branches) $\\times$ (Parcels per branch) $\\times$ (Radios per parcel)\n$$ \\text{Total radios kept} = 7 \\times 4 \\times 7 $$\n$$ \\text{Total radios kept} = 28 \\times 7 = 196 $$\n\n**Step 3: Calculate the number of radios sold.**\nThe dealer sold the remaining stock.\nNumber of radios sold = (Total radios) - (Total radios kept)\n$$ \\text{Number of radios sold} = 224 - 196 $$\n$$ \\text{Number of radios sold} = 28 $$\n\nAlternatively, we can calculate the number of radios sold directly by the highlighted branch:\nNumber of radios sold = (Total radios) - (Total radios kept) - (Total radios sold by highlighted branch)\nWait, the logic is simpler:\nTotal sold = Total purchased - Total kept.\nSince the highlighted branch sold all its stock, the number of radios sold by the highlighted branch is equal to the number of radios kept by the highlighted branch.\nNumber of radios kept by highlighted branch = $1 \\times 4 \\times 7 = 28$.\nNumber of radios sold = $224 - 196 = 28$.\n\nThe resale price ($6 per item) is extra information not needed to determine the quantity sold.\n\n**Final Answer:**\n28",
+ "generated_ids_sha256": "f6459121563938b42a12ae6272e29da55ede50ba91bd620078b2f2f106a148d5",
+ "arm": "bought-b",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "local",
+ "panel": "binding",
+ "checkpoint_sha256": "fb2a8360fc46404ca7172df168ff1ad1258777c9c0c1675b668f6f27e88baebc",
+ "design_sha256": "d59d9dbf20a9edee44d14cd0d069e9c69c1cd7d5a13f2370cc98cbd9c1e57fc6"
+}

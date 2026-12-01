@@ -1,0 +1,17 @@
+{
+ "id": 1176,
+ "arm": "W11",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19
+ ],
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 1024,
+ "eos": false,
+ "text": "To find out how many days the teacher has before he has to recycle the piece of chalk, we need to determine the remaining amount of chalk relative to the new piece and then calculate how many 20% portions fit into that remaining amount.\n\n**Step 1: Determine the initial amount of chalk used.**\nLet the total length of the new piece of chalk be $L$.\nThe teacher used 45% of the chalk by the end of the day.\n$$L_{\\text{used}} = 0.45 \\times L$$\n\n**Step 2: Determine the remaining amount of chalk.**\nThe teacher is allowed to use up to 20% of the original piece each day.\n$$L_{\\text{remaining}} = L - L_{\\text{used}}$$\n$$L_{\\text{remaining}} = L - 0.45 \\times L = 0.55 \\times L$$\n\nSo, at the end of the day, there is still 55% of the original piece of chalk left.\n\n**Step 3: Calculate the number of 20% portions in the remaining amount.**\nThe teacher plans to use 20% of the original piece each subsequent day. We need to find out how many of these 20% chunks fit into the remaining 55% of the original piece.\nLet $n$ be the number of days.\n$$n \\times 20\\% \\leq 55\\%$$\n$$n \\times 0.20 \\leq 0.55$$\n$$n \\leq \\frac{0.55}{0.20}$$\n$$n \\leq 2.75$$\n\nSince the teacher cannot use a fraction of a day to write (he must use a full day's worth of usage to reach the 20% limit), he can complete 2 full days of writing at the 20% rate.\n- **Day 1 Usage:** 20% of original\n- **Day 2 Usage:** 20% of original\n- **Total Used So Far:** 40% of original\n- **Remaining Chalk:** 100% - 40% = 60% of original\n\nWait, let's re-evaluate the phrasing \"how many days does he have before he has to recycle\".\nThis usually implies the number of full days he can continue *without* hitting the 20% threshold.\nLet's trace the usage day by day starting from the end of the previous day (where 55% was left).\n\n- **Start of New Day (End of previous day):** 55% of original chalk remains.\n- **Goal for this day:** Use exactly 20% of the original chalk.\n- **Check if he can finish the day:**\n  - If he uses 20% of the original chalk, the remaining chalk is $55\\% - 20\\% = 35\\%$.\n  - Is $35\\% < 20\\%$? No. So he can still write on this day.\n- **End of This Day:** He has used 20% of the original chalk. The remaining chalk is 35% of the original.\n- **Start of Next Day:** 35% of original chalk remains.\n- **Goal for this day:** Use exactly 20% of the original chalk.\n- **Check if he can finish the day:**\n  - If he uses 20% of the original chalk, the remaining chalk is $35\\% - 20\\% = 15\\%$.\n  - Is $15\\% < 20\\%$? Yes. So he *cannot* finish the day without recycling.\n\nTherefore, he successfully completes 2 full days of writing at the 20% rate. On the 3rd day, he would need to write 20% of the original piece, but only 15% is left, forcing him to recycle.\n\nThe question asks \"how many days does he have *before* he has to recycle\".\nThis refers to the number of successful full days he can complete.\nHe completes Day 1.\nHe completes Day 2.\nHe stops at the beginning of Day 3.\n\nSo, he has 2 full days.\n\n**Alternative Calculation Method (Fractional Check):**\nTotal Remaining Chalk = $0.55 L$\nDaily Limit = $0.20 L$\nNumber of days = $\\frac{0.55}{0.20} = 2.75$\nSince he must complete a full day to be \"done\" with that day's usage, he can",
+ "generated_ids_sha256": "9a3de75eda31c232e3d02c1682604614db0adbafeacbfe9e37fb2ebe3f23e769"
+}

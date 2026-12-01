@@ -1,0 +1,28 @@
+{
+ "id": 6282,
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 896,
+ "eos": true,
+ "text": "To find the minimum amount of rain on the fourth day, we need to calculate the total volume of water accumulated over the three dry days and determine how much additional water is needed to reach the overflow threshold on the fourth day.\n\n### Step 1: Calculate the total accumulated water from Days 1, 2, and 3\n\n**Day 1:**\nThe text states: \"The first day it rained 10 inches.\"\n*   Accumulation = 10 inches.\n\n**Day 2:**\nThe text states: \"The second day it rained twice that much.\"\n*   Calculation: $10 \\times 2 = 20$ inches.\n*   Accumulation = 20 inches.\n\n**Day 3:**\nThe text states: \"On the third day, it rained 50% more than the second day.\"\n*   Calculation: $20 + (50\\% \\text{ of } 20) = 20 + 10 = 30$ inches.\n*   Accumulation = 30 inches.\n\n**Total Accumulation before Day 4:**\n$$10 + 20 + 30 = 60 \\text{ inches}$$\n\n### Step 2: Determine the Total Capacity Required\n\nThe area can hold the equivalent of **6 feet** of rain.\nTo compare this with the accumulated water in inches, we must convert the capacity to inches.\n*   There are 12 inches in 1 foot.\n*   Total Capacity = $6 \\times 12 = 72$ inches.\n\nThe area can also drain out **3 inches of rain per day**.\n*   Total Drainage Capacity = $3 \\text{ inches/day} \\times 3 \\text{ days} = 9$ inches.\n\n**Total Water Available to Handle (Capacity - Drainage):**\n$$72 \\text{ (Total Capacity)} - 9 \\text{ (Total Drainage)} = 63 \\text{ inches}$$\n\nThis means the area can safely hold 63 inches of water without overflowing, assuming the drainage happens continuously.\n\n### Step 3: Calculate the Minimum Rain on Day 4\n\nThe problem states the area \"flooded the fourth day before getting a chance to do any of the draining.\" This implies that the water accumulated on Day 4 plus the water drained on Days 1, 2, and 3 must equal or exceed the total capacity.\n\nLet $x$ be the amount of rain on the fourth day (in inches).\n\nThe total water entering the system over 4 days is:\n$$10 + 20 + 30 + x = 60 + x$$\n\nThe total water removed from the system over 4 days is:\n$$3 \\times 3 = 9$$\n\nFor the area to overflow on the fourth day, the total water entering must be greater than or equal to the total water capacity minus the total water drained.\n$$60 + x \\ge 63$$\n\nSolving for $x$:\n$$x \\ge 63 - 60$$\n$$x \\ge 3$$\n\nTherefore, the minimum amount of rain on the fourth day is 3 inches. If it rains exactly 3 inches, the total water is 63 inches, which matches the total capacity exactly. If it rains less than 3 inches, the total water would be less than 63, and the area would not have enough capacity to hold the water (since the 9 inches of drainage would have already happened, leaving less than 63 inches to be held, resulting in a partial overflow or no full overflow depending on the exact timing, but the condition \"flooded\" implies reaching the limit).\n\nTo ensure the area *does* flood (reaches the limit), the water level must reach 72 inches.\nCurrent water level (after 3 days) = 60 inches.\nWater drained = 9 inches.\nRemaining capacity = 63 inches.\nWater needed on Day 4 = Remaining Capacity - Current Water Level = $63 - 60 = 3$ inches.\n\n#### 3\n\n3 inches",
+ "generated_ids_sha256": "45d7be2c99846c0e0f00c6e9a46bd7272901bd2f408690617f877b6dbcf0ec97",
+ "bank_sources": {
+  "16": 16,
+  "17": 17,
+  "18": 18,
+  "19": 19,
+  "20": 20,
+  "21": 20,
+  "22": 18,
+  "23": 20
+ },
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "arm": "gdn22-18",
+ "depth": 24,
+ "site": "diamond"
+}

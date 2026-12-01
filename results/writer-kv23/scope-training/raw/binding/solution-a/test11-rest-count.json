@@ -1,0 +1,22 @@
+{
+ "id": "test11-rest-count",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 836,
+ "eos": true,
+ "text": "To find the number of gears that went to the resale buyer, we need to determine the total number of gears ordered, subtract the gears kept by the highlighted workshop, and then divide by the resale price.\n\n**Step 1: Calculate the total number of gears ordered.**\nThe problem states that each of the 8 workshops was assigned 4 bins of 6 gears each.\n*   Gears per workshop = $4 \\text{ bins} \\times 6 \\text{ gears/bin} = 24 \\text{ gears}$.\n*   Total workshops = 8.\n*   Total gears ordered = $8 \\text{ workshops} \\times 24 \\text{ gears/workshop} = 192 \\text{ gears}$.\n\n**Step 2: Calculate the total cost of the gears.**\nThe dealer paid $14 for every gear in the entire order.\n*   Total cost = $192 \\text{ gears} \\times \\$14/\\text{gear} = \\$2,688$.\n\n**Step 3: Calculate the number of gears kept by the highlighted workshop.**\nThe highlighted workshop kept its stock. Since the highlighted workshop is one of the 8 workshops, it received the same amount of gears as the others.\n*   Gears kept = 24 gears.\n\n**Step 4: Calculate the number of gears supplied to the resale buyer.**\nThe remaining gears were supplied to the buyer.\n*   Gears supplied = Total gears ordered - Gears kept\n*   Gears supplied = $192 - 24 = 168 \\text{ gears}$.\n\n**Alternative Calculation Method (using price):**\nWe can also calculate the number of gears by dividing the total cost by the resale price.\n*   Total cost = $2,688.\n*   Resale price = $5 per gear.\n*   Number of gears sold = $2,688 / 5 = 537.6$.\n\n*Wait, let's re-read the problem carefully.*\n\"One workshop was highlighted on the dispatch sheet. The highlighted workshop kept its stock, and all other workshops supplied the buyer.\"\nThis implies the *buyer* is the one receiving the gears from the *other* workshops. The \"resale buyer\" is the entity that bought the gears from the dealers.\nThe question asks: \"How many gears went to the resale buyer?\"\nThe \"resale buyer\" is the entity that purchased the gears from the dealers. The dealers sold the gears to this buyer.\nThe gears that went to the \"resale buyer\" are the gears that were *not* kept by the highlighted workshop.\nSo, the calculation $192 - 24 = 168$ is correct. The price information ($14 and $5) is actually extra information (distractors) unless we need to verify the total cost, but the question asks for the *count* of gears, not the price.\n\nLet's double check the logic.\n1.  **Total Order**: 8 workshops $\\times$ 24 gears = 192 gears.\n2.  **Highlighted Workshop**: Kept 24 gears.\n3.  **Resale Buyer**: Received the rest.\n4.  **Calculation**: $192 - 24 = 168$.\n\nThe price information ($14/gear and $5/gear) confirms the total value of the order ($2,688) and the value of the resale ($5 \\times 168 = 840$), but does not change the count of items.\n\n**Final Calculation:**\nTotal gears = $8 \\times 4 \\times 6 = 192$.\nGears kept = 24.\nGears for resale = $192 - 24 = 168$.\n\n#### 168",
+ "generated_ids_sha256": "08bc29b687e845243df34e254bf4984e92df044712a4a98fef8e16b7aab79070",
+ "arm": "solution-a",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "local",
+ "panel": "binding",
+ "checkpoint_sha256": "601321c5023339ef696c6c6561564a8a4e8f2cc4bb419a78d020c4acb5af1554",
+ "design_sha256": "d59d9dbf20a9edee44d14cd0d069e9c69c1cd7d5a13f2370cc98cbd9c1e57fc6"
+}

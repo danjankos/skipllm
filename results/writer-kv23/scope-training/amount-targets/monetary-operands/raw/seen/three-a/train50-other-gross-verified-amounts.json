@@ -1,0 +1,22 @@
+{
+ "id": "train50-other-gross-verified-amounts",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 894,
+ "eos": true,
+ "text": "To find the total amount paid to purchase the whole original order, we need to determine the number of allocations and the cost per allocation.\n\n**Step 1: Determine the number of allocations.**\nThe problem states that Kim ordered bottles for **6 clinics**.\nEach allocation contained **3 trays**.\nEach tray held **6 bottles**.\n\nFirst, let's calculate the total number of individual items (bottles) in the original order:\n$$ \\text{Total Items} = 6 \\text{ clinics} \\times 3 \\text{ trays/allocation} \\times 6 \\text{ bottles/tray} = 108 \\text{ items} $$\n\nNext, we calculate the number of allocations:\n$$ \\text{Number of Allocations} = \\frac{\\text{Total Items}}{\\text{Items per Allocation}} = \\frac{108}{3} = 36 \\text{ allocations} $$\n\n**Step 2: Calculate the cost per allocation.**\nThe purchase price was **$11 per item**.\nSince there are 108 items in the original order and 36 allocations, the cost per allocation is:\n$$ \\text{Cost per Allocation} = \\frac{\\text{Total Cost}}{\\text{Number of Allocations}} = \\frac{1188}{36} $$\n\nLet's perform the division:\n$$ 1188 \\div 36 = 33 $$\nSo, the purchase cost for each allocation was **$33**.\n\n**Step 3: Calculate the total cost of the original order.**\nThe problem asks for the total dollars paid to purchase the **whole original order**.\nWe already calculated this in Step 2:\n$$ \\text{Total Cost} = 1188 $$\n\n*Verification using the resale data (optional but good for consistency):*\nThe ledger says the resale brought in $810.\nResale price per item = $9.\nTotal items = 108.\nTotal resale revenue = $108 \\times 9 = 972$.\nThe difference between the resale revenue ($972) and the purchase cost ($1188) represents the loss on the marked allocation.\n$1188 - 972 = 216$.\nThe marked allocation had 3 items.\n$216 / 3 = 72$ loss per marked item.\n$72 / 11 = 6.54$... This seems inconsistent with the integer math above. Let's re-read carefully.\n\n\"Each received an allocation of 3 trays holding 6 bottles each.\"\nTotal items = $6 \\times 3 \\times 6 = 108$.\nPurchase price = $11/item. Total Purchase = $1188$.\n$1188 / 11 = 108$. This matches.\nNumber of allocations = $108 / 3 = 36$.\nResale price = $9/item. Total Resale = $108 \\times 9 = 972$.\nThe problem states the resale brought in $810.\n$972 \\neq 810$.\nThere is a discrepancy in the problem statement's numbers ($810 vs $972). However, the question asks specifically: **\"How many dollars were paid to purchase the whole original order?\"**\n\nThe purchase price is explicitly given as **$1188** in the ledger records (\"the entire inventory purchase cost $1188\"). The resale figure ($810) is likely a distractor or contains a typo in the problem description (perhaps the resale price was meant to be different, or the number of allocations/trays is different). Since the question asks for the purchase amount, we rely on the explicit purchase cost figure provided.\n\nCalculation confirmation:\nTotal Cost = (Price per item) $\\times$ (Total Items)\nTotal Cost = $11 \\times 108 = 1188$.\n\nThe ledger explicitly states: \"the entire inventory purchase cost $1188\".\n\n#### 1188",
+ "generated_ids_sha256": "6d718eff9327a34aa236f486906765dc1fc04291823a3d74ea347a7b33035a70",
+ "arm": "three-a",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "local",
+ "panel": "seen",
+ "checkpoint_sha256": "7ac23fa38fcbcb1f35b58b4bcec07ffe560d0e61f29f62db0e9fbc8157c9681d",
+ "design_sha256": "0289b920f8c404347f12c15515fec52b3e573e3d2253592c94568b33018c09d8"
+}

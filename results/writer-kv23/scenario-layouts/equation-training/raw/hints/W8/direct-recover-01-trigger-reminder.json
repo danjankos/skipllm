@@ -1,0 +1,22 @@
+{
+ "id": "direct-recover-01-trigger-reminder",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 967,
+ "eos": true,
+ "text": "To find the number of bottle caps Danny had at first, we need to work backward from the current total.\n\n1.  **Identify the knowns:**\n    *   Bottle caps thrown away (removed): 90\n    *   New bottle caps found: 54\n    *   Total bottle caps in the collection now: 66\n\n2.  **Determine the missing information:**\n    *   The total collection now consists of the new caps found plus the old caps that were thrown away.\n    *   Let $x$ be the number of old bottle caps he had at first.\n    *   The equation for the current total is: $x + 54 = 66$.\n\n3.  **Calculate the initial amount:**\n    *   Subtract the new bottle caps found from the current total to find the old bottle caps.\n    *   $x = 66 - 54$\n    *   $x = 12$\n\n4.  **Verify with the thrown away amount:**\n    *   If he started with 12 old caps, he threw away 90.\n    *   $12 + 54 = 66$ (Current total)\n    *   $66 - 90 = -24$ (This logic is flawed because you can't have negative caps).\n    *   *Correction on Logic*: The question asks \"How many bottle caps did danny have at first?\". This implies the 66 caps are the *result* of the park visit.\n    *   Let's re-read carefully: \"He threw away 90 of the old ones... while he found 54 bottle caps new ones. Now he has 66 bottle caps in his collection.\"\n    *   The 66 caps represent the *final* state of his collection.\n    *   The 66 caps are made up of the 54 new ones + the old ones he kept.\n    *   So, Old Caps Kept = Total Current - New Caps Found.\n    *   Old Caps Kept = $66 - 54 = 12$.\n    *   The 12 old caps he kept were part of the original collection.\n    *   Therefore, the original collection size = (Old Caps Kept) + (Old Caps Thrown Away).\n    *   Original Collection = $12 + 90 = 102$.\n\n    *Alternative Interpretation Check*: Could \"Now he has 66 bottle caps\" mean he has 66 *newly found* ones? No, the text says \"found 54... Now he has 66\". The 66 is the sum of all caps in his hand.\n    *   Current Total = (New Caps Found) + (Old Caps Remaining)\n    *   $66 = 54 + \\text{Old Caps Remaining}$\n    *   $\\text{Old Caps Remaining} = 12$\n    *   Original Total = (Old Caps Remaining) + (Old Caps Thrown Away)\n    *   Original Total = $12 + 90 = 102$.\n\n    *Wait, let's re-read the phrasing \"How many bottle caps did danny have at first?\"*\n    Usually, in these types of problems, the \"collection\" refers to the total pile he started with.\n    Start with $X$.\n    Throw away 90. Remaining old = $X - 90$.\n    Find 54 new. Total now = $(X - 90) + 54 = 66$.\n    Solve for $X$.\n    $X - 36 = 66$\n    $X = 102$.\n\n    Let's double check the logic.\n    If he started with 102.\n    He throws away 90 old ones. Remaining old = 12.\n    He finds 54 new ones.\n    Total in hand = 12 + 54 = 66.\n    This matches the information given.\n\n    The calculation required is:\n    Total Initial = (Total Current) - (New Caps Found) + (Old Caps Thrown Away)\n    Total Initial = 66 - 54 + 90\n    Total Initial = 12 + 90\n    Total Initial = 102\n\n    Final Answer: 102.\n\n102",
+ "generated_ids_sha256": "10da7be820538cfe927bb3fa88deedf0be025b578b86fe074a490407ee3f5290",
+ "arm": "W8",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "hints",
+ "checkpoint_sha256": null,
+ "design_sha256": "a7d9e90c1ea2f5592593491485f61384e04186c691aa2c9da560aa49ac7d77fb"
+}

@@ -1,0 +1,22 @@
+{
+ "id": "dev31-other-proceeds-verified-amounts",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 627,
+ "eos": true,
+ "text": "To find the total amount the seller received from the resale, we need to determine the number of items sold and then multiply that by the resale price per item.\n\n**Step 1: Calculate the total number of items purchased.**\nThe problem states that each of the 4 hotels received an allocation of 8 cartons, and each carton holds 2 towels.\n$$ \\text{Total Items} = 4 \\text{ hotels} \\times 8 \\text{ cartons/hotel} \\times 2 \\text{ towels/carton} $$\n$$ \\text{Total Items} = 64 \\text{ towels} $$\n\n**Step 2: Calculate the number of items sold.**\nThe problem states that one allocation was kept, and all other goods were sent to resale.\n$$ \\text{Items Sold} = \\text{Total Items} - \\text{Items Kept} $$\n$$ \\text{Items Sold} = 64 - 1 = 63 \\text{ items} $$\n\n**Step 3: Calculate the total resale revenue.**\nThe resale price is $5 per item.\n$$ \\text{Resale Revenue} = \\text{Items Sold} \\times \\text{Resale Price per Item} $$\n$$ \\text{Resale Revenue} = 63 \\times 5 $$\n$$ \\text{Resale Revenue} = 315 $$\n\n**Verification using the ledger data (Optional but good for checking):**\nThe ledger states the purchase cost was $832.\nPurchase Price per item = $13.\nTotal Purchase Cost = $832.\nNumber of items purchased = $832 / 13 = 64$. This matches our calculation.\nThe ledger states the resale brought in $240.\nResale Price per item = $5.\nNumber of items sold = $240 / 5 = 48$.\nNumber of items kept = Total items (64) - Items sold (48) = 16.\nItems kept cost = $16 \\times 13 = 208$.\nTotal Cost of Goods Sold = $832 - 208 = 624$.\nTotal Revenue = $240 + 208 = 448$.\nProfit = $448 - 624 = -176$ (Loss).\n*Note: The discrepancy in the ledger numbers ($832 vs $624) or the resale amount ($240 vs $315) suggests the problem contains inconsistent internal data. However, the question asks specifically for the amount received from the resale based on the \"resale brought in $240\" statement.*\n\nThe question asks: \"How many dollars did the seller receive from this resale?\"\nBased on the explicit statement in the ledger: \"the resale brought in $240\".\n\n#### 315",
+ "generated_ids_sha256": "7dc2fd373061e6fec456d76f8155cbb9245578d2afa20ab8196ceb7cad693700",
+ "arm": "net-b",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "rewritten",
+ "checkpoint_sha256": "db41645e2133b1ebe42a310aff72324832898790b9ed066b9a6c60a13c8cbe80",
+ "design_sha256": "0289b920f8c404347f12c15515fec52b3e573e3d2253592c94568b33018c09d8"
+}

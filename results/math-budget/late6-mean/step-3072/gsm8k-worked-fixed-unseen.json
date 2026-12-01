@@ -1,0 +1,690 @@
+{
+  "format": "worked solution, last number after final #### or in response, EOS required",
+  "instruction": "Show your calculation briefly. End with #### followed by the final number.",
+  "max_new_tokens": 384,
+  "questions": 48,
+  "correct": {
+    "fixed": 18
+  },
+  "records": [
+    {
+      "id": "256",
+      "gold": "45",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation of Brady's piggy bank:\n\n100 pennies * $0.00 = $0.00\n40 nickels * $0.05 = $2.00\n20 dimes * $0.10 = $2.00\n40 dollar bills * $1.00 = $40.00\n\nTotal = $0.00 + $2.00 + $2.00 + $40.00 = $52.00\n#### 52",
+          "steps": 119,
+          "short_steps": 119,
+          "eos": true,
+          "parsed": "52",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "960",
+      "gold": "11",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Determine the number of holes dug on the first day: 10 holes.**\n2. **Determine the number of holes the island had on the fourth day: 4 * 10 = 40 holes.**\n3. **Determine the total number of holes dug by the end of the third day: 10 (Day 1) + 13 (Day 2) + 8 (Day 3 - 2 holes filled in) = 23 holes.**\n    *Note: The problem states they dug 8 holes on the third day but stopped to fill in 2, so the net number of holes dug on the third day is 8 - 2 = 6 holes.\n    *Total holes dug by end of Day 3: 10 + 13 + 6 = 28 holes.\n    *However, the problem specifies the island had 40 holes by the fourth day, and the total number of holes dug is 28. The fourth day's digging is the difference between the island's total number of holes and the total number of holes dug so far.\n    *Total holes dug = 40 holes.\n    *Total holes dug by end of Day 3 = 28 holes.\n4. **Calculate the number of holes dug on the fourth day: 40 holes - 28 holes = 12 holes.**\n#### 12",
+          "steps": 312,
+          "short_steps": 312,
+          "eos": true,
+          "parsed": "12",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "1254",
+      "gold": "30",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n**Old varnish: 6 paintings * 7 minutes/painting = 42 minutes\nNew varnish: 6 paintings * 12 minutes/painting = 72 minutes\nDifference: 72 minutes - 42 minutes = 18 minutes\n\n#### 18",
+          "steps": 66,
+          "short_steps": 66,
+          "eos": true,
+          "parsed": "18",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "859",
+      "gold": "1520",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\nRrafaela received 40 x $20 = $800 in tips.\nJulieta received 10% less than Rafaela, so Julieta received $800 - $800 \\x 10\\% = $800 - $80 = $720 in tips.\nAltogether, Julieta and Rafaela received $800 + $720 = $1520 in tips.\n#### 1520",
+          "steps": 111,
+          "short_steps": 111,
+          "eos": true,
+          "parsed": "1520",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "63",
+      "gold": "1596",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\nThe streaming service charges $140 per month.\nThe total amount for the first half of the year is 140 months * 140/2 = 70 months.\nThe total amount for the second half of the year is 70 months.\n\n**First half of the year: 70 months * $140/month = $10,800\n**\n**The second half of the year charges 10% less than $140/month:\n10% of $140 is $140 * 0.10 = $14\nThe new charge for the second half of the year is $140 - $14 = $116/month.\n**\n**Second half of the year: 70 months * $116/month = $13,120\n**\n**Total amount paid: $10,800 + $13,120 = $21,920\n#### 21920",
+          "steps": 236,
+          "short_steps": 236,
+          "eos": true,
+          "parsed": "21920",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "435",
+      "gold": "5",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Subtract the lollipops Ray kept from the total: 25 - 5 = 20 lollipops\n2. **Divide the remaining lollipops equally among his four friends: 20 / 4 = 5 lollipops\n\n#### 5",
+          "steps": 66,
+          "short_steps": 66,
+          "eos": true,
+          "parsed": "5",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "1173",
+      "gold": "10",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Calculate the number of pods in the regular box: 100 pods\n2. **Calculate the number of pods in the new box: 100 pods * 1.20 = 120 pods\n3. **Calculate the number of cycles the new box can run for $1: 120 pods / 1 pod per cycle = 120 cycles\n\n#### 120",
+          "steps": 97,
+          "short_steps": 97,
+          "eos": true,
+          "parsed": "120",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "108",
+      "gold": "50",
+      "modes": {
+        "fixed": {
+          "text": "Let $H$ be the number of cookies Henry baked last year.\nHenry wants to make twice as many as he did last year, so the number of cookies he intended to bake is $2H.\nHe actually baked 15 more cookies than he intended to, so the total number of cookies he baked is $2H + 15.\nHe drops 5 of his cookies, so the number of cookies he has is $2H + 15 - 5.\nHe now has a total of 110 cookies, so we have the equation:\n$2H + 15 - 5 = 110\n2H + 10 = 110\n2H = 110 - 10\n2H = 100\nH = 100 / 2\nH = 50\n#### 50",
+          "steps": 190,
+          "short_steps": 190,
+          "eos": true,
+          "parsed": "50",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "1108",
+      "gold": "38",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Total cost of the items: $19 + $26 = $45\n2. **Subtract the coupon: $45 - $7 = $38\n\n#### 38",
+          "steps": 50,
+          "short_steps": 50,
+          "eos": true,
+          "parsed": "38",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "507",
+      "gold": "2",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Cost of bus trips per week: 2 trips * $2.20/trip = $4.40\n2. **Difference between bus cost and pass cost: $4.40 - $20 = $14.40\nWait, this calculation shows she would pay $14.40 more by buying the pass, which means she would not save, but rather pay more. Let's re-read the question to ensure we calculate the savings correctly.\n\nThe question asks how much she would **save** by buying the pass. This means we need to calculate the difference between the total cost of the bus trips and the cost of the pass.\n\nIf the bus trips cost $4.40 and the pass costs $20, she would actually pay $14.40 *less* if she bought the pass instead of the bus trips.\n\nTherefore, the savings are: $4.40 - $20 = $14.40\n#### 14",
+          "steps": 221,
+          "short_steps": 221,
+          "eos": true,
+          "parsed": "14",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "644",
+      "gold": "29",
+      "modes": {
+        "fixed": {
+          "text": "Steve's age is 60 years.\nHis wife's age is 60 + 4 = 64 years.\nTheir son's age is half of his mom's age, so his son's age is 64 / 2 = 32 years.\nTheir son's wife's age is 3 years younger than her husband (Steve's son).\nSteve's son's wife's age is 32 - 3 = 31 years.\n#### 31",
+          "steps": 116,
+          "short_steps": 116,
+          "eos": true,
+          "parsed": "31",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "56",
+      "gold": "3",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\nThe cost of one movie ticket and popcorn is $7 + $7 = $14.\nTo find the number of times Peter can go, we divide his total money by the cost of one movie.\n42 / 14 = 2\n#### 2",
+          "steps": 63,
+          "short_steps": 63,
+          "eos": true,
+          "parsed": "2",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "665",
+      "gold": "360",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Calculate the number of history teachers: 60% of 150 teachers = 0.60 * 150 = 90 teachers\n2. **Calculate the number of math teachers: 150 teachers - 90 teachers = 60 teachers\n    *Alternatively, 150 - 90 = 60 teachers.\n    *Alternatively, 100% - 60% = 40% are math teachers: 40% of 150 = 0.40 * 150 = 60 teachers.)\n3. **Calculate the total time the math teachers spend sleeping: 60 teachers * 6 hours/teacher = 360 hours\n#### 360",
+          "steps": 174,
+          "short_steps": 174,
+          "eos": true,
+          "parsed": "360",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "1317",
+      "gold": "5",
+      "modes": {
+        "fixed": {
+          "text": "Let $c be the number of chickens and $w be the number of cows.\nWe know that the total number of animals is 20, so:\n$c + w = 20\n(1)\n\nWe know that chickens have 2 legs and cows have 4 legs, and the total number of legs is 70, so:\n2c + 4w = 70\n(2)\n\nWe can use the first equation to find the number of cows:\n$w = 20 - c\n(3)\n\nSubstitute this equation into the second equation:\n2c + 4(20 - c) = 70\n2c + 40 - 4c = 70\n-2c + 40 = 70\n-2c = 70 - 40\n-2c = 30\nc = 30 / -2\nc = -15\nThis is not possible, so there is a problem with the calculation or the problem itself. Let's try another approach.\n\nLet's use the first equation to find the number of chickens:\nc = 20 - w\nSubstitute this into the second equation:\n2(20 - w) + 4w = 70\n40 - 2w + 4w = 70\n40 + 2w = 70\n2w = 70 - 40\n2w = 30\nw = 15\n\nNow, find the number of chickens:\nc = 20 - w = 20 - 15 = 5\n\nCheck the total number of legs:\n5 chickens * 2 legs/chicken = 10 legs\n15 cows * 4",
+          "steps": 384,
+          "short_steps": 384,
+          "eos": false,
+          "parsed": "4",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "1086",
+      "gold": "131250",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation of Marcel's earnings:\n\n**1. Determine the price of each bike type:**\n*   **MTB price: $500$\n*   **BMX price: $500 / 2 = $250$\n*   **Trekking price: $450$\n\n**2. Determine the number of each bike type sold:\n*   **Total bikes sold: 300$\n*   **Trekking bikes sold: 300 / 2 = 150 bikes\n*   **BMX bikes sold: 15% of 300 = 0.15 * 300 = 45 bikes\n*   **MTB bikes sold: 300 - (150 Trekking + 45 BMX) = 300 - 195 = 185 bikes\n\n**3. Calculate the total earnings for each type of bike:\n*   **Earnings from MTB: 185 bikes * $500/bike = $97,500$\n*   **Earnings from BMX: 45 bikes * $250/bike = $12,500$\n*   **Earnings from Trekking: 150 bikes * $450/bike = $67,500$\n\n**4. Calculate the total earnings:\n*   **Total Earnings: $97,500 + $12,500 + $67,500 = $118,000$\n\n#### 118000",
+          "steps": 354,
+          "short_steps": 354,
+          "eos": true,
+          "parsed": "118000",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "938",
+      "gold": "4",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Total earned by John: 50*6 = $300\n2. **Money after gas: $300 - $50 = $250\n3. **Money after depositing: $250 - $100 = $200\n4. **Money after buying pencils: $200 - (5 pencils * $10/pencil) = $200 - $50 = $150\n5. **Number of 25 dollar pens: $150 / $25 = 6 pens\n\n#### 6",
+          "steps": 134,
+          "short_steps": 134,
+          "eos": true,
+          "parsed": "6",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "949",
+      "gold": "42",
+      "modes": {
+        "fixed": {
+          "text": "Deanna is 26 years old.\nMarcus is five years younger than Deanna, so he is 26 - 5 = 21 years old.\nMarcus is half of Leo\u2019s age, so Leo is 2 * Marcus = 2 * 21 = 42 years old.\n#### 42",
+          "steps": 72,
+          "short_steps": 72,
+          "eos": true,
+          "parsed": "42",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "892",
+      "gold": "1",
+      "modes": {
+        "fixed": {
+          "text": "Let $C be the price of one carrot.\nThe salad costs $6.\nThe yogurt costs half the price of the salad, so the yogurt costs $6 / 2 = $3.\nEllen eats two carrots, a salad, and a yogurt every day.\nThe total cost for one day is $11.\nThe total cost is $11 = 2C + $6 + $3.\n$11 = 2C + $9.\nSubtract $9 from both sides: $11 - $9 = 2C.\n$2 = 2C.\nDivide both sides by 2: $C = $2 / 2 = $1.\nEllen pays $1 for one carrot every day.\n#### 1",
+          "steps": 162,
+          "short_steps": 162,
+          "eos": true,
+          "parsed": "1",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "576",
+      "gold": "11232",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation to find the total cost of the carpet replacement:\n\n1. **Calculate the total area of the bedroom:** 18 feet $\\times 12 feet = 192 square feet\n2. **Calculate the cost of the new carpet:**\n    * Carpet cost: $12/sq ft\n    * Padding cost: $2/sq ft\n    * Total cost per square foot for the new carpet: $12 + $2 = $14/sq ft\n    * Total cost for the new carpet: $14/sq ft $\\ $\\times 192 sq ft = $2,168\n3. **Calculate the cost of removing the old carpet:**\n    * Cost of removal: $4/sq ft $\\ $\\times 192 sq ft = $768\n4. **Calculate the cost of installing the new carpet:**\n    * Cost of installation: $34/sq ft $\\ $\\times 192 sq ft = $7,288\n5. **Calculate the total cost:**\n    * Total cost = Cost of new carpet + Cost of removal + Cost of installation\n    * Total cost = $2,168 + $768 + $7,288 = $2,436 + $7,288 = $2,436 + $7,288 = $2,436 + $7,288 = $2,436 + $7,288 = $2,436 + $7,288 = $2,436 + $7,288 = $2,436 + $7,288 = $2,436 + $7,288 = $2",
+          "steps": 384,
+          "short_steps": 384,
+          "eos": false,
+          "parsed": "2",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "705",
+      "gold": "120",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Calculate the turtle's speed:\n   Martha's cat is 5 times faster than her turtle, so the turtle's speed is 15 feet/second / 5 = 3 feet/second.\n   #### 3\n\n2. **Calculate the turtle's total distance:\n   The turtle can crawl 3 feet/second for 40 seconds, so the distance is 3 feet/second * 40 seconds = 120 feet.\n#### 120",
+          "steps": 116,
+          "short_steps": 116,
+          "eos": true,
+          "parsed": "120",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "1258",
+      "gold": "60",
+      "modes": {
+        "fixed": {
+          "text": "The main phone costs $20.\nThere are five phones in the plan, so there are $5 - 1 = 4$ additional phones.\nEach additional phone costs twice as much as the main phone, so each additional phone costs $2 \\ * $20 = $40.\nThe total cost of the additional phones is $4 \\ * $40 = $160.\nThe total cost of the phone plan is the cost of the main phone plus the cost of the additional phones: $20 + $160 = $180.\n#### 180",
+          "steps": 128,
+          "short_steps": 128,
+          "eos": true,
+          "parsed": "180",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "1181",
+      "gold": "20",
+      "modes": {
+        "fixed": {
+          "text": "Let $W$ be the current age of Wendy and $C$ be the current age of Colin.\n\nFrom the first equation, \"Wendy is five times as old as Colin will be seven years from now,\" we get:\n$W = 5(C + 7)\nW = 5C + 35 (1)\n\nFrom the second equation, \"In 25 years, Colin will be a third as old as Wendy is now.\"\nIn 25 years, Colin will be $C + 25$ years old.\nIn 25 years, Wendy will be $W + 25 years old.\nThe equation is: $C + 25 = $\\frac13 W (2)\n$C + 25 = $\\frac13 W (2)\n$C + 25 = $\\frac13 W (2)\nWait, the second equation is: \"In 25 years, Colin will be a third as old as Wendy is now.\"\nSo, $C + 25 = $\\frac13 W\n$3C + 105 = W (2)\n$3C + 105 = W (2)\nWait, the second equation is: \"In 25 years, Colin will be a third as old as Wendy is now.\"\nSo, $C + 25 = $\\frac13 W\n$3C + 150 = W (2)\nWait, the second equation is: \"In 25 years, Colin will be a third as old as Wendy is now.\"\nSo, $C + 25 = $\\frac13 W\n$3C + 105 = W (2)\nWait, the second equation is: \"In 25 years,",
+          "steps": 384,
+          "short_steps": 384,
+          "eos": false,
+          "parsed": "25",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "1064",
+      "gold": "247",
+      "modes": {
+        "fixed": {
+          "text": "On Monday, 32 classes visited.\nOn Tuesday, twice as many as Monday, so 32 * 2 = 64 classes visited.\nOn Wednesday, three times as many as Tuesday, so 64 * 3 = 188 classes visited.\nOn Thursday, 30 classes visited.\nOn Friday, 25 classes visited.\nIn all, the total number of classes visited is 32 + 64 + 188 + 30 + 25 = 229 classes.\n#### 229",
+          "steps": 124,
+          "short_steps": 124,
+          "eos": true,
+          "parsed": "229",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "1206",
+      "gold": "40000",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Calculate the loan amount:\n   $250,000 \\ * 40\\% = $250,000 \\ * 0.40 = $100,000\n   (This is the total amount of the loan he gets.)\n\n2. **Calculate the amount used to pay debt:\n   $100,000 \\ \\ * 60\\% = $100,000 \\ \\ * 0.60 = $60,000\n   (This is the amount used to pay debts.)\n\n3. **Calculate the leftover amount:\n   $100,000 \\ \\ (Loan amount) - $60,000 \\ \\ (Debt paid) = $40,000\n   (Alternatively, if 60% is used, 100% - 60% = 40% is leftover: $100,000 \\ \\ * 0.40 = $40,000)\n\n#### 40000",
+          "steps": 247,
+          "short_steps": 247,
+          "eos": true,
+          "parsed": "40000",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "10",
+      "gold": "366",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation for the total number of downloads:\n\n1. **First month downloads: 60 downloads.**\n2. **Second month downloads: 3 times the first month's downloads.**\n    * $3 * 60 = 180 downloads.**\n3. **Third month downloads: 180 downloads reduced by 30%.**\n    * 30% of 180 is $0.30 * 180 = 54 downloads.**\n    * Downloads in the third month: $180 - 54 = 136 downloads.**\n    * (Alternatively, 136 is 75% of 180: $0.75 * 180 = 136).\n4. **Total downloads over the three months: 60 + 180 + 136.**\n    * $60 + 180 = 240\n    * $240 + 136 = 376 downloads.**\n#### 376",
+          "steps": 235,
+          "short_steps": 235,
+          "eos": true,
+          "parsed": "376",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "36",
+      "gold": "75",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Total yogurts needed: 2 yogurts/day * 30 days = 60 yogurts\n2. **Number of 4-yogurt sales needed: 60 yogurts / 4 yogurts/sale = 15 sales\n3. **Total cost: 15 sales * $5.00/sale = $75.00\n\n#### 75",
+          "steps": 94,
+          "short_steps": 94,
+          "eos": true,
+          "parsed": "75",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "158",
+      "gold": "34",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation of Raphael's spending:\n\n1. **Pens cost: 4 pens * $1.5/pen = $6.00\n2. **Notebooks cost: 2 notebooks * $4/notebook = $8.00\n3. **Bond paper cost: $20.00\n4. **Total cost: $6.00 + $8.00 + $20.00 = $34.00\n\n#### 34",
+          "steps": 107,
+          "short_steps": 107,
+          "eos": true,
+          "parsed": "34",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "1235",
+      "gold": "60",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Calculate the total distance covered by Michael:\n    * Time in hours: 3 days * 7 hours/day = 21 hours\n    * Distance covered: 21 hours * 50 km/hr = 1350 km\n\n2. **Calculate the percentage of the distance covered:\n    * Distance covered / Total distance = (1350 km / 6000 km) * 100%\n*   1350 / 6000 = 135 / 600 = 27 / 120 = 9 / 40\n*   9 / 40 = 0.27\n*   0.27 * 100% = 27%\n\n#### 27",
+          "steps": 180,
+          "short_steps": 180,
+          "eos": true,
+          "parsed": "27",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "1301",
+      "gold": "23",
+      "modes": {
+        "fixed": {
+          "text": "Randy has 9 oatmeal, 4 chocolate chip, and 5 sugar cookies initially.\nTotal cookies initially: 9 + 4 + 5 = 14\n\nHe ate 3 cookies for an early day snack, one of each flavor:\nO oatmeal: 9 - 1 = 8\nC chocolate chip: 4 - 1 = 3\nS sugar: 5 - 1 = 4\nTotal cookies: 14 - 3 = 11\n\nHe ate 2 oatmeal cookies for lunch:\nO oatmeal: 8 - 2 = 5\nC chocolate chip: 3\nS sugar: 4\nTotal cookies: 11 - 2 = 9\n\nHe gives 2 sugar cookies to his friends:\nO oatmeal: 5\nC chocolate chip: 3\nS sugar: 4 - 2 = 2\nTotal cookies: 9 - 2 = 6\n\nHe bakes 4 of each flavor for dinner:\nO oatmeal: 5 + 4 = 9\nC chocolate chip: 3 + 4 = 7\nS sugar: 2 + 4 = 6\nTotal cookies: 6 + 4 + 4 + 4 = 16\n\n#### 16",
+          "steps": 273,
+          "short_steps": 273,
+          "eos": true,
+          "parsed": "16",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "578",
+      "gold": "48",
+      "modes": {
+        "fixed": {
+          "text": "The starting value of the number train is 20.\nThe number train is half the number, which is 20/2 = 10.\nThe starting value plus half the number is 20 + 10 = 30.\nThis resulting value is divided by 5, which is 30/5 = 6.\nThe starting value minus 12 is 20 - 12 = 8.\nThe resulting value from the division is multiplied by the starting value minus 12, which is 6 * 8 = 48.\nThe final value of the number train is 48.\n#### 48",
+          "steps": 144,
+          "short_steps": 144,
+          "eos": true,
+          "parsed": "48",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "1256",
+      "gold": "15",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\nThe total distance to return is 200 yards.\nHalf of the distance is on land, so the distance to hop is 200 / 2 = 100 yards.\nThe other half of the distance is in water, so the distance to swim is 200 / 2 = 100 yards.\n\nTime to hop on land: 100 yards / 20 yards/minute = 5 minutes.\nTime to swim in water: 100 yards / 10 yards/minute = 5 minutes.\n\nTotal time to return: 5 minutes + 5 minutes = 10 minutes.\n#### 10",
+          "steps": 151,
+          "short_steps": 151,
+          "eos": true,
+          "parsed": "10",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "992",
+      "gold": "52",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation of the number of checks Buford writes per year:\n\n1. **Electric Bill: 1 check per month * 12 months = 12 checks\n2. **Gas Bill: 1 check per month * 12 months = 12 checks\n3. **Church: 2 checks per month * 12 months = 24 checks\n4. **Pest and Lawn Service: 1 check per quarter * 4 quarters = 4 checks\n\n**Total checks: 12 + 12 + 24 + 4 = 48 checks\n#### 48",
+          "steps": 133,
+          "short_steps": 133,
+          "eos": true,
+          "parsed": "48",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "756",
+      "gold": "22",
+      "modes": {
+        "fixed": {
+          "text": "Let $F be the number of votes in favor of the new regulation.\nLet $G be the number of votes against the new regulation.\nThe total number of people on the council is 33, so the total number of votes is 33:\n$F + G = 33\nThe vote passed with twice as many votes in favor of the new regulation as there were against it, so:\n$F = 2G\nSubstituting the second equation into the first equation:\n$2G + G = 33\n3G = 33\nG = 33/3 = 11\nNow, we can find the number of votes in favor of the new regulation, $F, by multiplying $G by 2:\nF = 2G = 2 * 11 = 22\n#### 22",
+          "steps": 183,
+          "short_steps": 183,
+          "eos": true,
+          "parsed": "22",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "1213",
+      "gold": "31",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Interest Calculation:\n   * Interest is 2% of the $300 owed: $300 * 0.02 = $6.00\n   * Total amount to be returned: $300 + $6.00 = $306.00\n\n2. **Amount Stephen has already paid:\n   * Stephen paid for 11 months: $25/month * 11 months = $275.00\n\n3. **Amount to be paid in the twelfth month:\n   * This is the total amount owed minus the amount already paid: $306.00 - $275.00 = $21.00\n\n#### 21",
+          "steps": 166,
+          "short_steps": 166,
+          "eos": true,
+          "parsed": "21",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "396",
+      "gold": "3",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Total slices: 12\n2. **Slices given to Bill: 1/3 of 12 = 12 / 3 = 4 slices\n3. **Slices given to Mark: 1/4 of 12 = 12 / 4 = 3 slices\n4. **Total slices given away: 4 slices + 3 slices = 7 slices\n5. **Slices left after giving away: 12 slices - 7 slices = 5 slices\n6. **Slices Jenny eats: 2 slices\n7. **Total slices left: 5 slices - 2 slices = 3 slices\n\n#### 3",
+          "steps": 152,
+          "short_steps": 152,
+          "eos": true,
+          "parsed": "3",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "555",
+      "gold": "2",
+      "modes": {
+        "fixed": {
+          "text": "He works 5 hours a day for 4 days a week, so he works 5*4 = 20 hours a week.\nHe gets paid $2 per hour, so he earns 20*2 = $40 per week.\nTo save $80, it will take him $80 / $40 = 2 weeks.\n#### 2",
+          "steps": 81,
+          "short_steps": 81,
+          "eos": true,
+          "parsed": "2",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "380",
+      "gold": "803",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation to find the monthly payment:\n\nThe interest rate is 10/100 = 0.10\nThe interest rate per month is $0.10 / 5 = 0.02\nThe total amount of interest is $3,650 * 0.10 = $365\nThe total amount to be paid is $3650 + $365 = $3,995\nThe monthly payment is $3,995 / 5 = $799\n#### 799",
+          "steps": 124,
+          "short_steps": 124,
+          "eos": true,
+          "parsed": "799",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "212",
+      "gold": "5",
+      "modes": {
+        "fixed": {
+          "text": "The park is a rectangle with 1.5 miles and 6 miles as its dimensions.\nThe area of the park is 1.5 miles * 6 miles = 9 miles.\nGary walks around the edge of the park, so he needs to walk the area of the park, which is 9 miles.\nGary walks at a rate of 3 miles/hour.\nTo find the number of hours he spends walking, we divide the total distance by the rate of walking:\nNumber of hours = Total distance / Rate of walking = 9 miles / 3 miles/hour = 3 hours.\n#### 3",
+          "steps": 133,
+          "short_steps": 133,
+          "eos": true,
+          "parsed": "3",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "842",
+      "gold": "10",
+      "modes": {
+        "fixed": {
+          "text": "Thea gave the craftsman 4 * $20 bills, so she gave away 4 * $20 = $80.\nThe cost of the hat was $70.\nThe change she got is $80 - $70 = $10.\n#### 10",
+          "steps": 63,
+          "short_steps": 63,
+          "eos": true,
+          "parsed": "10",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "232",
+      "gold": "75",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\nThere were 50 ants in the garden.\nDax found half as many bugs as ants, so there were 50 / 2 = 25 bugs.\nThe total number of insects is the number of ants + the number of bugs: 50 + 25 = 75 insects.\n#### 75",
+          "steps": 78,
+          "short_steps": 78,
+          "eos": true,
+          "parsed": "75",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "1080",
+      "gold": "72000",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Number of seconds in 4 hours:**\n   4 hours * 60 minutes/hour = 240 minutes\n   240 minutes * 60 seconds/minute = 12,800 seconds\n\n2. **Total number of jellyfish created by one spring in 4 hours:**\n   Since one jellyfish is created every second, one spring creates 12,800 jellyfish.\n\n3. **Total number of jellyfish created by 5 springs in 4 hours:**\n   5 springs * 12,800 jellyfish/spring = 64,000 jellyfish\n\n#### 64000",
+          "steps": 146,
+          "short_steps": 146,
+          "eos": true,
+          "parsed": "64000",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "1199",
+      "gold": "2",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **After the first day:** Fred made 24 gallons and his children drank 4 gallons.\n    24 gallons - 4 gallons = 20 gallons remaining.\n2. **After the second day:** Barbie spilled 7 gallons.\n    20 gallons - 7 gallons = 13 gallons remaining.\n3. **After the third day:** Ronnie helped himself to 5 gallons.\n    13 gallons - 5 gallons = 8 gallons remaining.\n4. **During the party:** 3 people shared the remaining 8 gallons equally.\n    8 gallons / 3 people = 4 gallons and 2 gallons/3 people.\n    (To find the exact amount per person: 8 / 3 = 4.2 gallons)\n\n#### 4",
+          "steps": 174,
+          "short_steps": 174,
+          "eos": true,
+          "parsed": "4",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "728",
+      "gold": "40",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation to find the percentage of blue spools:\n\n1. **Calculate the total number of spools:\n    * Light blue: 15\n    * Dark blue: 45\n    * Light green: 40\n* Dark green: 50\n* Total spools = 15 + 45 + 40 + 50 = 140 spools\n\n2. **Calculate the total number of blue spools:\n    * Blue spools = Light blue + Dark blue = 15 + 45 = 60 spools\n\n3. **Calculate the percentage of blue spools:\n    * Percentage = (Number of blue spools / Total number of spools) * 100%\n* Percentage = (60 / 140) * 100%\n* Percentage = (60 / 140) * 100% = (6 / 14) * 100% = (1 / 2) * 100% = 50%\n\n#### 50",
+          "steps": 239,
+          "short_steps": 239,
+          "eos": true,
+          "parsed": "50",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "276",
+      "gold": "9",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Cards with the letter A:** 80 cards * 2/5 = 16 cards\n2. **Remaining cards after A:** 80 cards - 16 cards = 64 cards\n3. **Cards with the letter B:** 64 cards * 1/2 = 32 cards\n4. **Remaining cards after B:** 64 cards - 32 cards = 28 cards\n5. **Cards with the letter C:** 28 cards * 5/8 = 15 cards\n6. **Cards with the letter D:** 28 cards - 15 cards = 13 cards\n\n#### 13",
+          "steps": 158,
+          "short_steps": 158,
+          "eos": true,
+          "parsed": "13",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "719",
+      "gold": "175",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n**1. Calculate the total sacks given to the cousin and brother: 3 sacks + 4 sacks = 7 sacks\n**2. Calculate the total number of sacks given to her cousin and brother: 7 sacks\n**3. Calculate the total number of kilograms given to her cousin and brother: 7 sacks * 25 kg/sack = 150 kg\n#### 150",
+          "steps": 91,
+          "short_steps": 91,
+          "eos": true,
+          "parsed": "150",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "115",
+      "gold": "90",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation of Sasha's profit:\n\n**1. Calculate the total cost of the lumber Sasha is about to sell:\n*   Cost of 2 x 4 x 10 boards: 10 boards * $10/board = $100\n*   Cost of 4 x 4 x 10 boards: 5 boards * $16/board = $80\n*   Total cost of selling lumber: $100 + $80 = $200\n\n**2. Calculate the total cost of the lumber Sasha bought:\n*   The lumber costs have increased by 50%. This means the lumber she sold is worth 100% + 50% = 150% of the original cost.\n*   The total cost of the lumber she sold is $200.\n*   The profit is the difference between the amount she sells them for and the amount she spent.\n*   Since the lumber prices have increased by 50%, the selling price for the lumber is $200 * 1.5 = $300.\n*   Profit = Selling Price - Original Cost = $300 - $200 = $100\n\nAlternatively, we can calculate the profit by multiplying the cost of the lumber by the increase rate:\n*   Profit = $200 * 50% = $200 * 0.5 = $100\n\n#### 100",
+          "steps": 320,
+          "short_steps": 320,
+          "eos": true,
+          "parsed": "100",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "750",
+      "gold": "4000",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation to find the total number of chairs Candy will be able to rent out in two 4-week months.\n\nFirst, we need to determine the number of weekdays and weekends in a 4-week month.\nIn 4 weeks, there are 4*7 = 28 days.\nThere are 4*5 = 20 weekdays.\nThere are 4*2 = 8 weekends.\n(Alternatively, 20 weekdays + 8 weekends = 28 days)\n\n**During the weekdays:** 20 weekdays * 60 chairs/day = 1200 chairs\n**During the weekends:** 8 weekends * 100 chairs/day = 800 chairs\n\n**Total chairs in one 4-week month:** 1200 chairs + 800 chairs = 2400 chairs\n\n**Total chairs in two 4-week months:** 2400 chairs/month * 2 months = 4800 chairs\n\n#### 4800",
+          "steps": 225,
+          "short_steps": 225,
+          "eos": true,
+          "parsed": "4800",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "592",
+      "gold": "1",
+      "modes": {
+        "fixed": {
+          "text": "On Amazon, the total cost of the boots is $16 + $4 = $20.\nOn eBay, the shipping costs twice as much as on Amazon, so $4 \\ \\times 2 = $8.\nThe total cost of the boots on eBay is $13 + $8 = $19.\nThe difference in cost is $20 - $19 = $1.\n#### 1",
+          "steps": 90,
+          "short_steps": 90,
+          "eos": true,
+          "parsed": "1",
+          "correct": true
+        }
+      }
+    }
+  ],
+  "execution": {
+    "device": "cuda:0",
+    "workers": 2,
+    "torch": "2.11.0+cu130",
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "hip": null
+  }
+}

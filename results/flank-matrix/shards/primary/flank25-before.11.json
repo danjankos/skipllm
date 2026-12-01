@@ -1,0 +1,134 @@
+{
+  "format": "worked solution, last number after final #### or in response, EOS required",
+  "instruction": "Show your calculation briefly. End with #### followed by the final number.",
+  "max_new_tokens": 1024,
+  "questions": 8,
+  "prefill": "native",
+  "correct": {
+    "fixed": 5
+  },
+  "records": [
+    {
+      "id": "522",
+      "gold": "29",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation for each person's strawberry picking rate:\n\n1.  **Bobby's rate:** Tony picks 6 quarts per hour, so Bobby picks 6 - 1 = 5 quarts per hour.\n2.  **Kathy's rate:** Kathy picks twice as many as Bobby, so she picks $2 \\times 5 = 10$ quarts per hour.\n3.  **Ricky's rate:** Ricky picks two fewer quarts than Kathy, so he picks $10 - 2 = 8$ quarts per hour.\n4.  **Total rate:** Add up the rates of all four people:\n    Tony: 6 quarts\n    Bobby: 5 quarts\n    Kathy: 10 quarts\n    Ricky: 8 quarts\n    Total: $6 + 5 + 10 + 8 = 29$ quarts per hour.\n\n####29",
+          "steps": 193,
+          "short_steps": 193,
+          "eos": true,
+          "parsed": "29",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "917",
+      "gold": "12",
+      "modes": {
+        "fixed": {
+          "text": "Kira bought 3 + 5 + 6 = 18 pieces of fruit.\nLola ate 2 pieces, so 18 - 2 = 14 pieces are left.\n#### 14",
+          "steps": 48,
+          "short_steps": 48,
+          "eos": true,
+          "parsed": "14",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "723",
+      "gold": "160",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n**Normal chairs left:**\n$170 - 20 = 150$\n\n**Baby chairs left:**\n$23 - 13 = 8$\n\n**Total chairs left:**\n$150 + 8 = 158$\n\n####158",
+          "steps": 70,
+          "short_steps": 70,
+          "eos": true,
+          "parsed": "158",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "474",
+      "gold": "80",
+      "modes": {
+        "fixed": {
+          "text": "Let $x$ be the number of students at that grade level.\nIf three-fourths of students have a desktop computer at home, then $1 - \\frac{3}{4} = \\frac{1}{4}$ of students do not have a desktop computer.\nIf 20 students do not have desktop computers, then $\\frac{1}{4} \\times x = 20$.\nTo find $x$, we multiply both sides of the equation by 4:\n$x = 20 \\times 4$\n$x = 80$\n#### 80",
+          "steps": 127,
+          "short_steps": 127,
+          "eos": true,
+          "parsed": "80",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "46",
+      "gold": "163",
+      "modes": {
+        "fixed": {
+          "text": "Candice started with 80 notes.\nShe purchased 100 notes (since 80 + 100 = 230, and she had 23 left, so she had 230 - 23 = 217 notes used).\nShe used 220 notes at work.\nShe had 23 notes left.\nShe started with 80 notes + 100 notes = 180 notes.\nShe used 220 notes at work.\nShe had 180 notes - 220 notes = -40 notes. This means she purchased more than 100 notes.\n\nLet's use the variables:\n$P$ = number of Post-it notes in the package\n$P + 80 = \\text{Total notes before purchasing}$\n$P + 80 + P = \\text{Total notes after purchasing}$\n$P + 80 + P - 220 = 23$\n\n$2P + 80 - 220 = 23$\n$2P - 160 = 23$\n$2P = 160 + 23$\n$2P = 183$\n$P = 183 / 2 = 94.5$\nSince the number of notes must be a whole number, there is an issue with the problem as stated.\n\nLet's re-examine the problem:\nCandice started with 80 notes.\nShe purchased $P$ notes.\nShe had $80 + P$ notes.\nShe used $220$ notes at work.\nShe had $23$ notes left.\n$80 + P - 220 = 23$\n\n$P - 190 = 23$\n$P = 223$\n\nLet's check the calculation:\nIf she purchased $223$ notes, she had $80 + 223 = 243$ notes.\nShe used $220$ notes at work.\nShe had $243 - 220 = 33$ notes left.\nThis is not 23.\n\nLet's re-examine the problem again:\nCandice started with 80 notes.\nShe purchased $P$ notes.\nShe used $220$ notes at work.\nShe had $23$ notes left.\n$80 + P - 220 = 23$\n$P - 190 = 23$\n$P = 223$\n\nLet's re-check the calculation for $P = 223$:\n$80 + 223 = 243$ (Total notes)\n$220$ used notes.\n$243 - 220 = 33$ (Remaining notes)\nThis is not 23.\n\nLet's re-examine the equation:\n$80 + P - 220 = 23$\n$P - 190 = 23$\n$P = 223$\n\nIf the problem is correct, the number of notes in the package is $P = 223$.\n####223",
+          "steps": 730,
+          "short_steps": 730,
+          "eos": true,
+          "parsed": "223",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "148",
+      "gold": "30",
+      "modes": {
+        "fixed": {
+          "text": "Let $A$ be the cost of an adult ticket and $C$ be the cost of a child ticket.\n$A = \\$12$\n$C = \\$10$\n\nThe total cost of the tickets is $A + C = \\$12 + \\$10 = \\$22$.\nThe total amount of money given to the cashier is $T$.\nThe change received is $T - 22 = \\$8$.\nTo find the total amount of money given to the cashier, we add the cost of the tickets to the change: $T = 22 + 8 = \\$30$.\n#### 30",
+          "steps": 137,
+          "short_steps": 137,
+          "eos": true,
+          "parsed": "30",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "414",
+      "gold": "56",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Calculate the discount:** The discount is 30% of the regular price.\n   Discount per blouse = $20 \\times 0.30 = \\$6$\n\n2. **Calculate the discounted price per blouse:**\n   Discounted price per blouse = Regular price - Discount\n   Discounted price per blouse = $\\$20 - \\$6 = \\$14$\n\n3. **Calculate the total cost:** Misha picks out 4 blouses.\n   Total cost = Discounted price per blouse $\\times$ Number of blouses\n   Total cost = $\\$14 \\times 4 = \\$56$\n\n####56",
+          "steps": 142,
+          "short_steps": 142,
+          "eos": true,
+          "parsed": "56",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "1058",
+      "gold": "250",
+      "modes": {
+        "fixed": {
+          "text": "Here is the step-by-step calculation:\n\n1. **Two years ago:** Leo had 100 stickers.\n2. **Last year:** Leo collected 50 stickers.\n   * Stickers in the collection after last year: $100 + 50 = 150$ stickers.\n3. **This year:** Leo collected twice the number of stickers as the previous year (which was 50 stickers).\n   * Stickers collected this year: $2 \\times 50 = 100$ stickers.\n4. **Total stickers in the collection:**\n   * Total stickers = Stickers after last year + Stickers collected this year\n   * Total stickers = $150 + 100 = 250$ stickers.\n\n####250",
+          "steps": 170,
+          "short_steps": 170,
+          "eos": true,
+          "parsed": "250",
+          "correct": true
+        }
+      }
+    }
+  ],
+  "execution": {
+    "device": "cuda:0",
+    "workers": 1,
+    "torch": "2.11.0+cu130",
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "hip": null
+  },
+  "strict_final_correct": {
+    "fixed": 5
+  }
+}

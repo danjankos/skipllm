@@ -1,0 +1,106 @@
+{
+  "format": "worked solution, last number after final #### or in response, EOS required",
+  "instruction": "Show your calculation briefly. End with #### followed by the final number.",
+  "max_new_tokens": 1024,
+  "questions": 6,
+  "prefill": "native",
+  "correct": {
+    "fixed": 4
+  },
+  "records": [
+    {
+      "id": "86",
+      "gold": "22",
+      "modes": {
+        "fixed": {
+          "text": "Here is the step-by-step calculation:\n\n1.  **First Alarm:** The alarm rang 4 times.\n2.  **Second Alarm:** It rang for three times as long as the first time.\n    *   Duration of the second alarm = $3 \\times 4 = 12$ times.\n3.  **Third Alarm:** It rang for half as long as the second time.\n    *   Duration of the third alarm = $12 / 2 = 6$ times.\n\n**Total Rings:**\n*   Total rings from the first alarm = 4\n*   Total rings from the second alarm = 12\n*   Total rings from the third alarm = 6\n*   Total rings = $4 + 12 + 6 = 22$\n\n####22",
+          "steps": 176,
+          "short_steps": 176,
+          "eos": true,
+          "parsed": "22",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "597",
+      "gold": "90",
+      "modes": {
+        "fixed": {
+          "text": "Let $x$ be the smallest angle.\nThe other two angles are $2x$ and $3x$.\nThe sum of the three angles is $x + 2x + 3x = 180^\\circ$.\n$6x = 180^\\circ$.\n$x = 30^\\circ$.\nThe largest angle is $3x = 3(30^\\circ) = 90^\\circ$.\n#### 90",
+          "steps": 102,
+          "short_steps": 102,
+          "eos": true,
+          "parsed": "90",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "327",
+      "gold": "31",
+      "modes": {
+        "fixed": {
+          "text": "Oscar starts with 24 lollipops.\nHe eats 2 on his way to school, so he has $24 - 2 = 22$ lollipops.\nHe passes 14 out to his friends, so he has $22 - 14 = 8$ lollipops left.\nHe buys twice as many lollipops on his way home as he gave to his friends, so he buys $2 \\times 14 = 28$ lollipops.\nHe has $8 + 28 = 36$ lollipops.\nHe eats 3 more that night and 2 more in the morning, so he has $36 - 3 - 2 = 31$ lollipops.\n#### 31",
+          "steps": 169,
+          "short_steps": 169,
+          "eos": true,
+          "parsed": "31",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "850",
+      "gold": "70",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n**Goats sold from Farm X:** 10 goats\n**Goats sold from Farm Y:** Twice the number sold from Farm X, so $2 \\times 10 = 20$ goats\n**Total goats sold:** $10 + 20 = 30$ goats\n**Goats remaining in the two farms:** $55 \\text{ (Farm X)} + 45 \\text{ (Farm Y)} - 30 \\text{ (Total sold)} = 120$ goats\nAlternatively, $120 - 30 = 90$ goats\n#### 90",
+          "steps": 140,
+          "short_steps": 140,
+          "eos": true,
+          "parsed": "90",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "1057",
+      "gold": "24",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n**1. Movies watched on Saturday:**\nJill and her friends watch 4 movies every Saturday.\n\n**2. Movies watched on Sunday:**\nHalf the number of movies watched on Saturday is 4 / 2 = 2 movies.\n\n**3. Total movies watched on one weekend:**\nTotal movies watched on Saturday and Sunday = 4 + 2 = 6 movies.\n\n**4. Total movies watched in 4 weeks:**\nIn 4 weeks, they watch movies every weekend, so the total number of movies watched is 6 movies/weekend * 4 weekends/week = 24 movies.\n\n####24",
+          "steps": 139,
+          "short_steps": 139,
+          "eos": true,
+          "parsed": "24",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "1110",
+      "gold": "60",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Calculate the total miles Soledad needs to hike:**\n   She needs to hike 9,300 miles / 2 days = 4,650 miles per day.\n\n2. **Calculate the required number of days to complete the journey:**\n   She needs to hike for 30 days (June).\n   Total days needed = 30 days * 2 days/week = 60 days.\n   *Wait, the problem states she needs to hike for the entire month of June, so she needs to hike for 30 days.*\n\n3. **Calculate the required increase in daily mileage:**\n   She needs to hike 4,650 miles per day.\n   Soledad needs to hike $4,650 - 125 = 4,525$ miles per day.\n\n####4525",
+          "steps": 193,
+          "short_steps": 193,
+          "eos": true,
+          "parsed": "4525",
+          "correct": false
+        }
+      }
+    }
+  ],
+  "execution": {
+    "device": "cuda:0",
+    "workers": 1,
+    "torch": "2.12.0a0+git78258b9",
+    "gpu": "AMD Instinct MI250X / MI250",
+    "hip": "7.14.60850"
+  },
+  "strict_final_correct": {
+    "fixed": 4
+  }
+}

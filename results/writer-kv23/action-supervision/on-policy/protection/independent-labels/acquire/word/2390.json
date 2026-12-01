@@ -1,0 +1,23 @@
+{
+ "id": 2390,
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 401,
+ "eos": true,
+ "text": "To find the total number of blocks that fell down, we need to determine the height of each stack before the incident and then subtract the number of blocks remaining in each stack.\n\n**Step 1: Determine the height of each stack.**\n*   **First stack:** The problem states it was **7 blocks** high.\n*   **Second stack:** It was 5 blocks higher than the first.\n    $$7 + 5 = 12 \\text{ blocks}$$\n*   **Final stack:** It was 7 blocks higher than the second.\n    $$12 + 7 = 19 \\text{ blocks}$$\n\nSo, the initial heights were:\n*   Stack 1: 7 blocks\n*   Stack 2: 12 blocks\n*   Stack 3: 19 blocks\n\n**Step 2: Calculate the number of blocks that fell down in each stack.**\nThe problem states that Jess' sister knocked over the *entire* first tower. This means all blocks in the first stack fell.\n*   **Stack 1 fallen:** 7 blocks\n\nFor the second and third stacks, the sister left some blocks standing. We calculate the fallen amount by subtracting the remaining blocks from the original height.\n*   **Stack 2 fallen:** Original height (12) - Remaining (2)\n    $$12 - 2 = 10 \\text{ blocks}$$\n*   **Stack 3 fallen:** Original height (19) - Remaining (3)\n    $$19 - 3 = 16 \\text{ blocks}$$\n\n**Step 3: Calculate the total number of blocks that fell.**\nAdd the number of fallen blocks from all three stacks together.\n$$7 + 10 + 16 = 33$$\n\nThere were 33 blocks in total that fell down.\n\n33",
+ "generated_ids_sha256": "d644103f53681941d89bd68bf0f375f74387527306039239d7c30308c3808894",
+ "student_margin": 0.875,
+ "site": "diamond",
+ "arm": "word",
+ "depth": 24,
+ "checked_common_prefix": 198,
+ "forced_steps": 1,
+ "changed_greedy_steps": 1,
+ "point": {
+  "at": 198,
+  "warm": 279,
+  "teacher": 22321,
+  "teacher_margin": 0.5
+ },
+ "design_sha256": "d711da482d84d5d22d22ebab559e03933d7a41d99c329cea80037ce27bd0ecee",
+ "checkpoint_sha256": "67eb7fcc6fcbf4d39246c744ee80755c66be91fdf3e2163a94d492fd98e45e14"
+}

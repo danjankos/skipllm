@@ -1,0 +1,22 @@
+{
+ "id": "dev9-other-net-definition",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 611,
+ "eos": true,
+ "text": "To find the total cost of the order after subtracting the resale revenue, we need to break down the problem into two parts: calculating the total cost and calculating the total resale revenue.\n\n### Step 1: Calculate the Total Cost of the Order\n\nFirst, we determine the total number of items in the order.\n*   **Crews:** 7\n*   **Pallets per crew:** 6\n*   **Tiles per pallet:** 6\n\nTotal items = (Number of crews) $\\times$ (Pallets per crew) $\\times$ (Tiles per pallet)\n$$ \\text{Total Items} = 7 \\times 6 \\times 6 = 252 \\text{ tiles} $$\n\nNext, we calculate the total cost based on the invoice price.\n*   **Price per item:** $15\n\nTotal Cost = (Total Items) $\\times$ (Price per item)\n$$ \\text{Total Cost} = 252 \\times 15 = 3780 $$\n\nSo, the total cost of the order is **$3,780**.\n\n### Step 2: Calculate the Total Resale Revenue\n\nNext, we determine the number of items that were resold.\n*   **Total items:** 252\n*   **Items in starred allocation:** The problem states \"one of the allocations had a star\" and \"The starred stock stayed in storage.\" This implies 1 allocation was not sold.\n*   **Allocations per crew:** 6\n*   **Items per allocation:** 6\n\nTotal allocations = $7 \\text{ crews} \\times 6 \\text{ allocations/crew} = 42$ allocations.\nItems in starred allocation = 1 allocation $\\times$ 6 items/allocation = 6 items.\n\nItems resold = (Total items) - (Items in starred allocation)\n$$ \\text{Resold Items} = 252 - 6 = 246 \\text{ items} $$\n\nNow, calculate the resale revenue.\n*   **Resale price per item:** $9\n\nTotal Resale Revenue = (Resold Items) $\\times$ (Resale Price per item)\n$$ \\text{Total Resale Revenue} = 246 \\times 9 = 2,214 $$\n\nSo, the total resale revenue is **$2,214**.\n\n### Step 3: Calculate the Net Cost\n\nFinally, subtract the resale revenue from the total cost.\n$$ \\text{Net Cost} = \\text{Total Cost} - \\text{Total Resale Revenue} $$\n$$ \\text{Net Cost} = 3780 - 2214 = 1566 $$\n\nThe whole order cost $1,566 after subtracting the resale revenue.\n\n1566",
+ "generated_ids_sha256": "a18e9e13e2beb61d22ed09b0e54af93e40c72e8470056676edff4562d8196e9c",
+ "arm": "verified",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "probe",
+ "checkpoint_sha256": "67eb7fcc6fcbf4d39246c744ee80755c66be91fdf3e2163a94d492fd98e45e14",
+ "design_sha256": "57cf807f55996ba2b3c8c2cae115d54439d8e71e6ef8e7a8215377d73eec9615"
+}

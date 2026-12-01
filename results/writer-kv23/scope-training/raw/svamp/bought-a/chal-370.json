@@ -1,0 +1,22 @@
+{
+ "id": "chal-370",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 647,
+ "eos": true,
+ "text": "To find out how much Edward had before he spent his money, we can work backward from the final amount he has.\n\n1.  **Identify the final amount:** Edward currently has **$7**.\n2.  **Identify the transaction that happened last:** He received **$10** from his friend.\n3.  **Calculate the amount before the receipt:** To find out how much he had before receiving the money, we subtract the amount he received from his current total.\n    $$ \\text{Amount before receipt} = \\text{Current Amount} - \\text{Amount Received} $$\n    $$ \\text{Amount before receipt} = 7 - 10 = -3 $$\n\nWait, let's re-read the problem carefully. \"Edward spent $17. Then he received $10 from his friend. Now he has $7.\"\n\nLet's trace the money flow forward to verify the logic:\n*   **Start (Before spending):** Let's call this $x$.\n*   **After spending:** $x - 17$.\n*   **After receiving:** $(x - 17) + 10$.\n*   **Final Amount:** $x - 17 + 10 = 7$.\n\nNow, solve for $x$:\n$$ x - 7 = 0 $$\n$$ x = 7 $$\n\nLet's double-check the calculation in the previous step where I made a sign error.\nThe equation is:\n$$ \\text{Final} = (\\text{Start} - 17) + 10 $$\n$$ 7 = \\text{Start} - 7 $$\n$$ \\text{Start} = 7 + 7 $$\n$$ \\text{Start} = 14 $$\n\nLet's re-evaluate the subtraction logic in step 3.\nIf he has $7 now, and he received $10, then before receiving that $10, he must have had $7 - $10 = -$3.\nThis implies he had a negative amount before spending, which is impossible.\n\nLet's re-read the sequence:\n1.  Spent $17.\n2.  Received $10.\n3.  Now has $7.\n\nLet $S$ be the starting amount.\nAfter spending: $S - 17$.\nAfter receiving: $(S - 17) + 10 = S - 7$.\nWe know the final amount is $7$.\nSo, $S - 7 = 7$.\nTherefore, $S = 14$.\n\nLet's verify:\n*   Start with **$14**.\n*   Spent **$17**: $14 - 17 = -3$. (He is now in debt of $3).\n*   Received **$10**: $-3 + 10 = 7$.\n*   Now he has **$7**.\n\nThe calculation holds up. The starting amount was $14.\n\n#### 14",
+ "generated_ids_sha256": "f26900b3fe63ccdb30522a67d1c7fbb5097a84aa3882d804e23897fe402ad78c",
+ "arm": "bought-a",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "local",
+ "panel": "svamp",
+ "checkpoint_sha256": "dceef33110ebbe77803983f3851e19ed96bfdac09ed01f31264d1967bc2fb63f",
+ "design_sha256": "d59d9dbf20a9edee44d14cd0d069e9c69c1cd7d5a13f2370cc98cbd9c1e57fc6"
+}

@@ -1,0 +1,22 @@
+{
+ "id": 2364,
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 968,
+ "eos": true,
+ "text": "To find the lowest grade the absent student can get, we need to determine the current total score of the students who took the test and then calculate the score required to maintain an average of at least 75%.\n\n**Step 1: Calculate the total score of the students who took the test.**\nThere are 25 students in the class.\nOne student is absent, so 24 students took the test.\nThe average score of the 24 students is 77%.\n\nTotal score of the 24 students = $24 \\times 77\\%$\n$$24 \\times 0.77 = 1848 \\text{ (out of 100)}$$\nSo, the total score of the 24 students is 1848.\n\n**Step 2: Determine the total score required for the class to have an average of 75%.**\nThe class has 25 students.\nTo get a pizza party, the average score must be **higher** than 75%.\nThe problem asks for the \"lowest grade\" to *still* get a pizza party. This implies we need the average to be at least 75% (since 75% is the threshold, any score above 75% satisfies the condition). If the average were exactly 75%, the condition \"higher than 75%\" would not be met. Therefore, we calculate the score needed for an average of 75%.\n\nTotal score required for 25 students = $25 \\times 75\\%$\n$$25 \\times 0.75 = 1875 \\text{ (out of 100)}$$\n\n**Step 3: Calculate the missing score for the absent student.**\nLet $x$ be the score of the absent student (out of 100).\nThe sum of all scores must equal the total score required.\n$$\\text{Current Total} + x = \\text{Required Total}$$\n$$1848 + x = 1875$$\n$$x = 1875 - 1848$$\n$$x = 27$$\n\n**Verification:**\nIf the absent student gets 27%, the new average is:\n$$\\frac{1848 + 27}{25} = \\frac{1875}{25} = 75\\%$$\nThe condition is \"higher than 75%\". If the student gets 27%, the average is exactly 75%, which does not satisfy \"higher than 75%\".\nHowever, usually in these problems, \"lowest grade... to still get a pizza party\" implies finding the cutoff point. If the student gets 28%, the average is $1876/25 = 75.04\\%$, which is higher than 75%.\nLet's re-read carefully: \"if the average score... is higher than 75%\".\nStrictly speaking, to get a pizza party, the average must be $> 75$.\nThe maximum score the student can get is 100.\nThe current sum is 1848.\nThe target sum is $25 \\times 75 = 1875$.\nThe difference is 27.\nIf the student gets 27, the average is 75. The condition \"higher than 75\" is not met.\nIf the student gets 28, the average is 75.04. The condition is met.\nTherefore, the lowest integer grade is 28.\n\nLet's double check the interpretation. Often in math problems of this type, the threshold is treated as the boundary value (75). If the question meant \"at least 75\", the answer is 27. If it means strictly \"higher than 75\", the answer is 28.\nGiven the phrasing \"higher than 75%\", the average must be strictly greater than 75.\nCurrent average = 75.\nWe need New Average > 75.\nNew Average = (1848 + x) / 25 > 0.75\n1848 + x > 1875\nx > 27\nSince the score must be an integer (grades are typically whole numbers), the lowest integer greater than 27 is 28.\n\n#### 28",
+ "generated_ids_sha256": "8ae043d3a821a73341dd99fbdba2a105fbdf7687ed491e44205440d105f3b82d",
+ "arm": "repair-b",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "fresh512",
+ "checkpoint_sha256": "5c483558d31f4eb28bdf691bb76c45880514512c009849417de632d88527c0fe",
+ "design_sha256": "f44ca3de7345b5c01ae257f4e1c8c4c44e4a677cad3632f3efa0fc665fb864c7"
+}

@@ -1,0 +1,22 @@
+{
+ "id": 1087,
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 502,
+ "eos": true,
+ "text": "To find the number of books borrowed by lunchtime, we can break down the problem step-by-step using an algebraic approach.\n\n**1. Define the variables:**\nLet $x$ be the number of books borrowed by lunchtime.\n\n**2. Analyze the changes in the number of books on the shelf:**\n*   **Initial state:** 100 books.\n*   **After lunchtime:** $x$ books are borrowed. The number of books on the shelf decreases by $x$.\n    *   Remaining books after lunch = $100 - x$.\n*   **After adding 40 books:** 40 books are added to the shelf.\n    *   Books after adding 40 = $(100 - x) + 40$.\n    *   Simplifying this: $140 - x$.\n*   **After evening:** 30 more books are borrowed. The number of books on the shelf decreases by 30.\n    *   Books after evening = $(140 - x) - 30$.\n    *   Simplifying this: $110 - x$.\n\n**3. Use the final condition to solve for $x$:**\nThe problem states that by the evening, there were 60 books remaining.\nSo, we set the expression equal to 60:\n$$110 - x = 60$$\n\n**4. Solve the equation:**\nSubtract 110 from both sides:\n$$-x = 60 - 110$$\n$$-x = -50$$\n\nMultiply by -1:\n$$x = 50$$\n\n**Alternative Verification Method:**\nLet's work backward from the end.\n*   **Evening:** 60 books remaining.\n*   **Before evening (after adding 40):** $60 + 30 = 90$ books.\n*   **Before adding 40 (after lunch):** $90 - 40 = 50$ books.\n*   **Before lunch:** 50 books.\n*   **Initial:** 100 books.\n*   **Borrowed by lunch:** $100 - 50 = 50$ books.\n\nBoth methods yield the same result.\n\n#### 50",
+ "generated_ids_sha256": "ea6390a0b47c34987588999ec0083a18e692531e357099bc7bee78016c2b69cf",
+ "arm": "select-a",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "gsm",
+ "checkpoint_sha256": "da5d2eb491a934eed84d5fb8e574dd3d16577072fa5f03837c72b37c8dde7d79",
+ "design_sha256": "a7d9e90c1ea2f5592593491485f61384e04186c691aa2c9da560aa49ac7d77fb"
+}

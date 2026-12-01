@@ -1,0 +1,19 @@
+{
+ "id": 413,
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 631,
+ "eos": true,
+ "text": "To find the number of candles that will both smell like wet dog and explode, we need to calculate the intersection of two specific groups within the total population.\n\n**Step 1: Calculate the number of candles that smell like wet dog.**\nThe problem states that 5% of the candles have a defect that makes them smell like wet dog.\nTotal candles = 50,000\nPercentage smelling like wet dog = 5%\n\nCalculation:\n$$5\\% \\times 50,000 = 0.05 \\times 50,000 = 2,500$$\nSo, there are 2,500 candles that smell like wet dog.\n\n**Step 2: Calculate the number of candles that explode.**\nThe problem states that 99% of the candles are guaranteed not to explode. This implies that the remaining percentage are candles that *do* explode.\nPercentage exploding = $100\\% - 99\\% = 1\\%$\n\nCalculation:\n$$1\\% \\times 50,000 = 0.01 \\times 50,000 = 500$$\nSo, there are 500 candles that explode.\n\n**Step 3: Determine the number of candles that satisfy both conditions.**\nWe are looking for the number of candles that are **both** in the \"smell like wet dog\" group (2,500) **and** in the \"explode\" group (500).\nSince the explosion defect is a specific subset of the wet dog defect (implied by the phrasing \"5% of the more dangerous candles also have a defect...\"), we assume the explosion rate applies to the total candle population, and the wet dog smell applies to the subset of candles that explode.\n\nThe number of candles that explode is 500. Since all exploding candles are part of the 50,000 total, and the 5% smell like wet dog applies to the exploding candles (as stated: \"5% of the more dangerous candles also have a defect\"), we calculate the overlap directly:\n$$\\text{Overlap} = (\\text{Total Exploding}) \\times (\\text{Percentage smelling like wet dog among exploding candles})$$\n$$\\text{Overlap} = 500 \\times 5\\% = 500 \\times 0.05 = 25$$\n\nAlternatively, we can view it as:\n1. Total candles = 50,000.\n2. Exploding candles = 1% of 50,000 = 500.\n3. Among these 500 exploding candles, 5% smell like wet dog.\n4. $500 \\times 0.05 = 25$.\n\nThere are 25 candles that will both smell like wet dog and explode.\n\n25",
+ "generated_ids_sha256": "aef42846eb998830a9bc26f526fc9f1706cf9bf06e4568960e05f0d6bd62ed37",
+ "arm": "v23",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "local"
+}

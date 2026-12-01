@@ -1,0 +1,23 @@
+{
+ "id": 5730,
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 366,
+ "eos": true,
+ "text": "To find the current balance on Chip's credit card, we need to track the balance through each transaction step-by-step.\n\n**Initial State:**\n*   **Starting Balance:** $50.00\n\n**Step 1: Calculate the first interest fee.**\nChip is charged a 20% interest fee on the initial balance.\n$$ \\text{Interest} = \\text{Starting Balance} \\times 0.20 $$\n$$ \\text{Interest} = 50.00 \\times 0.20 = 10.00 $$\n*   **New Balance after Interest:** $50.00 + 10.00 = 60.00$\n\n**Step 2: Calculate the second interest fee.**\nThe problem states he puts in $20.00 and makes no payments. The interest is calculated on the *new* balance (the balance after the payment).\n$$ \\text{New Balance before Interest} = 60.00 $$\n$$ \\text{Interest} = 60.00 \\times 0.20 $$\n$$ \\text{Interest} = 12.00 $$\n*   **New Balance after Interest:** $60.00 + 12.00 = 72.00$\n\n**Step 3: Add the new payment.**\nHe puts $20.00 on his credit card. This reduces the balance.\n$$ \\text{Current Balance} = 72.00 - 20.00 = 52.00 $$\n\nThe current balance on his credit card is $52.00.\n\n52.00",
+ "generated_ids_sha256": "1b5f8f57aadfc35034b9372542c5e0ee94fd0eec32b5ca6309cd10a4c69a2b7d",
+ "student_margin": 0.125,
+ "site": "diamond",
+ "arm": "arithmetic",
+ "depth": 24,
+ "checked_common_prefix": 199,
+ "forced_steps": 1,
+ "changed_greedy_steps": 1,
+ "point": {
+  "at": 199,
+  "warm": 9,
+  "teacher": 13682,
+  "teacher_margin": 0.5
+ },
+ "design_sha256": "d711da482d84d5d22d22ebab559e03933d7a41d99c329cea80037ce27bd0ecee",
+ "checkpoint_sha256": "67eb7fcc6fcbf4d39246c744ee80755c66be91fdf3e2163a94d492fd98e45e14"
+}

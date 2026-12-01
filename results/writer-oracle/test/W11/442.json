@@ -1,0 +1,17 @@
+{
+ "id": 442,
+ "arm": "W11",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19
+ ],
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 501,
+ "eos": true,
+ "text": "To find the final temperature of the house, we need to calculate the total temperature change caused by the oven and the window, then apply that to the initial temperature.\n\n**Step 1: Calculate the temperature increase from the oven.**\n*   **Initial Temperature ($T_{start}$):** $40^\\circ\\text{C}$\n*   **Duration ($t_{oven}$):** $3$ hours\n*   **Rate of heating ($r_{heating}$):** $5^\\circ\\text{C}$ per hour\n*   **Total Heat Gain ($H$):**\n    $$H = r_{heating} \\times t_{oven} = 5^\\circ\\text{C/hour} \\times 3 \\text{ hours} = 15^\\circ\\text{C}$$\n*   **New Temperature ($T_{after\\_oven}$):**\n    $$T_{after\\_oven} = 40^\\circ\\text{C} + 15^\\circ\\text{C} = 55^\\circ\\text{C}$$\n\n**Step 2: Calculate the temperature decrease from the window.**\n*   **Initial Temperature for this phase:** $55^\\circ\\text{C}$ (from the end of the baking session)\n*   **Duration of Window Opening ($t_{window\\_total}$):** $30$ minutes\n*   **Cooling Rate:** The problem states the house cools down **2 degrees for every 10 minutes** the window is open.\n*   **Total Cooling ($C$):**\n    First, determine how many 10-minute intervals are in 30 minutes:\n    $$\\frac{30 \\text{ minutes}}{10 \\text{ minutes}} = 3 \\text{ intervals}$$\n    Now, calculate the total temperature drop:\n    $$C = 3 \\times 2^\\circ\\text{C} = 6^\\circ\\text{C}$$\n*   **Final Temperature ($T_{final}$):**\n    $$T_{final} = T_{after\\_oven} - C = 55^\\circ\\text{C} - 6^\\circ\\text{C} = 49^\\circ\\text{C}$$\n\n**Final Answer:**\nThe house's final temperature is 49 degrees.\n49",
+ "generated_ids_sha256": "0a3bb13442c68f0c0aa7dd44d21f728470df07ae4aad5bcc6035e94ef93da5e2"
+}

@@ -1,0 +1,22 @@
+{
+ "id": "dev26-marked-net-reminder",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 830,
+ "eos": true,
+ "text": "To determine how much of the original payment was still out of pocket, we need to calculate the total cost of the radios and the total revenue from the resale, then find the difference.\n\n### Step 1: Calculate the Total Cost of the Original Order\nThe problem states that Amir paid for an order of radios for 5 stations.\n*   **Number of stations:** 5\n*   **Radios per station:** 5 crates\n*   **Radios per crate:** 5 radios\n*   **Cost per radio:** $4\n\nFirst, let's find the total number of radios in the original order:\n$$ \\text{Total Radios} = 5 \\text{ (stations)} \\times 5 \\text{ (crates/station)} \\times 5 \\text{ (radios/crate)} = 125 \\text{ radios} $$\n\nNow, calculate the total cost:\n$$ \\text{Total Cost} = 125 \\text{ radios} \\times \\$4/\\text{radio} = \\$500 $$\n\n### Step 2: Calculate the Number of Starred Items\nThe problem states that \"3 of the allocations had a star.\"\n*   **Number of starred allocations:** 3\n\nSince each allocation corresponds to one station (5 stations total), there are 3 stations that received the starred stock.\n*   **Number of starred radios:** 3 stations $\\times$ 5 radios/station = 15 radios.\n\n### Step 3: Calculate the Total Revenue from Resale\nA second customer bought only the starred stock.\n*   **Number of starred radios sold:** 15 radios\n*   **Resale price per radio:** $2\n\n$$ \\text{Total Revenue} = 15 \\text{ radios} \\times \\$2/\\text{radio} = \\$30 $$\n\n### Step 4: Calculate the Remaining Out of Pocket Amount\nThe amount out of pocket is the original cost minus the resale revenue.\n$$ \\text{Out of Pocket} = \\text{Total Cost} - \\text{Total Revenue} $$\n$$ \\text{Out of Pocket} = \\$500 - \\$30 = \\$470 $$\n\nAlternatively, we can calculate the cost of the non-starred items:\n*   Non-starred radios = Total radios - Starred radios = $125 - 15 = 110$ radios.\n*   Cost of non-starred items = $110 \\times \\$4 = \\$440$.\n*   Out of pocket = Cost of non-starred items + Cost of starred items not sold = $440 + (15 \\times \\$4) = 440 + 60 = \\$500$.\n*   Wait, the question asks for the amount *still out of pocket* after the resale. This means the money Amir spent minus the money he got back.\n    *   Money spent: $500.\n    *   Money received: $30.\n    *   Remaining: $500 - $30 = $470.\n\nLet's re-verify the logic.\n1.  Amir spent $500.\n2.  He sold 15 radios for $30.\n3.  He still owes the remaining cost for the 110 non-starred radios ($110 \\times 4 = 440$) plus the cost of the 15 starred radios he didn't sell ($15 \\times 4 = 60$).\n    *   Total remaining debt = $440 + 60 = 500$.\n    *   Total money received = $30$.\n    *   Net out of pocket = $500 - 30 = 470$.\n\nThe calculation holds.\n\n#### 470",
+ "generated_ids_sha256": "709cee2b9d5b35cad8d7260d9eda9e90c7e042a52d830e0bb0b6fb0806891d7e",
+ "arm": "verified",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "probe",
+ "checkpoint_sha256": "67eb7fcc6fcbf4d39246c744ee80755c66be91fdf3e2163a94d492fd98e45e14",
+ "design_sha256": "57cf807f55996ba2b3c8c2cae115d54439d8e71e6ef8e7a8215377d73eec9615"
+}

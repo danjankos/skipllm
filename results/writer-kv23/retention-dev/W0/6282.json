@@ -1,0 +1,13 @@
+{
+ "id": 6282,
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 542,
+ "eos": true,
+ "text": "To find the minimum amount of rain on the fourth day, we need to calculate the total volume of water accumulated over the first three days and determine how much additional water is required to reach the overflow threshold on the fourth day.\n\n### Step 1: Calculate the rainfall for each day\n\n**Day 1:**\nThe problem states the first day it rained **10 inches**.\n*   Rainfall = $10$ inches.\n\n**Day 2:**\nThe second day it rained twice that much (twice the amount of Day 1).\n*   Rainfall = $2 \\times 10 = 20$ inches.\n\n**Day 3:**\nThe third day it rained 50% more than the second day.\n*   Increase = $50\\%$ of $20 = 0.50 \\times 20 = 10$ inches.\n*   Rainfall = $20 + 10 = 30$ inches.\n\n**Day 4:**\nLet $x$ be the amount of rain on the fourth day (in inches).\n\n### Step 2: Calculate the total accumulated water\n\nThe area can hold the equivalent of **6 feet** of rain. We must convert this to inches to match our rainfall measurements.\n*   Conversion factor: $1 \\text{ foot} = 12 \\text{ inches}$.\n*   Total capacity = $6 \\times 12 = 72$ inches.\n\nNow, sum the rainfall from Days 1, 2, and 3:\n*   Total Rainfall (Days 1-3) = $10 + 20 + 30 = 60$ inches.\n\n### Step 3: Determine the required rainfall on Day 4\n\nThe area overflows on the 4th day. This means the total rainfall on Day 4 must be enough to exceed the total capacity of the area.\n*   Required Rainfall = Total Capacity - Total Rainfall (Days 1-3)\n*   Required Rainfall = $72 - 60 = 12$ inches.\n\nSince the problem states it \"flooded the fourth day before getting a chance to do any of the draining,\" the drainage from the previous days does not reduce the amount of water that needs to be added to reach the overflow point. The water simply accumulates until the total exceeds the holding capacity.\n\n### Conclusion\n\nThe minimum amount of rain required on the fourth day is **12 inches**.\n\n#### 12",
+ "generated_ids_sha256": "1108a679a95087522dbd3ccedf702e071fd0d29da57fe50bec30f5ddd358fd0d",
+ "arm": "W0",
+ "depth": 24,
+ "mode": "own",
+ "sources": [],
+ "site": "diamond"
+}

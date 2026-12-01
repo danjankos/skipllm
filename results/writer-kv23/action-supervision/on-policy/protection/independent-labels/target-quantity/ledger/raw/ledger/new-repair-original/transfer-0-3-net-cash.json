@@ -1,0 +1,22 @@
+{
+ "id": "transfer-0-3-net-cash",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 1118,
+ "eos": true,
+ "text": "To determine the change in Iris's cash balance, we need to calculate the total cost of the original purchases and the total revenue from the later sale, then find the difference.\n\n**Step 1: Calculate the total cost of the original purchases.**\n*   **Number of productions:** 7\n*   **Number of scenes per production:** 8\n*   **Number of masks per scene:** 3\n*   **Price per mask:** $6\n\nFirst, find the total number of masks purchased:\n$$7 \\text{ productions} \\times 8 \\text{ scenes/production} \\times 3 \\text{ masks/scene} = 168 \\text{ masks}$$\n\nNext, calculate the total cost:\n$$168 \\text{ masks} \\times \\$6/\\text{mask} = \\$1008$$\n(This matches the transaction record provided in the problem).\n\n**Step 2: Calculate the total revenue from the later sale.**\n*   **Number of masks sold:** 1 (from the canceled production)\n*   **Price per mask:** $2\n*   **Total revenue:**\n$$1 \\text{ mask} \\times \\$2/\\text{mask} = \\$2$$\n\n**Step 3: Calculate the change in cash balance.**\nThe problem asks for the difference between the cash balance *after* both transactions and the cash balance *before* either one.\n*   **Initial Cash Balance:** $0$ (implied, as we are calculating the net change relative to the start).\n*   **Final Cash Balance:** $+ \\$1008$ (from purchases) $+ \\$2$ (from sale) $= \\$1010$.\n*   **Change in Cash Balance:** Final Balance - Initial Balance\n$$\\$1010 - \\$0 = \\$1010$$\n\nAlternatively, we can view this as the net effect of the transactions:\n*   Net Change = (Total Revenue) - (Total Cost)\n*   Net Change = $\\$2 - \\$1008 = -\\$1006$\n\nThe question asks \"By how many dollars was Iris's cash balance **lower** after both transactions than before either one?\".\nSince the final balance ($1010) is higher than the initial balance ($0), the cash balance is **not** lower. It is higher by $1010.\n\nLet's re-read carefully to ensure no misinterpretation.\n\"By how many dollars was Iris's cash balance lower after both transactions than before either one?\"\n*   Before: $0\n*   After: $1010\n*   Difference: $1010 - 0 = 1010$.\n*   Is it lower? No. It is higher.\n\nIf the question implies a scenario where the final balance is lower (e.g., if the sale price was negative or costs were higher), the answer would be negative. However, based on the numbers:\nPurchases: $1008 (Outflow)\nSale: $2 (Inflow)\nNet Flow: $-1006$\nFinal Balance = Initial Balance - $1006$.\nTherefore, the cash balance is **lower** by $1006.\n\nLet's re-verify the \"lower\" phrasing.\nIf I start with $1000.\nBuy for $1000. Balance = 0.\nSell for $2. Balance = 2.\nIs the balance lower than before? No. It is higher.\nIf I start with $0.\nBuy for $1000. Balance = -1000.\nSell for $2. Balance = -998.\nIs the balance lower than before? Yes, -998 is lower than -1000? No, -998 is *higher* than -1000.\nWait, let's look at the magnitude of the change.\nChange = Final - Initial.\nChange = $-1006$.\nSince the change is negative, the final balance is lower than the initial balance.\nThe magnitude of the lower amount is $1006$.\n\nLet's re-read the specific question: \"By how many dollars was Iris's cash balance lower...?\"\nThis phrasing usually expects a positive number representing the magnitude of the decrease.\nInitial Balance ($B_0$)\nFinal Balance ($B_f$)\nChange = $B_f - B_0 = -1006$.\nSince $B_f < B_0$, the balance is lower.\nThe amount by which it is lower is $|Change| = 1006$.\n\nLet's double check the math.\nTotal masks = $7 \\times 8 \\times 3 = 168$.\nCost = $168 \\times 6 = 1008$.\nRevenue = $1 \\times 2 = 2$.\nNet change = $2 - 1008 = -1006$.\nThe cash balance decreased by $1006$.\n\nFinal Answer seems to be 1006.\n\n#### 1006",
+ "generated_ids_sha256": "d935c5e7b88317824f28e940ac967f111d8989a98126e02ecd63ee331f1e809b",
+ "arm": "new-repair-original",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "ledger",
+ "checkpoint_sha256": "6614356c68f0cabe9f80fc4bab246b60ac6c4222551999bb0c639ce6920d9367",
+ "design_sha256": "f8fac0cfbb523709e141a7fe3c6e5c9fb2973e30ca16e9713764f3cedee526ec"
+}

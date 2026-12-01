@@ -1,0 +1,20 @@
+{
+  "checkpoint": "results/native-reader/capacity/d192-n10000-s211/report-dynamic-fmt-multicopy/dynamic-from-e640-lr0.0003-s12000-keyed-sample-nonclosed-deep0.15-graph/step-12000.safetensors",
+  "out": "results/native-reader/capacity/d192-n10000-s211/report-learned/cost1",
+  "entities": 10000,
+  "seed": 211,
+  "steps": 4096,
+  "batch": 64,
+  "lr": 3e-05,
+  "probe_lr": 0.001,
+  "warmup": 256,
+  "warm_exact": 0.8,
+  "eval_every": 256,
+  "force_full": 0.05,
+  "target": 0.2,
+  "max_cost": 1.0,
+  "threshold": 0.0,
+  "device": "AMD Instinct MI250X / MI250",
+  "gate_start": "full-depth dev exact",
+  "schedule": "forced full warmup, half-cosine budget ramp, hard STE after midway"
+}

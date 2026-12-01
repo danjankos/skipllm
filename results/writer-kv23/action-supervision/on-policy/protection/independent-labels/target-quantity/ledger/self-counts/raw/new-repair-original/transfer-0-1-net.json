@@ -1,0 +1,26 @@
+{
+ "id": "transfer-0-1-net",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 780,
+ "eos": true,
+ "text": "To determine the decrease in Iris's cash balance, we need to calculate the total cost of the original purchase and the total revenue from the later sale, then find the difference.\n\n**Step 1: Calculate the total cost of the original purchase.**\n*   **Number of productions:** 6\n*   **Number of scenes per production:** 5\n*   **Number of masks per scene:** 2\n*   **Total masks bought:** $6 \\text{ productions} \\times 5 \\text{ scenes/production} \\times 2 \\text{ masks/scene} = 60 \\text{ masks}$.\n*   **Price per mask:** $13\n*   **Total cost:** $60 \\text{ masks} \\times \\$13/\\text{mask} = \\$780$.\n\n**Step 2: Calculate the total revenue from the later sale.**\n*   **Number of masks sold:** 50\n*   **Price per mask sold:** $1\n*   **Total revenue:** $50 \\text{ masks} \\times \\$1/\\text{mask} = \\$50$.\n\n**Step 3: Calculate the net change in cash balance.**\n*   **Initial Cash Balance:** $0$ (Assuming we are comparing the state after both transactions relative to the start, or calculating the net impact of the two events).\n*   **Change from Purchase:** -$780 (Cash decreases by the cost)\n*   **Change from Sale:** +$50 (Cash increases by the revenue)\n*   **Net Change:** $-780 + 50 = -730$.\n\nAlternatively, we can calculate the total value of the masks that were *not* sold (the remaining inventory) and subtract that from the total cost to find the net loss relative to the original cost basis.\n*   **Remaining masks:** $60 - 50 = 10$ masks.\n*   **Value of remaining masks:** $10 \\times \\$13 = \\$130$.\n*   **Total Cost:** $780$.\n*   **Net Loss:** $780 - 130 = 650$.\n\nWait, let's re-read the question carefully: \"By how many dollars was Iris's cash balance lower after both transactions than before either one?\"\n\nThis phrasing asks for the **net difference** between the final cash balance and the initial cash balance.\n*   **Final Cash Balance** = Initial Cash - Cost of Purchased Masks + Revenue from Sold Masks\n*   **Initial Cash Balance** = 0 (implied baseline for the comparison)\n*   **Final Cash Balance** = $0 - 780 + 50 = -730$.\n*   **Difference** = Final - Initial = $-730 - 0 = -730$.\n\nLet's double-check the logic.\n1.  **Start:** Cash = $X$.\n2.  **Buy:** Cash becomes $X - 780$.\n3.  **Sell:** Cash becomes $(X - 780) + 50 = X - 730$.\n4.  **Compare:** The final balance ($X - 730$) is $730$ less than the initial balance ($X$).\n\nThe calculation holds.\nTotal Cost = $60 \\times 13 = 780$.\nTotal Revenue = $50 \\times 1 = 50$.\nNet Decrease = $780 - 50 = 730$.\n\n#### 730",
+ "generated_ids_sha256": "885789dfdc682b62b6905182af631215239f124d6ffa3f5c6a652df0d99da830",
+ "arm": "new-repair-original",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "local",
+ "design_sha256": "8f2cf21c9aeafd167d5ca7566053871b81c9bb873b823e51c6b82ef52f7843b7",
+ "checkpoint_sha256": "6614356c68f0cabe9f80fc4bab246b60ac6c4222551999bb0c639ce6920d9367",
+ "question": "Iris buys props for 6 productions. Each production has 5 scenes and needs 2 masks per scene. She pays $13 per mask. One production is canceled. She sells all its masks for $1 per mask. The transaction record confirms that 350 items were bought in the original purchase and that 50 items were sold in the later sale. By how many dollars was Iris's cash balance lower after both transactions than before either one?",
+ "predicted_counts": {
+  "bought": 350,
+  "sold": 50
+ }
+}

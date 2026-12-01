@@ -1,0 +1,28 @@
+{
+ "id": 4694,
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 372,
+ "eos": true,
+ "text": "To find the number of leaves the tree hadn't shed by the third week, we will calculate the number of leaves remaining after each week step-by-step.\n\n**Initial State:**\n*   Total leaves = 1000\n\n### Week 1 Calculation\nThe tree sheds $2/5$ of the leaves.\n*   Leaves shed = $\\frac{2}{5} \\times 1000 = 400$\n*   Leaves remaining = $1000 - 400 = 600$\n\n### Week 2 Calculation\nThe tree sheds $40\\%$ of the **remaining** leaves.\n*   Remaining leaves from Week 1 = 600\n*   Leaves shed = $40\\%$ of $600 = 0.40 \\times 600 = 240$\n*   Leaves remaining = $600 - 240 = 360$\n\n### Week 3 Calculation\nThe tree sheds $3/4$ times as many leaves as it shed on the second week.\n*   Leaves shed in Week 2 = 240\n*   Leaves shed in Week 3 = $\\frac{3}{4} \\times 240$\n    *   Calculation: $240 \\div 4 = 60$, then $60 \\times 3 = 180$\n*   Leaves remaining = $360 - 180 = 180$\n\nThe question asks for the number of leaves the tree **hadn't shed** by the third week. This is equivalent to the number of leaves remaining.\n\n**Final Answer:**\n180\n\n180",
+ "generated_ids_sha256": "f8003664772e4ede1ce30c37855e07348102c2fd2aa9e809ddc7e87bc9db6db9",
+ "bank_sources": {
+  "16": 16,
+  "17": 17,
+  "18": 18,
+  "19": 19,
+  "20": 20,
+  "21": 20,
+  "22": 18,
+  "23": 20
+ },
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "arm": "gdn22-18",
+ "depth": 24,
+ "site": "local"
+}

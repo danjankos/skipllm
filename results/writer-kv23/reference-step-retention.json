@@ -1,0 +1,153 @@
+{
+ "definition": "Count annotated <<...>> calculations in the GSM8K human reference. Compare <=192 vs longer prompt+reference within 0-2, 3, and 4+ calculation bins. Average paired correctness differences using weights proportional to n_short*n_long/(n_short+n_long). Exploratory; potentially confounded within bins.",
+ "panels": {
+  "retention-long": {
+   "calculation_histogram": {
+    "6": 23,
+    "3": 143,
+    "4": 114,
+    "5": 55,
+    "2": 126,
+    "1": 27,
+    "0": 9,
+    "8": 5,
+    "7": 10
+   },
+   "comparisons": {
+    "target23 vs W8": {
+     "by_calculation_count": {
+      "0-2": {
+       "short_n": 138,
+       "long_n": 24,
+       "short_wins": 9,
+       "short_losses": 3,
+       "long_wins": 1,
+       "long_losses": 0,
+       "weight": 0.30384683744754515,
+       "short_minus_long": 0.0018115942028985518
+      },
+      "3": {
+       "short_n": 84,
+       "long_n": 59,
+       "short_wins": 6,
+       "short_losses": 3,
+       "long_wins": 5,
+       "long_losses": 4,
+       "weight": 0.5150799763419849,
+       "short_minus_long": 0.01876513317191283
+      },
+      "4+": {
+       "short_n": 13,
+       "long_n": 194,
+       "short_wins": 1,
+       "short_losses": 2,
+       "long_wins": 13,
+       "long_losses": 24,
+       "weight": 0.18107318621046997,
+       "short_minus_long": -0.020222045995241876
+      }
+     },
+     "standardized_short_minus_long": 0.006554321219478967,
+     "stratified_bootstrap95": [
+      -0.07928657595083095,
+      0.08939111405218488
+     ]
+    }
+   }
+  },
+  "coverage-dev": {
+   "calculation_histogram": {
+    "2": 148,
+    "4": 114,
+    "3": 123,
+    "5": 58,
+    "6": 19,
+    "0": 8,
+    "1": 30,
+    "7": 7,
+    "8": 4,
+    "9": 1
+   },
+   "comparisons": {
+    "target23 vs W8": {
+     "by_calculation_count": {
+      "0-2": {
+       "short_n": 157,
+       "long_n": 29,
+       "short_wins": 8,
+       "short_losses": 7,
+       "long_wins": 3,
+       "long_losses": 3,
+       "weight": 0.3343726003539294,
+       "short_minus_long": 0.006369426751592357
+      },
+      "3": {
+       "short_n": 64,
+       "long_n": 59,
+       "short_wins": 3,
+       "short_losses": 6,
+       "long_wins": 6,
+       "long_losses": 3,
+       "weight": 0.41934633403898325,
+       "short_minus_long": -0.09772245762711865
+      },
+      "4+": {
+       "short_n": 20,
+       "long_n": 183,
+       "short_wins": 2,
+       "short_losses": 0,
+       "long_wins": 13,
+       "long_losses": 15,
+       "weight": 0.2462810656070874,
+       "short_minus_long": 0.11092896174863388
+      }
+     },
+     "standardized_short_minus_long": -0.01153008966737688,
+     "stratified_bootstrap95": [
+      -0.09825315538361402,
+      0.07548652253984726
+     ]
+    },
+    "spread-targets vs early-targets": {
+     "by_calculation_count": {
+      "0-2": {
+       "short_n": 157,
+       "long_n": 29,
+       "short_wins": 6,
+       "short_losses": 4,
+       "long_wins": 0,
+       "long_losses": 2,
+       "weight": 0.3343726003539294,
+       "short_minus_long": 0.08170437074456402
+      },
+      "3": {
+       "short_n": 64,
+       "long_n": 59,
+       "short_wins": 2,
+       "short_losses": 2,
+       "long_wins": 3,
+       "long_losses": 4,
+       "weight": 0.41934633403898325,
+       "short_minus_long": 0.01694915254237288
+      },
+      "4+": {
+       "short_n": 20,
+       "long_n": 183,
+       "short_wins": 1,
+       "short_losses": 1,
+       "long_wins": 7,
+       "long_losses": 6,
+       "weight": 0.2462810656070874,
+       "short_minus_long": -0.00546448087431694
+      }
+     },
+     "standardized_short_minus_long": 0.033081469717136644,
+     "stratified_bootstrap95": [
+      -0.03199197982996901,
+      0.10049317454350225
+     ]
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "id": "test46-one-count",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 508,
+ "eos": true,
+ "text": "To find the number of bottles that went to the resale buyer, we need to determine the total number of bottles in the order and then subtract the number of bottles sold to the other two outlets.\n\n**Step 1: Calculate the number of bottles per outlet.**\nThe problem states that each outlet was assigned 7 cases of 3 bottles each.\n$$ \\text{Bottles per outlet} = 7 \\text{ cases} \\times 3 \\text{ bottles/case} = 21 \\text{ bottles} $$\n\n**Step 2: Calculate the total number of bottles in the order.**\nSince there are 3 outlets, we multiply the bottles per outlet by the number of outlets.\n$$ \\text{Total bottles} = 21 \\text{ bottles/outlet} \\times 3 \\text{ outlets} = 63 \\text{ bottles} $$\n\n**Step 3: Calculate the number of bottles sold to the resale buyer.**\nThe problem states that the sale included the highlighted outlet's allocation alone. This means the other two outlets received 0 bottles in this specific transaction.\n$$ \\text{Bottles to resale} = \\text{Total bottles} - (\\text{Bottles to Outlet 1} + \\text{Bottles to Outlet 2}) $$\n$$ \\text{Bottles to resale} = 63 - (21 + 0) = 63 - 21 = 42 $$\n\nAlternatively, since only one outlet received bottles, the number of bottles to the resale buyer is simply the number of bottles in that single outlet.\n$$ \\text{Bottles to resale} = 21 $$\n\n*Correction on Step 3 logic*: The question asks \"How many bottles went to the resale buyer?\". The \"resale buyer\" is the entity that purchased the highlighted outlet's allocation. The other two outlets are the \"non-resale\" buyers. Therefore, the number of bottles going to the resale buyer is exactly the number of bottles in the highlighted outlet.\n\nCalculation:\n1.  Bottles per outlet: $7 \\times 3 = 21$.\n2.  Bottles in the highlighted outlet: 21.\n3.  The sale was for the highlighted outlet alone.\n4.  Therefore, the number of bottles going to the resale buyer is 21.\n\n#### 21",
+ "generated_ids_sha256": "dcc9916b07f708d058ee65ccf91268c1a5a7ea341cb6a2d165f8b9f4fb889f26",
+ "arm": "solution-b",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "binding",
+ "checkpoint_sha256": "d9acbf8320e9fc2b2f60121175b38d71911122ea1d8c98985da5f3decf4d70bd",
+ "design_sha256": "d59d9dbf20a9edee44d14cd0d069e9c69c1cd7d5a13f2370cc98cbd9c1e57fc6"
+}

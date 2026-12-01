@@ -1,0 +1,26 @@
+{
+ "id": "transfer-1-2-net",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 575,
+ "eos": true,
+ "text": "To determine the change in the bookseller's cash balance, we need to calculate the net cost of the books sold in the later transaction and compare it to the revenue generated from the original purchase.\n\n### Step 1: Analyze the Original Purchase\n*   **Number of booths:** 3\n*   **Books per booth:** 2 boxes $\\times$ 5 books/box = 10 books per booth.\n*   **Total books in the system:** $3 \\text{ booths} \\times 10 \\text{ books/booth} = 30 \\text{ books}$.\n*   **Cost per book:** $10.\n*   **Total cost of original purchase:** $30 \\text{ books} \\times \\$10/\\text{book} = \\$300$.\n*   **Items sold in original purchase:** 30 items.\n*   **Revenue from original purchase:** Since all 30 items were sold, the revenue equals the total cost.\n    *   **Net Change (Original):** $\\$0$ (Costs = Revenue).\n\n### Step 2: Analyze the Later Sale\n*   **Number of booths closed:** 1\n*   **Books per booth:** 10 books.\n*   **Total books sold in later sale:** 20 items.\n*   **Cost per book:** $10.\n*   **Total cost of books sold in later sale:** $20 \\text{ books} \\times \\$10/\\text{book} = \\$200$.\n*   **Revenue from later sale:** The merchant bought every book from the closed booth for $\\$3$ each.\n    *   **Revenue:** $20 \\text{ books} \\times \\$3/\\text{book} = \\$60$.\n*   **Net Change (Later Sale):**\n    *   Cost of books sold: $-\\$200$\n    *   Revenue from selling books: $+\\$60$\n    *   Net Change = $-\\$200 + \\$60 = -\\$140$.\n\n### Step 3: Calculate Total Change in Cash Balance\nThe total change in the bookseller's cash balance is the sum of the net changes from both transactions.\n\n*   **Total Change** = (Net Change from Original Purchase) + (Net Change from Later Sale)\n*   **Total Change** = $\\$0 + (-\\$140)$\n*   **Total Change** = $-\\$140$\n\nThe negative sign indicates a decrease in cash balance. The bookseller's cash balance is lower by $\\$140$.\n\n#### -140",
+ "generated_ids_sha256": "591e5563d656b04dc1b99f40e15dc07507e60ce25e73a38fd3d59c496b623afc",
+ "arm": "new-protected-original",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "design_sha256": "8f2cf21c9aeafd167d5ca7566053871b81c9bb873b823e51c6b82ef52f7843b7",
+ "checkpoint_sha256": "631dc8a7f85b1daf541b4f7e261716cc188aa5564529b4999a07b154689d393d",
+ "question": "A bookseller stocks 3 booths with 2 boxes of 5 books apiece for each booth. Each book costs the bookseller $10. One booth closes. Another merchant buys every book from that booth for $3 each. The transaction record confirms that 20 items were sold in the later sale and that 30 items were bought in the original purchase. By how many dollars was the bookseller's cash balance lower after both transactions than before either one?",
+ "predicted_counts": {
+  "bought": 30,
+  "sold": 20
+ }
+}

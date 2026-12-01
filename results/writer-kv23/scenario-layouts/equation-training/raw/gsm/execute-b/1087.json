@@ -1,0 +1,22 @@
+{
+ "id": 1087,
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 973,
+ "eos": true,
+ "text": "To find the number of books borrowed by lunchtime, we can break down the problem step-by-step using an algebraic approach.\n\n**1. Define the variables:**\nLet $x$ be the number of books borrowed by lunchtime.\n\n**2. Analyze the changes in the number of books on the shelf:**\n*   **Initial state:** 100 books.\n*   **After lunchtime:** $x$ books are borrowed. The number of books on the shelf decreases by $x$.\n    *   Remaining books after lunch = $100 - x$.\n*   **After adding 40 books:** 40 books are added to the shelf.\n    *   New total = $(100 - x) + 40 = 140 - x$.\n*   **After evening:** 30 more books are borrowed. The number of books on the shelf decreases by 30.\n    *   Final remaining books = $(140 - x) - 30 = 110 - x$.\n\n**3. Set up the equation:**\nWe are given that the number of books remaining by the evening is 60. Therefore, we can set up the following equation:\n$$110 - x = 60$$\n\n**4. Solve for $x$:**\nSubtract 110 from both sides:\n$$-x = 60 - 110$$\n$$-x = -50$$\n\nMultiply by -1:\n$$x = 50$$\n\n**Alternative Method (Working Backwards):**\n1.  **Evening:** 60 books remain.\n2.  **Before adding 40 books:** If we add 40 books back to the 60 remaining, we get the number of books before the evening borrowing.\n    $$60 + 40 = 100$$\n    *(Note: This is the number of books remaining after lunchtime.)*\n3.  **Before borrowing at lunchtime:** If we add the number of books borrowed ($x$) back to the 100 remaining, we get the original 100.\n    $$100 + x = 100$$\n    Wait, this logic is slightly circular. Let's rephrase:\n    The number of books *before* the evening borrowing was $100 - x$ (since $x$ were taken away).\n    So, $100 - x = 100$? No, that's wrong.\n    \n    Let's re-evaluate the \"Before adding 40\" step.\n    *   After lunch: $100 - x$\n    *   Add 40: $(100 - x) + 40 = 140 - x$\n    *   Evening borrowing: $30$\n    *   Final: $140 - x - 30 = 110 - x$\n    \n    Let's try the reverse logic again clearly:\n    *   Final count: 60\n    *   Subtract evening borrow (30): $60 + 30 = 90$. This is the count *after* adding the 40 books.\n    *   Subtract the 40 books added: $90 - 40 = 50$. This is the count *after* lunchtime.\n    *   Subtract the books borrowed at lunchtime ($x$): $50 - x = 100$ (Initial count).\n    \n    Wait, the initial count is 100. The count *after* lunchtime is $100 - x$.\n    So, $50 = 100 - x$.\n    $$x = 100 - 50$$\n    $$x = 50$$\n\nBoth methods yield the same result.\n\n**Calculation Summary:**\n1.  Books remaining by evening: 60\n2.  Add back evening borrow: $60 + 30 = 90$\n3.  Subtract books added later: $90 - 40 = 50$\n4.  These 50 books represent the number of books on the shelf after lunchtime.\n5.  The original number of books was 100.\n6.  Books borrowed by lunchtime = Original - Remaining after lunch\n7.  $100 - 50 = 50$\n\n#### 50",
+ "generated_ids_sha256": "27fcc755050ce8174167b33f05c752414e04476f8201672419f436a80c934a73",
+ "arm": "execute-b",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "gsm",
+ "checkpoint_sha256": "3ed3974eb7e810655bd099661d1f1e6c171068d69ed84f35ce7dc02dcb99fbff",
+ "design_sha256": "a7d9e90c1ea2f5592593491485f61384e04186c691aa2c9da560aa49ac7d77fb"
+}

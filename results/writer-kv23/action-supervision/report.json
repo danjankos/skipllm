@@ -1,0 +1,335 @@
+{
+ "basis": {
+  "design_sha256": "97e65a9a5eec42164b27eabf1caf1c016394f7faa6ff39e8dd13199882c6641f",
+  "train_plan_sha256": "b9f1c190ed405cf46fa92066982fb91f2052a2b8b1e945cbb080d92b19668822",
+  "pilot_sha256": "847aa9d78117bf4985e242ad45d3cf5a438a3b41a46678bde6f85a86b80b6d71",
+  "dev_scores_sha256": "d349d6a466f1902fc7a3de07726c2b68dcd1dcc630e03838b434e3fa7c768df7",
+  "prior_scores_sha256": "f0e03e39117fc694d36d9bb9f076bf4947517b7412e41e916e7479604cacc6c0",
+  "probe_scores_sha256": "f3f9d6696fd26966b44b4f340e343be98f444f008d27272ca6b9e71813aa28fc",
+  "later_scores_sha256": "7da1f6bc6b94a9ffd3e7840625f7fe9b45d6e23113bae6b0806cf1ba981127de",
+  "dev_later_scores_sha256": "64fbf9dcda5452cf382e1c940c7bb3e254af1291af0a336c84240d1cd0a1d703"
+ },
+ "calibration_and_dev": {
+  "calibration": {
+   "baseline": {
+    "W0": 825,
+    "uniform": 794
+   },
+   "same": {
+    "both_correct": 726,
+    "both_wrong": 131
+   },
+   "first_interventions": {
+    "recover": {
+     "n": 99,
+     "changed": 52,
+     "all_answered_eos": 79,
+     "changed_all_answered_eos": 42
+    },
+    "preserve": {
+     "n": 68,
+     "changed": 35,
+     "all_answered_eos": 54,
+     "changed_all_answered_eos": 25
+    }
+   }
+  },
+  "dev": {
+   "baseline": {
+    "W0": 312,
+    "uniform": 296
+   },
+   "same": {
+    "both_correct": 272,
+    "both_wrong": 48
+   },
+   "first_interventions": {
+    "recover": {
+     "n": 40,
+     "changed": 15,
+     "all_answered_eos": 34,
+     "changed_all_answered_eos": 14
+    },
+    "preserve": {
+     "n": 24,
+     "changed": 9,
+     "all_answered_eos": 22,
+     "changed_all_answered_eos": 8
+    }
+   }
+  }
+ },
+ "selected_per_arm": 102,
+ "overlap": 55,
+ "terminal_excluded": [],
+ "training_positions": {
+  "pilot_recover": {
+   "eligible": 13,
+   "verified": 8,
+   "overlap": 6
+  },
+  "pilot_preserve": {
+   "eligible": 18,
+   "verified": 7,
+   "overlap": 4
+  },
+  "expansion_recover": {
+   "eligible": 99,
+   "verified": 52,
+   "overlap": 26
+  },
+  "expansion_preserve": {
+   "eligible": 68,
+   "verified": 35,
+   "overlap": 19
+  }
+ },
+ "training_exposure": {
+  "verified=False,observed=False": {
+   "n": 49,
+   "arms": {
+    "uniform": {
+     "first": 25,
+     "winner_spontaneous": 25,
+     "correct": 25
+    },
+    "verified": {
+     "first": 23,
+     "winner_spontaneous": 19,
+     "correct": 23
+    },
+    "observed": {
+     "first": 21,
+     "winner_spontaneous": 16,
+     "correct": 25
+    }
+   }
+  },
+  "verified=False,observed=True": {
+   "n": 47,
+   "arms": {
+    "uniform": {
+     "first": 19,
+     "winner_spontaneous": 19,
+     "correct": 19
+    },
+    "verified": {
+     "first": 21,
+     "winner_spontaneous": 16,
+     "correct": 19
+    },
+    "observed": {
+     "first": 46,
+     "winner_spontaneous": 35,
+     "correct": 20
+    }
+   }
+  },
+  "verified=True,observed=False": {
+   "n": 47,
+   "arms": {
+    "uniform": {
+     "first": 19,
+     "winner_spontaneous": 19,
+     "correct": 19
+    },
+    "verified": {
+     "first": 46,
+     "winner_spontaneous": 36,
+     "correct": 34
+    },
+    "observed": {
+     "first": 15,
+     "winner_spontaneous": 12,
+     "correct": 26
+    }
+   }
+  },
+  "verified=True,observed=True": {
+   "n": 55,
+   "arms": {
+    "uniform": {
+     "first": 23,
+     "winner_spontaneous": 23,
+     "correct": 23
+    },
+    "verified": {
+     "first": 55,
+     "winner_spontaneous": 44,
+     "correct": 45
+    },
+    "observed": {
+     "first": 55,
+     "winner_spontaneous": 44,
+     "correct": 40
+    }
+   }
+  }
+ },
+ "trained_parameters": 19005440,
+ "counts_per_arm": {
+  "kl_positions": 76032,
+  "math_ce_positions": 408,
+  "input_tokens": 473935
+ },
+ "steps_per_arm": 2376,
+ "gpu_seconds": {
+  "verified": 848.9766560280696,
+  "observed": 836.9999809777364
+ },
+ "own_cache_restore_exact": true,
+ "counted_w8_matrix_cost": {
+  "depths": [
+   20,
+   24,
+   21,
+   22,
+   24
+  ],
+  "cache_fields": [
+   48,
+   48,
+   48,
+   48,
+   48
+  ],
+  "restored_own_logits_exact": true,
+  "cost_equal_to_w8": true,
+  "suffix_writer_projection_calls": 22,
+  "matrix_flops": 3762552832,
+  "cache_bytes_41": 10825728,
+  "matrix_operand_bytes": 3763515392
+ },
+ "later_extra_questions": [
+  478,
+  813,
+  1080,
+  1177,
+  1784,
+  1914,
+  2316,
+  3112,
+  3405,
+  3496,
+  3735,
+  3989,
+  4240,
+  4496,
+  5328,
+  5939,
+  6313,
+  7087,
+  7432
+ ],
+ "later_extra_actions": 72,
+ "later_sites_on_learned_trajectories": {
+  "calibration": {
+   "arithmetic": {
+    "verified": {
+     "total": 44,
+     "same_prefix": 6,
+     "winner": 2,
+     "loser": 4,
+     "other_or_eos": 0
+    },
+    "observed": {
+     "total": 44,
+     "same_prefix": 5,
+     "winner": 1,
+     "loser": 4,
+     "other_or_eos": 0
+    }
+   },
+   "word": {
+    "verified": {
+     "total": 28,
+     "same_prefix": 1,
+     "winner": 1,
+     "loser": 0,
+     "other_or_eos": 0
+    },
+    "observed": {
+     "total": 28,
+     "same_prefix": 4,
+     "winner": 1,
+     "loser": 3,
+     "other_or_eos": 0
+    }
+   }
+  },
+  "dev": {
+   "arithmetic": {
+    "verified": {
+     "total": 19,
+     "same_prefix": 4,
+     "winner": 1,
+     "loser": 3,
+     "other_or_eos": 0
+    },
+    "observed": {
+     "total": 19,
+     "same_prefix": 5,
+     "winner": 1,
+     "loser": 4,
+     "other_or_eos": 0
+    }
+   },
+   "word": {
+    "verified": {
+     "total": 5,
+     "same_prefix": 1,
+     "winner": 0,
+     "loser": 1,
+     "other_or_eos": 0
+    },
+    "observed": {
+     "total": 5
+    }
+   }
+  }
+ },
+ "math": {
+  "dev": {
+   "W0": 312,
+   "uniform": 296,
+   "verified": 304,
+   "observed": 301
+  },
+  "prior": {
+   "W0": 297,
+   "uniform": 282,
+   "verified": 285,
+   "observed": 281
+  }
+ },
+ "paired_math_changes": {
+  "dev": {
+   "uniform": {
+    "lost": 11,
+    "lost_both_answered_eos": 9,
+    "gained": 19,
+    "gained_both_answered_eos": 17
+   },
+   "observed": {
+    "lost": 16,
+    "lost_both_answered_eos": 14,
+    "gained": 19,
+    "gained_both_answered_eos": 19
+   }
+  },
+  "prior": {
+   "uniform": {
+    "lost": 21,
+    "lost_both_answered_eos": 15,
+    "gained": 24,
+    "gained_both_answered_eos": 22
+   },
+   "observed": {
+    "gained": 24,
+    "lost": 20,
+    "lost_both_answered_eos": 18,
+    "gained_both_answered_eos": 19
+   }
+  }
+ }
+}

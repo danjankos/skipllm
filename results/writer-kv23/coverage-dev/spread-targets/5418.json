@@ -1,0 +1,20 @@
+{
+ "id": 5418,
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 710,
+ "eos": true,
+ "text": "To solve this problem, we need to work backwards from the current number of zombies to find the specific day when the count was less than 50.\n\n### Step 1: Define the Variables and Formula\nLet $N$ be the number of zombies on a given day.\nLet $d$ be the number of days ago from today.\nThe problem states that the number of zombies doubles every day. This means if we look $d$ days ago, the number of zombies was half of what it is today.\n\nThe formula relating the current number of zombies ($N_{today}$) to the number of zombies $d$ days ago ($N_{d}$) is:\n$$N_{today} = N_{d} \\times 2^d$$\n\nWe are given:\n*   $N_{today} = 480$\n*   We need to find the value of $d$ such that $N_{d} < 50$.\n\nSubstituting the known values into the formula:\n$$480 = N_{d} \\times 2^d$$\n$$N_{d} = \\frac{480}{2^d}$$\n\n### Step 2: Test Integer Values for $d$\nWe need to find the largest integer $d$ such that the resulting $N_{d}$ is strictly less than 50.\n\nLet's test values for $d$:\n\n*   **If $d = 1$**:\n    $$N_{d} = \\frac{480}{2^1} = \\frac{480}{2} = 240$$\n    Is $240 < 50$? No.\n\n*   **If $d = 2$**:\n    $$N_{d} = \\frac{480}{2^2} = \\frac{480}{4} = 120$$\n    Is $120 < 50$? No.\n\n*   **If $d = 3$**:\n    $$N_{d} = \\frac{480}{2^3} = \\frac{480}{8} = 60$$\n    Is $60 < 50$? No.\n\n*   **If $d = 4$**:\n    $$N_{d} = \\frac{480}{2^4} = \\frac{480}{16} = 30$$\n    Is $30 < 50$? **Yes**.\n\n### Step 3: Verify the Logic\nOn the day 4 days ago, there were 30 zombies.\nToday (Day 0 relative to the calculation), there are 480 zombies.\nThe growth factor is $2^4 = 16$.\n$30 \\times 16 = 480$.\nThe condition \"less than 50 zombies\" is met on the day 4 days ago.\n\nThe question asks \"how many days ago were there less than 50 zombies\". Since the count was 30 (which is less than 50) exactly 4 days ago, and on the previous day it was 60 (which is not less than 50), the answer is 4.\n\n#### 4",
+ "generated_ids_sha256": "745ed5488770f9930f4cc0db3d0ee0d6637d8fbd8133a9752437282738486a5f",
+ "arm": "spread-targets",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "writer_sha256": "f428dd83288c3894f56299f7e952ab2b6ae231750e8ed4ae6dc771784a4dac5b",
+ "site": "diamond"
+}

@@ -1,0 +1,22 @@
+{
+ "id": 985,
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 1065,
+ "eos": true,
+ "text": "To find the number of pages that are neither crumpled nor blurred, we need to determine the total number of pages and then subtract the number of pages that meet at least one of the conditions.\n\n**Step 1: Determine the total number of pages.**\nJames prints 42 pages.\nTotal pages = 42.\n\n**Step 2: Calculate the number of crumpled pages.**\nThe printer crumples every seventh page.\nWe need to find the number of multiples of 7 in the range from 1 to 42.\n$$ \\text{Count} = \\lfloor \\frac{42}{7} \\rfloor = 6 $$\nThe crumpled pages are: 7, 14, 21, 28, 35, 42.\nNumber of crumpled pages = 6.\n\n**Step 3: Calculate the number of blurred pages.**\nThe printer blurs the ink on every third page.\nWe need to find the number of multiples of 3 in the range from 1 to 42.\n$$ \\text{Count} = \\lfloor \\frac{42}{3} \\rfloor = 14 $$\nThe blurred pages are: 3, 6, 9, ..., 42.\nNumber of blurred pages = 14.\n\n**Step 4: Calculate the number of pages that are both crumpled and blurred.**\nA page is both crumpled and blurred if it is a multiple of both 7 and 3. Since 7 and 3 are coprime (their greatest common divisor is 1), a number is a multiple of both if and only if it is a multiple of their least common multiple (LCM).\n$$ \\text{LCM}(7, 3) = 21 $$\nWe need to find the number of multiples of 21 in the range from 1 to 42.\n$$ \\text{Count} = \\lfloor \\frac{42}{21} \\rfloor = 2 $$\nThe pages are: 21 and 42.\nNumber of pages that are both = 2.\n\n**Step 5: Calculate the number of pages that are neither crumpled nor blurred.**\nUsing the Principle of Inclusion-Exclusion, the number of pages that are either crumpled or blurred is:\n$$ (\\text{Crumpled}) + (\\text{Blurred}) - (\\text{Both}) $$\n$$ \\text{Union} = 6 + 14 - 2 = 18 $$\n\nNow, subtract the \"Union\" from the total number of pages to find the remaining pages:\n$$ \\text{Neither} = \\text{Total} - \\text{Union} $$\n$$ \\text{Neither} = 42 - 18 = 24 $$\n\nAlternatively, we can list the pages:\n- Total: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42.\n- Crumpled (7, 14, 21, 28, 35, 42): 6 pages.\n- Blurred (3, 6, 9, 12, 15, 18, 21, 24, 27, 30, 33, 36, 39, 42): 14 pages.\n- Overlap (21, 42): 2 pages.\n- Union (Crumpled or Blurred): 6 + 14 - 2 = 18 pages.\n- Neither: 42 - 18 = 24 pages.\n\nThe pages that are neither are: 1, 2, 4, 5, 8, 10, 11, 13, 16, 17, 19, 20, 22, 23, 25, 26, 29, 31, 32, 34, 37, 38, 32, 39, 40, 41. (Counting them confirms 24).\n\n#### 24",
+ "generated_ids_sha256": "66c3eb8ed92e3b35bdf0716461b0aab189ccfa94494169879f19dfa40a04c5f5",
+ "arm": "three-a",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "local",
+ "panel": "gsm",
+ "checkpoint_sha256": "7ac23fa38fcbcb1f35b58b4bcec07ffe560d0e61f29f62db0e9fbc8157c9681d",
+ "design_sha256": "54840514bb4a335c6874bfc9513a81a0399d195b23d4e89d0a031e3a02e8e46a"
+}

@@ -1,0 +1,20 @@
+{
+ "id": 3066,
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 743,
+ "eos": true,
+ "text": "Let's break down the problem step by step to find the initial number of fruits.\n\n**1. Define the variables:**\nLet $x$ be the number of fruits Martin had initially.\nLet $L$ be the number of limes initially.\nLet $O$ be the number of oranges initially.\n\nWe know that the total number of fruits is the sum of limes and oranges:\n$$x = L + O$$\n\n**2. Analyze the first event:**\n\"After eating half of the number of fruits he had...\"\nThe number of fruits remaining is half of the initial amount:\n$$\\text{Remaining Fruits} = \\frac{x}{2}$$\n\n**3. Analyze the second event:**\n\"...Martin remained with twice as many oranges as limes.\"\nThis describes the state of the remaining fruits.\nSo, the number of remaining oranges ($O_{\\text{rem}}$) is twice the number of remaining limes ($L_{\\text{rem}}$).\n$$O_{\\text{rem}} = 2 \\times L_{\\text{rem}}$$\n\nSince the total remaining fruits is the sum of remaining limes and remaining oranges:\n$$\\frac{x}{2} = L_{\\text{rem}} + O_{\\text{rem}}$$\n\nSubstitute the relationship $O_{\\text{rem}} = 2 L_{\\text{rem}}$ into the equation:\n$$\\frac{x}{2} = L_{\\text{rem}} + 2 L_{\\text{rem}}$$\n$$\\frac{x}{2} = 3 L_{\\text{rem}}$$\n\nFrom this, we can express the number of remaining limes in terms of $x$:\n$$L_{\\text{rem}} = \\frac{x}{6}$$\n\n**4. Use the given information:**\n\"If he has 50 oranges now...\"\nThis means $O_{\\text{rem}} = 50$.\n\nNow we can set up an equation for the remaining oranges based on the relationship found in step 3:\n$$O_{\\text{rem}} = 2 \\times L_{\\text{rem}}$$\n$$50 = 2 \\times L_{\\text{rem}}$$\n$$L_{\\text{rem}} = 25$$\n\nSo, Martin has 25 limes remaining.\n\n**5. Calculate the initial number of fruits:**\nWe know that the remaining fruits ($\\frac{x}{2}$) consist of 25 limes and 50 oranges.\n$$\\text{Remaining Fruits} = 25 + 50 = 75$$\n\nWe also know that the remaining fruits are half of the initial amount:\n$$\\frac{x}{2} = 75$$\n\nTo find the initial amount $x$:\n$$x = 75 \\times 2$$\n$$x = 150$$\n\n**Verification:**\n- Initial fruits: 150 (75 limes, 75 oranges).\n- Eat half: Remaining = 75 fruits.\n- Remaining composition: 25 limes and 50 oranges.\n- Check ratio: Are there twice as many oranges as limes? $50 = 2 \\times 25$. Yes.\n- Check total: $25 + 50 = 75$. Correct.\n\nThe initial number of fruits was 150.\n\n150",
+ "generated_ids_sha256": "9c9b89e93c41e73789a88ab8b6e3faf2b29168f21cb83da09cd521d22a224685",
+ "arm": "early-targets",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "writer_sha256": "ebbe904163008e5a2d3cba355d2e7ad490bb60d260613af33863ff6046cd7536",
+ "site": "local"
+}

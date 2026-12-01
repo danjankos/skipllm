@@ -1,0 +1,23 @@
+{
+ "id": "transfer-1-2-sold",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 647,
+ "eos": true,
+ "text": "To determine how many books were sold in the later sale, we need to calculate the total number of books available at the first booth and subtract the number of books sold at the first booth.\n\n**Step 1: Calculate the total number of books at the first booth.**\nThe problem states that there are 3 booths, and each booth has 2 boxes of 5 books.\n*   Books per box = 5\n*   Boxes per booth = 2\n*   Books per booth = $5 \\times 2 = 10$\n*   Total booths = 3\n*   Total books = $10 \\times 3 = 30$ books.\n\n**Step 2: Calculate the number of books sold at the first booth.**\nThe problem states that one booth closes. This implies that the books from that specific booth are sold to the merchant.\n*   Books sold = Total books at the booth = 10 books.\n\n**Step 3: Calculate the number of books sold in the later sale.**\nThe later sale involves the books from the remaining booths.\n*   Books remaining = Total books - Books sold at the first booth\n*   Books remaining = $30 - 10 = 20$ books.\n\nAlternatively, you can calculate the books per remaining booth:\n*   Books per remaining booth = $10 - 10 = 0$.\n*   Total remaining booths = 2.\n*   Total books sold = $0 \\times 2 = 0$.\n\nWait, let me re-read the problem carefully. \"One booth closes. Another merchant buys every book from that booth for $3 each.\"\nIf a booth closes, the books inside are sold.\nTotal books = 30.\nBooks sold in the first transaction = 10 (from the closed booth).\nBooks remaining = 20.\n\nThe question asks: \"How many books were sold in the later sale?\"\nThe later sale is the transaction where the merchant buys the books from the *remaining* booths.\nSince the books from the closed booth are sold, the books from the other 2 booths are still in stock.\nTherefore, the later sale consists of the books from the 2 remaining booths.\nBooks per remaining booth = 10.\nTotal books in later sale = $10 \\times 2 = 20$.\n\nLet's double-check the logic.\n1.  **Initial State**: 3 booths, 10 books each. Total = 30 books.\n2.  **Event 1**: One booth closes. The books from this booth are sold.\n    *   Books sold in Event 1 = 10.\n    *   Books remaining = 20.\n3.  **Event 2 (Later Sale)**: A merchant buys every book from the *remaining* booths.\n    *   The remaining booths contain the 20 books.\n    *   Books sold in Event 2 = 20.\n\nThe calculation holds.\n\n#### 20",
+ "generated_ids_sha256": "510b54f2d7a5e9b6d80dbc82d0dd166af70ecaf794a880345a01eec004eacd55",
+ "arm": "new-matched-b",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "design_sha256": "8f2cf21c9aeafd167d5ca7566053871b81c9bb873b823e51c6b82ef52f7843b7",
+ "checkpoint_sha256": "7a1baf6aa8c27fa5922c44a585e9bb51673db039f8032f5d577538df3e5e407f",
+ "question": "A bookseller stocks 3 booths with 2 boxes of 5 books apiece for each booth. Each book costs the bookseller $10. One booth closes. Another merchant buys every book from that booth for $3 each. How many books were sold in the later sale?",
+ "predicted_counts": null
+}

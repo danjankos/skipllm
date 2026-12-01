@@ -1,0 +1,22 @@
+{
+ "id": 1486,
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 791,
+ "eos": true,
+ "text": "To find the total number of haircuts Tammy has gotten, we can break down the problem into two parts: the initial free haircuts and the additional ones she is currently on track to get.\n\n**Step 1: Calculate the total number of free haircuts.**\nThe problem states that for every 14 haircuts, she gets a free additional one. She has already received 5 free haircuts.\nWe need to determine how many groups of 14 are in the total number of haircuts.\n$$ \\text{Total Free Haircuts} = \\frac{\\text{Total Haircuts}}{14} $$\nSince she has already received 5, we can express the total number of haircuts ($T$) as:\n$$ T = 14 \\times (\\text{Number of groups}) + 5 $$\nWe are told she is 5 haircuts away from getting another free one. This means if she gets 5 more, she will have completed a full group of 14.\n$$ \\text{Number of groups} = 5 + 1 = 6 $$\nNow, we calculate the total number of haircuts:\n$$ T = 14 \\times 6 + 5 $$\n$$ T = 84 + 5 $$\n$$ T = 89 $$\n\nAlternatively, we can think of it as:\n1.  She has 5 free haircuts.\n2.  She needs 5 more to complete the next set of 14.\n3.  So, the total number of haircuts is the sum of the current free ones and the ones needed to reach the next milestone:\n    $$ \\text{Total Haircuts} = 5 (\\text{already got}) + 5 (\\text{needed to complete set}) = 10 $$\n    Wait, this logic is flawed. The question asks \"How many haircuts has she gotten there?\" referring to the total count of the haircut service she has received.\n    \n    Let's re-read carefully: \"She has gotten 5 free haircuts already. She is 5 haircuts away from another free one.\"\n    \n    This implies the total number of haircuts she has received so far is the sum of the 5 she has plus the 5 she is currently working towards.\n    Total Haircuts Received = (Haircuts already received) + (Haircuts needed to reach the next free one)\n    Total Haircuts Received = $5 + 5 = 10$.\n\n    Let's verify this interpretation.\n    If she has gotten 10 haircuts total:\n    - She gets a free one for the 14th haircut.\n    - She gets a free one for the 28th haircut.\n    - She gets a free one for the 42nd haircut.\n    - She gets a free one for the 56th haircut.\n    - She gets a free one for the 70th haircut.\n    - She gets a free one for the 84th haircut.\n    \n    If she has gotten 10 haircuts, she has completed 0 full sets of 14 (since $10 < 14$). She is indeed 5 haircuts away from the 14th haircut, which would be her 1st free haircut.\n    \n    The calculation holds up. The total number of haircuts is the sum of the 5 she has already received and the 5 she is currently on track to receive.\n\n**Calculation:**\n$$ \\text{Total Haircuts} = 5 \\text{ (already received)} + 5 \\text{ (needed to complete the set)} = 10 $$\n\n#### 10",
+ "generated_ids_sha256": "e4aff3653f65500b73c9de92db8244b49bd47db612346c8576c43c96e235b20e",
+ "arm": "protected-b",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "previous384",
+ "checkpoint_sha256": "522d4a8b88237f2e9702743f6ff47f94091a8af7a3642f155bc755d509ee9c71",
+ "design_sha256": "80b1cec37399a1fc019fd5d3526bd1982228d5a015a997fd190dc50e86d6d8b1"
+}

@@ -1,0 +1,22 @@
+{
+ "id": 921,
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 1043,
+ "eos": true,
+ "text": "To find the total number of recyclable cans and bottles collected, we need to determine how many items were consumed (and thus discarded) and how many were left over.\n\n**Step 1: Calculate the number of guests.**\nThe problem states there were 90 people at the picnic.\n$$ \\text{Total Guests} = 90 $$\n\n**Step 2: Calculate the number of guests who drank soda.**\nOne-half of the guests drank soda.\n$$ \\text{Soda Drinkers} = \\frac{1}{2} \\times 90 = 45 $$\n\n**Step 3: Calculate the number of guests who drank sparkling water.**\nOne-third of the guests drank sparkling water.\n$$ \\text{Sparkling Water Drinkers} = \\frac{1}{3} \\times 90 = 30 $$\n\n**Step 4: Calculate the number of guests who drank juice.**\nFour-fifths of the juices were consumed. This implies that the remaining fraction of the juices ($1 - \\frac{4}{5} = \\frac{1}{5}$) were not consumed.\n$$ \\text{Consumed Juice} = \\frac{4}{5} \\times 90 = 72 $$\n$$ \\text{Unconsumed Juice} = \\frac{1}{5} \\times 90 = 18 $$\n\n**Step 5: Calculate the number of items collected (recyclable).**\nItems collected are the items that were not consumed.\n\n*   **Soda Cans:**\n    *   Total soda cans = 50\n    *   Consumed = 45 (since 45 guests drank them)\n    *   Collected = $50 - 45 = 5$\n\n*   **Sparkling Water Bottles:**\n    *   Total sparkling water bottles = 50\n    *   Consumed = 30 (since 30 guests drank them)\n    *   Collected = $50 - 30 = 20$\n\n*   **Juice Bottles:**\n    *   Total juice bottles = 50\n    *   Consumed = 72\n    *   Collected = $50 - 72 = -22$\n\n*Correction on Logic:* It is impossible to collect negative items. This indicates that the number of guests who drank juice (72) exceeds the total number of juice bottles available (50). In a real-world scenario, this would mean the remaining 22 guests drank the juice from the remaining bottles, or the problem implies a scenario where the consumption rate exceeds the supply. However, the question asks \"How many... were collected?\".\nIf we strictly follow the math of \"collected\" as (Total - Consumed):\n*   Soda Cans: $50 - 45 = 5$\n*   Sparkling Water Bottles: $50 - 30 = 20$\n*   Juice Bottles: $50 - 72 = -22$\n\nSince you cannot collect negative items, we must assume the question asks for the sum of the *positive* quantities of items that were physically collected from the supply. The excess juice consumption (22 people) would have drawn from the remaining bottles, but no *new* bottles were collected. The only items that were fully collected are the soda cans and the sparkling water bottles.\n\nLet's re-read carefully: \"How many recyclable cans and bottles were collected?\"\nThis phrasing usually implies the sum of the collected items.\nCollected Soda Cans = 5\nCollected Sparkling Water Bottles = 20\nCollected Juice Bottles = 0 (because the supply ran out before the 72nd person could drink a bottle, or the 22 extra people drank from the empty bottles, resulting in zero *new* bottles collected).\n\nTotal Collected = $5 + 20 + 0 = 25$.\n\nLet's double check the interpretation.\nIf the question meant \"How many items were discarded?\", the answer would be $5 + 20 + 22 = 47$.\nIf the question implies the standard logic of \"How many items did we get out of the bins?\", the answer is 25.\nGiven the constraint of physical objects, the answer must be 25.\n\nCalculation Summary:\n1.  **Soda Cans**: 50 total - 45 consumed = 5 collected.\n2.  **Sparkling Water Bottles**: 50 total - 30 consumed = 20 collected.\n3.  **Juice Bottles**: 50 total - 72 consumed = -22 (Supply exhausted). Collected = 0.\n\nTotal = $5 + 20 + 0 = 25$.\n\n#### 25",
+ "generated_ids_sha256": "e31d52bdf5bc38a6b4099ab3144adbd94a367b2e3dfe790464cd023ce17b18d0",
+ "arm": "three-a",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "local",
+ "panel": "gsm",
+ "checkpoint_sha256": "7ac23fa38fcbcb1f35b58b4bcec07ffe560d0e61f29f62db0e9fbc8157c9681d",
+ "design_sha256": "54840514bb4a335c6874bfc9513a81a0399d195b23d4e89d0a031e3a02e8e46a"
+}

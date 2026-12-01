@@ -1,0 +1,24 @@
+{
+  "created": "2026-11-27T05:17:40.719322+00:00",
+  "seed": 46201,
+  "layers_zero_indexed": true,
+  "arms": {
+    "late6-gold": "29, late 2 cycles, last sliding blocks, official solutions",
+    "late6-mixed": "29, same layout, substitute verified teacher on matched IDs",
+    "front-sliding-mixed": "26, keep 18/19, 23/24, 28/29 and final cycle",
+    "front-cycle-mixed": "25, train full native cycle 25..29 for 15..29, retain final cycle",
+    "front-single-mixed": "21, train full-attention block 29 for 15..29, retain final cycle",
+    "back-sliding-mixed": "26, same treatment on last three cycles, train 23/28/33; positional control"
+  },
+  "max_train_total_tokens": 1280,
+  "max_generated_tokens": 1024,
+  "training": "7473 unique GSM8K train and 2491 general, 4982 updates with two documents each, 2520 updates for progressive cosine fades, then fixed path; matched per-question CE/KL and final-field token counts for changes of solution",
+  "primary": "verified numerical final field after last ####, EOS required, 96 identical newly drawn GSM8K test questions, batch-one greedy MI250",
+  "previous_test_ids_excluded": 368,
+  "question_ids": "question-ids.json",
+  "answer_only_control": "historical 12 GSM8K with 48 generated tokens, greedy, EOS",
+  "baselines": [
+    "original full 35",
+    "previous late6 3072-step"
+  ]
+}

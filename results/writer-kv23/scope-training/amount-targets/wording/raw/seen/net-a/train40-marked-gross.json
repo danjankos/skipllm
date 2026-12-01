@@ -1,0 +1,22 @@
+{
+ "id": "train40-marked-gross",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 471,
+ "eos": true,
+ "text": "To find the total amount paid to purchase the whole original order, we need to calculate the cost of the original allocation and the cost of the canceled allocation separately, then sum them up.\n\n**Step 1: Calculate the cost of the original allocation.**\n*   **Number of shops:** 6\n*   **Allocation per shop:** 2 cases\n*   **Gloves per case:** 6\n*   **Total items in the original order:**\n    $$6 \\text{ shops} \\times 2 \\text{ cases/shop} \\times 6 \\text{ items/case} = 72 \\text{ items}$$\n*   **Purchase price per item:** $9\n*   **Total cost of original order:**\n    $$72 \\text{ items} \\times \\$9/\\text{item} = \\$648$$\n\n**Step 2: Calculate the cost of the canceled allocation.**\n*   **Number of items in the canceled allocation:**\n    The problem states \"One allocation was canceled\" and \"Its goods alone went to a resale buyer.\" This implies the entire allocation of 2 cases (12 items) was canceled.\n*   **Purchase price per item:** $9\n*   **Total cost of canceled allocation:**\n    $$12 \\text{ items} \\times \\$9/\\text{item} = \\$108$$\n\n**Step 3: Calculate the total amount paid.**\nThe question asks for the total amount paid to purchase the *whole original order*. This includes the cost of the items that were actually bought (the original allocation) plus the cost of the items that were canceled (since the purchase price was paid for the goods before they were canceled).\n\n*   **Total Cost:**\n    $$\\text{Cost of Original Order} + \\text{Cost of Canceled Allocation}$$\n    $$\\$648 + \\$108 = \\$756$$\n\nAlternatively, you can view it as the total number of items purchased (72) multiplied by the purchase price ($9):\n$$72 \\times 9 = 648$$\n$$648 + 108 = 756$$\n\n#### 756",
+ "generated_ids_sha256": "850b7565a0e4cc90b00e6ea69efabfd660308e33e329842ffdbfebcf91ae4a02",
+ "arm": "net-a",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "local",
+ "panel": "seen",
+ "checkpoint_sha256": "e4989f5de6d996744855f26c7711615940e26713ceae6b524177f37c11f3b88c",
+ "design_sha256": "8531bfecb06786abc9db54212fef11506950e96c61c53e3eb85f5d2d9853730f"
+}

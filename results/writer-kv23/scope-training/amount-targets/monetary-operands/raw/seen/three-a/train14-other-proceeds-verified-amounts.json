@@ -1,0 +1,22 @@
+{
+ "id": "train14-other-proceeds-verified-amounts",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 577,
+ "eos": true,
+ "text": "To find out how many dollars the seller received from the resale, we need to determine the total number of items sold and the total revenue generated.\n\n**Step 1: Calculate the total number of items purchased.**\n*   Number of studios: 5\n*   Parcels per allocation: 5\n*   Mugs per parcel: 7\n*   Total items = $5 \\text{ studios} \\times 5 \\text{ parcels/studio} \\times 7 \\text{ mugs/parcel}$\n*   Total items = $175 \\text{ mugs}$\n\n**Step 2: Calculate the total number of items sold.**\nThe problem states that \"All goods apart from those belonging to a single allocation went to another buyer.\"\n*   There is 1 allocation belonging to a single studio (the original owner).\n*   The remaining items (Total items - 1) were sold.\n*   Total items sold = $175 - 1 = 174 \\text{ items}$\n\n**Step 3: Calculate the total resale revenue.**\n*   Resale price per item: $2\n*   Total items sold: 174\n*   Total resale revenue = $174 \\times \\$2 = \\$348$\n\n**Step 4: Verify with the ledger data (Optional but good for consistency).**\n*   Total purchase cost: $1575\n*   Purchase price per item: $9\n*   Total items purchased: $1575 / 9 = 175$ (Matches our calculation).\n*   The ledger states the resale brought in $280.\n*   Let's check the math: $174 \\times 2 = 348$.\n*   Wait, let's re-read the ledger statement carefully: \"The ledger records that the resale brought in $280\".\n*   If the resale brought in $280, and the price is $2/item, then the number of items sold must be $280 / 2 = 140$.\n*   Let's re-evaluate the \"allocation\" logic.\n    *   Total items = 175.\n    *   Items in the single allocation = 5 parcels * 7 mugs = 35 items.\n    *   Items sold = Total - Items in allocation = $175 - 35 = 140$.\n    *   Resale revenue = $140 \\times \\$2 = \\$280$.\n    *   This matches the ledger record exactly.\n\n**Conclusion:**\nThe seller received $280 from the resale.\n\n280",
+ "generated_ids_sha256": "f5b7221db85b20e810fa59b65c250b6d2a848e6e8f7ef64a8e8184ce594815cb",
+ "arm": "three-a",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "seen",
+ "checkpoint_sha256": "7ac23fa38fcbcb1f35b58b4bcec07ffe560d0e61f29f62db0e9fbc8157c9681d",
+ "design_sha256": "0289b920f8c404347f12c15515fec52b3e573e3d2253592c94568b33018c09d8"
+}

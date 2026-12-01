@@ -1,0 +1,28 @@
+{
+ "id": 5855,
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 522,
+ "eos": true,
+ "text": "To find the original number of gummy worms, we can work backwards from the final amount. Since Carlos eats **half** of the remaining worms each day, the number of worms remaining is **half** of the previous day's amount. Therefore, to find the amount before an action, we must multiply the current amount by **2**.\n\nLet's denote the number of worms on Day $n$ as $W_n$.\n- **Day 0 (Bought):** $W_0 = ?$\n- **Day 1:** He eats half. Remaining = $W_0 / 2$.\n- **Day 2:** He eats half of the remainder. Remaining = $(W_0 / 2) / 2 = W_0 / 4$.\n- **Day 3:** He eats half of the remainder. Remaining = $(W_0 / 4) / 2 = W_0 / 8$.\n- **Day 4 (End of Day 4):** He eats half of the remainder. Remaining = $W_0 / 16$.\n\nWe are given that after the fourth day, there are 4 gummy worms left. So:\n$$ \\frac{W_0}{16} = 4 $$\n\nNow, solve for $W_0$:\n$$ W_0 = 4 \\times 16 $$\n$$ W_0 = 64 $$\n\n**Alternative Step-by-Step Backward Calculation:**\n\n1.  **End of Day 4:** 4 worms.\n2.  **End of Day 3:** To get to 4 worms, he had half of them before eating.\n    $$ 4 \\times 2 = 8 \\text{ worms} $$\n3.  **End of Day 2:** To get to 8 worms, he had half of them before eating.\n    $$ 8 \\times 2 = 16 \\text{ worms} $$\n4.  **End of Day 1:** To get to 16 worms, he had half of them before eating.\n    $$ 16 \\times 2 = 32 \\text{ worms} $$\n5.  **Start of Day 0 (Bought):** To get to 32 worms, he had half of them before eating.\n    $$ 32 \\times 2 = 64 \\text{ worms} $$\n\nCarlos bought 64 gummy worms.\n\n64",
+ "generated_ids_sha256": "46ddf194c5de40b5c1ff92c690e42a4a4925f6f5313b291d95245a00d7be7e7e",
+ "bank_sources": {
+  "16": 16,
+  "17": 17,
+  "18": 18,
+  "19": 19,
+  "20": 20,
+  "21": 18,
+  "22": 18,
+  "23": 20
+ },
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "arm": "gdn21-22-18",
+ "depth": 24,
+ "site": "local"
+}

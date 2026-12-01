@@ -1,0 +1,22 @@
+{
+ "id": 2364,
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 1004,
+ "eos": true,
+ "text": "To find the lowest grade the absent student can get, we need to determine the current total score of the students who took the test and then calculate the score required to maintain an average of at least 75%.\n\n**Step 1: Calculate the total score of the students who took the test.**\nThere are 25 students in the class.\nOne student is absent, so 24 students took the test.\nThe average score of the 24 students is 77%.\n\n$$ \\text{Total Score} = \\text{Number of Students} \\times \\text{Average Score} $$\n$$ \\text{Total Score} = 24 \\times 77\\% $$\n\nCalculating the value:\n$$ 24 \\times 77 = 1848 $$\nSo, the total score of the 24 students is **1848**.\n\n**Step 2: Determine the total score required for the class to have an average of 75%.**\nFor the class to get a pizza party, the average score must be **greater than or equal to** 75% (the problem states \"higher than 75%... they will get a pizza party\", but in standard math word problems involving thresholds, we usually look for the minimum value to *achieve* the condition, which is $\\ge 75\\%$. If the condition is strictly \"higher than\", the lowest integer score would be 76, but typically these problems ask for the minimum score to *meet* the threshold. Let's assume the goal is to reach an average of 75% or higher. If the result is exactly 75%, the average is not *higher* than 75%, so the score must be at least 76%. However, let's re-read carefully: \"if the average score... is higher than 75%\".\nStrictly speaking, if the average is 75.0001, it is higher. If the average is 75, it is not higher.\nLet's calculate the score needed to get an average of exactly 75% first. If that results in a non-integer, we round up. If the result is an integer, we must check if 75 is considered \"higher than 75\". Usually, in such contexts, the threshold is inclusive (i.e., to *get* the party, you need to be at least 75%). Let's calculate for 75% first. If the calculation yields a non-integer, we round up to the next whole number. If the calculation yields an integer, we must check the strict inequality.\nLet's calculate the total score needed for an average of 75%:\n$$ \\text{Required Total Score} = 25 \\times 75\\% = 25 \\times 0.75 = 1875 $$\n\n**Step 3: Calculate the missing score.**\nLet $x$ be the score of the absent student.\nThe total score of the 25 students must be at least 1875.\n$$ 1848 + x \\ge 1875 $$\n$$ x \\ge 1875 - 1848 $$\n$$ x \\ge 27 $$\n\nSo, the student needs at least 27 points to make the total 1875.\n\n**Step 4: Check the strict inequality condition.**\nThe problem states: \"if the average score ... is **higher than** 75%\".\nMathematically, $> 75\\%$.\nIf the student gets 27 points, the new average is exactly 75%.\nIs 75% \"higher than\" 75%? No.\nTherefore, the student must get a score of **28** or higher to ensure the average is strictly greater than 75%.\n\nLet's verify:\nIf the student gets 28 points:\nTotal score = $1848 + 28 = 1876$.\nNew Average = $1876 / 25 = 75.04\\%$.\n$75.04\\% > 75\\%$. This works.\n\nIf the student gets 27 points:\nTotal score = $1848 + 27 = 1875$.\nNew Average = $1875 / 25 = 75\\%$.\n$75\\%$ is not higher than $75\\%$. This does not work.\n\nTherefore, the lowest whole number grade is 28.\n\n#### 28",
+ "generated_ids_sha256": "6b9ac382dbdcd2b138362d8af0385ada0631909a1602751556e5af3b70c08e48",
+ "arm": "matched-a",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "fresh512",
+ "checkpoint_sha256": "77521f6206a1815173e4361c36d637a47c3403e852b1da723b0b4fa25f554a7f",
+ "design_sha256": "80b1cec37399a1fc019fd5d3526bd1982228d5a015a997fd190dc50e86d6d8b1"
+}

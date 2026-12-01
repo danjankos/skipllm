@@ -1,0 +1,22 @@
+{
+ "id": "test9-one-count",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 736,
+ "eos": true,
+ "text": "To find the number of folders that went to the resale buyer, we need to break down the order into its constituent parts and determine the quantity for each.\n\n**Step 1: Calculate the total number of folders in the original order.**\nThe problem states that each of the 6 offices was assigned 5 boxes, and each box contained 3 folders.\n$$ \\text{Total Folders} = \\text{Number of Offices} \\times \\text{Boxes per Office} \\times \\text{Folders per Box} $$\n$$ \\text{Total Folders} = 6 \\times 5 \\times 3 = 90 \\text{ folders} $$\n\n**Step 2: Calculate the total cost of the original order.**\nThe dealer paid $8 for every folder in the entire order.\n$$ \\text{Total Cost} = \\text{Total Folders} \\times \\text{Price per Folder} $$\n$$ \\text{Total Cost} = 90 \\times 8 = \\$720 $$\n\n**Step 3: Calculate the cost of the shipment sent to the second buyer.**\nThe problem states that only the shipment for the highlighted office went to the second buyer.\n*   **Number of folders in the highlighted office:** Since each office has 5 boxes of 3 folders, the highlighted office has $5 \\times 3 = 15$ folders.\n*   **Price per folder for the highlighted office:** The dealer paid $8 for every folder in the *entire* order. This implies the cost per folder is uniform across the whole order. Therefore, the highlighted office also cost $8 per folder.\n*   **Total cost for the highlighted office shipment:**\n    $$ \\text{Cost}_{\\text{highlighted}} = 15 \\text{ folders} \\times \\$8/\\text{folder} = \\$120 $$\n\n**Step 4: Calculate the cost of the remaining shipment.**\nThe total cost of the order was $720. We subtract the cost of the highlighted office shipment to find the cost of the rest.\n$$ \\text{Remaining Cost} = \\text{Total Cost} - \\text{Cost}_{\\text{highlighted}} $$\n$$ \\text{Remaining Cost} = 720 - 120 = \\$60 $$\n\n**Step 5: Calculate the number of folders in the remaining shipment.**\nThe remaining cost ($60) corresponds to the folders sent to the resale buyer. We know the resale price is $5 per item.\n$$ \\text{Number of Resale Folders} = \\frac{\\text{Remaining Cost}}{\\text{Resale Price per Item}} $$\n$$ \\text{Number of Resale Folders} = \\frac{60}{5} = 12 $$\n\n**Alternative Verification Method:**\n1.  **Total Folders:** 90.\n2.  **Highlighted Office Folders:** 15.\n3.  **Resale Office Folders:** $90 - 15 = 75$.\n4.  **Cost per Folder:** $8.\n5.  **Total Cost of Resale Office:** $75 \\times 8 = 60$.\n6.  **Resale Price per Folder:** $5.\n7.  **Number of Resale Folders:** $60 / 5 = 12$.\n\nBoth methods yield the same result.\n\n#### 12",
+ "generated_ids_sha256": "88d0f937ea494a6145976779320225ed2b96f002b7a55393c00caa9661c9f15c",
+ "arm": "sold-b",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "binding",
+ "checkpoint_sha256": "1e7af6baf604d92753e50be8177d4bafc2a5f26634e55816044ab9bb9ff7649e",
+ "design_sha256": "d59d9dbf20a9edee44d14cd0d069e9c69c1cd7d5a13f2370cc98cbd9c1e57fc6"
+}

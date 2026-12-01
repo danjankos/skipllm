@@ -1,0 +1,22 @@
+{
+ "id": "test9-rest-count",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 567,
+ "eos": true,
+ "text": "To find the number of folders that went to the resale buyer, we need to break down the order into its constituent shipments and determine which ones were delivered to whom.\n\n**Step 1: Calculate the total number of folders in the order.**\nThe problem states that each of the 6 offices was assigned 5 boxes, and each box contained 3 folders.\n$$ \\text{Total Folders} = 6 \\text{ offices} \\times 5 \\text{ boxes/office} \\times 3 \\text{ folders/box} $$\n$$ \\text{Total Folders} = 90 \\text{ folders} $$\n\n**Step 2: Calculate the total cost of the order.**\nThe dealer paid $8 for every folder.\n$$ \\text{Total Cost} = 90 \\text{ folders} \\times \\$8/\\text{folder} = \\$720 $$\n\n**Step 3: Calculate the total revenue from the resale.**\nThe resale price was $5 per item.\n$$ \\text{Total Resale Revenue} = 90 \\text{ folders} \\times \\$5/\\text{folder} = \\$450 $$\n\n**Step 4: Determine the cost of the highlighted shipment.**\nThe problem states that \"One office was highlighted on the dispatch sheet.\" This implies that the shipment for this specific office was delivered to the *resale buyer* (since the resale price is mentioned in the context of the highlighted office's destination, and the other shipments went to the second buyer).\nThe cost of the highlighted shipment is the same as the cost of the entire order because the price per folder is uniform.\n$$ \\text{Cost of Highlighted Shipment} = \\$720 $$\n\n**Step 5: Calculate the cost of the remaining shipments.**\nThe remaining shipments (for the other 5 offices) went to the second buyer.\n$$ \\text{Cost of Remaining Shipment} = \\text{Total Cost} - \\text{Cost of Highlighted Shipment} $$\n$$ \\text{Cost of Remaining Shipment} = \\$720 - \\$720 = \\$0 $$\n\n**Step 6: Calculate the number of folders for the resale buyer.**\nThe resale buyer received the highlighted shipment.\n$$ \\text{Folders for Resale Buyer} = \\text{Total Folders} - \\text{Folders for Second Buyer} $$\n$$ \\text{Folders for Resale Buyer} = 90 - 0 = 90 $$\n\nAlternatively, since the highlighted office received 90 folders and the second buyer received the rest (0 folders), the resale buyer received all 90 folders.\n\n#### 90",
+ "generated_ids_sha256": "9b1ddc691bbfcd6c90e11ef7df45269cb5af387d68aeec70ce4e6fecacc67e23",
+ "arm": "verified",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "binding",
+ "checkpoint_sha256": "67eb7fcc6fcbf4d39246c744ee80755c66be91fdf3e2163a94d492fd98e45e14",
+ "design_sha256": "d59d9dbf20a9edee44d14cd0d069e9c69c1cd7d5a13f2370cc98cbd9c1e57fc6"
+}

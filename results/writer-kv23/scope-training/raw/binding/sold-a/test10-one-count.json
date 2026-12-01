@@ -1,0 +1,22 @@
+{
+ "id": "test10-one-count",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 546,
+ "eos": true,
+ "text": "To find the number of bottles that went to the resale buyer, we need to determine the total number of bottles in the order, subtract the number of bottles sold to the highlighted outlet, and then subtract the number of bottles kept by the dealer.\n\n**Step 1: Calculate the total number of bottles in the order.**\n*   The dealer bought bottles for 6 outlets.\n*   Each outlet was assigned 2 cases of 6 bottles.\n*   Total bottles per outlet = $2 \\times 6 = 12$ bottles.\n*   Total bottles for all 6 outlets = $6 \\text{ outlets} \\times 12 \\text{ bottles/outlet} = 72$ bottles.\n\n**Step 2: Calculate the number of bottles sold to the highlighted outlet.**\n*   The problem states that one outlet was highlighted.\n*   This highlighted outlet received the full stock assigned to it.\n*   Bottles sold to highlighted outlet = 12 bottles.\n\n**Step 3: Calculate the number of bottles kept by the dealer.**\n*   The dealer kept the stock for every *unhighlighted* outlet.\n*   Total outlets = 6.\n*   Highlighted outlet = 1.\n*   Unhighlighted outlets = $6 - 1 = 5$.\n*   Bottles kept by dealer = $5 \\text{ outlets} \\times 12 \\text{ bottles/outlet} = 60$ bottles.\n\n**Step 4: Calculate the number of bottles sold to the resale buyer.**\n*   The dealer sold what was left after the highlighted outlet and the unhighlighted outlets were kept.\n*   Total bottles = 72.\n*   Bottles sold to highlighted outlet = 12.\n*   Bottles kept by dealer = 60.\n*   Bottles sold to resale buyer = Total bottles - (Bottles sold to highlighted) - (Bottles kept by dealer).\n*   Bottles sold to resale buyer = $72 - 12 - 60 = 0$.\n\nAlternatively, you can think of it as:\n*   Total bottles = 72.\n*   Bottles removed from the pool = 12 (highlighted) + 60 (kept) = 72.\n*   Remaining bottles = $72 - 72 = 0$.\n\nThe calculation shows that after the highlighted outlet was sold and the remaining 5 outlets were kept, no bottles were left to be sold to the resale buyer.\n\n#### 0",
+ "generated_ids_sha256": "06c37848213e7639481d7f5c99f2587850c82d2b3d357fd7159219ef2da536ed",
+ "arm": "sold-a",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "local",
+ "panel": "binding",
+ "checkpoint_sha256": "aec8a7d7d4dd991bad2ad43614ab5c41362252aba5a8b091c9d7b24cd2e07813",
+ "design_sha256": "d59d9dbf20a9edee44d14cd0d069e9c69c1cd7d5a13f2370cc98cbd9c1e57fc6"
+}

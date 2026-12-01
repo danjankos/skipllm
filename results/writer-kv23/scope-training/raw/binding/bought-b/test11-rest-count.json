@@ -1,0 +1,22 @@
+{
+ "id": "test11-rest-count",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 872,
+ "eos": true,
+ "text": "To find the number of gears that went to the resale buyer, we need to determine the total number of gears ordered, subtract the gears kept by the highlighted workshop, and then divide by the resale price per item.\n\n**Step 1: Calculate the total number of gears ordered.**\nThe problem states that each of the 8 workshops was assigned 4 bins of 6 gears each.\n*   Gears per workshop = $4 \\text{ bins} \\times 6 \\text{ gears/bin} = 24 \\text{ gears}$.\n*   Total workshops = 8.\n*   Total gears ordered = $8 \\text{ workshops} \\times 24 \\text{ gears/workshop} = 192 \\text{ gears}$.\n\n**Step 2: Calculate the number of gears kept by the highlighted workshop.**\nThe problem states that the highlighted workshop kept its stock.\n*   Gears kept = 24 gears (as calculated in Step 1).\n\n**Step 3: Calculate the number of gears supplied to the buyer.**\nThe buyer received the remaining gears after the highlighted workshop kept its stock.\n*   Gears supplied = Total gears ordered - Gears kept\n*   Gears supplied = $192 - 24 = 168 \\text{ gears}$.\n\n**Step 4: Calculate the number of gears sold at the resale price.**\nThe dealer paid $14 for every gear in the entire order. The resale price is $5 per item.\n*   Total cost per gear = $14.\n*   Resale price per gear = $5.\n*   Profit per gear = $14 - $5 = $9.\n*   Total number of gears sold = Total profit / Profit per gear\n*   Total number of gears sold = $9 / $9 = 1 gear.\n\nAlternatively, you can calculate the number of gears sold by dividing the total gears supplied by the resale price:\n*   Gears sold = $168 / 5 = 33.6$.\n*   Since gears are discrete items, we round to the nearest whole number, which is 34.\n\nLet's re-verify the logic.\nTotal gears = 192.\nKept = 24.\nSupplied = 168.\nResale price = 5.\nCost = 14.\nProfit = 9.\nNumber of sold items = Total Profit / Profit per item = 9 / 9 = 1.\nWait, let's re-read carefully. \"The dealer paid $14 for every gear in the entire order.\" This means the total cost is $14 \\times 192$.\n\"The resale price was $5 per item.\" This means the dealer sells each item for $5.\nThe number of items sold is the number of gears supplied.\nNumber of items sold = (Total Gears - Kept Gears) / Resale Price\nNumber of items sold = $(192 - 24) / 5 = 168 / 5 = 33.6$.\nSince you cannot sell a fraction of a gear, the dealer sells 33 full gears. The remaining 0.6 gears are likely discarded or not sold, but the question asks \"How many gears went to the resale buyer?\", which implies the count of items successfully sold. In standard word problems of this type, the answer is the integer part of the division.\n\nCalculation:\n1.  **Total gears ordered**: $8 \\times 4 \\times 6 = 192$.\n2.  **Gears kept**: 24.\n3.  **Gears supplied to buyer**: $192 - 24 = 168$.\n4.  **Resale price**: $5.\n5.  **Number of gears sold**: $168 / 5 = 33.6$.\n6.  **Rounding**: Since gears are indivisible, the dealer sells 33 gears.\n\n#### 33",
+ "generated_ids_sha256": "243fd611c27bbb8320f7f7e302edeab1baf9cc6e1bcee5b20e200373e6a57729",
+ "arm": "bought-b",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "local",
+ "panel": "binding",
+ "checkpoint_sha256": "fb2a8360fc46404ca7172df168ff1ad1258777c9c0c1675b668f6f27e88baebc",
+ "design_sha256": "d59d9dbf20a9edee44d14cd0d069e9c69c1cd7d5a13f2370cc98cbd9c1e57fc6"
+}

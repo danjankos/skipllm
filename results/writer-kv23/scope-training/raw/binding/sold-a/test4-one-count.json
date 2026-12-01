@@ -1,0 +1,22 @@
+{
+ "id": "test4-one-count",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 679,
+ "eos": true,
+ "text": "To find the number of bottles that went to the resale buyer, we need to break down the order, calculate the total number of bottles, and then determine how many were allocated to the highlighted outlet versus the second buyer.\n\n### Step 1: Calculate the total number of bottles in the order\nThe problem states that each of the 8 outlets was assigned 5 cases of 2 bottles each.\n*   Bottles per case = 2\n*   Cases per outlet = 5\n*   Total bottles per outlet = $5 \\times 2 = 10$\n*   Number of outlets = 8\n\nTotal bottles = $8 \\text{ outlets} \\times 10 \\text{ bottles/outlet} = 80 \\text{ bottles}$.\n\n### Step 2: Calculate the total cost of the order\nThe dealer paid $12 for every bottle in the entire order.\n*   Total cost = $80 \\text{ bottles} \\times \\$12/\\text{bottle} = \\$960$.\n\n### Step 3: Calculate the cost of the highlighted outlet\nOne outlet was highlighted.\n*   Bottles in the highlighted outlet = 10 (calculated in Step 1).\n*   Cost per bottle = $12.\n*   Cost of highlighted outlet = $10 \\times \\$12 = \\$120$.\n\n### Step 4: Calculate the cost of the remaining bottles\nThe remaining bottles were shipped to the second buyer.\n*   Remaining bottles = Total bottles - Bottles in highlighted outlet\n*   Remaining bottles = $80 - 10 = 70$.\n*   Cost of remaining bottles = Total cost - Cost of highlighted outlet\n*   Cost of remaining bottles = $\\$960 - \\$120 = \\$840$.\n\n### Step 5: Calculate the number of bottles for the resale buyer\nThe resale price is $10 per item.\n*   Number of items sold = Total cost of remaining bottles / Resale price per item\n*   Number of items = $\\$840 / \\$10 = 84$ items.\n\nSince each case contains 2 bottles, we convert the number of items back to bottles:\n*   Number of bottles = $84 \\text{ items} \\times 2 \\text{ bottles/item} = 168 \\text{ bottles}$.\n\n### Verification\nLet's double-check the logic:\n1.  **Total bottles**: 8 outlets $\\times$ 5 cases $\\times$ 2 bottles/case = 80 bottles. Correct.\n2.  **Highlighted outlet cost**: 10 bottles $\\times$ $12/bottle = $120. Correct.\n3.  **Resale buyer cost**: Total ($960) - Highlighted ($120) = $840. Correct.\n4.  **Resale buyer bottles**: $840 / $10 = 84 bottles. Correct.\n5.  **Final conversion**: 84 bottles / 2 bottles per case = 42 cases.\n\nThe calculation holds up.\n\n#### 168",
+ "generated_ids_sha256": "a682f7653fafb0d32c5c17a298a453cbc8ab65c7d85974f656c64b55b172a608",
+ "arm": "sold-a",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "binding",
+ "checkpoint_sha256": "aec8a7d7d4dd991bad2ad43614ab5c41362252aba5a8b091c9d7b24cd2e07813",
+ "design_sha256": "d59d9dbf20a9edee44d14cd0d069e9c69c1cd7d5a13f2370cc98cbd9c1e57fc6"
+}

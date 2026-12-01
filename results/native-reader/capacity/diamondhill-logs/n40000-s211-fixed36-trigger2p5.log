@@ -1,0 +1,51 @@
+step 0 single 5765 context 7204/8192 | exact 0 recalled 0/1536 copied 0/512 | held-out exact 0 recalled 0/1536 copied 0/512
+/home/pc/anaconda3/envs/gemma4-cpu/lib/python3.12/site-packages/torch/autograd/graph.py:882: UserWarning: The AccumulateGrad node's stream does not match the stream of the node that produced the incoming gradient. This may incur unnecessary synchronization and break CUDA graph capture if the AccumulateGrad node's stream is the default stream. This mismatch is caused by an AccumulateGrad node created prior to the current iteration being kept alive. This can happen if the autograd graph is still being kept alive by tensors such as the loss, or if you are using DDP, which will stash a reference to the node. To resolve the mismatch, delete all references to the autograd graph or ensure that DDP initialization is performed under the same stream as subsequent forwards. If the mismatch is intentional, you can use torch.autograd.graph.set_warn_on_accumulate_grad_stream_mismatch(False) to suppress this warning. (Triggered internally at /home/pc/pytorch/torch/csrc/autograd/input_buffer.cpp:240.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+step 512 loss copy 1.178 closed 8.442 replay 0.909 single 4379 context 5637/8192 | exact 0 recalled 0/1536 copied 0/512 | held-out exact 0 recalled 0/1536 copied 0/512
+step 1024 loss copy 4.250 closed 7.012 replay 1.359 single 3781 context 4935/8192 | exact 0 recalled 0/1536 copied 1/512 | held-out exact 0 recalled 0/1536 copied 2/512
+step 1536 loss copy 1.567 closed 6.964 replay 1.489 single 3828 context 4848/8192 | exact 0 recalled 0/1536 copied 4/512 | held-out exact 0 recalled 0/1536 copied 8/512
+step 2048 loss copy 1.067 closed 6.954 replay 1.474 single 3864 context 4912/8192 | exact 0 recalled 1/1536 copied 299/512 | held-out exact 0 recalled 0/1536 copied 293/512
+step 2560 loss copy 0.648 closed 6.946 replay 1.449 single 3827 context 4885/8192 | exact 0 recalled 0/1536 copied 318/512 | held-out exact 0 recalled 1/1536 copied 326/512
+step 3072 loss copy 0.208 closed 6.943 replay 1.452 single 3905 context 4885/8192 | exact 0 recalled 0/1536 copied 370/512 | held-out exact 0 recalled 1/1536 copied 369/512
+step 3584 loss copy 0.065 closed 6.943 replay 1.453 single 3908 context 4862/8192 | exact 0 recalled 0/1536 copied 372/512 | held-out exact 0 recalled 1/1536 copied 379/512
+step 4096 loss copy 0.029 closed 6.942 replay 1.425 single 3959 context 4869/8192 | exact 0 recalled 0/1536 copied 372/512 | held-out exact 0 recalled 1/1536 copied 378/512
+step 4608 loss copy 0.021 closed 6.940 replay 1.402 single 4048 context 5076/8192 | exact 0 recalled 1/1536 copied 372/512 | held-out exact 0 recalled 4/1536 copied 381/512
+step 5120 loss copy 0.017 closed 6.940 replay 1.359 single 4120 context 5104/8192 | exact 0 recalled 1/1536 copied 374/512 | held-out exact 0 recalled 1/1536 copied 381/512
+step 5632 loss copy 0.012 closed 6.939 replay 1.325 single 4157 context 5111/8192 | exact 0 recalled 2/1536 copied 374/512 | held-out exact 0 recalled 2/1536 copied 379/512
+step 6144 loss copy 0.012 closed 6.939 replay 1.278 single 4195 context 5233/8192 | exact 0 recalled 0/1536 copied 373/512 | held-out exact 0 recalled 1/1536 copied 379/512
+step 6656 loss copy 0.009 closed 6.938 replay 1.240 single 4333 context 5334/8192 | exact 0 recalled 1/1536 copied 373/512 | held-out exact 0 recalled 2/1536 copied 380/512
+step 7168 loss copy 0.009 closed 6.938 replay 1.204 single 4284 context 5419/8192 | exact 0 recalled 3/1536 copied 373/512 | held-out exact 0 recalled 4/1536 copied 381/512
+step 7680 loss copy 0.007 closed 6.937 replay 1.179 single 4368 context 5414/8192 | exact 0 recalled 0/1536 copied 374/512 | held-out exact 0 recalled 1/1536 copied 380/512
+step 8192 loss copy 0.005 closed 6.937 replay 1.131 single 4461 context 5537/8192 | exact 0 recalled 1/1536 copied 374/512 | held-out exact 0 recalled 2/1536 copied 381/512
+step 8704 loss copy 0.005 closed 6.936 replay 1.101 single 4510 context 5601/8192 | exact 0 recalled 3/1536 copied 374/512 | held-out exact 0 recalled 1/1536 copied 381/512
+step 9216 loss copy 0.006 closed 6.936 replay 1.042 single 4534 context 5639/8192 | exact 0 recalled 1/1536 copied 373/512 | held-out exact 0 recalled 1/1536 copied 381/512
+step 9728 loss copy 0.004 closed 6.936 replay 1.019 single 4667 context 5762/8192 | exact 0 recalled 1/1536 copied 374/512 | held-out exact 0 recalled 1/1536 copied 381/512
+step 10240 loss copy 0.003 closed 6.935 replay 0.981 single 4738 context 5746/8192 | exact 0 recalled 2/1536 copied 374/512 | held-out exact 0 recalled 0/1536 copied 381/512
+step 10752 loss copy 0.003 closed 6.935 replay 0.944 single 4830 context 5826/8192 | exact 0 recalled 0/1536 copied 374/512 | held-out exact 0 recalled 0/1536 copied 381/512
+step 11264 loss copy 0.003 closed 6.934 replay 0.901 single 4961 context 5963/8192 | exact 0 recalled 0/1536 copied 374/512 | held-out exact 0 recalled 1/1536 copied 381/512
+step 11776 loss copy 0.002 closed 6.934 replay 0.856 single 4983 context 6038/8192 | exact 0 recalled 2/1536 copied 374/512 | held-out exact 0 recalled 0/1536 copied 381/512
+step 12288 loss copy 0.002 closed 6.933 replay 0.822 single 5080 context 6053/8192 | exact 0 recalled 0/1536 copied 374/512 | held-out exact 0 recalled 1/1536 copied 381/512
+step 12800 loss copy 0.002 closed 6.933 replay 0.780 single 5181 context 6249/8192 | exact 0 recalled 1/1536 copied 374/512 | held-out exact 0 recalled 0/1536 copied 381/512
+step 13312 loss copy 0.002 closed 6.933 replay 0.740 single 5203 context 6325/8192 | exact 0 recalled 0/1536 copied 374/512 | held-out exact 0 recalled 1/1536 copied 381/512
+step 13824 loss copy 0.002 closed 6.932 replay 0.698 single 5280 context 6354/8192 | exact 0 recalled 1/1536 copied 374/512 | held-out exact 0 recalled 0/1536 copied 381/512
+step 14336 loss copy 0.001 closed 6.932 replay 0.670 single 5391 context 6361/8192 | exact 0 recalled 1/1536 copied 374/512 | held-out exact 0 recalled 0/1536 copied 380/512
+step 14848 loss copy 0.001 closed 6.931 replay 0.643 single 5492 context 6380/8192 | exact 0 recalled 2/1536 copied 374/512 | held-out exact 0 recalled 0/1536 copied 381/512
+step 15360 loss copy 0.002 closed 6.931 replay 0.609 single 5518 context 6505/8192 | exact 0 recalled 3/1536 copied 374/512 | held-out exact 0 recalled 2/1536 copied 381/512
+step 15872 loss copy 0.001 closed 6.930 replay 0.576 single 5642 context 6612/8192 | exact 0 recalled 0/1536 copied 374/512 | held-out exact 0 recalled 1/1536 copied 381/512
+step 16384 loss copy 0.001 closed 6.930 replay 0.547 single 5640 context 6603/8192 | exact 0 recalled 1/1536 copied 374/512 | held-out exact 0 recalled 0/1536 copied 381/512
+step 16896 loss copy 0.001 closed 6.930 replay 0.524 single 5722 context 6635/8192 | exact 0 recalled 1/1536 copied 374/512 | held-out exact 0 recalled 1/1536 copied 381/512
+step 17408 loss copy 0.001 closed 6.929 replay 0.498 single 5753 context 6711/8192 | exact 0 recalled 1/1536 copied 374/512 | held-out exact 0 recalled 2/1536 copied 381/512
+step 17920 loss copy 0.001 closed 6.929 replay 0.482 single 5805 context 6757/8192 | exact 0 recalled 3/1536 copied 374/512 | held-out exact 0 recalled 1/1536 copied 381/512
+step 18432 loss copy 0.001 closed 6.929 replay 0.460 single 5867 context 6804/8192 | exact 0 recalled 1/1536 copied 374/512 | held-out exact 0 recalled 1/1536 copied 381/512
+step 18944 loss copy 0.001 closed 6.929 replay 0.441 single 5895 context 6826/8192 | exact 0 recalled 1/1536 copied 374/512 | held-out exact 0 recalled 1/1536 copied 381/512
+step 19456 loss copy 0.001 closed 6.928 replay 0.434 single 5978 context 6906/8192 | exact 0 recalled 1/1536 copied 374/512 | held-out exact 0 recalled 2/1536 copied 381/512
+step 19968 loss copy 0.001 closed 6.928 replay 0.419 single 6018 context 6939/8192 | exact 0 recalled 1/1536 copied 374/512 | held-out exact 0 recalled 0/1536 copied 381/512
+step 20480 loss copy 0.001 closed 6.928 replay 0.399 single 6040 context 6959/8192 | exact 0 recalled 0/1536 copied 374/512 | held-out exact 0 recalled 0/1536 copied 381/512
+step 20992 loss copy 0.001 closed 6.928 replay 0.388 single 6059 context 6957/8192 | exact 0 recalled 0/1536 copied 374/512 | held-out exact 0 recalled 1/1536 copied 381/512
+step 21504 loss copy 0.001 closed 6.928 replay 0.389 single 6075 context 7002/8192 | exact 0 recalled 2/1536 copied 374/512 | held-out exact 0 recalled 0/1536 copied 381/512
+step 22016 loss copy 0.001 closed 6.928 replay 0.379 single 6099 context 6989/8192 | exact 0 recalled 1/1536 copied 374/512 | held-out exact 0 recalled 1/1536 copied 381/512
+step 22528 loss copy 0.001 closed 6.928 replay 0.382 single 6122 context 7034/8192 | exact 0 recalled 2/1536 copied 374/512 | held-out exact 0 recalled 2/1536 copied 381/512
+step 23040 loss copy 0.001 closed 6.927 replay 0.378 single 6095 context 7024/8192 | exact 0 recalled 2/1536 copied 374/512 | held-out exact 0 recalled 1/1536 copied 381/512
+step 23552 loss copy 0.001 closed 6.927 replay 0.375 single 6112 context 6988/8192 | exact 0 recalled 2/1536 copied 374/512 | held-out exact 0 recalled 2/1536 copied 381/512
+step 24000 loss copy 0.001 closed 6.927 replay 0.368 single 6096 context 7022/8192 | exact 0 recalled 1/1536 copied 374/512 | held-out exact 0 recalled 1/1536 copied 381/512
+test single 6045 context 7022/8192 | exact 0 recalled 1/1536 copied 379/512 | held-out exact 0 recalled 1/1536 copied 376/512

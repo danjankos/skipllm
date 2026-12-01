@@ -1,0 +1,22 @@
+{
+ "id": 216,
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 1195,
+ "eos": true,
+ "text": "To find out how much money Missy put in the bank the first year, we can work backwards from the final amount.\n\n**1. Understand the Growth Pattern**\nThe problem states that for the second, third, and fourth years, she **doubled** the amount from the previous year. This means the amount in the bank at the end of each year is twice the amount at the start of that year.\n*   Let $A_n$ be the amount in the bank at the end of year $n$.\n*   Let $A_{n-1}$ be the amount in the bank at the end of year $n-1$.\n*   The relationship is: $A_n = 2 \\times A_{n-1}$.\n\n**2. Work Backwards from the Final Amount**\nWe know the final amount after 4 years is $450. We need to find the amount at the end of the first year ($A_1$).\n\n*   **End of Year 4 ($A_4$):** $450\n*   **End of Year 3 ($A_3$):** Since $A_4$ is double $A_3$, we divide $A_4$ by 2.\n    $$A_3 = \\frac{450}{2} = 225$$\n*   **End of Year 2 ($A_2$):** Since $A_3$ is double $A_2$, we divide $A_3$ by 2.\n    $$A_2 = \\frac{225}{2} = 112.5$$\n*   **End of Year 1 ($A_1$):** Since $A_2$ is double $A_1$, we divide $A_2$ by 2.\n    $$A_1 = \\frac{112.5}{2} = 56.25$$\n\n**Alternative Calculation Method (Geometric Series)**\nThe amount added each year forms a geometric sequence where the first term ($a$) is the amount added in Year 1, and the common ratio ($r$) is 2.\nThe total amount after 4 years is the sum of the amounts added in each year:\n$$S_4 = a + 2a + 4a + 8a = 15a$$\nWe know $S_4 = 450$.\n$$15a = 450$$\n$$a = \\frac{450}{15}$$\n$$a = 30$$\n\nWait, let me re-read the problem carefully. \"If the second, third, and fourth-year she doubled the amount of money she put in the bank from the amount she had put in the previous year\".\n\nLet's re-evaluate the sequence.\nLet $x$ be the amount put in Year 1.\n*   **End of Year 1:** $x$\n*   **End of Year 2:** She puts in the amount she had put in Year 1 ($x$). Then she doubles it. So, End of Year 2 = $2x$.\n*   **End of Year 3:** She puts in the amount she had put in Year 2 ($2x$). Then she doubles it. So, End of Year 3 = $2(2x) = 4x$.\n*   **End of Year 4:** She puts in the amount she had put in Year 3 ($4x$). Then she doubles it. So, End of Year 4 = $2(4x) = 8x$.\n\nThe total amount in the bank after 4 years is the sum of the amounts added in each year:\n$$Total = x + 2x + 4x + 8x = 15x$$\n\nGiven that the total is $450:\n$$15x = 450$$\n$$x = \\frac{450}{15}$$\n$$x = 30$$\n\nLet's double check the previous backward calculation.\nIf $x = 30$:\n*   End of Year 1: 30\n*   End of Year 2: She puts in 30, then doubles it to 60. Total = 30 + 60 = 90.\n*   End of Year 3: She puts in 60, then doubles it to 120. Total = 90 + 120 = 210.\n*   End of Year 4: She puts in 120, then doubles it to 240. Total = 210 + 240 = 450.\n\nThe calculation holds up. The mistake in the first backward calculation was assuming the \"amount in the bank\" was the cumulative sum at each step, but the problem says she \"doubled the amount of money she put in\". This implies the *new* amount added is double the *previous* amount added.\n\nLet's re-read the phrasing: \"doubled the amount of money she put in the bank from the amount she had put in the previous year\".\nThis confirms the sequence of *added* amounts: $x, 2x, 4x, 8x$.\nThe total is the sum of these additions.\n\nCalculation:\n$$15x = 450$$\n$$x = 30$$\n\nThe amount she put in the bank the first year was $30.\n\n30",
+ "generated_ids_sha256": "189ecbb4c29f3a5acf56d0df7d919252c85f43f44f7a29190b76eb28d377f4cc",
+ "arm": "matched-a",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "repeat768",
+ "checkpoint_sha256": "77521f6206a1815173e4361c36d637a47c3403e852b1da723b0b4fa25f554a7f",
+ "design_sha256": "80b1cec37399a1fc019fd5d3526bd1982228d5a015a997fd190dc50e86d6d8b1"
+}

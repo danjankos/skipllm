@@ -1,0 +1,22 @@
+{
+ "id": "dev20-other-proceeds-verified-amounts",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 912,
+ "eos": true,
+ "text": "To find the total amount the seller received from the resale, we need to determine the number of items sold and the total revenue generated from those sales.\n\n**Step 1: Calculate the total number of items purchased.**\nLuz ordered cups for 5 kiosks.\nEach allocation contained 8 trays.\nEach tray held 4 cups.\nTotal items = (Number of kiosks) $\\times$ (Trays per allocation) $\\times$ (Cups per tray)\nTotal items = $5 \\times 8 \\times 4 = 160$ items.\n\n**Step 2: Determine the number of items sold.**\nThe problem states that \"One allocation was marked\" and \"The contents of every other allocation were sold.\"\nSince there are 5 kiosks, there are 5 allocations.\nNumber of items sold = (Total items) - (Items in the marked allocation)\nNumber of items sold = $160 - 160 = 0$?\n*Correction/Re-reading the problem:* The problem says \"One allocation was marked.\" It does not explicitly state that the marked allocation contained the *same* number of items as the others, or that the marked allocation was the *only* one with different contents. However, usually in these problems, \"marked\" implies a different price or quantity, but the key constraint is the *resale price* given per item.\nLet's re-read carefully: \"The purchase price was $7 per item. One allocation was marked. The contents of every other allocation were sold. The resale price was $3 per item.\"\nIf the marked allocation was not sold, we don't know how many items were in it, nor if it was sold. But the question asks \"How many dollars did the seller receive from this resale?\"\nIf the marked allocation was *not* sold, the seller received $0 from it.\nIf the marked allocation *was* sold, the problem would need to specify the resale price for that specific item or the quantity.\nLet's look at the wording again: \"The contents of every other allocation were sold.\" This implies the marked allocation was *not* sold.\nTherefore, the seller received revenue *only* from the 160 - 1 = 159 items.\n\nLet's verify the math with the given totals to ensure consistency.\nTotal Purchase Cost = $1120.\nPurchase Price per item = $7.\nTotal items purchased = $1120 / 7 = 160$. This matches our calculation.\n\nTotal Resale Revenue = $384.\nResale Price per item = $3.\nNumber of items sold = $384 / 3 = 128$ items.\n\n**Step 3: Analyze the discrepancy.**\nWe calculated 160 items were purchased.\nWe calculated 128 items were sold based on the resale revenue.\nThis implies that $160 - 128 = 32$ items were *not* sold.\nThe problem states \"One allocation was marked.\"\nIf the marked allocation contained 32 items, then the seller received $0 from that specific allocation.\nIf the marked allocation contained 0 items, then the seller received $0 from that allocation.\nIn either case, the seller received $0 from the marked allocation.\nThe question asks: \"How many dollars did the seller receive from this resale?\"\nThis refers to the total revenue generated from the sales.\n\nCalculation of Total Resale Revenue:\nTotal Resale Revenue = (Number of items sold) $\\times$ (Resale price per item)\nTotal Resale Revenue = $128 \\times \\$3$\nTotal Resale Revenue = $384$.\n\nThe problem explicitly states in the ledger records: \"the resale brought in $384\".\nThe question asks \"How many dollars did the seller receive from this resale?\"\nThe answer is directly provided in the text of the problem. The calculation confirms the consistency of the numbers (128 items sold at $3 each equals $384).\n\nThe marked allocation was not sold, so it contributed $0 to the resale revenue. The seller received the full $384 from the 128 items sold.\n\n#### 384",
+ "generated_ids_sha256": "d5d969d7d817f655ee1da6a0e3c194be03d1f02ecc9bc2fe6c4e0fadc405dd65",
+ "arm": "net-a",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "local",
+ "panel": "rewritten",
+ "checkpoint_sha256": "e4989f5de6d996744855f26c7711615940e26713ceae6b524177f37c11f3b88c",
+ "design_sha256": "0289b920f8c404347f12c15515fec52b3e573e3d2253592c94568b33018c09d8"
+}

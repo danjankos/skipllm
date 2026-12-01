@@ -1,0 +1,68 @@
+{
+  "rollout_shards": [
+    "results/rollout-pilot",
+    "results/rollout-extension"
+  ],
+  "combined": {
+    "drawn": 256,
+    "reasons": {
+      "accepted": 212,
+      "length": 23,
+      "wrong": 20,
+      "format": 1
+    },
+    "verified_fit_by_total_length": {
+      "320": 111,
+      "384": 135,
+      "512": 186,
+      "640": 211,
+      "768": 212
+    },
+    "median_verified_reply_tokens": 223.5,
+    "median_verified_total_tokens": 310.0,
+    "max_verified_total_tokens": 650
+  },
+  "by_gold_length": {
+    "eligible_unused": {
+      "drawn": 192,
+      "reasons": {
+        "accepted": 171,
+        "length": 10,
+        "wrong": 10,
+        "format": 1
+      },
+      "verified_fit_by_total_length": {
+        "320": 111,
+        "384": 133,
+        "512": 162,
+        "640": 171,
+        "768": 171
+      },
+      "median_verified_reply_tokens": 194,
+      "median_verified_total_tokens": 279,
+      "max_verified_total_tokens": 592
+    },
+    "over320_unused": {
+      "drawn": 64,
+      "reasons": {
+        "length": 13,
+        "accepted": 41,
+        "wrong": 10
+      },
+      "verified_fit_by_total_length": {
+        "320": 0,
+        "384": 2,
+        "512": 24,
+        "640": 40,
+        "768": 41
+      },
+      "median_verified_reply_tokens": 370,
+      "median_verified_total_tokens": 496,
+      "max_verified_total_tokens": 650
+    }
+  },
+  "source": "GSM8K train, excluding all previously trained questions and normalized test text",
+  "acceptance": "terminated at a model EOS and final #### field parses as gold numeric answer",
+  "teacher_sha256": "2db5482b20d746879bb3ef79b5203e9075a2e2b98f54ec7c2f281c1477ddc550",
+  "verified_sha256": "10cd454d543586b18bf497310996220f88ce137826b19d3713e69b1181f23212"
+}

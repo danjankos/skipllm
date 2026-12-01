@@ -1,0 +1,22 @@
+{
+ "id": "transfer-4-1-net-cash",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 999,
+ "eos": true,
+ "text": "To determine the change in the theater company's cash balance, we need to calculate the net cash flow for each transaction and then find the difference between the final state and the initial state.\n\n### Step 1: Analyze the Initial Transaction (Purchase)\nThe company buys tickets for 3 groups.\n- **Total tickets purchased**: 3 groups $\\times$ 2 people/group = 6 people.\n- **Cost per ticket**: $15.\n- **Total cost of purchase**: $15 \\times 6 = \\$90$.\n\nThe problem states the original purchase payment was **$180**.\n- **Cash Outflow (Purchase)**: $180.\n- **Cash Inflow (from groups)**: The problem states \"Each group contains 2 families of 2 people each, with one ticket per person.\" This implies 3 groups $\\times$ 2 people = 6 people. If the price is $15 per person, the total cost should be $90. However, the problem explicitly states the payment was **$180**.\n- **Interpretation**: The $180 figure represents the total cash *received* from the groups to cover the cost.\n  - Let $P$ be the price per ticket.\n  - Total people = 6.\n  - Total Cost = $6P$.\n  - Cash Inflow = $180$.\n  - Therefore, $6P = 180 \\implies P = \\$30$.\n  - *Check*: If the price is $30, then $3 \\text{ groups} \\times 2 \\text{ people} \\times \\$30 = \\$180$. This matches the payment amount.\n\nSo, for the purchase transaction:\n- **Cash Outflow**: $180 (Payment to groups).\n- **Cash Inflow**: $0 (The company buys the tickets, they are not sold yet).\n\n### Step 2: Analyze the Resale Transaction (Sale)\nThe company resells every ticket for that group at $4 apiece.\n- **Number of groups**: 3.\n- **Number of tickets per group**: 2.\n- **Total tickets sold**: $3 \\times 2 = 6$ tickets.\n- **Selling price per ticket**: $4.\n- **Total revenue from sale**: $6 \\times 4 = \\$24$.\n\nThe problem states the later sale brought in **$16**.\n- **Cash Inflow (Sale)**: $16.\n- **Cash Outflow (Sale)**: $0 (The company sells the tickets, they are not bought yet).\n\nSo, for the resale transaction:\n- **Cash Inflow**: $16.\n\n### Step 3: Calculate the Net Change in Cash Balance\nWe need to find the difference between the cash balance *after both transactions* and the cash balance *before either one*.\n\n**Initial Cash Balance ($B_{start}$):**\nLet's assume the company starts with $X$ in cash.\n$B_{start} = X$\n\n**Transaction 1 (Purchase):**\n- Cash leaves: $180\n- Cash enters: $0\n- $B_{after_1} = X - 180$\n\n**Transaction 2 (Sale):**\n- Cash leaves: $0\n- Cash enters: $16\n- $B_{end} = (X - 180) + 16 = X - 164$\n\n**Calculate the Difference:**\nThe question asks: \"By how many dollars was the theater company's cash balance **lower** after both transactions than before either one?\"\nThis is equivalent to finding the net change: $B_{end} - B_{start}$.\n\n$$ \\text{Change} = (X - 164) - X = -164 $$\n\nThe negative sign indicates a decrease. The magnitude of the decrease is $164.\n\n### Verification of Logic\nLet's re-read carefully to ensure no misinterpretation of \"payment was $180\".\n- \"Original purchase payment was $180\": This is the money the company *gave* to the groups.\n- \"Later sale brought in $16\": This is the money the company *received* from the groups.\n- Net cash flow = (Money received) - (Money paid)\n- Net cash flow = $16 - $180 = -$164.\n\nThe cash balance is lower by $164.\n\n#### Final Answer\nThe theater company's cash balance was lower by $164.\n\n164",
+ "generated_ids_sha256": "af72542e9a1a5153e3b30885894539d9e28ca38f3e0abc01bda5b07553f8550e",
+ "arm": "new-protected-original",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "local",
+ "panel": "ledger",
+ "checkpoint_sha256": "631dc8a7f85b1daf541b4f7e261716cc188aa5564529b4999a07b154689d393d",
+ "design_sha256": "f8fac0cfbb523709e141a7fe3c6e5c9fb2973e30ca16e9713764f3cedee526ec"
+}

@@ -1,0 +1,22 @@
+{
+ "id": "test31-rest-count",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 571,
+ "eos": true,
+ "text": "To find the number of melons that went to the resale buyer, we need to determine the total number of melons purchased, the number of melons kept by the highlighted kiosk, and then subtract the latter from the former.\n\n**Step 1: Calculate the total number of melons in the order.**\nThe problem states that each kiosk was assigned 8 crates of 2 melons each.\n*   Melons per kiosk = $8 \\text{ crates/kiosk} \\times 2 \\text{ melons/crate} = 16 \\text{ melons/kiosk}$.\n*   Number of kiosks = 3.\n*   Total melons = $16 \\text{ melons/kiosk} \\times 3 \\text{ kiosks} = 48 \\text{ melons}$.\n\n**Step 2: Calculate the total cost of the melons.**\nThe dealer paid $12 for every melon in the entire order.\n*   Total Cost = $48 \\text{ melons} \\times \\$12/\\text{melon} = \\$576$.\n\n**Step 3: Calculate the total revenue from the resale.**\nThe resale price was $9 per item.\n*   Total Resale Revenue = $48 \\text{ melons} \\times \\$9/\\text{melon} = \\$432$.\n\n**Step 4: Determine the number of melons kept by the highlighted kiosk.**\nThe problem states that the highlighted kiosk kept its stock, and all other kiosks supplied the buyer.\n*   Total melons = 48.\n*   Melons kept by highlighted kiosk = 16.\n*   Melons supplied to the buyer = Total melons - Melons kept.\n*   Melons supplied = $48 - 16 = 32$.\n\nAlternatively, we can calculate the cost of the melons supplied to the buyer and compare it to the total cost to find the number of items sold.\n*   Cost of melons supplied = $32 \\text{ melons} \\times \\$12/\\text{melon} = \\$384$.\n*   Total Cost = $576.\n*   Cost of melons kept = $16 \\text{ melons} \\times \\$12/\\text{melon} = \\$192$.\n*   Total Cost Check: $384 + 192 = 576$. This matches.\n*   Number of items sold = $32$.\n\n**Conclusion:**\nThe number of melons that went to the resale buyer is 32.\n\n32",
+ "generated_ids_sha256": "918da911536040348023bba836f46fc61e74db647fd504ece5eb51fd7bea92c3",
+ "arm": "bought-b",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "binding",
+ "checkpoint_sha256": "fb2a8360fc46404ca7172df168ff1ad1258777c9c0c1675b668f6f27e88baebc",
+ "design_sha256": "d59d9dbf20a9edee44d14cd0d069e9c69c1cd7d5a13f2370cc98cbd9c1e57fc6"
+}

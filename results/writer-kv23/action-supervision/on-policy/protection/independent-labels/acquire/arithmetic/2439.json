@@ -1,0 +1,23 @@
+{
+ "id": 2439,
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 847,
+ "eos": true,
+ "text": "Let's define the variables for the number of each type of duck:\n- Let $M$ be the number of **Muscovy** ducks.\n- Let $C$ be the number of **Cayuga** ducks.\n- Let $K$ be the number of **Khaki Campbell** ducks.\n\nWe can translate the given statements into equations:\n\n1.  \"There are 4 more Muscovy ducks than Cayugas\":\n    $$M = C + 4$$\n\n2.  \"3 more than twice as many Cayugas as Khaki Campbells\":\n    $$C = 2K + 3$$\n\n3.  \"There are 90 ducks total\":\n    $$M + C + K = 90$$\n\nWe need to find the number of Muscovies ($M$). We can solve this system of equations.\n\n**Step 1: Express all variables in terms of $K$.**\nFrom equation (2), we have:\n$$C = 2K + 3$$\n\nSubstitute this expression for $C$ into equation (1):\n$$M = (2K + 3) + 4$$\n$$M = 2K + 7$$\n\nNow we have expressions for $C$ and $M$ in terms of $K$:\n- $C = 2K + 3$\n- $M = 2K + 7$\n\n**Step 2: Substitute these into the total sum equation.**\nSubstitute $M$ and $C$ into equation (3):\n$$(2K + 7) + (2K + 3) + K = 90$$\n\n**Step 3: Solve for $K$.**\nCombine like terms:\n$$2K + 2K + K + 7 + 3 = 90$$\n$$5K + 10 = 90$$\n\nSubtract 10 from both sides:\n$$5K = 80$$\n\nDivide by 5:\n$$K = 16$$\n\nSo, there are 16 Khaki Campbells.\n\n**Step 4: Calculate the number of Muscovies ($M$).**\nUsing the expression $M = 2K + 7$ and the value of $K$:\n$$M = 2(16) + 7$$\n$$M = 32 + 7$$\n$$M = 39$$\n\n**Step 5: Verify the result.**\n- Muscovies ($M$) = 39\n- Cayugas ($C$) = $39 - 4 = 35$\n- Khaki Campbells ($K$) = $35 - 3 = 32$ (Check: $2(32) + 3 = 64 + 3 = 67$? Wait, let me re-check the logic).\n\nLet's re-calculate $K$ to be sure.\nEquation: $5K + 10 = 90 \\rightarrow 5K = 80 \\rightarrow K = 16$.\nIf $K = 16$:\n$C = 2(16) + 3 = 35$.\n$M = 35 + 4 = 39$.\nTotal = $39 + 35 + 16 = 90$.\nThe math holds up.\n\nLet's re-verify the \"3 more than twice as many Cayugas as Khaki Campbells\" statement.\n$2 \\times 16 = 32$.\n$32 + 3 = 35$. This matches the calculated $C$.\n\nSo the counts are:\n- Muscovies: 39\n- Cayugas: 35\n- Khaki Campbells: 16\n\nThe question asks for the number of Muscovies.\n\n#### 39",
+ "generated_ids_sha256": "2c2ff44a2cb5fa524e39948ab8b1c34c709634e008f6cfdcb5d02ae98e52fb9d",
+ "student_margin": 1.5,
+ "site": "diamond",
+ "arm": "arithmetic",
+ "depth": 24,
+ "checked_common_prefix": 15,
+ "forced_steps": 1,
+ "changed_greedy_steps": 1,
+ "point": {
+  "at": 15,
+  "warm": 9,
+  "teacher": 12,
+  "teacher_margin": 0.25
+ },
+ "design_sha256": "d711da482d84d5d22d22ebab559e03933d7a41d99c329cea80037ce27bd0ecee",
+ "checkpoint_sha256": "67eb7fcc6fcbf4d39246c744ee80755c66be91fdf3e2163a94d492fd98e45e14"
+}

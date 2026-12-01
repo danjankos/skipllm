@@ -1,0 +1,22 @@
+{
+ "id": "dev20-marked-net",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 462,
+ "eos": true,
+ "text": "To find out how much of the original payment was still out of pocket, we need to calculate the total cost of the inventory and the total revenue from the resale, then find the difference.\n\n### Step 1: Calculate the total number of items\nThe order set aside 8 trays for each of the 5 kiosks.\n$$ \\text{Total trays} = 5 \\text{ kiosks} \\times 8 \\text{ trays/kiosk} = 40 \\text{ trays} $$\nEach tray contains 4 cups.\n$$ \\text{Total cups} = 40 \\text{ trays} \\times 4 \\text{ cups/tray} = 160 \\text{ cups} $$\n\n### Step 2: Calculate the total cost of the original order\nThe invoice cost $7 per item.\n$$ \\text{Total Cost} = 160 \\text{ items} \\times \\$7/\\text{item} = \\$1,120 $$\n\n### Step 3: Calculate the number of items sold to the second customer\nThe problem states that \"one of the allocations had a star\" and a second customer bought \"only the starred stock.\"\nThis implies that exactly 1 out of the 160 items was the starred stock.\n$$ \\text{Starred items} = 160 \\text{ items} \\times \\frac{1}{160} = 1 \\text{ item} $$\n\n### Step 4: Calculate the revenue from the resale\nThe second customer bought the starred stock and resold it for $3 per item.\n$$ \\text{Resale Revenue} = 1 \\text{ item} \\times \\$3/\\text{item} = \\$3 $$\n\n### Step 5: Calculate the remaining amount out of pocket\nThe amount out of pocket is the total cost minus the resale revenue.\n$$ \\text{Out of Pocket} = \\text{Total Cost} - \\text{Resale Revenue} $$\n$$ \\text{Out of Pocket} = \\$1,120 - \\$3 = \\$1,117 $$\n\n#### Final Answer\n#### 1117",
+ "generated_ids_sha256": "8d55d432e78980ce65e3721ff2481b2304003e39153a06ec562680bfbcc58c84",
+ "arm": "net-b",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "local",
+ "panel": "transactions",
+ "checkpoint_sha256": "db41645e2133b1ebe42a310aff72324832898790b9ed066b9a6c60a13c8cbe80",
+ "design_sha256": "54840514bb4a335c6874bfc9513a81a0399d195b23d4e89d0a031e3a02e8e46a"
+}

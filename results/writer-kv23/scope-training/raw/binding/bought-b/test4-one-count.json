@@ -1,0 +1,22 @@
+{
+ "id": "test4-one-count",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 799,
+ "eos": true,
+ "text": "To find the number of bottles that went to the resale buyer, we need to determine the total number of bottles in the order and then calculate the portion that was sold.\n\n**Step 1: Calculate the total number of bottles in the order.**\nThe problem states that each of the 8 outlets was assigned 5 cases of 2 bottles each.\n*   Bottles per case = 2\n*   Cases per outlet = 5\n*   Total bottles per outlet = $5 \\times 2 = 10$\n*   Total outlets = 8\n\nTotal bottles = (Bottles per outlet) $\\times$ (Number of outlets)\nTotal bottles = $10 \\times 8 = 80$ bottles.\n\n**Step 2: Calculate the total cost of the order.**\nThe dealer paid $12 for every bottle.\nTotal cost = $12/bottle $\\times$ 80 bottles = $960$.\n\n**Step 3: Calculate the total revenue from the resale.**\nThe resale price was $10 per item.\nTotal revenue = $10/item $\\times$ (Number of bottles sold) = $10 \\times N$, where $N$ is the number of bottles sold.\n\n**Step 4: Determine the number of bottles sold.**\nThe problem states that \"Only the shipment for the highlighted outlet went to the second buyer.\"\nThis implies that the entire shipment for the highlighted outlet was sold.\nWe need to find out how many bottles were in the shipment for the highlighted outlet.\nThe shipment for one outlet consists of:\n*   5 cases $\\times$ 2 bottles/case = 10 bottles.\n\nSince there were 8 outlets in total, and only one was highlighted, the total number of bottles sold is equal to the number of bottles in the highlighted shipment.\nNumber of bottles sold = 10.\n\n**Verification:**\n*   Total bottles available: 80.\n*   Bottles sold: 10.\n*   Remaining bottles: 70.\n*   Remaining cost: $70 \\times 12 = 840$.\n*   Remaining revenue: $70 \\times 10 = 700$.\n*   Profit check: Total Cost ($960) - Total Revenue ($700) = $260.\n*   Profit per bottle sold: $10 - 12 = -2$ (Loss of $2 per bottle).\n*   Total Loss: $10 \\times 2 = 20$.\n*   Wait, let's re-read carefully. \"The dealer paid $12 for every bottle in the entire order.\" This is the cost. \"Resale price was $10 per item.\" This is the revenue.\n    *   Cost of 10 bottles = $12 \\times 10 = 120$.\n    *   Revenue from 10 bottles = $10 \\times 10 = 100$.\n    *   Loss = $20$.\n    *   Total Cost of all 80 bottles = $960$.\n    *   Total Revenue from all 80 bottles = $800$.\n    *   Total Loss = $160$.\n    *   Loss per bottle = $160 / 80 = 2$.\n    *   This matches the calculation ($12 - 10 = 2$). The logic holds.\n\nThe question asks specifically: \"How many bottles went to the resale buyer?\"\nSince only the shipment for the highlighted outlet went to the buyer, and that shipment contained 10 bottles, the answer is 10.\n\n#### 10",
+ "generated_ids_sha256": "8b0491fec2d16e12718f06dea226f2b84b33246efc1e5ac98efc1c67e0037b40",
+ "arm": "bought-b",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "binding",
+ "checkpoint_sha256": "fb2a8360fc46404ca7172df168ff1ad1258777c9c0c1675b668f6f27e88baebc",
+ "design_sha256": "d59d9dbf20a9edee44d14cd0d069e9c69c1cd7d5a13f2370cc98cbd9c1e57fc6"
+}

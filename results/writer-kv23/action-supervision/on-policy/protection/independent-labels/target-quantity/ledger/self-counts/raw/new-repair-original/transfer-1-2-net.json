@@ -1,0 +1,26 @@
+{
+ "id": "transfer-1-2-net",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 1058,
+ "eos": true,
+ "text": "To determine the change in the bookseller's cash balance, we need to calculate the total cost of the books sold to the merchant and compare it to the total revenue generated from the books sold to the buyer.\n\n### Step 1: Calculate the initial cash balance\nThe bookseller starts with 3 booths, each having 2 boxes of 5 books.\n- Number of books per booth: $2 \\times 5 = 10$ books.\n- Total number of books: $3 \\text{ booths} \\times 10 \\text{ books/booth} = 30$ books.\n- Cost per book: $\\$10$.\n\nTotal initial cost (Cash Balance before any transactions):\n$$ \\text{Initial Cash} = 30 \\text{ books} \\times \\$10/\\text{book} = \\$300 $$\n\n### Step 2: Calculate the revenue from the first transaction\nOne booth closes.\n- Number of books sold: 10 books.\n- Selling price per book: $\\$3$.\n\nRevenue from the first booth:\n$$ \\text{Revenue}_1 = 10 \\text{ books} \\times \\$3/\\text{book} = \\$30 $$\n\n### Step 3: Calculate the revenue from the second transaction\nAnother booth closes.\n- Number of books sold: 10 books.\n- Selling price per book: $\\$3$.\n\nRevenue from the second booth:\n$$ \\text{Revenue}_2 = 10 \\text{ books} \\times \\$3/\\text{book} = \\$30 $$\n\n### Step 4: Calculate the final cash balance\nThe final cash balance is the initial cash balance minus the total revenue collected.\n$$ \\text{Final Cash} = \\text{Initial Cash} - (\\text{Revenue}_1 + \\text{Revenue}_2) $$\n$$ \\text{Final Cash} = \\$300 - (\\$30 + \\$30) $$\n$$ \\text{Final Cash} = \\$300 - \\$60 = \\$240 $$\n\n### Step 5: Calculate the difference in cash balance\nThe question asks for the difference in cash balance **after both transactions** compared to **before either one**.\n$$ \\text{Difference} = \\text{Initial Cash} - \\text{Final Cash} $$\n$$ \\text{Difference} = \\$300 - \\$240 = \\$60 $$\n\nAlternatively, you can view this as the total cost of the books sold to the merchant ($10 \\times 20 = \\$200$) plus the cost of the books that were never sold (the 10 books from the first booth and the 10 books from the second booth, which cost the bookseller $\\$10$ each).\n$$ \\text{Total Cost} = (\\$10 \\times 20) + (10 \\times 10) = \\$200 + \\$100 = \\$300 $$\n$$ \\text{Net Loss} = \\text{Total Cost} - \\text{Total Revenue} = \\$300 - \\$60 = \\$240 $$\nWait, let's re-read the question carefully: \"By how many dollars was the bookseller's cash balance lower...\".\nThis asks for the **change** in the balance.\nInitial Balance: $\\$300$\nFinal Balance: $\\$240$\nChange: $\\$300 - \\$240 = \\$60$.\n\nLet's re-verify the \"Total Cost\" logic.\nThe bookseller spent $\\$300$ to acquire the books.\nThe bookseller received $\\$60$ from the merchant.\nThe net change in cash is indeed $\\$300 - \\$60 = \\$240$.\nThe question asks: \"By how many dollars was the bookseller's cash balance **lower**...\".\nLower by $X$ means Final Balance = Initial Balance - $X$.\n$240 = 300 - X \\Rightarrow X = 60$.\n\nThe bookseller's cash balance is lower by $\\$60$.\n\n#### Calculation Summary:\n1.  **Initial Cash**: $30 \\text{ books} \\times \\$10 = \\$300$.\n2.  **Revenue from Booth 1**: $10 \\text{ books} \\times \\$3 = \\$30$.\n3.  **Revenue from Booth 2**: $10 \\text{ books} \\times \\$3 = \\$30$.\n4.  **Final Cash**: $\\$300 - \\$30 - \\$30 = \\$240$.\n5.  **Lower by**: $\\$300 - \\$240 = \\$60$.\n\n#### Final Answer\nThe bookseller's cash balance was lower by 60 dollars.\n\n60",
+ "generated_ids_sha256": "8d74d9c4188f68b16097842f190301d4586dde9ab744c18cfe279af70642fbcd",
+ "arm": "new-repair-original",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "design_sha256": "8f2cf21c9aeafd167d5ca7566053871b81c9bb873b823e51c6b82ef52f7843b7",
+ "checkpoint_sha256": "6614356c68f0cabe9f80fc4bab246b60ac6c4222551999bb0c639ce6920d9367",
+ "question": "A bookseller stocks 3 booths with 2 boxes of 5 books apiece for each booth. Each book costs the bookseller $10. One booth closes. Another merchant buys every book from that booth for $3 each. By how many dollars was the bookseller's cash balance lower after both transactions than before either one?",
+ "predicted_counts": {
+  "bought": null,
+  "sold": null
+ }
+}

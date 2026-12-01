@@ -1,0 +1,22 @@
+{
+ "id": "test2-rest-count",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 893,
+ "eos": true,
+ "text": "To find the number of stools that went to the resale buyer, we need to determine the total number of stools ordered, subtract the number of stools kept by the highlighted warehouse, and then divide by the number of warehouses that supplied the buyer.\n\n**Step 1: Calculate the total number of stools ordered.**\nThe problem states that each of the 5 warehouses was assigned 7 pallets of 5 stools each.\n*   Stools per warehouse = $7 \\text{ pallets} \\times 5 \\text{ stools/pallet} = 35 \\text{ stools}$.\n*   Total warehouses = 5.\n*   Total stools ordered = $5 \\text{ warehouses} \\times 35 \\text{ stools/warehouse} = 175 \\text{ stools}$.\n\n**Step 2: Calculate the number of stools kept by the highlighted warehouse.**\nThe problem states that the highlighted warehouse kept its stock.\n*   Stools kept = 35 stools (as calculated in Step 1).\n\n**Step 3: Calculate the number of stools supplied by the resale buyer.**\nThe remaining stools were supplied by the other warehouses.\n*   Stools supplied = Total stools ordered - Stools kept\n*   Stools supplied = $175 - 35 = 140 \\text{ stools}$.\n\n**Step 4: Calculate the number of stools per warehouse for the resale buyer.**\nThe buyer received the remaining 140 stools across the remaining 4 warehouses (since 1 was highlighted).\n*   Stools per warehouse for resale = $140 \\text{ stools} / 4 \\text{ warehouses} = 35 \\text{ stools}$.\n\n**Step 5: Calculate the total number of stools sold at the resale price.**\nThe resale price is $7 per item.\n*   Total resale sales = $35 \\text{ stools/warehouse} \\times 4 \\text{ warehouses} = 140 \\text{ stools}$.\n\nAlternatively, using the total revenue method:\n*   Total revenue = $8 \\text{ (cost)} \\times 175 \\text{ (total items)} = \\$1,400$.\n*   Total revenue from resale = $7 \\text{ (resale price)} \\times 140 \\text{ (resale items)} = \\$980$.\n*   Cost of resale items = $980 - 1,400 = -420$? No, let's re-evaluate the cost basis.\n    *   Total Cost = $8 \\times 175 = 1400$.\n    *   Resale Revenue = $7 \\times 140 = 980$.\n    *   This implies a loss, which is consistent with the prompt asking \"How many stools went to the resale buyer?\" based on the quantity logic, not the profit/loss calculation. The question asks for the quantity of stools sold, not the profit.\n\nLet's re-verify the logic simply by quantity:\n1.  **Total Stools Ordered**: $5 \\text{ warehouses} \\times 7 \\text{ pallets/warehouse} \\times 5 \\text{ stools/pallet} = 175 \\text{ stools}$.\n2.  **Stools Retained**: The highlighted warehouse kept its stock.\n    *   Stools Retained = $7 \\text{ pallets} \\times 5 \\text{ stools/pallet} = 35 \\text{ stools}$.\n3.  **Stools Sold**: Total Ordered - Retained = $175 - 35 = 140 \\text{ stools}$.\n4.  **Distribution**: These 140 stools were distributed among the remaining 4 warehouses.\n    *   Stools per warehouse sold = $140 / 4 = 35$.\n5.  **Final Count**: The number of stools that went to the resale buyer is the total number of stools sold.\n\nThe calculation is straightforward: $175 - 35 = 140$.\n\n#### 140",
+ "generated_ids_sha256": "b6d97f010e6f496931b4b03c45c96963c2c33a97949b40a4efb5d27ba3b40872",
+ "arm": "bought-a",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "binding",
+ "checkpoint_sha256": "dceef33110ebbe77803983f3851e19ed96bfdac09ed01f31264d1967bc2fb63f",
+ "design_sha256": "d59d9dbf20a9edee44d14cd0d069e9c69c1cd7d5a13f2370cc98cbd9c1e57fc6"
+}

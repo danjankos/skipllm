@@ -1,0 +1,22 @@
+{
+ "id": 5805,
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 529,
+ "eos": true,
+ "text": "To find the current population, we need to follow the steps of the population change described in the problem.\n\n**Step 1: Calculate the new population after the growth spurt.**\nThe initial population is 684. The population increased by 25%.\nTo find the increase amount:\n$$684 \\times 0.25 = 171$$\n\nTo find the new population (after the increase):\n$$684 + 171 = 855$$\nAlternatively, you can calculate the new population directly by multiplying the original population by $1.25$ (representing 100% + 25%):\n$$684 \\times 1.25 = 855$$\n\n**Step 2: Calculate the population after people moved away.**\nThe new population of 855 people moved away, and 40% of this new population left.\nFirst, calculate the number of people who moved away:\n$$855 \\times 0.40 = 342$$\n\nNext, subtract the number of people who moved away from the new population to find the remaining population:\n$$855 - 342 = 513$$\n\n**Alternative Method (Single Calculation):**\nYou can also calculate the final population as the original population multiplied by the remaining percentage.\nThe remaining percentage is $100\\% - 25\\% - 40\\% = 15\\%$.\n$$684 \\times 0.15 = 102.6$$\n*Wait, this logic is flawed because the 25% growth happens *before* the 40% loss. The 15% represents the final state relative to the *original* population, not the intermediate state. Let's re-verify the percentage logic.*\n\nLet's stick to the sequential calculation which is more precise:\n1. Start: 684\n2. After 25% growth: $684 \\times 1.25 = 855$\n3. After 40% loss from the *new* total: $855 \\times (1 - 0.40) = 855 \\times 0.60$\n4. Final Calculation:\n   $$855 \\times 0.60 = 513$$\n\nThe calculation holds.\n\n#### 513",
+ "generated_ids_sha256": "e7554c7310cf6647f509b9a8bc16d7dcb86c73502d4baf9d1028e0f6040b4a16",
+ "bank": 21,
+ "query_source": 18,
+ "state_source": 18,
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "projection": "split",
+ "arm": "split-18-18",
+ "depth": 24,
+ "site": "diamond"
+}

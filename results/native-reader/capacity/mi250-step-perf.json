@@ -1,0 +1,2816 @@
+{
+  "protocol": {
+    "shape": "36-layer Native Reader, d=192, 12Q/3KV",
+    "seed": 147,
+    "entities": 37500,
+    "training": "750 updates, 1,800,000 input tokens, and 1,200,000 fact labels in each measured exposure",
+    "timed": "post-warmup real data loading, captured forward/backward/clipping, and AdamW",
+    "confirmation": "resume-* uses full FP32 model and AdamW from exposure 330, fixed LR 0.0001, data order for exposure 331",
+    "remote_log_root": "DiamondHill:/media/PM4500/skipllm/capacity-12mbit/logs/step-perf/"
+  },
+  "mi250": {
+    "baseline": {
+      "method": "baseline",
+      "device": "AMD Instinct MI250X / MI250",
+      "torch": "2.12.0a0+git78258b9",
+      "checkpoint": null,
+      "audit": [],
+      "batches": [
+        {
+          "batch": [
+            [
+              62,
+              30
+            ],
+            false
+          ],
+          "steps": 75,
+          "step_ms": 45.39227803548177
+        },
+        {
+          "batch": [
+            [
+              62,
+              36
+            ],
+            false
+          ],
+          "steps": 225,
+          "step_ms": 45.89196268717448
+        },
+        {
+          "batch": [
+            [
+              62,
+              54
+            ],
+            true
+          ],
+          "steps": 75,
+          "step_ms": 45.21827189127604
+        },
+        {
+          "batch": [
+            [
+              63,
+              30
+            ],
+            false
+          ],
+          "steps": 75,
+          "step_ms": 38.20374552408854
+        },
+        {
+          "batch": [
+            [
+              63,
+              36
+            ],
+            false
+          ],
+          "steps": 225,
+          "step_ms": 49.09892781575521
+        },
+        {
+          "batch": [
+            [
+              63,
+              54
+            ],
+            true
+          ],
+          "steps": 75,
+          "step_ms": 54.71391296386719
+        }
+      ],
+      "weighted_step_ms": 46.85008799235026,
+      "wall_seconds": 13.298786147963256
+    },
+    "fused": {
+      "method": "fused",
+      "device": "AMD Instinct MI250X / MI250",
+      "torch": "2.12.0a0+git78258b9",
+      "checkpoint": null,
+      "audit": [
+        {
+          "batch": [
+            [
+              62,
+              30
+            ],
+            false
+          ],
+          "loss_abs_error": 0.00007724761962890625,
+          "gradient_relative_l2": 0.005077980924397707
+        },
+        {
+          "batch": [
+            [
+              62,
+              36
+            ],
+            false
+          ],
+          "loss_abs_error": 0.00022029876708984375,
+          "gradient_relative_l2": 0.005021013785153627
+        },
+        {
+          "batch": [
+            [
+              62,
+              54
+            ],
+            true
+          ],
+          "loss_abs_error": 0.00037670135498046875,
+          "gradient_relative_l2": 0.0035937088541686535
+        },
+        {
+          "batch": [
+            [
+              63,
+              30
+            ],
+            false
+          ],
+          "loss_abs_error": 0.000095367431640625,
+          "gradient_relative_l2": 0.005298873875290155
+        },
+        {
+          "batch": [
+            [
+              63,
+              36
+            ],
+            false
+          ],
+          "loss_abs_error": 0.00006198883056640625,
+          "gradient_relative_l2": 0.005140009336173534
+        },
+        {
+          "batch": [
+            [
+              63,
+              54
+            ],
+            true
+          ],
+          "loss_abs_error": 0.000606536865234375,
+          "gradient_relative_l2": 0.003557508811354637
+        }
+      ],
+      "batches": [
+        {
+          "batch": [
+            [
+              62,
+              30
+            ],
+            false
+          ],
+          "steps": 75,
+          "step_ms": 34.11839803059896
+        },
+        {
+          "batch": [
+            [
+              62,
+              36
+            ],
+            false
+          ],
+          "steps": 225,
+          "step_ms": 37.029029846191406
+        },
+        {
+          "batch": [
+            [
+              62,
+              54
+            ],
+            true
+          ],
+          "steps": 75,
+          "step_ms": 33.092308044433594
+        },
+        {
+          "batch": [
+            [
+              63,
+              30
+            ],
+            false
+          ],
+          "steps": 75,
+          "step_ms": 30.128440856933594
+        },
+        {
+          "batch": [
+            [
+              63,
+              36
+            ],
+            false
+          ],
+          "steps": 225,
+          "step_ms": 36.96441904703776
+        },
+        {
+          "batch": [
+            [
+              63,
+              54
+            ],
+            true
+          ],
+          "steps": 75,
+          "step_ms": 37.006395975748696
+        }
+      ],
+      "weighted_step_ms": 35.632588958740236,
+      "wall_seconds": 29.469779038976412
+    },
+    "mixed-blas": {
+      "method": "mixed-blas",
+      "device": "AMD Instinct MI250X / MI250",
+      "torch": "2.12.0a0+git78258b9",
+      "checkpoint": null,
+      "audit": [
+        {
+          "batch": [
+            [
+              62,
+              30
+            ],
+            false
+          ],
+          "loss_abs_error": 0,
+          "gradient_relative_l2": 0.0037051462568342686
+        },
+        {
+          "batch": [
+            [
+              62,
+              36
+            ],
+            false
+          ],
+          "loss_abs_error": 0.000110626220703125,
+          "gradient_relative_l2": 0.0036380309611558914
+        },
+        {
+          "batch": [
+            [
+              62,
+              54
+            ],
+            true
+          ],
+          "loss_abs_error": 0.0000152587890625,
+          "gradient_relative_l2": 0.002287827664986253
+        },
+        {
+          "batch": [
+            [
+              63,
+              30
+            ],
+            false
+          ],
+          "loss_abs_error": 0.000438690185546875,
+          "gradient_relative_l2": 0.004113363567739725
+        },
+        {
+          "batch": [
+            [
+              63,
+              36
+            ],
+            false
+          ],
+          "loss_abs_error": 0.000030517578125,
+          "gradient_relative_l2": 0.003968580160290003
+        },
+        {
+          "batch": [
+            [
+              63,
+              54
+            ],
+            true
+          ],
+          "loss_abs_error": 0.00002956390380859375,
+          "gradient_relative_l2": 0.0022514236625283957
+        }
+      ],
+      "batches": [
+        {
+          "batch": [
+            [
+              62,
+              30
+            ],
+            false
+          ],
+          "steps": 75,
+          "step_ms": 42.01344553629557
+        },
+        {
+          "batch": [
+            [
+              62,
+              36
+            ],
+            false
+          ],
+          "steps": 225,
+          "step_ms": 37.864514668782554
+        },
+        {
+          "batch": [
+            [
+              62,
+              54
+            ],
+            true
+          ],
+          "steps": 75,
+          "step_ms": 47.58968607584635
+        },
+        {
+          "batch": [
+            [
+              63,
+              30
+            ],
+            false
+          ],
+          "steps": 75,
+          "step_ms": 34.48714701334635
+        },
+        {
+          "batch": [
+            [
+              63,
+              36
+            ],
+            false
+          ],
+          "steps": 225,
+          "step_ms": 43.013427734375
+        },
+        {
+          "batch": [
+            [
+              63,
+              54
+            ],
+            true
+          ],
+          "steps": 75,
+          "step_ms": 55.76283264160156
+        }
+      ],
+      "weighted_step_ms": 42.24869384765625,
+      "wall_seconds": 12.309916277008597
+    },
+    "resume-baseline": {
+      "method": "baseline",
+      "device": "AMD Instinct MI250X / MI250",
+      "torch": "2.12.0a0+git78258b9",
+      "preserve_casts": false,
+      "checkpoint": "logs/step-perf/reader36-e330-resume.pt",
+      "audit": [],
+      "batches": [
+        {
+          "batch": [
+            [
+              62,
+              30
+            ],
+            false
+          ],
+          "steps": 75,
+          "step_ms": 46.773152669270836
+        },
+        {
+          "batch": [
+            [
+              62,
+              36
+            ],
+            false
+          ],
+          "steps": 225,
+          "step_ms": 44.855224609375
+        },
+        {
+          "batch": [
+            [
+              62,
+              54
+            ],
+            true
+          ],
+          "steps": 75,
+          "step_ms": 45.58619181315104
+        },
+        {
+          "batch": [
+            [
+              63,
+              30
+            ],
+            false
+          ],
+          "steps": 75,
+          "step_ms": 38.42407989501953
+        },
+        {
+          "batch": [
+            [
+              63,
+              36
+            ],
+            false
+          ],
+          "steps": 225,
+          "step_ms": 50.49755859375
+        },
+        {
+          "batch": [
+            [
+              63,
+              54
+            ],
+            true
+          ],
+          "steps": 75,
+          "step_ms": 53.43328857421875
+        }
+      ],
+      "weighted_step_ms": 47.027506256103514,
+      "exposure": {
+        "seconds": 35.09614314895589,
+        "round": 331,
+        "restored_optimizer": true,
+        "input_tokens": 1800000,
+        "fact_targets": 1200000,
+        "updates": 750,
+        "tokens_per_second": 51287.68686520331,
+        "recall": {
+          "correct": 7944,
+          "value_only_correct": 7946,
+          "count": 8192,
+          "nll": 0.15533136669546366,
+          "value_nll_bits": 0.22296010263975266,
+          "recovered_bits": 11732447.876832297,
+          "recovered_bits_per_parameter": 0.7304409596148744
+        }
+      },
+      "max_gib": 1.7411561012268066,
+      "wall_seconds": 48.30838791897986
+    },
+    "resume-fused-compact-grouped": {
+      "method": "fused-compact-grouped",
+      "device": "AMD Instinct MI250X / MI250",
+      "torch": "2.12.0a0+git78258b9",
+      "preserve_casts": true,
+      "checkpoint": "logs/step-perf/reader36-e330-resume.pt",
+      "audit": [
+        {
+          "batch": [
+            [
+              62,
+              30
+            ],
+            false
+          ],
+          "loss_abs_error": 0.000014729797840118408,
+          "gradient_relative_l2": 0.01679369807243347,
+          "gradient_cosine": 0.999859094619751,
+          "reference_gradient_norm": 0.999999463558197
+        },
+        {
+          "batch": [
+            [
+              62,
+              36
+            ],
+            false
+          ],
+          "loss_abs_error": 0.0001602470874786377,
+          "gradient_relative_l2": 0.06612638384103775,
+          "gradient_cosine": 0.9978174567222595,
+          "reference_gradient_norm": 0.739120602607727
+        },
+        {
+          "batch": [
+            [
+              62,
+              54
+            ],
+            true
+          ],
+          "loss_abs_error": 0.0002703666687011719,
+          "gradient_relative_l2": 0.005771426018327475,
+          "gradient_cosine": 0.9999834299087524,
+          "reference_gradient_norm": 0.2892548739910126
+        },
+        {
+          "batch": [
+            [
+              63,
+              30
+            ],
+            false
+          ],
+          "loss_abs_error": 0.00008689612150192261,
+          "gradient_relative_l2": 0.022358756512403488,
+          "gradient_cosine": 0.9997546672821045,
+          "reference_gradient_norm": 0.7266023755073547
+        },
+        {
+          "batch": [
+            [
+              63,
+              36
+            ],
+            false
+          ],
+          "loss_abs_error": 0.00014431029558181763,
+          "gradient_relative_l2": 0.05661151185631752,
+          "gradient_cosine": 0.9983975291252136,
+          "reference_gradient_norm": 0.6049171686172485
+        },
+        {
+          "batch": [
+            [
+              63,
+              54
+            ],
+            true
+          ],
+          "loss_abs_error": 0.00017786026000976562,
+          "gradient_relative_l2": 0.002821516478434205,
+          "gradient_cosine": 0.9999962449073792,
+          "reference_gradient_norm": 0.27863696217536926
+        }
+      ],
+      "batches": [
+        {
+          "batch": [
+            [
+              62,
+              30
+            ],
+            false
+          ],
+          "steps": 75,
+          "step_ms": 28.8302485148112
+        },
+        {
+          "batch": [
+            [
+              62,
+              36
+            ],
+            false
+          ],
+          "steps": 225,
+          "step_ms": 31.269678751627605
+        },
+        {
+          "batch": [
+            [
+              62,
+              54
+            ],
+            true
+          ],
+          "steps": 75,
+          "step_ms": 35.33335622151693
+        },
+        {
+          "batch": [
+            [
+              63,
+              30
+            ],
+            false
+          ],
+          "steps": 75,
+          "step_ms": 25.42347462972005
+        },
+        {
+          "batch": [
+            [
+              63,
+              36
+            ],
+            false
+          ],
+          "steps": 225,
+          "step_ms": 32.63051096598307
+        },
+        {
+          "batch": [
+            [
+              63,
+              54
+            ],
+            true
+          ],
+          "steps": 75,
+          "step_ms": 34.72853088378906
+        }
+      ],
+      "weighted_step_ms": 31.601617940266927,
+      "exposure": {
+        "seconds": 23.858069028996397,
+        "round": 331,
+        "restored_optimizer": true,
+        "input_tokens": 1800000,
+        "fact_targets": 1200000,
+        "updates": 750,
+        "tokens_per_second": 75446.17285717184,
+        "recall": {
+          "correct": 7940,
+          "value_only_correct": 7941,
+          "count": 8192,
+          "nll": 0.15802150894887745,
+          "value_nll_bits": 0.22698827491380352,
+          "recovered_bits": 11727614.070103435,
+          "recovered_bits_per_parameter": 0.7301400155610257
+        }
+      },
+      "max_gib": 1.7839140892028809,
+      "wall_seconds": 34.74178506701719
+    },
+    "same-gcd-baseline": {
+      "method": "baseline",
+      "device": "AMD Instinct MI250X / MI250",
+      "torch": "2.12.0a0+git78258b9",
+      "preserve_casts": false,
+      "checkpoint": "logs/step-perf/reader36-e330.safetensors",
+      "audit": [],
+      "batches": [
+        {
+          "batch": [
+            [
+              62,
+              30
+            ],
+            false
+          ],
+          "steps": 75,
+          "step_ms": 46.32984415690104
+        },
+        {
+          "batch": [
+            [
+              62,
+              36
+            ],
+            false
+          ],
+          "steps": 225,
+          "step_ms": 44.84674580891927
+        },
+        {
+          "batch": [
+            [
+              62,
+              54
+            ],
+            true
+          ],
+          "steps": 75,
+          "step_ms": 45.38572692871094
+        },
+        {
+          "batch": [
+            [
+              63,
+              30
+            ],
+            false
+          ],
+          "steps": 75,
+          "step_ms": 39.12466176350912
+        },
+        {
+          "batch": [
+            [
+              63,
+              36
+            ],
+            false
+          ],
+          "steps": 225,
+          "step_ms": 48.879984537760414
+        },
+        {
+          "batch": [
+            [
+              63,
+              54
+            ],
+            true
+          ],
+          "steps": 75,
+          "step_ms": 53.385701497395836
+        }
+      ],
+      "weighted_step_ms": 46.5406125386556,
+      "exposure": {
+        "seconds": 34.89007942000171,
+        "input_tokens": 1800000,
+        "fact_targets": 1200000,
+        "updates": 750,
+        "tokens_per_second": 51590.596236020596,
+        "recall": {
+          "correct": 7953,
+          "value_only_correct": 7953,
+          "count": 8192,
+          "nll": 0.15503901988267899,
+          "value_nll_bits": 0.22287656072348158,
+          "recovered_bits": 11732548.127131822,
+          "recovered_bits_per_parameter": 0.7304472010169889
+        }
+      },
+      "max_gib": 1.7411561012268066,
+      "wall_seconds": 48.00333255901933
+    },
+    "same-gcd-fused-compact-grouped": {
+      "method": "fused-compact-grouped",
+      "device": "AMD Instinct MI250X / MI250",
+      "torch": "2.12.0a0+git78258b9",
+      "preserve_casts": true,
+      "checkpoint": "logs/step-perf/reader36-e330.safetensors",
+      "audit": [
+        {
+          "batch": [
+            [
+              62,
+              30
+            ],
+            false
+          ],
+          "loss_abs_error": 0.00022897124290466309,
+          "gradient_relative_l2": 0.016514575108885765,
+          "gradient_cosine": 0.9998636841773987,
+          "reference_gradient_norm": 0.9999994039535522
+        },
+        {
+          "batch": [
+            [
+              62,
+              36
+            ],
+            false
+          ],
+          "loss_abs_error": 0.0002843886613845825,
+          "gradient_relative_l2": 0.06278951466083527,
+          "gradient_cosine": 0.9980269074440002,
+          "reference_gradient_norm": 0.7821499109268188
+        },
+        {
+          "batch": [
+            [
+              62,
+              54
+            ],
+            true
+          ],
+          "loss_abs_error": 0.0001804828643798828,
+          "gradient_relative_l2": 0.007358670700341463,
+          "gradient_cosine": 0.9999729990959167,
+          "reference_gradient_norm": 0.2895970046520233
+        },
+        {
+          "batch": [
+            [
+              63,
+              30
+            ],
+            false
+          ],
+          "loss_abs_error": 0.00008007138967514038,
+          "gradient_relative_l2": 0.017997657880187035,
+          "gradient_cosine": 0.99983811378479,
+          "reference_gradient_norm": 0.7251693606376648
+        },
+        {
+          "batch": [
+            [
+              63,
+              36
+            ],
+            false
+          ],
+          "loss_abs_error": 0.00018478184938430786,
+          "gradient_relative_l2": 0.05030236765742302,
+          "gradient_cosine": 0.9987402558326721,
+          "reference_gradient_norm": 0.5860949158668518
+        },
+        {
+          "batch": [
+            [
+              63,
+              54
+            ],
+            true
+          ],
+          "loss_abs_error": 0.0009772777557373047,
+          "gradient_relative_l2": 0.002222110517323017,
+          "gradient_cosine": 0.999997615814209,
+          "reference_gradient_norm": 0.2791714370250702
+        }
+      ],
+      "batches": [
+        {
+          "batch": [
+            [
+              62,
+              30
+            ],
+            false
+          ],
+          "steps": 75,
+          "step_ms": 28.905161539713543
+        },
+        {
+          "batch": [
+            [
+              62,
+              36
+            ],
+            false
+          ],
+          "steps": 225,
+          "step_ms": 31.838091532389324
+        },
+        {
+          "batch": [
+            [
+              62,
+              54
+            ],
+            true
+          ],
+          "steps": 75,
+          "step_ms": 34.4826914469401
+        },
+        {
+          "batch": [
+            [
+              63,
+              30
+            ],
+            false
+          ],
+          "steps": 75,
+          "step_ms": 25.390248616536457
+        },
+        {
+          "batch": [
+            [
+              63,
+              36
+            ],
+            false
+          ],
+          "steps": 225,
+          "step_ms": 32.58184051513672
+        },
+        {
+          "batch": [
+            [
+              63,
+              54
+            ],
+            true
+          ],
+          "steps": 75,
+          "step_ms": 34.796068827311196
+        }
+      ],
+      "weighted_step_ms": 31.68339665730794,
+      "exposure": {
+        "seconds": 23.74886128900107,
+        "input_tokens": 1800000,
+        "fact_targets": 1200000,
+        "updates": 750,
+        "tokens_per_second": 75793.10763980263,
+        "recall": {
+          "correct": 7940,
+          "value_only_correct": 7940,
+          "count": 8192,
+          "nll": 0.15403407206758857,
+          "value_nll_bits": 0.22138910998436195,
+          "recovered_bits": 11734333.068018766,
+          "recovered_bits_per_parameter": 0.7305583282044269
+        }
+      },
+      "max_gib": 1.7839140892028809,
+      "wall_seconds": 34.63647286995547
+    },
+    "strict-fused-compact-grouped": {
+      "method": "fused-compact-grouped",
+      "device": "AMD Instinct MI250X / MI250",
+      "torch": "2.12.0a0+git78258b9",
+      "preserve_casts": true,
+      "checkpoint": "logs/step-perf/reader36-e330.safetensors",
+      "audit": [
+        {
+          "batch": [
+            [
+              62,
+              30
+            ],
+            false
+          ],
+          "loss_abs_error": 0.00022897124290466309,
+          "gradient_relative_l2": 0.016514575108885765,
+          "gradient_cosine": 0.9998636841773987,
+          "reference_gradient_norm": 0.9999994039535522
+        },
+        {
+          "batch": [
+            [
+              62,
+              36
+            ],
+            false
+          ],
+          "loss_abs_error": 0.0002843886613845825,
+          "gradient_relative_l2": 0.06278951466083527,
+          "gradient_cosine": 0.9980269074440002,
+          "reference_gradient_norm": 0.7821499109268188
+        },
+        {
+          "batch": [
+            [
+              62,
+              54
+            ],
+            true
+          ],
+          "loss_abs_error": 0.0001804828643798828,
+          "gradient_relative_l2": 0.007358670700341463,
+          "gradient_cosine": 0.9999729990959167,
+          "reference_gradient_norm": 0.2895970046520233
+        },
+        {
+          "batch": [
+            [
+              63,
+              30
+            ],
+            false
+          ],
+          "loss_abs_error": 0.00008007138967514038,
+          "gradient_relative_l2": 0.017997657880187035,
+          "gradient_cosine": 0.99983811378479,
+          "reference_gradient_norm": 0.7251693606376648
+        },
+        {
+          "batch": [
+            [
+              63,
+              36
+            ],
+            false
+          ],
+          "loss_abs_error": 0.00018478184938430786,
+          "gradient_relative_l2": 0.05030236765742302,
+          "gradient_cosine": 0.9987402558326721,
+          "reference_gradient_norm": 0.5860949158668518
+        },
+        {
+          "batch": [
+            [
+              63,
+              54
+            ],
+            true
+          ],
+          "loss_abs_error": 0.0009772777557373047,
+          "gradient_relative_l2": 0.002222110517323017,
+          "gradient_cosine": 0.999997615814209,
+          "reference_gradient_norm": 0.2791714370250702
+        }
+      ],
+      "batches": [
+        {
+          "batch": [
+            [
+              62,
+              30
+            ],
+            false
+          ],
+          "steps": 75,
+          "step_ms": 29.108022054036457
+        },
+        {
+          "batch": [
+            [
+              62,
+              36
+            ],
+            false
+          ],
+          "steps": 225,
+          "step_ms": 31.759663899739582
+        },
+        {
+          "batch": [
+            [
+              62,
+              54
+            ],
+            true
+          ],
+          "steps": 75,
+          "step_ms": 34.15488942464193
+        },
+        {
+          "batch": [
+            [
+              63,
+              30
+            ],
+            false
+          ],
+          "steps": 75,
+          "step_ms": 25.285975138346355
+        },
+        {
+          "batch": [
+            [
+              63,
+              36
+            ],
+            false
+          ],
+          "steps": 225,
+          "step_ms": 32.32525380452474
+        },
+        {
+          "batch": [
+            [
+              63,
+              54
+            ],
+            true
+          ],
+          "steps": 75,
+          "step_ms": 34.939921061197914
+        }
+      ],
+      "weighted_step_ms": 31.574356079101562,
+      "exposure": {
+        "seconds": 23.636141022958327,
+        "input_tokens": 1800000,
+        "fact_targets": 1200000,
+        "updates": 750,
+        "tokens_per_second": 76154.56339728294,
+        "recall": {
+          "correct": 7940,
+          "value_only_correct": 7940,
+          "count": 8192,
+          "nll": 0.15403407206758857,
+          "value_nll_bits": 0.22138910998436195,
+          "recovered_bits": 11734333.068018766,
+          "recovered_bits_per_parameter": 0.7305583282044269
+        }
+      },
+      "max_gib": 1.7839140892028809,
+      "wall_seconds": 51.59085744898766
+    },
+    "strict-fused-compact": {
+      "method": "fused-compact",
+      "device": "AMD Instinct MI250X / MI250",
+      "torch": "2.12.0a0+git78258b9",
+      "preserve_casts": true,
+      "checkpoint": "logs/step-perf/reader36-e330.safetensors",
+      "audit": [
+        {
+          "batch": [
+            [
+              62,
+              30
+            ],
+            false
+          ],
+          "loss_abs_error": 0.00022897124290466309,
+          "gradient_relative_l2": 0.016514575108885765,
+          "gradient_cosine": 0.9998636841773987,
+          "reference_gradient_norm": 0.9999994039535522
+        },
+        {
+          "batch": [
+            [
+              62,
+              36
+            ],
+            false
+          ],
+          "loss_abs_error": 0.0002843886613845825,
+          "gradient_relative_l2": 0.06278951466083527,
+          "gradient_cosine": 0.9980269074440002,
+          "reference_gradient_norm": 0.7821499109268188
+        },
+        {
+          "batch": [
+            [
+              62,
+              54
+            ],
+            true
+          ],
+          "loss_abs_error": 0.0001804828643798828,
+          "gradient_relative_l2": 0.007358670700341463,
+          "gradient_cosine": 0.9999729990959167,
+          "reference_gradient_norm": 0.2895970046520233
+        },
+        {
+          "batch": [
+            [
+              63,
+              30
+            ],
+            false
+          ],
+          "loss_abs_error": 0.00008007138967514038,
+          "gradient_relative_l2": 0.017997657880187035,
+          "gradient_cosine": 0.99983811378479,
+          "reference_gradient_norm": 0.7251693606376648
+        },
+        {
+          "batch": [
+            [
+              63,
+              36
+            ],
+            false
+          ],
+          "loss_abs_error": 0.00018478184938430786,
+          "gradient_relative_l2": 0.05030236765742302,
+          "gradient_cosine": 0.9987402558326721,
+          "reference_gradient_norm": 0.5860949158668518
+        },
+        {
+          "batch": [
+            [
+              63,
+              54
+            ],
+            true
+          ],
+          "loss_abs_error": 0.0009772777557373047,
+          "gradient_relative_l2": 0.002222110517323017,
+          "gradient_cosine": 0.999997615814209,
+          "reference_gradient_norm": 0.2791714370250702
+        }
+      ],
+      "batches": [
+        {
+          "batch": [
+            [
+              62,
+              30
+            ],
+            false
+          ],
+          "steps": 75,
+          "step_ms": 31.594327290852863
+        },
+        {
+          "batch": [
+            [
+              62,
+              36
+            ],
+            false
+          ],
+          "steps": 225,
+          "step_ms": 35.75707753499349
+        },
+        {
+          "batch": [
+            [
+              62,
+              54
+            ],
+            true
+          ],
+          "steps": 75,
+          "step_ms": 36.84859975179037
+        },
+        {
+          "batch": [
+            [
+              63,
+              30
+            ],
+            false
+          ],
+          "steps": 75,
+          "step_ms": 27.698954264322918
+        },
+        {
+          "batch": [
+            [
+              63,
+              36
+            ],
+            false
+          ],
+          "steps": 225,
+          "step_ms": 36.58833567301432
+        },
+        {
+          "batch": [
+            [
+              63,
+              54
+            ],
+            true
+          ],
+          "steps": 75,
+          "step_ms": 37.374488830566406
+        }
+      ],
+      "weighted_step_ms": 35.0552609761556,
+      "exposure": {
+        "seconds": 26.24899071099935,
+        "input_tokens": 1800000,
+        "fact_targets": 1200000,
+        "updates": 750,
+        "tokens_per_second": 68574.06518284643,
+        "recall": {
+          "correct": 7947,
+          "value_only_correct": 7947,
+          "count": 8192,
+          "nll": 0.15550732263363898,
+          "value_nll_bits": 0.22346761269353313,
+          "recovered_bits": 11731838.86476776,
+          "recovered_bits_per_parameter": 0.7304030436265395
+        }
+      },
+      "max_gib": 1.7839140892028809,
+      "wall_seconds": 54.38877391302958
+    },
+    "strict-fused-grouped": {
+      "method": "fused-grouped",
+      "device": "AMD Instinct MI250X / MI250",
+      "torch": "2.12.0a0+git78258b9",
+      "preserve_casts": true,
+      "checkpoint": "logs/step-perf/reader36-e330.safetensors",
+      "audit": [
+        {
+          "batch": [
+            [
+              62,
+              30
+            ],
+            false
+          ],
+          "loss_abs_error": 0.00021229684352874756,
+          "gradient_relative_l2": 0.015888020396232605,
+          "gradient_cosine": 0.9998738765716553,
+          "reference_gradient_norm": 0.9999994039535522
+        },
+        {
+          "batch": [
+            [
+              62,
+              36
+            ],
+            false
+          ],
+          "loss_abs_error": 0.00023555755615234375,
+          "gradient_relative_l2": 0.04641890898346901,
+          "gradient_cosine": 0.9989326000213623,
+          "reference_gradient_norm": 0.7821499109268188
+        },
+        {
+          "batch": [
+            [
+              62,
+              54
+            ],
+            true
+          ],
+          "loss_abs_error": 0.00009012222290039062,
+          "gradient_relative_l2": 0.010150929912924767,
+          "gradient_cosine": 0.9999485015869141,
+          "reference_gradient_norm": 0.2895970046520233
+        },
+        {
+          "batch": [
+            [
+              63,
+              30
+            ],
+            false
+          ],
+          "loss_abs_error": 0.00008007138967514038,
+          "gradient_relative_l2": 0.01796155422925949,
+          "gradient_cosine": 0.999838650226593,
+          "reference_gradient_norm": 0.7251693606376648
+        },
+        {
+          "batch": [
+            [
+              63,
+              36
+            ],
+            false
+          ],
+          "loss_abs_error": 0.00010441988706588745,
+          "gradient_relative_l2": 0.03317064791917801,
+          "gradient_cosine": 0.9994568824768066,
+          "reference_gradient_norm": 0.5860949158668518
+        },
+        {
+          "batch": [
+            [
+              63,
+              54
+            ],
+            true
+          ],
+          "loss_abs_error": 0.0007107257843017578,
+          "gradient_relative_l2": 0.0026724657509475946,
+          "gradient_cosine": 0.999996542930603,
+          "reference_gradient_norm": 0.2791714370250702
+        }
+      ],
+      "batches": [
+        {
+          "batch": [
+            [
+              62,
+              30
+            ],
+            false
+          ],
+          "steps": 75,
+          "step_ms": 30.28802998860677
+        },
+        {
+          "batch": [
+            [
+              62,
+              36
+            ],
+            false
+          ],
+          "steps": 225,
+          "step_ms": 32.994397481282554
+        },
+        {
+          "batch": [
+            [
+              62,
+              54
+            ],
+            true
+          ],
+          "steps": 75,
+          "step_ms": 33.56759389241537
+        },
+        {
+          "batch": [
+            [
+              63,
+              30
+            ],
+            false
+          ],
+          "steps": 75,
+          "step_ms": 26.72315724690755
+        },
+        {
+          "batch": [
+            [
+              63,
+              36
+            ],
+            false
+          ],
+          "steps": 225,
+          "step_ms": 33.54504648844401
+        },
+        {
+          "batch": [
+            [
+              63,
+              54
+            ],
+            true
+          ],
+          "steps": 75,
+          "step_ms": 37.61157480875651
+        }
+      ],
+      "weighted_step_ms": 32.78086878458659,
+      "exposure": {
+        "seconds": 24.52597496297676,
+        "input_tokens": 1800000,
+        "fact_targets": 1200000,
+        "updates": 750,
+        "tokens_per_second": 73391.57781565031,
+        "recall": {
+          "correct": 7939,
+          "value_only_correct": 7939,
+          "count": 8192,
+          "nll": 0.15659655490890145,
+          "value_nll_bits": 0.2250690368728253,
+          "recovered_bits": 11729917.155752609,
+          "recovered_bits_per_parameter": 0.7302834015031
+        }
+      },
+      "max_gib": 1.947324275970459,
+      "wall_seconds": 52.51859986799536
+    },
+    "strict-fused": {
+      "method": "fused",
+      "device": "AMD Instinct MI250X / MI250",
+      "torch": "2.12.0a0+git78258b9",
+      "preserve_casts": true,
+      "checkpoint": "logs/step-perf/reader36-e330.safetensors",
+      "audit": [
+        {
+          "batch": [
+            [
+              62,
+              30
+            ],
+            false
+          ],
+          "loss_abs_error": 0.00021229684352874756,
+          "gradient_relative_l2": 0.015888020396232605,
+          "gradient_cosine": 0.9998738765716553,
+          "reference_gradient_norm": 0.9999994039535522
+        },
+        {
+          "batch": [
+            [
+              62,
+              36
+            ],
+            false
+          ],
+          "loss_abs_error": 0.00023555755615234375,
+          "gradient_relative_l2": 0.04641890898346901,
+          "gradient_cosine": 0.9989326000213623,
+          "reference_gradient_norm": 0.7821499109268188
+        },
+        {
+          "batch": [
+            [
+              62,
+              54
+            ],
+            true
+          ],
+          "loss_abs_error": 0.00009012222290039062,
+          "gradient_relative_l2": 0.010150929912924767,
+          "gradient_cosine": 0.9999485015869141,
+          "reference_gradient_norm": 0.2895970046520233
+        },
+        {
+          "batch": [
+            [
+              63,
+              30
+            ],
+            false
+          ],
+          "loss_abs_error": 0.00008007138967514038,
+          "gradient_relative_l2": 0.01796155422925949,
+          "gradient_cosine": 0.999838650226593,
+          "reference_gradient_norm": 0.7251693606376648
+        },
+        {
+          "batch": [
+            [
+              63,
+              36
+            ],
+            false
+          ],
+          "loss_abs_error": 0.00010441988706588745,
+          "gradient_relative_l2": 0.03317064791917801,
+          "gradient_cosine": 0.9994568824768066,
+          "reference_gradient_norm": 0.5860949158668518
+        },
+        {
+          "batch": [
+            [
+              63,
+              54
+            ],
+            true
+          ],
+          "loss_abs_error": 0.0007107257843017578,
+          "gradient_relative_l2": 0.002672465518116951,
+          "gradient_cosine": 0.999996542930603,
+          "reference_gradient_norm": 0.2791714370250702
+        }
+      ],
+      "batches": [
+        {
+          "batch": [
+            [
+              62,
+              30
+            ],
+            false
+          ],
+          "steps": 75,
+          "step_ms": 34.11314137776693
+        },
+        {
+          "batch": [
+            [
+              62,
+              36
+            ],
+            false
+          ],
+          "steps": 225,
+          "step_ms": 36.32544453938802
+        },
+        {
+          "batch": [
+            [
+              62,
+              54
+            ],
+            true
+          ],
+          "steps": 75,
+          "step_ms": 34.137674967447914
+        },
+        {
+          "batch": [
+            [
+              63,
+              30
+            ],
+            false
+          ],
+          "steps": 75,
+          "step_ms": 30.645965576171875
+        },
+        {
+          "batch": [
+            [
+              63,
+              36
+            ],
+            false
+          ],
+          "steps": 225,
+          "step_ms": 37.84457651774088
+        },
+        {
+          "batch": [
+            [
+              63,
+              54
+            ],
+            true
+          ],
+          "steps": 75,
+          "step_ms": 38.06218973795573
+        }
+      ],
+      "weighted_step_ms": 35.946903483072916,
+      "exposure": {
+        "seconds": 27.040337888000067,
+        "input_tokens": 1800000,
+        "fact_targets": 1200000,
+        "updates": 750,
+        "tokens_per_second": 66567.2155228061,
+        "recall": {
+          "correct": 7942,
+          "value_only_correct": 7943,
+          "count": 8192,
+          "nll": 0.1562681773211807,
+          "value_nll_bits": 0.2245420554941961,
+          "recovered_bits": 11730549.533406965,
+          "recovered_bits_per_parameter": 0.7303227721907465
+        }
+      },
+      "max_gib": 1.947324275970459,
+      "wall_seconds": 55.549334688985255
+    },
+    "trained-baseline": {
+      "method": "baseline",
+      "device": "AMD Instinct MI250X / MI250",
+      "torch": "2.12.0a0+git78258b9",
+      "checkpoint": "logs/step-perf/reader36-e330.safetensors",
+      "audit": [],
+      "batches": [
+        {
+          "batch": [
+            [
+              62,
+              30
+            ],
+            false
+          ],
+          "steps": 75,
+          "step_ms": 46.353556315104164
+        },
+        {
+          "batch": [
+            [
+              62,
+              36
+            ],
+            false
+          ],
+          "steps": 225,
+          "step_ms": 44.904581705729164
+        },
+        {
+          "batch": [
+            [
+              62,
+              54
+            ],
+            true
+          ],
+          "steps": 75,
+          "step_ms": 45.246337890625
+        },
+        {
+          "batch": [
+            [
+              63,
+              30
+            ],
+            false
+          ],
+          "steps": 75,
+          "step_ms": 39.043060302734375
+        },
+        {
+          "batch": [
+            [
+              63,
+              36
+            ],
+            false
+          ],
+          "steps": 225,
+          "step_ms": 49.05827331542969
+        },
+        {
+          "batch": [
+            [
+              63,
+              54
+            ],
+            true
+          ],
+          "steps": 75,
+          "step_ms": 53.61787414550781
+        }
+      ],
+      "weighted_step_ms": 46.61493937174479,
+      "exposure": {
+        "seconds": 34.9723469800083,
+        "input_tokens": 1800000,
+        "fact_targets": 1200000,
+        "updates": 750,
+        "tokens_per_second": 51469.23656650661,
+        "recall": {
+          "correct": 7953,
+          "value_only_correct": 7953,
+          "count": 8192,
+          "nll": 0.15503901988267899,
+          "value_nll_bits": 0.22287656072348158,
+          "recovered_bits": 11732548.127131822,
+          "recovered_bits_per_parameter": 0.7304472010169889
+        }
+      },
+      "max_gib": 1.7411561012268066,
+      "wall_seconds": 48.88186780299293
+    },
+    "trained-fused-mixed": {
+      "method": "fused-mixed",
+      "device": "AMD Instinct MI250X / MI250",
+      "torch": "2.12.0a0+git78258b9",
+      "checkpoint": "logs/step-perf/reader36-e330.safetensors",
+      "audit": [
+        {
+          "batch": [
+            [
+              62,
+              30
+            ],
+            false
+          ],
+          "loss_abs_error": 0.00020329654216766357,
+          "gradient_relative_l2": 0.05536097660660744
+        },
+        {
+          "batch": [
+            [
+              62,
+              36
+            ],
+            false
+          ],
+          "loss_abs_error": 0.00021445751190185547,
+          "gradient_relative_l2": 0.10258764028549194
+        },
+        {
+          "batch": [
+            [
+              62,
+              54
+            ],
+            true
+          ],
+          "loss_abs_error": 0.0005428791046142578,
+          "gradient_relative_l2": 0.0077707404270768166
+        },
+        {
+          "batch": [
+            [
+              63,
+              30
+            ],
+            false
+          ],
+          "loss_abs_error": 0.00013988465070724487,
+          "gradient_relative_l2": 0.10949301719665527
+        },
+        {
+          "batch": [
+            [
+              63,
+              36
+            ],
+            false
+          ],
+          "loss_abs_error": 0.000016063451766967773,
+          "gradient_relative_l2": 0.08742804080247879
+        },
+        {
+          "batch": [
+            [
+              63,
+              54
+            ],
+            true
+          ],
+          "loss_abs_error": 0.0013756752014160156,
+          "gradient_relative_l2": 0.008081563748419285
+        }
+      ],
+      "batches": [
+        {
+          "batch": [
+            [
+              62,
+              30
+            ],
+            false
+          ],
+          "steps": 75,
+          "step_ms": 45.5096689860026
+        },
+        {
+          "batch": [
+            [
+              62,
+              36
+            ],
+            false
+          ],
+          "steps": 225,
+          "step_ms": 42.62841796875
+        },
+        {
+          "batch": [
+            [
+              62,
+              54
+            ],
+            true
+          ],
+          "steps": 75,
+          "step_ms": 51.690826416015625
+        },
+        {
+          "batch": [
+            [
+              63,
+              30
+            ],
+            false
+          ],
+          "steps": 75,
+          "step_ms": 39.07004038492838
+        },
+        {
+          "batch": [
+            [
+              63,
+              36
+            ],
+            false
+          ],
+          "steps": 225,
+          "step_ms": 47.469512939453125
+        },
+        {
+          "batch": [
+            [
+              63,
+              54
+            ],
+            true
+          ],
+          "steps": 75,
+          "step_ms": 59.74762980143229
+        }
+      ],
+      "weighted_step_ms": 46.631195831298825,
+      "exposure": {
+        "seconds": 35.02759341499768,
+        "input_tokens": 1800000,
+        "fact_targets": 1200000,
+        "updates": 750,
+        "tokens_per_second": 51388.057942607564,
+        "recall": {
+          "correct": 7942,
+          "value_only_correct": 7942,
+          "count": 8192,
+          "nll": 0.15446701762266457,
+          "value_nll_bits": 0.22197122087199034,
+          "recovered_bits": 11733634.534953611,
+          "recovered_bits_per_parameter": 0.7305148388006988
+        }
+      },
+      "max_gib": 3.1508965492248535,
+      "wall_seconds": 47.95640920702135
+    },
+    "trained-fused": {
+      "method": "fused",
+      "device": "AMD Instinct MI250X / MI250",
+      "torch": "2.12.0a0+git78258b9",
+      "checkpoint": "logs/step-perf/reader36-e330.safetensors",
+      "audit": [
+        {
+          "batch": [
+            [
+              62,
+              30
+            ],
+            false
+          ],
+          "loss_abs_error": 0.00012110918760299683,
+          "gradient_relative_l2": 0.08446619659662247
+        },
+        {
+          "batch": [
+            [
+              62,
+              36
+            ],
+            false
+          ],
+          "loss_abs_error": 0.00008860230445861816,
+          "gradient_relative_l2": 0.15659113228321075
+        },
+        {
+          "batch": [
+            [
+              62,
+              54
+            ],
+            true
+          ],
+          "loss_abs_error": 0.00004649162292480469,
+          "gradient_relative_l2": 0.011045970022678375
+        },
+        {
+          "batch": [
+            [
+              63,
+              30
+            ],
+            false
+          ],
+          "loss_abs_error": 0.000754915177822113,
+          "gradient_relative_l2": 0.14118294417858124
+        },
+        {
+          "batch": [
+            [
+              63,
+              36
+            ],
+            false
+          ],
+          "loss_abs_error": 0.00030837953090667725,
+          "gradient_relative_l2": 0.16552965342998505
+        },
+        {
+          "batch": [
+            [
+              63,
+              54
+            ],
+            true
+          ],
+          "loss_abs_error": 0.0010650157928466797,
+          "gradient_relative_l2": 0.013595087453722954
+        }
+      ],
+      "batches": [
+        {
+          "batch": [
+            [
+              62,
+              30
+            ],
+            false
+          ],
+          "steps": 75,
+          "step_ms": 33.75577290852865
+        },
+        {
+          "batch": [
+            [
+              62,
+              36
+            ],
+            false
+          ],
+          "steps": 225,
+          "step_ms": 35.78773752848307
+        },
+        {
+          "batch": [
+            [
+              62,
+              54
+            ],
+            true
+          ],
+          "steps": 75,
+          "step_ms": 33.765576680501304
+        },
+        {
+          "batch": [
+            [
+              63,
+              30
+            ],
+            false
+          ],
+          "steps": 75,
+          "step_ms": 30.211868286132812
+        },
+        {
+          "batch": [
+            [
+              63,
+              36
+            ],
+            false
+          ],
+          "steps": 225,
+          "step_ms": 36.842211405436196
+        },
+        {
+          "batch": [
+            [
+              63,
+              54
+            ],
+            true
+          ],
+          "steps": 75,
+          "step_ms": 37.03250376383463
+        }
+      ],
+      "weighted_step_ms": 35.26555684407552,
+      "exposure": {
+        "seconds": 26.45820312196156,
+        "input_tokens": 1800000,
+        "fact_targets": 1200000,
+        "updates": 750,
+        "tokens_per_second": 68031.8308731221,
+        "recall": {
+          "correct": 7953,
+          "value_only_correct": 7953,
+          "count": 8192,
+          "nll": 0.15446336776949465,
+          "value_nll_bits": 0.22197306330331842,
+          "recovered_bits": 11733632.324036017,
+          "recovered_bits_per_parameter": 0.7305147011529729
+        }
+      },
+      "max_gib": 1.9477481842041016,
+      "wall_seconds": 38.11223702202551
+    },
+    "trained-grouped-wgrad": {
+      "method": "grouped-wgrad",
+      "device": "AMD Instinct MI250X / MI250",
+      "torch": "2.12.0a0+git78258b9",
+      "checkpoint": "logs/step-perf/reader36-e330.safetensors",
+      "audit": [
+        {
+          "batch": [
+            [
+              62,
+              30
+            ],
+            false
+          ],
+          "loss_abs_error": 0,
+          "gradient_relative_l2": 0
+        },
+        {
+          "batch": [
+            [
+              62,
+              36
+            ],
+            false
+          ],
+          "loss_abs_error": 0,
+          "gradient_relative_l2": 0
+        },
+        {
+          "batch": [
+            [
+              62,
+              54
+            ],
+            true
+          ],
+          "loss_abs_error": 0,
+          "gradient_relative_l2": 8.977197012427496e-7
+        },
+        {
+          "batch": [
+            [
+              63,
+              30
+            ],
+            false
+          ],
+          "loss_abs_error": 0,
+          "gradient_relative_l2": 0
+        },
+        {
+          "batch": [
+            [
+              63,
+              36
+            ],
+            false
+          ],
+          "loss_abs_error": 0,
+          "gradient_relative_l2": 0
+        },
+        {
+          "batch": [
+            [
+              63,
+              54
+            ],
+            true
+          ],
+          "loss_abs_error": 0,
+          "gradient_relative_l2": 5.543676593333657e-7
+        }
+      ],
+      "batches": [
+        {
+          "batch": [
+            [
+              62,
+              30
+            ],
+            false
+          ],
+          "steps": 75,
+          "step_ms": 40.86980438232422
+        },
+        {
+          "batch": [
+            [
+              62,
+              36
+            ],
+            false
+          ],
+          "steps": 225,
+          "step_ms": 39.679161071777344
+        },
+        {
+          "batch": [
+            [
+              62,
+              54
+            ],
+            true
+          ],
+          "steps": 75,
+          "step_ms": 44.31669616699219
+        },
+        {
+          "batch": [
+            [
+              63,
+              30
+            ],
+            false
+          ],
+          "steps": 75,
+          "step_ms": 34.63334401448568
+        },
+        {
+          "batch": [
+            [
+              63,
+              36
+            ],
+            false
+          ],
+          "steps": 225,
+          "step_ms": 44.101765950520836
+        },
+        {
+          "batch": [
+            [
+              63,
+              54
+            ],
+            true
+          ],
+          "steps": 75,
+          "step_ms": 52.508453369140625
+        }
+      ],
+      "weighted_step_ms": 42.36710789998372,
+      "exposure": {
+        "seconds": 31.850888177985325,
+        "input_tokens": 1800000,
+        "fact_targets": 1200000,
+        "updates": 750,
+        "tokens_per_second": 56513.33771106963,
+        "recall": {
+          "correct": 7946,
+          "value_only_correct": 7946,
+          "count": 8192,
+          "nll": 0.15625506406649947,
+          "value_nll_bits": 0.22456130478675534,
+          "recovered_bits": 11730526.434255894,
+          "recovered_bits_per_parameter": 0.7303213340794289
+        }
+      },
+      "max_gib": 2.107664108276367,
+      "wall_seconds": 41.93992970202817
+    }
+  },
+  "rtx4090": {
+    "baseline": {
+      "method": "baseline",
+      "device": "NVIDIA GeForce RTX 4090",
+      "torch": "2.11.0+cu130",
+      "preserve_casts": false,
+      "checkpoint": "results/native-reader/capacity/d192-n37500-s147/saturation-decay-300-330-q12/full36/e0330.safetensors",
+      "audit": [],
+      "batches": [
+        {
+          "batch": [
+            [
+              62,
+              30
+            ],
+            false
+          ],
+          "steps": 75,
+          "step_ms": 12.41412353515625
+        },
+        {
+          "batch": [
+            [
+              62,
+              36
+            ],
+            false
+          ],
+          "steps": 225,
+          "step_ms": 12.738090515136719
+        },
+        {
+          "batch": [
+            [
+              62,
+              54
+            ],
+            true
+          ],
+          "steps": 75,
+          "step_ms": 15.330132802327475
+        },
+        {
+          "batch": [
+            [
+              63,
+              30
+            ],
+            false
+          ],
+          "steps": 75,
+          "step_ms": 11.903146107991537
+        },
+        {
+          "batch": [
+            [
+              63,
+              36
+            ],
+            false
+          ],
+          "steps": 225,
+          "step_ms": 12.686068216959635
+        },
+        {
+          "batch": [
+            [
+              63,
+              54
+            ],
+            true
+          ],
+          "steps": 75,
+          "step_ms": 15.23477300008138
+        }
+      ],
+      "weighted_step_ms": 13.11546516418457,
+      "exposure": {
+        "seconds": 9.89362476207316,
+        "input_tokens": 1800000,
+        "fact_targets": 1200000,
+        "updates": 750,
+        "tokens_per_second": 181935.3415241937,
+        "recall": {
+          "correct": 7938,
+          "value_only_correct": 7939,
+          "count": 8192,
+          "nll": 0.1567101222462952,
+          "value_nll_bits": 0.2251373825095553,
+          "recovered_bits": 11729835.140988534,
+          "recovered_bits_per_parameter": 0.7302782954124016
+        }
+      },
+      "max_gib": 1.4613661766052246,
+      "wall_seconds": 14.619356209877878
+    },
+    "fused-compact-grouped": {
+      "method": "fused-compact-grouped",
+      "device": "NVIDIA GeForce RTX 4090",
+      "torch": "2.11.0+cu130",
+      "preserve_casts": true,
+      "checkpoint": "results/native-reader/capacity/d192-n37500-s147/saturation-decay-300-330-q12/full36/e0330.safetensors",
+      "audit": [
+        {
+          "batch": [
+            [
+              62,
+              30
+            ],
+            false
+          ],
+          "loss_abs_error": 0.00007390975952148438,
+          "gradient_relative_l2": 0.06188247725367546,
+          "gradient_cosine": 0.9980853199958801,
+          "reference_gradient_norm": 0.999999463558197
+        },
+        {
+          "batch": [
+            [
+              62,
+              36
+            ],
+            false
+          ],
+          "loss_abs_error": 0.00011847913265228271,
+          "gradient_relative_l2": 0.09096025675535202,
+          "gradient_cosine": 0.9959107637405396,
+          "reference_gradient_norm": 0.7998247742652893
+        },
+        {
+          "batch": [
+            [
+              62,
+              54
+            ],
+            true
+          ],
+          "loss_abs_error": 0.0008575916290283203,
+          "gradient_relative_l2": 0.017412401735782623,
+          "gradient_cosine": 0.9998484253883362,
+          "reference_gradient_norm": 0.28988388180732727
+        },
+        {
+          "batch": [
+            [
+              63,
+              30
+            ],
+            false
+          ],
+          "loss_abs_error": 0.0004490762948989868,
+          "gradient_relative_l2": 0.09662463515996933,
+          "gradient_cosine": 0.9957823157310486,
+          "reference_gradient_norm": 0.7329497337341309
+        },
+        {
+          "batch": [
+            [
+              63,
+              36
+            ],
+            false
+          ],
+          "loss_abs_error": 0.0003351271152496338,
+          "gradient_relative_l2": 0.11688757687807083,
+          "gradient_cosine": 0.9941346645355225,
+          "reference_gradient_norm": 0.5833613872528076
+        },
+        {
+          "batch": [
+            [
+              63,
+              54
+            ],
+            true
+          ],
+          "loss_abs_error": 0.0002663135528564453,
+          "gradient_relative_l2": 0.005577848758548498,
+          "gradient_cosine": 0.9999843239784241,
+          "reference_gradient_norm": 0.2793583273887634
+        }
+      ],
+      "batches": [
+        {
+          "batch": [
+            [
+              62,
+              30
+            ],
+            false
+          ],
+          "steps": 75,
+          "step_ms": 9.54909896850586
+        },
+        {
+          "batch": [
+            [
+              62,
+              36
+            ],
+            false
+          ],
+          "steps": 225,
+          "step_ms": 9.80868148803711
+        },
+        {
+          "batch": [
+            [
+              62,
+              54
+            ],
+            true
+          ],
+          "steps": 75,
+          "step_ms": 11.023189544677734
+        },
+        {
+          "batch": [
+            [
+              63,
+              30
+            ],
+            false
+          ],
+          "steps": 75,
+          "step_ms": 9.246421178181967
+        },
+        {
+          "batch": [
+            [
+              63,
+              36
+            ],
+            false
+          ],
+          "steps": 225,
+          "step_ms": 9.844053268432617
+        },
+        {
+          "batch": [
+            [
+              63,
+              54
+            ],
+            true
+          ],
+          "steps": 75,
+          "step_ms": 11.269845326741537
+        }
+      ],
+      "weighted_step_ms": 10.004675928751627,
+      "exposure": {
+        "seconds": 7.558276243973523,
+        "round": 1,
+        "restored_optimizer": false,
+        "input_tokens": 1800000,
+        "fact_targets": 1200000,
+        "updates": 750,
+        "tokens_per_second": 238149.5385849654,
+        "recall": {
+          "correct": 7948,
+          "value_only_correct": 7948,
+          "count": 8192,
+          "nll": 0.15555888693779707,
+          "value_nll_bits": 0.22352619764301943,
+          "recovered_bits": 11731768.562828377,
+          "recovered_bits_per_parameter": 0.7303986667550968
+        }
+      },
+      "max_gib": 1.5037074089050293,
+      "wall_seconds": 15.060300420969725
+    },
+    "fused-compact": {
+      "method": "fused-compact",
+      "device": "NVIDIA GeForce RTX 4090",
+      "torch": "2.11.0+cu130",
+      "preserve_casts": true,
+      "checkpoint": "results/native-reader/capacity/d192-n37500-s147/saturation-decay-300-330-q12/full36/e0330.safetensors",
+      "audit": [
+        {
+          "batch": [
+            [
+              62,
+              30
+            ],
+            false
+          ],
+          "loss_abs_error": 0.00007390975952148438,
+          "gradient_relative_l2": 0.06187684088945389,
+          "gradient_cosine": 0.998085618019104,
+          "reference_gradient_norm": 0.999999463558197
+        },
+        {
+          "batch": [
+            [
+              62,
+              36
+            ],
+            false
+          ],
+          "loss_abs_error": 0.00011847913265228271,
+          "gradient_relative_l2": 0.09096017479896545,
+          "gradient_cosine": 0.9959108829498291,
+          "reference_gradient_norm": 0.7998247742652893
+        },
+        {
+          "batch": [
+            [
+              62,
+              54
+            ],
+            true
+          ],
+          "loss_abs_error": 0.0008575916290283203,
+          "gradient_relative_l2": 0.01741241104900837,
+          "gradient_cosine": 0.9998484253883362,
+          "reference_gradient_norm": 0.28988388180732727
+        },
+        {
+          "batch": [
+            [
+              63,
+              30
+            ],
+            false
+          ],
+          "loss_abs_error": 0.0004490762948989868,
+          "gradient_relative_l2": 0.09662850201129913,
+          "gradient_cosine": 0.9957819581031799,
+          "reference_gradient_norm": 0.7329497337341309
+        },
+        {
+          "batch": [
+            [
+              63,
+              36
+            ],
+            false
+          ],
+          "loss_abs_error": 0.0003351271152496338,
+          "gradient_relative_l2": 0.11688879877328873,
+          "gradient_cosine": 0.994134783744812,
+          "reference_gradient_norm": 0.5833613872528076
+        },
+        {
+          "batch": [
+            [
+              63,
+              54
+            ],
+            true
+          ],
+          "loss_abs_error": 0.0002663135528564453,
+          "gradient_relative_l2": 0.005578041076660156,
+          "gradient_cosine": 0.9999843239784241,
+          "reference_gradient_norm": 0.2793583273887634
+        }
+      ],
+      "batches": [
+        {
+          "batch": [
+            [
+              62,
+              30
+            ],
+            false
+          ],
+          "steps": 75,
+          "step_ms": 9.665486653645834
+        },
+        {
+          "batch": [
+            [
+              62,
+              36
+            ],
+            false
+          ],
+          "steps": 225,
+          "step_ms": 9.993890762329102
+        },
+        {
+          "batch": [
+            [
+              62,
+              54
+            ],
+            true
+          ],
+          "steps": 75,
+          "step_ms": 11.135147094726562
+        },
+        {
+          "batch": [
+            [
+              63,
+              30
+            ],
+            false
+          ],
+          "steps": 75,
+          "step_ms": 9.464108149210611
+        },
+        {
+          "batch": [
+            [
+              63,
+              36
+            ],
+            false
+          ],
+          "steps": 225,
+          "step_ms": 10.020949045817057
+        },
+        {
+          "batch": [
+            [
+              63,
+              54
+            ],
+            true
+          ],
+          "steps": 75,
+          "step_ms": 11.388842264811197
+        }
+      ],
+      "weighted_step_ms": 10.169810358683268,
+      "exposure": {
+        "seconds": 7.695040329359472,
+        "round": 1,
+        "restored_optimizer": false,
+        "input_tokens": 1800000,
+        "fact_targets": 1200000,
+        "updates": 750,
+        "tokens_per_second": 233916.90270060356,
+        "recall": {
+          "correct": 7944,
+          "value_only_correct": 7945,
+          "count": 8192,
+          "nll": 0.1546853135805577,
+          "value_nll_bits": 0.22223553368540258,
+          "recovered_bits": 11733317.359577516,
+          "recovered_bits_per_parameter": 0.7304950920361264
+        }
+      },
+      "max_gib": 1.5037074089050293,
+      "wall_seconds": 22.633070899173617
+    },
+    "fused": {
+      "method": "fused",
+      "device": "NVIDIA GeForce RTX 4090",
+      "torch": "2.11.0+cu130",
+      "preserve_casts": true,
+      "checkpoint": "results/native-reader/capacity/d192-n37500-s147/saturation-decay-300-330-q12/full36/e0330.safetensors",
+      "audit": [
+        {
+          "batch": [
+            [
+              62,
+              30
+            ],
+            false
+          ],
+          "loss_abs_error": 0.00007390975952148438,
+          "gradient_relative_l2": 0.0623883455991745,
+          "gradient_cosine": 0.998053789138794,
+          "reference_gradient_norm": 0.999999463558197
+        },
+        {
+          "batch": [
+            [
+              62,
+              36
+            ],
+            false
+          ],
+          "loss_abs_error": 0.00002689659595489502,
+          "gradient_relative_l2": 0.09057461470365524,
+          "gradient_cosine": 0.995918869972229,
+          "reference_gradient_norm": 0.7998247742652893
+        },
+        {
+          "batch": [
+            [
+              62,
+              54
+            ],
+            true
+          ],
+          "loss_abs_error": 0.0008575916290283203,
+          "gradient_relative_l2": 0.017378931865096092,
+          "gradient_cosine": 0.9998490214347839,
+          "reference_gradient_norm": 0.28988388180732727
+        },
+        {
+          "batch": [
+            [
+              63,
+              30
+            ],
+            false
+          ],
+          "loss_abs_error": 0.0004490762948989868,
+          "gradient_relative_l2": 0.09707345813512802,
+          "gradient_cosine": 0.9957247376441956,
+          "reference_gradient_norm": 0.7329497337341309
+        },
+        {
+          "batch": [
+            [
+              63,
+              36
+            ],
+            false
+          ],
+          "loss_abs_error": 0.00030831992626190186,
+          "gradient_relative_l2": 0.12035771459341049,
+          "gradient_cosine": 0.993635356426239,
+          "reference_gradient_norm": 0.5833613872528076
+        },
+        {
+          "batch": [
+            [
+              63,
+              54
+            ],
+            true
+          ],
+          "loss_abs_error": 0.0002663135528564453,
+          "gradient_relative_l2": 0.005578857846558094,
+          "gradient_cosine": 0.9999844431877136,
+          "reference_gradient_norm": 0.2793583273887634
+        }
+      ],
+      "batches": [
+        {
+          "batch": [
+            [
+              62,
+              30
+            ],
+            false
+          ],
+          "steps": 75,
+          "step_ms": 9.872777303059896
+        },
+        {
+          "batch": [
+            [
+              62,
+              36
+            ],
+            false
+          ],
+          "steps": 225,
+          "step_ms": 10.25660769144694
+        },
+        {
+          "batch": [
+            [
+              62,
+              54
+            ],
+            true
+          ],
+          "steps": 75,
+          "step_ms": 12.253983815511068
+        },
+        {
+          "batch": [
+            [
+              63,
+              30
+            ],
+            false
+          ],
+          "steps": 75,
+          "step_ms": 9.595127741495768
+        },
+        {
+          "batch": [
+            [
+              63,
+              36
+            ],
+            false
+          ],
+          "steps": 225,
+          "step_ms": 10.260224024454752
+        },
+        {
+          "batch": [
+            [
+              63,
+              54
+            ],
+            true
+          ],
+          "steps": 75,
+          "step_ms": 12.365858713785807
+        }
+      ],
+      "weighted_step_ms": 10.563824272155761,
+      "exposure": {
+        "seconds": 7.988072698004544,
+        "input_tokens": 1800000,
+        "fact_targets": 1200000,
+        "updates": 750,
+        "tokens_per_second": 225335.9562500787,
+        "recall": {
+          "correct": 7947,
+          "value_only_correct": 7947,
+          "count": 8192,
+          "nll": 0.15470166713930666,
+          "value_nll_bits": 0.22231790464167187,
+          "recovered_bits": 11733218.514429994,
+          "recovered_bits_per_parameter": 0.7304889381162312
+        }
+      },
+      "max_gib": 1.620903491973877,
+      "wall_seconds": 23.600913462694734
+    }
+  }
+}

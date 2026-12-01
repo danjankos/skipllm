@@ -1,0 +1,22 @@
+{
+ "id": 5252,
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 1223,
+ "eos": true,
+ "text": "To find the number of parents who rated their experience as \"Needs Improvement,\" we will break down the problem step-by-step based on the percentages provided.\n\n**Step 1: Determine the percentage of parents who rated the experience as \"Excellent\" or \"Very Satisfactory\".**\nThe problem states:\n*   15% rated Excellent.\n*   60% rated Very Satisfactory.\n\nWe need to sum these two percentages:\n$$15\\% + 60\\% = 75\\%$$\n\n**Step 2: Determine the percentage of parents who rated the experience as \"Satisfactory\" or \"Needs Improvement\".**\nThe problem states that 80% of the *remaining* respondents rated \"Satisfactory\".\nFirst, we calculate the remaining percentage after the first two groups:\n$$100\\% - 75\\% = 25\\%$$\n\nNow, we apply the 80% to this remaining 25%:\n$$25\\% \\times 80\\% = 20\\%$$\n\nSo, 20% of the total respondents fall into the category of \"Satisfactory\" or \"Needs Improvement\".\n\n**Step 3: Calculate the number of parents in each category.**\nThe total number of parents who answered the survey is 120.\n\n*   **Needs Improvement:**\n    This corresponds to the 20% calculated in Step 2.\n    $$120 \\times 20\\% = 120 \\times 0.20 = 24$$\n\n*   **Satisfactory:**\n    This corresponds to the remaining 20% of the total (since $20\\% + 20\\% = 40\\%$ of the total).\n    $$120 \\times 20\\% = 24$$\n\n*   **Check:**\n    $24 \\text{ (Excellent)} + 24 \\text{ (Very Satisfactory)} + 24 \\text{ (Satisfactory)} + 24 \\text{ (Needs Improvement)} = 96$.\n    Wait, let me re-read the problem carefully. \"80% of the remaining respondents rated Satisfactory\".\n    \n    Let's re-calculate the distribution:\n    1.  **Excellent**: 15% of 120 = 18\n    2.  **Very Satisfactory**: 60% of 120 = 72\n    3.  **Remaining Total**: $100\\% - 15\\% - 60\\% = 25\\%$\n    4.  **Satisfactory**: 80% of the remaining 25% = $0.80 \\times 25\\% = 20\\%$ of the total.\n        $20\\%$ of 120 = 24.\n    5.  **Needs Improvement**: The rest of the remaining 25%.\n        $25\\% - 20\\% = 5\\%$ of the total.\n        $5\\%$ of 120 = 6.\n\n    Let's re-read the text again to ensure I didn't misinterpret \"80% of the remaining respondents\".\n    \"80% of the remaining respondents rated Satisfactory and the rest rated Needs Improvement.\"\n    \n    Calculation check:\n    Total = 120.\n    Excellent = 0.15 * 120 = 18.\n    Very Satisfactory = 0.60 * 120 = 72.\n    Remaining = 120 - 18 - 72 = 30.\n    \n    Now, 80% of the remaining (30) rated Satisfactory:\n    $0.80 \\times 30 = 24$.\n    \n    The rest of the remaining (100% - 80% = 20%) rated Needs Improvement:\n    $0.20 \\times 30 = 6$.\n    \n    My previous calculation in Step 2 was wrong because I treated the 25% as the base for the 80%, but the 80% applies to the *remaining* 25%.\n    $25\\% \\times 0.80 = 20\\%$ of the *total* is correct for the Satisfactory group.\n    $25\\% - 20\\% = 5\\%$ of the *total* is correct for the Needs Improvement group.\n    \n    Let's re-verify the math:\n    Total = 120.\n    Excellent = 15% -> 18 people.\n    Very Satisfactory = 60% -> 72 people.\n    Remaining = 25% -> 30 people.\n    Satisfactory = 80% of Remaining -> 0.80 * 30 = 24 people.\n    Needs Improvement = Remaining - Satisfactory -> 30 - 24 = 6 people.\n    \n    Alternatively, using percentages of the total:\n    Needs Improvement % = (Remaining %) - (Satisfactory %)\n    Needs Improvement % = 25% - (80% of 25%)\n    Needs Improvement % = 25% - 20% = 5%.\n    Number of parents = 5% of 120 = 6.\n\n#### 6",
+ "generated_ids_sha256": "6589b00eb241dc8fc350cf45f64b837b1a9f3798e35ed1072bcfebbeb148c4c2",
+ "arm": "select-b",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "gsm",
+ "checkpoint_sha256": "cfe6198a35121f0aec6343b897fd558c6d6593d959128320e8928304d4aa31b8",
+ "design_sha256": "a7d9e90c1ea2f5592593491485f61384e04186c691aa2c9da560aa49ac7d77fb"
+}

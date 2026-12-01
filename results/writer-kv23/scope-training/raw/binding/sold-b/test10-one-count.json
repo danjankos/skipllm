@@ -1,0 +1,22 @@
+{
+ "id": "test10-one-count",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 560,
+ "eos": true,
+ "text": "To find the number of bottles that went to the resale buyer, we need to determine the total number of bottles in the order, subtract the number of bottles sold to the highlighted outlet, and then subtract the number of bottles kept by the dealer.\n\n**Step 1: Calculate the total number of bottles in the order.**\n*   The dealer bought bottles for 6 outlets.\n*   Each outlet was assigned 2 cases of 6 bottles.\n*   Total cases = 6 outlets $\\times$ 2 cases/outlet = 12 cases.\n*   Total bottles per case = 6 bottles.\n*   Total bottles = 12 cases $\\times$ 6 bottles/case = **72 bottles**.\n\n**Step 2: Calculate the number of bottles sold to the highlighted outlet.**\n*   The problem states that one outlet was highlighted.\n*   This highlighted outlet received 2 cases of 6 bottles each.\n*   Bottles sold = 2 cases $\\times$ 6 bottles/case = **12 bottles**.\n\n**Step 3: Calculate the number of bottles kept by the dealer.**\n*   The dealer kept the stock for every unhighlighted outlet.\n*   Total outlets = 6.\n*   Highlighted outlet = 1.\n*   Unhighlighted outlets = $6 - 1 = 5$.\n*   Each unhighlighted outlet received 2 cases of 6 bottles.\n*   Bottles kept = 5 outlets $\\times$ 2 cases/outlet $\\times$ 6 bottles/case.\n*   Bottles kept = $5 \\times 12 = \\mathbf{60 \\text{ bottles}}$.\n\n**Step 4: Calculate the number of bottles sold to the resale buyer.**\n*   The dealer sold what was left after the highlighted outlet and the kept stock.\n*   Total bottles = 72.\n*   Bottles sold to highlighted outlet = 12.\n*   Bottles kept = 60.\n*   Bottles for resale = Total - (Bottles sold to highlighted + Bottles kept).\n*   Bottles for resale = $72 - (12 + 60)$.\n*   Bottles for resale = $72 - 72 = \\mathbf{0}$.\n\nAlternatively, since the highlighted outlet received the exact same amount of stock as the unhighlighted outlets (2 cases each), and the dealer kept all unhighlighted stock, the dealer kept all the stock that would have gone to the highlighted outlet as well. Therefore, no bottles were left for resale.\n\n#### 0",
+ "generated_ids_sha256": "54c57f3d77787129b9731aae6d84a595af1c8669d6f90bf0fb29b4f3c94737f0",
+ "arm": "sold-b",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "local",
+ "panel": "binding",
+ "checkpoint_sha256": "1e7af6baf604d92753e50be8177d4bafc2a5f26634e55816044ab9bb9ff7649e",
+ "design_sha256": "d59d9dbf20a9edee44d14cd0d069e9c69c1cd7d5a13f2370cc98cbd9c1e57fc6"
+}

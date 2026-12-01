@@ -1,0 +1,106 @@
+{
+  "format": "worked solution, last number after final #### or in response, EOS required",
+  "instruction": "Show your calculation briefly. End with #### followed by the final number.",
+  "max_new_tokens": 1024,
+  "questions": 6,
+  "prefill": "native",
+  "correct": {
+    "fixed": 4
+  },
+  "records": [
+    {
+      "id": "1054",
+      "gold": "2400",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1.  **Calculate the area of one tile:**\n    Since each tile is 1ft in length, the area of one tile is $1 \\text{ft} \\times 1 \\text{ft} = 1 \\text{SqFt}$.\n\n2.  **Calculate the number of tiles needed:**\n    The total area of the floor is 200 SqFt, and each tile is 1 SqFt, so the number of tiles needed is $200 \\text{SqFt} / 1 \\text{SqFt/tile} = 200 \\text{tiles}$.\n\n3.  **Calculate the total cost:**\n    The cost per tile is $\\$12$, and you need 200 tiles, so the total cost is $200 \\text{tiles} \\times \\$12/\\text{tile} = \\$2,400$.\n\n####2400",
+          "steps": 204,
+          "short_steps": 204,
+          "eos": true,
+          "parsed": "2400",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "1140",
+      "gold": "27",
+      "modes": {
+        "fixed": {
+          "text": "Here is the step-by-step calculation:\n\n1. **Find the number of scoops of mashed potatoes Gomer ate:**\n   Gomer ate 5 less than 23 scoops of mashed potatoes.\n   $23 - 5 = 22$ scoops of mashed potatoes.\n\n2. **Find the number of potatoes needed to make 1 less than 3 scoops of mashed potatoes:**\n   1 less than 3 scoops is $3 - 1 = 2$ scoops.\n   It takes 3 less than 6 potatoes to make 2 scoops of mashed potatoes.\n   $6 - 3 = 3$ potatoes.\n\n3. **Determine the number of potatoes Gomer ate:**\n   The problem states that Gomer ate 5 less than 23 scoops of mashed potatoes, which is 22 scoops.\n   The second part of the problem describes a relationship between potatoes and scoops, but it does not state that Gomer ate the potatoes, only the scoops.\n\n   Therefore, Gomer ate 22 scoops of mashed potatoes.\n\n####22",
+          "steps": 230,
+          "short_steps": 230,
+          "eos": true,
+          "parsed": "22",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "18",
+      "gold": "7",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Eggs per day:** Claire makes 3 eggs per day.\n2. **Eggs per week:** 3 eggs/day * 7 days/week = 21 eggs/week\n3. **Eggs per 4 weeks:** 21 eggs/week * 4 weeks = 84 eggs\n4. **Dashes per week:** 84 eggs / 12 eggs/dozen = 7 dozens\n\n####7",
+          "steps": 100,
+          "short_steps": 100,
+          "eos": true,
+          "parsed": "7",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "838",
+      "gold": "15",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Calculate the number of slices from the large apples:**\n   3 large apples $\\times$ 5 slices/large apple = 15 slices\n\n2. **Calculate the number of slices from the small apples:**\n   5 small apples $\\times$ 3 slices/small apple = 15 slices\n\n3. **Calculate the total number of slices Adam has:**\n   15 slices (from large apples) + 15 slices (from small apples) = 30 slices\n\n4. **Calculate the number of slices left after eating:**\n   30 slices (total) - 15 slices (eaten) = 15 slices\n\n####15",
+          "steps": 149,
+          "short_steps": 149,
+          "eos": true,
+          "parsed": "15",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "1307",
+      "gold": "8",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Calculate the number of legs:** 4 tables * 4 legs/table = 16 legs\n2. **Calculate the total number of screws needed:** 16 legs * 2 screws/leg = 32 screws\n3. **Calculate the number of screws left over:** 40 screws - 32 screws = 8 screws\n\n####8",
+          "steps": 85,
+          "short_steps": 85,
+          "eos": true,
+          "parsed": "8",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "183",
+      "gold": "2",
+      "modes": {
+        "fixed": {
+          "text": "The first team will run their 400 meters in 55 seconds for each of their four members.\nTotal time for the first team = $4 \\times 55 = 220$ seconds.\n\nThe second team's first runner will run their 400 meters in 60 seconds.\nThe second runner will run their 400 meters in $60 - 3 = 57$ seconds.\nThe third runner will run their 400 meters in $57 - 3 = 52$ seconds.\nThe fourth runner will run their 400 meters in $52 - 3 = 49$ seconds.\nTotal time for the second team = $60 + 57 + 52 + 49 = 210$ seconds.\n\nThe faster team will win by $220 - 210 = 10$ seconds.\n#### 10",
+          "steps": 206,
+          "short_steps": 206,
+          "eos": true,
+          "parsed": "10",
+          "correct": false
+        }
+      }
+    }
+  ],
+  "execution": {
+    "device": "cuda:0",
+    "workers": 1,
+    "torch": "2.12.0a0+git78258b9",
+    "gpu": "AMD Instinct MI250X / MI250",
+    "hip": "7.14.60850"
+  },
+  "strict_final_correct": {
+    "fixed": 4
+  }
+}

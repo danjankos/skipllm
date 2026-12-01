@@ -1,0 +1,22 @@
+{
+ "id": 6413,
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 661,
+ "eos": true,
+ "text": "To find the number of students passing the course this year, we need to calculate the growth of the number of students year by year.\n\n**Step 1: Determine the number of students in the current year.**\nThe problem states that there were 200 students three years ago. Let's denote the number of students in year $n$ as $S_n$.\n*   Year 3 ($n=3$): $S_3 = 200$\n*   Year 4 ($n=4$): The number increases by 50% of the previous year's number.\n    $$S_4 = S_3 + (0.50 \\times S_3) = 1.50 \\times S_3$$\n    $$S_4 = 1.50 \\times 200 = 300$$\n\n*   Year 5 ($n=5$): The number increases by 50% of the previous year's number ($S_4$).\n    $$S_5 = S_4 + (0.50 \\times S_4) = 1.50 \\times S_4$$\n    $$S_5 = 1.50 \\times 300 = 450$$\n\n*   Year 6 ($n=6$): The number increases by 50% of the previous year's number ($S_5$).\n    $$S_6 = S_5 + (0.50 \\times S_5) = 1.50 \\times S_5$$\n    $$S_6 = 1.50 \\times 450 = 675$$\n\n**Step 2: Determine the number of students in the current year.**\nThe question asks for the number of students passing the course \"this year\". Assuming the timeline starts from the past (3 years ago) and moves forward to the present, the current year corresponds to the 6th year of growth from the starting point.\n\nCalculation summary:\n*   Start (3 years ago): 200\n*   Year 4: $200 \\times 1.5 = 300$\n*   Year 5: $300 \\times 1.5 = 450$\n*   Year 6 (This year): $450 \\times 1.5 = 675$\n\nAlternatively, since the growth is constant at 50% per year, we can use the formula for geometric progression:\n$$S_{current} = S_{start} \\times (1.5)^{n}$$\nWhere $n$ is the number of years passed since the start.\nFrom 3 years ago to \"this year\" is a span of 3 years.\n$$S_{current} = 200 \\times (1.5)^3$$\n$$S_{current} = 200 \\times 3.375$$\n$$S_{current} = 675$$\n\n#### 675",
+ "generated_ids_sha256": "0f98cc937762da64283deb2eaf644de3d73e580f460304c9d0ca2d5fecdc12f1",
+ "arm": "matched",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "local",
+ "panel": "fresh512",
+ "checkpoint_sha256": "655979c9ed6d644f96a77c049c4861a9eb4ec70280184f535ca20f2542bef56a",
+ "design_sha256": "80b1cec37399a1fc019fd5d3526bd1982228d5a015a997fd190dc50e86d6d8b1"
+}

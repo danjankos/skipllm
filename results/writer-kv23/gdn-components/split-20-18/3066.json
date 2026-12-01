@@ -1,0 +1,22 @@
+{
+ "id": 3066,
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 560,
+ "eos": true,
+ "text": "Let $x$ be the number of fruits Martin initially had.\nLet $o$ be the number of oranges he had initially.\nLet $l$ be the number of limes he had initially.\n\nThe total number of fruits initially is $x = o + l$.\n\n**Step 1: Analyze the first event.**\nHe ate half of the number of fruits he had.\nNumber of fruits remaining = $\\frac{1}{2}x$.\nSo, $\\frac{1}{2}x = o + l - \\frac{1}{2}x$.\nSimplifying this, the remaining amount is equal to the initial amount minus the eaten amount:\nRemaining = $x - \\frac{1}{2}x = \\frac{1}{2}x$.\n\n**Step 2: Analyze the second event.**\nHe had twice as many oranges as limes.\nSo, $o = 2l$.\nThe total number of fruits remaining is the sum of the remaining oranges and limes:\nRemaining = $o + l = 2l + l = 3l$.\n\n**Step 3: Use the given information.**\nWe are told he has 50 oranges now.\nSo, $o = 50$.\n\n**Step 4: Solve for the initial quantities.**\nSince $o = 2l$, we can find $l$:\n$2l = 50 \\implies l = 25$.\n\nNow find the total remaining fruits:\nRemaining = $3l = 3 \\times 25 = 75$.\n\n**Step 5: Relate remaining fruits to the initial total.**\nFrom Step 1, we know the remaining amount is also equal to half of the initial total ($\\frac{1}{2}x$).\nSo, $\\frac{1}{2}x = 75$.\nMultiplying by 2:\n$x = 150$.\n\n**Verification:**\n- Initial fruits: 150.\n- Oranges initially: 50.\n- Limes initially: 100 (since $50 = 2 \\times 25$).\n- Total initial: 150.\n- He ate half: 75 fruits remaining.\n- Remaining composition: 50 oranges and 25 limes.\n- Check condition: Oranges (50) is twice the Limes (25). This holds true.\n- Check final count: 50 oranges. This matches the problem statement.\n\nThe initial number of fruits was 150.\n\n150",
+ "generated_ids_sha256": "a9dabbf98d5f32b657fbf380c0772ebf4b4d7b87d7e544208f4bbacab7fb36cc",
+ "bank": 21,
+ "query_source": 20,
+ "state_source": 18,
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "projection": "split",
+ "arm": "split-20-18",
+ "depth": 24,
+ "site": "local"
+}

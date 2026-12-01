@@ -1,0 +1,23 @@
+{
+ "id": 7383,
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 593,
+ "eos": true,
+ "text": "To find the total number of groups formed, we need to determine how many distinct ways we can select 3 members from the total number of students available.\n\n**Step 1: Identify the total number of students.**\nThe class has 9 boys and 12 girls.\nTotal students = $9 + 12 = 21$.\n\n**Step 2: Determine the number of ways to choose 3 students.**\nSince the order in which the students are chosen does not matter (a group of 3 is the same regardless of the order they were picked), this is a combination problem. We need to calculate the number of combinations of 21 items taken 3 at a time, denoted as $C(21, 3)$ or $\\binom{21}{3}$.\n\nThe formula for combinations is:\n$$C(n, r) = \\frac{n!}{r!(n-r)!}$$\n\nWhere:\n*   $n = 21$ (total students)\n*   $r = 3$ (students per group)\n*   $!$ represents factorial (e.g., $5! = 5 \\times 4 \\times 3 \\times 2 \\times 1$)\n\n**Step 3: Perform the calculation.**\nSubstitute the values into the formula:\n$$C(21, 3) = \\frac{21!}{3!(21-3)!} = \\frac{21!}{3!18!}$$\n\nExpand the factorial in the denominator:\n$$C(21, 3) = \\frac{21 \\times 20 \\times 19 \\times 18!}{3 \\times 2 \\times 1 \\times 18!}$$\n\nCancel out $18!$:\n$$C(21, 3) = \\frac{21 \\times 20 \\times 19}{3 \\times 2 \\times 1}$$\n\nCalculate the denominator:\n$$3 \\times 2 \\times 1 = 6$$\n\nCalculate the numerator:\n$$21 \\times 20 = 420$$\n$$420 \\times 19 = 7980$$\n\nNow divide:\n$$7980 / 6 = 1330$$\n\nAlternatively, you can simplify before multiplying:\n$$\\frac{21}{3} = 7$$\n$$\\frac{20}{2} = 10$$\n$$7 \\times 10 \\times 19 = 70 \\times 19 = 1330$$\n\nThere are 1330 distinct groups that can be formed.\n\n#### 1330",
+ "generated_ids_sha256": "1189351d840cdc39d827ba9301d22ecc32f05a0c427522175b4edaa9fb39e810",
+ "student_margin": 0.25,
+ "site": "local",
+ "arm": "word",
+ "depth": 24,
+ "checked_common_prefix": 111,
+ "forced_steps": 1,
+ "changed_greedy_steps": 1,
+ "point": {
+  "at": 111,
+  "warm": 430,
+  "teacher": 15029,
+  "teacher_margin": 0.25
+ },
+ "design_sha256": "d711da482d84d5d22d22ebab559e03933d7a41d99c329cea80037ce27bd0ecee",
+ "checkpoint_sha256": "67eb7fcc6fcbf4d39246c744ee80755c66be91fdf3e2163a94d492fd98e45e14"
+}

@@ -1,0 +1,22 @@
+{
+ "id": 5062,
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 649,
+ "eos": true,
+ "text": "To find the number of rooms with 2 windows, we can set up an algebraic equation based on the total number of windows.\n\n**1. Define the variables:**\nLet $n_2$ be the number of rooms with 2 windows.\nLet $n_3$ be the number of rooms with 3 windows.\nLet $n_4$ be the number of rooms with 4 windows.\n\n**2. Identify the given information:**\n*   Total number of windows = 122.\n*   Number of rooms with 4 windows ($n_4$) = 5.\n*   Number of rooms with 3 windows ($n_3$) = 8.\n*   Every room has at least 2 windows, so $n_2 \\ge 0$.\n*   Every room has at most 4 windows, so $n_4 \\le 5$ and $n_3 \\le 8$. (These constraints are satisfied by the given numbers).\n\n**3. Set up the equation:**\nThe total number of windows is the sum of the windows in each type of room.\n$$ (\\text{Windows in 2-window rooms}) + (\\text{Windows in 3-window rooms}) + (\\text{Windows in 4-window rooms}) = \\text{Total Windows} $$\n\nSubstituting the known values:\n$$ 2n_2 + 3n_3 + 4n_4 = 122 $$\n\n**4. Substitute the known quantities:**\nWe know $n_4 = 5$ and $n_3 = 8$. Substitute these into the equation:\n$$ 2n_2 + 3(8) + 4(5) = 122 $$\n\n**5. Solve for $n_2$:**\nFirst, calculate the windows contributed by the 3-window and 4-window rooms:\n$$ 3 \\times 8 = 24 $$\n$$ 4 \\times 5 = 20 $$\n\nNow, add these to the total:\n$$ 2n_2 + 24 + 20 = 122 $$\n$$ 2n_2 + 44 = 122 $$\n\nSubtract 44 from both sides:\n$$ 2n_2 = 122 - 44 $$\n$$ 2n_2 = 78 $$\n\nDivide by 2:\n$$ n_2 = 39 $$\n\n**6. Verify the constraints:**\nThe problem states that every room has at least 2 windows.\nWe found $n_2 = 39$.\nTotal rooms = $n_2 + n_3 + n_4 = 39 + 8 + 5 = 52$.\nSince $39 \\ge 2$, the condition is met.\nThe maximum number of windows per room is 4, which is satisfied.\n\n**Conclusion:**\nThere are 39 rooms with 2 windows.\n\n39",
+ "generated_ids_sha256": "6266f6e22b8d7af312be87cf5aa124e5fd8b4ca20cfa06d9d1a213e58486f730",
+ "arm": "repair-a",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "repeat768",
+ "checkpoint_sha256": "55c4efc3ebd1c46dc32de4d8b3cf6dc43cfac5eae5bbfb056236dd452905f51f",
+ "design_sha256": "f44ca3de7345b5c01ae257f4e1c8c4c44e4a677cad3632f3efa0fc665fb864c7"
+}

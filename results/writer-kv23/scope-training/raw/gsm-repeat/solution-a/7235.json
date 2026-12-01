@@ -1,0 +1,22 @@
+{
+ "id": 7235,
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 927,
+ "eos": true,
+ "text": "To solve this problem, we need to determine the ages of all three individuals relative to a common starting point and then calculate the future age of Charlie when the specific condition is met.\n\n### Step 1: Define Variables and Set Up Equations\n\nLet $C$ be Charlie's current age.\nLet $B$ be Bobby's current age.\nLet $J$ be Jenny's current age.\n\nFrom the problem statement, we have two equations:\n1.  \"Jenny is older than Charlie by five years\": $J = C + 5$\n2.  \"Charlie is older than Bobby by three years\": $C = B + 3$\n\nWe can express Jenny's and Charlie's ages in terms of Bobby's age ($B$):\n*   $J = (B + 3) + 5 = B + 8$\n*   $C = B + 3$\n\n### Step 2: Determine the Condition for the Future\n\nThe question asks: \"How old will Charlie be when Jenny becomes twice as old as Bobby?\"\n\nLet $x$ be the number of years from now until this condition is met.\nAt that future time:\n*   Jenny's age will be $J + x = (B + 8) + x$\n*   Bobby's age will be $B + x$\n*   Charlie's age will be $C + x = (B + 3) + x$\n\nThe condition is that Jenny's age is twice Bobby's age at that future time:\n$$ (B + 8) + x = 2 \\times (B + x) $$\n\n### Step 3: Solve for $x$\n\nNow, we solve the equation for $x$:\n$$ B + 8 + x = 2B + 2x $$\n\nSubtract $B$ from both sides:\n$$ 8 + x = B + 2x $$\n\nSubtract $x$ from both sides:\n$$ 8 = B + x $$\n\nSo, the condition occurs $x = 8 - B$ years from now.\n\n### Step 4: Calculate Charlie's Future Age\n\nWe need to find Charlie's age at this future time.\n$$ \\text{Charlie's Future Age} = C + x $$\n\nSubstitute the expressions in terms of $B$ and $x$:\n$$ \\text{Charlie's Future Age} = (B + 3) + (8 - B) $$\n\nSimplify the expression:\n$$ \\text{Charlie's Future Age} = B + 3 + 8 - B $$\n$$ \\text{Charlie's Future Age} = 11 $$\n\nNotice that the variable $B$ (Bobby's current age) cancels out. This means the specific age of Bobby does not affect the result; the relative age difference between Jenny and Charlie ensures that when the condition is met, Charlie will be 11.\n\n### Verification (Optional)\nLet's test with a specific number for Bobby's age.\n*   Let Bobby be 10.\n*   Charlie is $10 + 3 = 13$.\n*   Jenny is $13 + 5 = 18$.\n*   Condition: Jenny becomes twice as old as Bobby.\n    *   Current ratio: $18 / 10 = 1.8$.\n    *   We need the ratio to be $2.0$.\n    *   Years needed: $2.0 - 1.8 = 0.2$ years.\n    *   Wait, let's re-calculate using the formula derived: $x = 8 - B = 8 - 10 = -2$.\n    *   This implies the event happens 2 years in the past.\n    *   Let's check the past:\n        *   2 years ago, Jenny was $18 - 2 = 16$.\n        *   2 years ago, Bobby was $10 - 2 = 8$.\n        *   Is $16 = 2 \\times 8$? Yes.\n    *   So, 2 years ago, the condition was met.\n*   Calculate Charlie's age 2 years ago:\n    *   Charlie was $13 - 2 = 11$.\n\nThe calculation holds.\n\n#### 11",
+ "generated_ids_sha256": "0f4488624efb62f086159976352281f12502787ec509960641f97979cb7a159e",
+ "arm": "solution-a",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "gsm-repeat",
+ "checkpoint_sha256": "601321c5023339ef696c6c6561564a8a4e8f2cc4bb419a78d020c4acb5af1554",
+ "design_sha256": "d59d9dbf20a9edee44d14cd0d069e9c69c1cd7d5a13f2370cc98cbd9c1e57fc6"
+}

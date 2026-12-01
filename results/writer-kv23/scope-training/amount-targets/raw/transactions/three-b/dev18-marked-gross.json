@@ -1,0 +1,22 @@
+{
+ "id": "dev18-marked-gross",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 977,
+ "eos": true,
+ "text": "To find the total cost of the entire shipment, we need to determine the number of radios in the starred allocations and then calculate the total value of all items.\n\n**Step 1: Determine the number of radios in the starred allocations.**\n*   **Total stations:** 4\n*   **Radios per station:** 4\n*   **Total radios in the shipment:** $4 \\text{ stations} \\times 4 \\text{ radios/station} = 16 \\text{ radios}$.\n*   **Allocation per station:** 2 crates.\n*   **Radios per crate:** 4.\n*   **Total crates per station:** 2.\n*   **Total crates in the shipment:** $4 \\text{ stations} \\times 2 \\text{ crates/station} = 8 \\text{ crates}$.\n*   **Total radios in the shipment (revisited):** $8 \\text{ crates} \\times 4 \\text{ radios/crate} = 32 \\text{ radios}$.\n\nThe problem states that \"one of the allocations had a star.\" This implies that the allocation containing the star is a subset of the total allocations. Since the star is on the delivery list, it refers to a specific allocation (a specific station's shipment) that was selected.\nThe phrase \"one of the allocations\" suggests there is exactly one starred allocation.\nTherefore, the number of radios in the starred allocation is equal to the number of radios in one full allocation for one station.\n*   **Radios in starred allocation:** 1 station $\\times$ 4 radios/station = 4 radios.\n\n**Step 2: Calculate the cost of the items in the starred allocations.**\n*   **Number of radios in starred allocations:** 4\n*   **Cost per item:** $9\n*   **Cost of starred allocations:** $4 \\times 9 = 36$.\n\n**Step 3: Calculate the cost of the items in the non-starred allocations.**\n*   **Total radios in shipment:** 32\n*   **Radios in starred allocations:** 4\n*   **Radios in non-starred allocations:** $32 - 4 = 28$.\n*   **Cost of non-starred allocations:** $28 \\times 9 = 252$.\n\n**Step 4: Calculate the total cost of the entire shipment.**\n*   **Total Cost:** (Cost of starred allocations) + (Cost of non-starred allocations)\n*   **Total Cost:** $36 + 252 = 288$.\n\nAlternatively, you can calculate the total cost of all items and subtract the cost of the starred items:\n*   **Total radios:** 32\n*   **Total cost of all items:** $32 \\times 9 = 288$.\n*   **Cost of starred items:** $4 \\times 9 = 36$.\n*   **Total cost of shipment:** $288 - 36 = 252$.\n\nWait, let me re-read the question carefully: \"How many dollars did the entire shipment cost before anything was resold?\"\nThe \"entire shipment\" refers to the goods Amir ordered and paid for. The \"starred allocations\" are a subset of the items in the shipment.\nThe items in the starred allocations were *not* resold (they were kept). The items in the non-starred allocations were resold.\nThe question asks for the cost of the *entire shipment* (the original order), not the profit or the value of the resold items.\nThe cost of the shipment is the total value of all items Amir paid for.\nTotal items = 32 radios.\nTotal cost per item = $9.\nTotal Cost = $32 \\times 9 = 288$.\n\nLet's double check the logic.\n\"Amir paid for an order... The order set aside 2 crates... Every item on the invoice cost $9.\"\nThis confirms the invoice value is the total cost of the shipment.\nThe star indicates which items were kept. The items kept are part of the shipment. The items sold are part of the shipment.\nThe question asks for the cost of the \"entire shipment\".\nTotal Cost = (Cost of starred items) + (Cost of non-starred items).\nTotal Cost = $(4 \\times 9) + (28 \\times 9) = 36 + 252 = 288$.\n\nThe calculation holds.\n\n#### 288",
+ "generated_ids_sha256": "95adb4ac42eded833e0ed95c5fc58ee9b58fded8b4129bc96843e400014c71e2",
+ "arm": "three-b",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "local",
+ "panel": "transactions",
+ "checkpoint_sha256": "2f055997553ad5e1ec53c3093cc3bd915c54ea8f7c4c8219ef9982642d2a2d38",
+ "design_sha256": "54840514bb4a335c6874bfc9513a81a0399d195b23d4e89d0a031e3a02e8e46a"
+}

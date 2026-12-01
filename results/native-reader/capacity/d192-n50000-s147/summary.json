@@ -1,0 +1,937 @@
+{
+  "measurement": {
+    "recall": "8192 uniformly sampled facts queried without any other answer values",
+    "storage_proxy": "(10 - value-conditioned cross-entropy in bits) multiplied by fact count",
+    "free_report": "256 queries with held-out ordered attribute tuples, six closed and two supplied",
+    "independent_seed_count": 1
+  },
+  "arms": {
+    "static21": {
+      "design": {
+        "config": {
+          "arm": "static21",
+          "seed": 147,
+          "entities": 50000,
+          "batch": 250,
+          "lr": 0.001,
+          "width": 192,
+          "attributes": 32,
+          "value_alphabet": 1024,
+          "nominal_bits": 16000000
+        },
+        "depth": 21,
+        "params": 9715968,
+        "skip": [
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32
+        ],
+        "init": "from scratch, shared initial tensors",
+        "payload_per_entity": 320,
+        "report_fraction_of_sequences": 0.2,
+        "target_exposures": 25,
+        "world": 2,
+        "host": "dd",
+        "device": "NVIDIA GeForce RTX 4090"
+      },
+      "curve": [
+        {
+          "exposure": 0,
+          "updates": 0,
+          "input_tokens": 0,
+          "fact_targets": 0,
+          "wall": 4.4782646000385284e-06,
+          "dev": {
+            "single": {
+              "correct": 0,
+              "value_only_correct": 4,
+              "count": 8192,
+              "nll": 8.354669839143753,
+              "value_nll_bits": 10.052083489941792,
+              "recovered_bits": -83333.5839068667,
+              "recovered_bits_per_parameter": -0.00857697183717224
+            },
+            "report": {
+              "exact": 0,
+              "all_recalled": 0,
+              "recalled": 0,
+              "copied": 0,
+              "eos": 0,
+              "count": 256,
+              "closed_total": 1536,
+              "copied_total": 512
+            }
+          }
+        },
+        {
+          "exposure": 1,
+          "updates": 250,
+          "input_tokens": 3875000,
+          "fact_targets": 1600000,
+          "wall": 14.858376220334321,
+          "dev": {
+            "single": {
+              "correct": 11,
+              "value_only_correct": 11,
+              "count": 8192,
+              "nll": 6.944797709584236,
+              "value_nll_bits": 10.016311893982087,
+              "recovered_bits": -26099.03037133847,
+              "recovered_bits_per_parameter": -0.0026861997045830605
+            },
+            "report": {
+              "exact": 0,
+              "all_recalled": 0,
+              "recalled": 0,
+              "copied": 0,
+              "eos": 256,
+              "count": 256,
+              "closed_total": 1536,
+              "copied_total": 512
+            }
+          }
+        },
+        {
+          "exposure": 2,
+          "updates": 500,
+          "input_tokens": 7750000,
+          "fact_targets": 3200000,
+          "wall": 27.516601069364697,
+          "dev": {
+            "single": {
+              "correct": 7,
+              "value_only_correct": 7,
+              "count": 8192,
+              "nll": 6.938764795660973,
+              "value_nll_bits": 10.009027396822143,
+              "recovered_bits": -14443.83491542851,
+              "recovered_bits_per_parameter": -0.0014866079134295738
+            },
+            "report": {
+              "exact": 0,
+              "all_recalled": 0,
+              "recalled": 0,
+              "copied": 0,
+              "eos": 256,
+              "count": 256,
+              "closed_total": 1536,
+              "copied_total": 512
+            }
+          }
+        },
+        {
+          "exposure": 4,
+          "updates": 1000,
+          "input_tokens": 15500000,
+          "fact_targets": 6400000,
+          "wall": 54.27713557519019,
+          "dev": {
+            "single": {
+              "correct": 15,
+              "value_only_correct": 15,
+              "count": 8192,
+              "nll": 6.93393811583519,
+              "value_nll_bits": 10.002569039823449,
+              "recovered_bits": -4110.463717518087,
+              "recovered_bits_per_parameter": -0.00042306270641464513
+            },
+            "report": {
+              "exact": 0,
+              "all_recalled": 0,
+              "recalled": 0,
+              "copied": 0,
+              "eos": 256,
+              "count": 256,
+              "closed_total": 1536,
+              "copied_total": 512
+            }
+          }
+        },
+        {
+          "exposure": 8,
+          "updates": 2000,
+          "input_tokens": 31000000,
+          "fact_targets": 12800000,
+          "wall": 106.09567207237706,
+          "dev": {
+            "single": {
+              "correct": 10,
+              "value_only_correct": 10,
+              "count": 8192,
+              "nll": 6.931928649544716,
+              "value_nll_bits": 9.999607219103783,
+              "recovered_bits": 628.4494339467983,
+              "recovered_bits_per_parameter": 6.468212266104605e-05
+            },
+            "report": {
+              "exact": 0,
+              "all_recalled": 0,
+              "recalled": 0,
+              "copied": 0,
+              "eos": 256,
+              "count": 256,
+              "closed_total": 1536,
+              "copied_total": 512
+            }
+          }
+        },
+        {
+          "exposure": 12,
+          "updates": 3000,
+          "input_tokens": 46500000,
+          "fact_targets": 19200000,
+          "wall": 159.71795060113072,
+          "dev": {
+            "single": {
+              "correct": 10,
+              "value_only_correct": 10,
+              "count": 8192,
+              "nll": 6.930072873830795,
+              "value_nll_bits": 9.997572169893955,
+              "recovered_bits": 3884.5281696723077,
+              "recovered_bits_per_parameter": 0.000399808662366149
+            },
+            "report": {
+              "exact": 0,
+              "all_recalled": 0,
+              "recalled": 1,
+              "copied": 0,
+              "eos": 256,
+              "count": 256,
+              "closed_total": 1536,
+              "copied_total": 512
+            }
+          }
+        },
+        {
+          "exposure": 16,
+          "updates": 4000,
+          "input_tokens": 62000000,
+          "fact_targets": 25600000,
+          "wall": 213.77741960529238,
+          "dev": {
+            "single": {
+              "correct": 9,
+              "value_only_correct": 9,
+              "count": 8192,
+              "nll": 6.929906368255615,
+              "value_nll_bits": 9.997420459698063,
+              "recovered_bits": 4127.26448309968,
+              "recovered_bits_per_parameter": 0.0004247918975340058
+            },
+            "report": {
+              "exact": 0,
+              "all_recalled": 0,
+              "recalled": 1,
+              "copied": 0,
+              "eos": 256,
+              "count": 256,
+              "closed_total": 1536,
+              "copied_total": 512
+            }
+          }
+        },
+        {
+          "exposure": 20,
+          "updates": 5000,
+          "input_tokens": 77500000,
+          "fact_targets": 32000000,
+          "wall": 267.8267975123599,
+          "dev": {
+            "single": {
+              "correct": 13,
+              "value_only_correct": 13,
+              "count": 8192,
+              "nll": 6.92657658457756,
+              "value_nll_bits": 9.992670943816172,
+              "recovered_bits": 11726.48989412437,
+              "recovered_bits_per_parameter": 0.001206929653753941
+            },
+            "report": {
+              "exact": 0,
+              "all_recalled": 0,
+              "recalled": 0,
+              "copied": 0,
+              "eos": 256,
+              "count": 256,
+              "closed_total": 1536,
+              "copied_total": 512
+            }
+          }
+        },
+        {
+          "exposure": 25,
+          "updates": 6250,
+          "input_tokens": 96875000,
+          "fact_targets": 40000000,
+          "wall": 335.10969321941957,
+          "dev": {
+            "single": {
+              "correct": 6,
+              "value_only_correct": 6,
+              "count": 8192,
+              "nll": 6.924311414361,
+              "value_nll_bits": 9.989442378005018,
+              "recovered_bits": 16892.195191971383,
+              "recovered_bits_per_parameter": 0.0017386013613848238
+            },
+            "report": {
+              "exact": 0,
+              "all_recalled": 0,
+              "recalled": 0,
+              "copied": 0,
+              "eos": 256,
+              "count": 256,
+              "closed_total": 1536,
+              "copied_total": 512
+            }
+          },
+          "test": {
+            "single": {
+              "correct": 11,
+              "value_only_correct": 11,
+              "count": 8192,
+              "nll": 6.925448417663574,
+              "value_nll_bits": 9.991082791524612,
+              "recovered_bits": 14267.53356062136,
+              "recovered_bits_per_parameter": 0.0014684623869306032
+            },
+            "report": {
+              "exact": 0,
+              "all_recalled": 0,
+              "recalled": 0,
+              "copied": 0,
+              "eos": 256,
+              "count": 256,
+              "closed_total": 1536,
+              "copied_total": 512
+            }
+          }
+        }
+      ]
+    },
+    "static26": {
+      "design": {
+        "config": {
+          "arm": "static26",
+          "seed": 147,
+          "entities": 50000,
+          "batch": 250,
+          "lr": 0.001,
+          "width": 192,
+          "attributes": 32,
+          "value_alphabet": 1024,
+          "nominal_bits": 16000000
+        },
+        "depth": 26,
+        "params": 11818944,
+        "skip": [
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29
+        ],
+        "init": "from scratch, shared initial tensors",
+        "payload_per_entity": 320,
+        "report_fraction_of_sequences": 0.2,
+        "target_exposures": 25,
+        "world": 2,
+        "host": "dd",
+        "device": "NVIDIA GeForce RTX 4090"
+      },
+      "curve": [
+        {
+          "exposure": 0,
+          "updates": 0,
+          "input_tokens": 0,
+          "fact_targets": 0,
+          "wall": 4.599336534738541e-06,
+          "dev": {
+            "single": {
+              "correct": 0,
+              "value_only_correct": 6,
+              "count": 8192,
+              "nll": 8.349536061286926,
+              "value_nll_bits": 10.054512658893904,
+              "recovered_bits": -87220.25423024604,
+              "recovered_bits_per_parameter": -0.00737969942409796
+            },
+            "report": {
+              "exact": 0,
+              "all_recalled": 0,
+              "recalled": 0,
+              "copied": 0,
+              "eos": 0,
+              "count": 256,
+              "closed_total": 1536,
+              "copied_total": 512
+            }
+          }
+        },
+        {
+          "exposure": 1,
+          "updates": 250,
+          "input_tokens": 3875000,
+          "fact_targets": 1600000,
+          "wall": 17.71476125624031,
+          "dev": {
+            "single": {
+              "correct": 5,
+              "value_only_correct": 5,
+              "count": 8192,
+              "nll": 6.9454101622104645,
+              "value_nll_bits": 10.016821091615629,
+              "recovered_bits": -26913.74658500649,
+              "recovered_bits_per_parameter": -0.002277170158772771
+            },
+            "report": {
+              "exact": 0,
+              "all_recalled": 0,
+              "recalled": 0,
+              "copied": 0,
+              "eos": 256,
+              "count": 256,
+              "closed_total": 1536,
+              "copied_total": 512
+            }
+          }
+        },
+        {
+          "exposure": 2,
+          "updates": 500,
+          "input_tokens": 7750000,
+          "fact_targets": 3200000,
+          "wall": 32.92852105200291,
+          "dev": {
+            "single": {
+              "correct": 4,
+              "value_only_correct": 4,
+              "count": 8192,
+              "nll": 6.939421325922012,
+              "value_nll_bits": 10.009889975807544,
+              "recovered_bits": -15823.961292070977,
+              "recovered_bits_per_parameter": -0.0013388642244240244
+            },
+            "report": {
+              "exact": 0,
+              "all_recalled": 0,
+              "recalled": 0,
+              "copied": 0,
+              "eos": 256,
+              "count": 256,
+              "closed_total": 1536,
+              "copied_total": 512
+            }
+          }
+        },
+        {
+          "exposure": 4,
+          "updates": 1000,
+          "input_tokens": 15500000,
+          "fact_targets": 6400000,
+          "wall": 64.24298559315503,
+          "dev": {
+            "single": {
+              "correct": 11,
+              "value_only_correct": 11,
+              "count": 8192,
+              "nll": 6.934048160910606,
+              "value_nll_bits": 10.003033328487284,
+              "recovered_bits": -4853.325579654211,
+              "recovered_bits_per_parameter": -0.00041063952749536767
+            },
+            "report": {
+              "exact": 0,
+              "all_recalled": 0,
+              "recalled": 0,
+              "copied": 0,
+              "eos": 256,
+              "count": 256,
+              "closed_total": 1536,
+              "copied_total": 512
+            }
+          }
+        },
+        {
+          "exposure": 8,
+          "updates": 2000,
+          "input_tokens": 31000000,
+          "fact_targets": 12800000,
+          "wall": 121.86779637122527,
+          "dev": {
+            "single": {
+              "correct": 6,
+              "value_only_correct": 6,
+              "count": 8192,
+              "nll": 6.932148069143295,
+              "value_nll_bits": 10.000347045472132,
+              "recovered_bits": -555.2727554118064,
+              "recovered_bits_per_parameter": -4.698158781459718e-05
+            },
+            "report": {
+              "exact": 0,
+              "all_recalled": 0,
+              "recalled": 0,
+              "copied": 1,
+              "eos": 256,
+              "count": 256,
+              "closed_total": 1536,
+              "copied_total": 512
+            }
+          }
+        },
+        {
+          "exposure": 12,
+          "updates": 3000,
+          "input_tokens": 46500000,
+          "fact_targets": 19200000,
+          "wall": 182.31243332009763,
+          "dev": {
+            "single": {
+              "correct": 9,
+              "value_only_correct": 9,
+              "count": 8192,
+              "nll": 6.931123152375221,
+              "value_nll_bits": 9.998960865306177,
+              "recovered_bits": 1662.6155101164386,
+              "recovered_bits_per_parameter": 0.00014067377847940042
+            },
+            "report": {
+              "exact": 0,
+              "all_recalled": 0,
+              "recalled": 0,
+              "copied": 0,
+              "eos": 256,
+              "count": 256,
+              "closed_total": 1536,
+              "copied_total": 512
+            }
+          }
+        },
+        {
+          "exposure": 16,
+          "updates": 4000,
+          "input_tokens": 62000000,
+          "fact_targets": 25600000,
+          "wall": 241.4752821153961,
+          "dev": {
+            "single": {
+              "correct": 11,
+              "value_only_correct": 11,
+              "count": 8192,
+              "nll": 6.931321129202843,
+              "value_nll_bits": 9.999269251697006,
+              "recovered_bits": 1169.1972847899024,
+              "recovered_bits_per_parameter": 9.892569799720706e-05
+            },
+            "report": {
+              "exact": 0,
+              "all_recalled": 0,
+              "recalled": 0,
+              "copied": 0,
+              "eos": 256,
+              "count": 256,
+              "closed_total": 1536,
+              "copied_total": 512
+            }
+          }
+        },
+        {
+          "exposure": 20,
+          "updates": 5000,
+          "input_tokens": 77500000,
+          "fact_targets": 32000000,
+          "wall": 301.7540308199823,
+          "dev": {
+            "single": {
+              "correct": 15,
+              "value_only_correct": 15,
+              "count": 8192,
+              "nll": 6.9300746619701385,
+              "value_nll_bits": 9.997549984131993,
+              "recovered_bits": 3920.0253888111547,
+              "recovered_bits_per_parameter": 0.0003316730656149276
+            },
+            "report": {
+              "exact": 0,
+              "all_recalled": 0,
+              "recalled": 2,
+              "copied": 0,
+              "eos": 256,
+              "count": 256,
+              "closed_total": 1536,
+              "copied_total": 512
+            }
+          }
+        },
+        {
+          "exposure": 25,
+          "updates": 6250,
+          "input_tokens": 96875000,
+          "fact_targets": 40000000,
+          "wall": 376.6094878362492,
+          "dev": {
+            "single": {
+              "correct": 12,
+              "value_only_correct": 12,
+              "count": 8192,
+              "nll": 6.9285270273685455,
+              "value_nll_bits": 9.995408671141764,
+              "recovered_bits": 7346.126173177936,
+              "recovered_bits_per_parameter": 0.0006215552060469985
+            },
+            "report": {
+              "exact": 0,
+              "all_recalled": 0,
+              "recalled": 0,
+              "copied": 1,
+              "eos": 256,
+              "count": 256,
+              "closed_total": 1536,
+              "copied_total": 512
+            }
+          },
+          "test": {
+            "single": {
+              "correct": 15,
+              "value_only_correct": 15,
+              "count": 8192,
+              "nll": 6.927007257938385,
+              "value_nll_bits": 9.993215763356273,
+              "recovered_bits": 10854.778629962424,
+              "recovered_bits_per_parameter": 0.0009184220375324922
+            },
+            "report": {
+              "exact": 0,
+              "all_recalled": 0,
+              "recalled": 1,
+              "copied": 0,
+              "eos": 256,
+              "count": 256,
+              "closed_total": 1536,
+              "copied_total": 512
+            }
+          }
+        }
+      ]
+    },
+    "full36": {
+      "design": {
+        "config": {
+          "arm": "full36",
+          "seed": 147,
+          "entities": 50000,
+          "batch": 250,
+          "lr": 0.001,
+          "width": 192,
+          "attributes": 32,
+          "value_alphabet": 1024,
+          "nominal_bits": 16000000
+        },
+        "depth": 36,
+        "params": 16062144,
+        "skip": [],
+        "init": "from scratch, shared initial tensors",
+        "payload_per_entity": 320,
+        "report_fraction_of_sequences": 0.2,
+        "target_exposures": 25,
+        "world": 2,
+        "host": "dd",
+        "device": "NVIDIA GeForce RTX 4090"
+      },
+      "curve": [
+        {
+          "exposure": 0,
+          "updates": 0,
+          "input_tokens": 0,
+          "fact_targets": 0,
+          "wall": 3.776978701353073e-06,
+          "dev": {
+            "single": {
+              "correct": 0,
+              "value_only_correct": 6,
+              "count": 8192,
+              "nll": 8.350357592105865,
+              "value_nll_bits": 10.05612020222935,
+              "recovered_bits": -89792.32356695946,
+              "recovered_bits_per_parameter": -0.005590307468726433
+            },
+            "report": {
+              "exact": 0,
+              "all_recalled": 0,
+              "recalled": 0,
+              "copied": 0,
+              "eos": 0,
+              "count": 256,
+              "closed_total": 1536,
+              "copied_total": 512
+            }
+          }
+        },
+        {
+          "exposure": 1,
+          "updates": 250,
+          "input_tokens": 3875000,
+          "fact_targets": 1600000,
+          "wall": 22.856618382036686,
+          "dev": {
+            "single": {
+              "correct": 9,
+              "value_only_correct": 9,
+              "count": 8192,
+              "nll": 6.943454310297966,
+              "value_nll_bits": 10.014935710307714,
+              "recovered_bits": -23897.13649234295,
+              "recovered_bits_per_parameter": -0.0014877924449153831
+            },
+            "report": {
+              "exact": 0,
+              "all_recalled": 0,
+              "recalled": 0,
+              "copied": 0,
+              "eos": 256,
+              "count": 256,
+              "closed_total": 1536,
+              "copied_total": 512
+            }
+          }
+        },
+        {
+          "exposure": 2,
+          "updates": 500,
+          "input_tokens": 7750000,
+          "fact_targets": 3200000,
+          "wall": 42.71262243296951,
+          "dev": {
+            "single": {
+              "correct": 7,
+              "value_only_correct": 7,
+              "count": 8192,
+              "nll": 6.938084185123444,
+              "value_nll_bits": 10.008734166402421,
+              "recovered_bits": -13974.666243873911,
+              "recovered_bits_per_parameter": -0.0008700374149225602
+            },
+            "report": {
+              "exact": 0,
+              "all_recalled": 0,
+              "recalled": 0,
+              "copied": 0,
+              "eos": 256,
+              "count": 256,
+              "closed_total": 1536,
+              "copied_total": 512
+            }
+          }
+        },
+        {
+          "exposure": 4,
+          "updates": 1000,
+          "input_tokens": 15500000,
+          "fact_targets": 6400000,
+          "wall": 83.67116829799488,
+          "dev": {
+            "single": {
+              "correct": 11,
+              "value_only_correct": 11,
+              "count": 8192,
+              "nll": 6.933466210961342,
+              "value_nll_bits": 10.002173071267668,
+              "recovered_bits": -3476.914028269107,
+              "recovered_bits_per_parameter": -0.0002164663713803778
+            },
+            "report": {
+              "exact": 0,
+              "all_recalled": 0,
+              "recalled": 0,
+              "copied": 0,
+              "eos": 256,
+              "count": 256,
+              "closed_total": 1536,
+              "copied_total": 512
+            }
+          }
+        },
+        {
+          "exposure": 8,
+          "updates": 2000,
+          "input_tokens": 31000000,
+          "fact_targets": 12800000,
+          "wall": 162.39649082021788,
+          "dev": {
+            "single": {
+              "correct": 9,
+              "value_only_correct": 9,
+              "count": 8192,
+              "nll": 6.93214239180088,
+              "value_nll_bits": 10.000318904810884,
+              "recovered_bits": -510.2476974144565,
+              "recovered_bits_per_parameter": -3.1767097681010486e-05
+            },
+            "report": {
+              "exact": 0,
+              "all_recalled": 0,
+              "recalled": 0,
+              "copied": 0,
+              "eos": 256,
+              "count": 256,
+              "closed_total": 1536,
+              "copied_total": 512
+            }
+          }
+        },
+        {
+          "exposure": 12,
+          "updates": 3000,
+          "input_tokens": 46500000,
+          "fact_targets": 19200000,
+          "wall": 241.43313679518178,
+          "dev": {
+            "single": {
+              "correct": 8,
+              "value_only_correct": 8,
+              "count": 8192,
+              "nll": 6.931795984506607,
+              "value_nll_bits": 9.999907092353393,
+              "recovered_bits": 148.65223457150023,
+              "recovered_bits_per_parameter": 9.2548189439405e-06
+            },
+            "report": {
+              "exact": 0,
+              "all_recalled": 0,
+              "recalled": 0,
+              "copied": 0,
+              "eos": 256,
+              "count": 256,
+              "closed_total": 1536,
+              "copied_total": 512
+            }
+          }
+        },
+        {
+          "exposure": 16,
+          "updates": 4000,
+          "input_tokens": 62000000,
+          "fact_targets": 25600000,
+          "wall": 320.42815929977223,
+          "dev": {
+            "single": {
+              "correct": 12,
+              "value_only_correct": 12,
+              "count": 8192,
+              "nll": 6.9318220019340515,
+              "value_nll_bits": 10.000015419925605,
+              "recovered_bits": -24.67188096773043,
+              "recovered_bits_per_parameter": -1.5360266330404229e-06
+            },
+            "report": {
+              "exact": 0,
+              "all_recalled": 0,
+              "recalled": 0,
+              "copied": 0,
+              "eos": 256,
+              "count": 256,
+              "closed_total": 1536,
+              "copied_total": 512
+            }
+          }
+        },
+        {
+          "exposure": 20,
+          "updates": 5000,
+          "input_tokens": 77500000,
+          "fact_targets": 32000000,
+          "wall": 399.7439795238897,
+          "dev": {
+            "single": {
+              "correct": 9,
+              "value_only_correct": 9,
+              "count": 8192,
+              "nll": 6.930547073483467,
+              "value_nll_bits": 9.998237463280987,
+              "recovered_bits": 2820.0587504215946,
+              "recovered_bits_per_parameter": 0.00017557175121961268
+            },
+            "report": {
+              "exact": 0,
+              "all_recalled": 0,
+              "recalled": 0,
+              "copied": 0,
+              "eos": 256,
+              "count": 256,
+              "closed_total": 1536,
+              "copied_total": 512
+            }
+          }
+        },
+        {
+          "exposure": 25,
+          "updates": 6250,
+          "input_tokens": 96875000,
+          "fact_targets": 40000000,
+          "wall": 498.1001175758429,
+          "dev": {
+            "single": {
+              "correct": 13,
+              "value_only_correct": 13,
+              "count": 8192,
+              "nll": 6.928661972284317,
+              "value_nll_bits": 9.995615888738222,
+              "recovered_bits": 7014.578018845441,
+              "recovered_bits_per_parameter": 0.0004367149254075571
+            },
+            "report": {
+              "exact": 0,
+              "all_recalled": 0,
+              "recalled": 0,
+              "copied": 0,
+              "eos": 256,
+              "count": 256,
+              "closed_total": 1536,
+              "copied_total": 512
+            }
+          },
+          "test": {
+            "single": {
+              "correct": 13,
+              "value_only_correct": 13,
+              "count": 8192,
+              "nll": 6.928134024143219,
+              "value_nll_bits": 9.994854306564537,
+              "recovered_bits": 8233.109496740099,
+              "recovered_bits_per_parameter": 0.0005125784886961602
+            },
+            "report": {
+              "exact": 0,
+              "all_recalled": 0,
+              "recalled": 0,
+              "copied": 3,
+              "eos": 256,
+              "count": 256,
+              "closed_total": 1536,
+              "copied_total": 512
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+ "id": 5062,
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 562,
+ "eos": true,
+ "text": "To find the number of rooms with 2 windows, we can set up an algebraic equation based on the total number of windows and the distribution of windows per room.\n\n**1. Define the variables:**\nLet $x$ be the number of rooms with 2 windows.\nLet $y$ be the number of rooms with 3 windows.\nLet $z$ be the number of rooms with 4 windows.\n\n**2. Set up the equations based on the problem statement:**\n\n*   **Total number of windows:** The sum of windows in all rooms equals 122.\n    $$2x + 3y + 4z = 122$$\n\n*   **Total number of rooms:** The sum of rooms in all categories equals the total number of rooms in the building.\n    $$x + y + z = \\text{Total Rooms}$$\n\n*   **Given counts:**\n    *   Rooms with 4 windows: $z = 5$\n    *   Rooms with 3 windows: $y = 8$\n\n**3. Substitute the known values into the equations:**\n\nFirst, substitute $z = 5$ and $y = 8$ into the total rooms equation to find the total number of rooms ($N$):\n$$x + 8 + 5 = N$$\n$$x + 13 = N$$\nSo, $x = N - 13$.\n\nNext, substitute $z = 5$ and $y = 8$ into the total windows equation:\n$$2x + 3(8) + 4(5) = 122$$\n$$2x + 24 + 20 = 122$$\n$$2x + 44 = 122$$\n\n**4. Solve for $x$:**\nSubtract 44 from both sides:\n$$2x = 122 - 44$$\n$$2x = 78$$\n\nDivide by 2:\n$$x = 39$$\n\n**5. Verify the result:**\nIf there are 39 rooms with 2 windows, 8 with 3, and 5 with 4:\n*   Total rooms: $39 + 8 + 5 = 52$\n*   Total windows: $(39 \\times 2) + (8 \\times 3) + (5 \\times 4) = 78 + 24 + 20 = 122$.\n\nThe calculation holds true. The number of rooms with 2 windows is 39.\n\n39",
+ "generated_ids_sha256": "a9981faaf1fda7814fef822ae09b21ae8237fedd7119979a544545511f3c6d06",
+ "arm": "verified",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "checkpoint_sha256": "67eb7fcc6fcbf4d39246c744ee80755c66be91fdf3e2163a94d492fd98e45e14"
+}

@@ -1,0 +1,36 @@
+{
+ "id": 955,
+ "gpu": "AMD Radeon AI PRO R9700",
+ "steps": 618,
+ "eos": true,
+ "text": "To calculate the total number of unoccupied beds after 2 weeks, we need to determine the initial number of beds, the number of occupied beds, the number of new beds occupied, and then subtract the new occupied beds from the total capacity.\n\n**Step 1: Calculate the initial number of occupied beds.**\nThe hospital has a total capacity of 1000 beds, and 1/5 of them are occupied.\n$$ \\text{Initial Occupied Beds} = 1000 \\times \\frac{1}{5} = 200 \\text{ beds} $$\n\n**Step 2: Calculate the total number of beds occupied after 2 weeks.**\nThe hospital admits 50 patients per day. Over 2 weeks (which is $2 \\times 7 = 14$ days), the total number of new patients admitted is:\n$$ \\text{Total New Patients} = 50 \\text{ patients/day} \\times 14 \\text{ days} = 700 \\text{ patients} $$\n\nNow, we add the initial occupied beds to the new patients to find the total occupied beds:\n$$ \\text{Total Occupied Beds} = 200 + 700 = 900 \\text{ beds} $$\n\n**Step 3: Calculate the total number of unoccupied beds.**\nThe total number of beds in the hospital is 1000. To find the unoccupied beds, we subtract the total occupied beds from the total capacity:\n$$ \\text{Unoccupied Beds} = \\text{Total Capacity} - \\text{Total Occupied Beds} $$\n$$ \\text{Unoccupied Beds} = 1000 - 900 = 100 \\text{ beds} $$\n\nAlternatively, you can calculate the unoccupied beds per day first:\n- Unoccupied beds initially: $1000 - 200 = 800$.\n- New unoccupied beds per day: $1000 - (200 + 50) = 1000 - 250 = 750$.\n- Total unoccupied beds after 14 days: $800 + (750 \\times 14) = 800 + 10500 = 11300$.\n- Wait, this logic is flawed because the total capacity is fixed at 1000. The correct logic is simply Total Capacity - (Initial Occupied + New Patients).\n\nLet's re-verify the subtraction method:\nTotal Capacity = 1000\nInitial Occupied = 200\nNew Patients = 700\nTotal Occupied = 900\nUnoccupied = $1000 - 900 = 100$.\n\nThe calculation holds.\n\n#### 100",
+ "generated_ids_sha256": "3198fbd9561d514c98113ef2599c46d61245b59b1a2bd2be9455d306df5d915c",
+ "mode": "phase",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "prefill_sources": [],
+ "decode_sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "phase_checks": {
+  "cache_and_logits_exact": true,
+  "lengths": [
+   40,
+   1,
+   1
+  ],
+  "audit_prompt_next_token": 198
+ },
+ "arm": "native-prompt",
+ "depth": 24,
+ "site": "x570"
+}

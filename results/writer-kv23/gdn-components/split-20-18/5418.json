@@ -1,0 +1,22 @@
+{
+ "id": 5418,
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 2048,
+ "eos": false,
+ "text": "To solve this problem, we need to work backwards from the current number of zombies to find the specific day when the number was less than 50.\n\n**1. Define the Variables and Formula**\n*   Let $N$ be the number of zombies on a given day.\n*   Let $D$ be the number of days ago from today.\n*   The number of zombies doubles every day. Therefore, the number of zombies $D$ days ago is given by the formula:\n    $$N_{old} = N_{today} \\times 2^D$$\n*   We know $N_{today} = 480$.\n*   We are looking for the condition where $N_{old} < 50$.\n\n**2. Set Up the Inequality**\nWe need to find the integer value of $D$ such that:\n$$480 \\times 2^D < 50$$\n\nDivide both sides by 480:\n$$2^D < \\frac{50}{480}$$\n$$2^D < \\frac{5}{48}$$\n$$2^D < 0.104166...$$\n\n**3. Test Integer Values for $D$**\nSince $2^D$ grows exponentially, we can test small integer values for $D$ to see which one satisfies the inequality.\n\n*   **If $D = 0$ (Today):**\n    $$2^0 = 1$$\n    Is $1 < 0.104$? No.\n\n*   **If $D = 1$ (Yesterday):**\n    $$2^1 = 2$$\n    Is $2 < 0.104$? No.\n\n*   **If $D = 2$ (Two days ago):**\n    $$2^2 = 4$$\n    Is $4 < 0.104$? No.\n\n*   **If $D = 3$ (Three days ago):**\n    $$2^3 = 8$$\n    Is $8 < 0.104$? No.\n\n*   **If $D = 4$ (Four days ago):**\n    $$2^4 = 16$$\n    Is $16 < 0.104$? No.\n\n*   **If $D = 5$ (Five days ago):**\n    $$2^5 = 32$$\n    Is $32 < 0.104$? No.\n\n*   **If $D = 6$ (Six days ago):**\n    $$2^6 = 64$$\n    Is $64 < 0.104$? No.\n\n*   **If $D = 7$ (Seven days ago):**\n    $$2^7 = 128$$\n    Is $128 < 0.104$? No.\n\n*   **If $D = 8$ (Eight days ago):**\n    $$2^8 = 256$$\n    Is $256 < 0.104$? No.\n\n*   **If $D = 9$ (Nine days ago):**\n    $$2^9 = 512$$\n    Is $512 < 0.104$? No.\n\n*   **If $D = 10$ (Ten days ago):**\n    $$2^{10} = 1024$$\n    Is $1024 < 0.104$? No.\n\n*   **If $D = 11$ (Eleven days ago):**\n    $$2^{11} = 2048$$\n    Is $2048 < 0.104$? No.\n\n*   **If $D = 12$ (Twelve days ago):**\n    $$2^{12} = 4096$$\n    Is $4096 < 0.104$? No.\n\n*   **If $D = 13$ (Thirteen days ago):**\n    $$2^{13} = 8192$$\n    Is $8192 < 0.104$? No.\n\n*   **If $D = 14$ (Fourteen days ago):**\n    $$2^{14} = 16384$$\n    Is $16384 < 0.104$? No.\n\n*   **If $D = 15$ (Fifteen days ago):**\n    $$2^{15} = 32768$$\n    Is $32768 < 0.104$? No.\n\n*   **If $D = 16$ (Sixteen days ago):**\n    $$2^{16} = 65536$$\n    Is $65536 < 0.104$? No.\n\n*   **If $D = 17$ (Seventeen days ago):**\n    $$2^{17} = 131072$$\n    Is $131072 < 0.104$? No.\n\n*   **If $D = 18$ (Eighteen days ago):**\n    $$2^{18} = 262144$$\n    Is $262144 < 0.104$? No.\n\n*   **If $D = 19$ (Nineteen days ago):**\n    $$2^{19} = 524288$$\n    Is $524288 < 0.104$? No.\n\n*   **If $D = 20$ (Twentieth days ago):**\n    $$2^{20} = 1,048,576$$\n    Is $1,048,576 < 0.104$? No.\n\n*   **If $D = 21$ (Twenty-one days ago):**\n    $$2^{21} = 2,097,152$$\n    Is $2,097,152 < 0.104$? No.\n\n*   **If $D = 22$ (Twenty-two days ago):**\n    $$2^{22} = 4,194,304$$\n    Is $4,194,304 < 0.104$? No.\n\n*   **If $D = 23$ (Twenty-three days ago):**\n    $$2^{23} = 8,388,608$$\n    Is $8,388,608 < 0.104$? No.\n\n*   **If $D = 24$ (Twenty-four days ago):**\n    $$2^{24} = 16,777,216$$\n    Is $16,777,216 < 0.104$? No.\n\n*   **If $D = 25$ (Twenty-five days ago):**\n    $$2^{25} = 33,554,432$$\n    Is $33,554,432 < 0.104$? No.\n\n*   **If $D = 26$ (Twenty-six days ago):**\n    $$2^{26} = 67,108,864$$\n    Is $67,108,864 < 0.104$? No.\n\n*   **If $D = 27$ (Twenty-seven days ago):**\n    $$2^{27} = 134,217,728$$\n    Is $134,217,728 < 0.104$? No.\n\n*   **If $D = 28$ (Twenty-eight days ago):**\n    $$2^{28} = 26,843,5456$$\n    Is $26,843,5456 < 0.104$? No.\n\n*   **If $D = 29$ (Twenty-nine days ago):**\n    $$2^{29} = 53,687,0912$$\n    Is $53,687,0912 < 0.104$? No.\n\n*   **If $D = 30$ (Thirty days ago):**\n    $$2^{30} = 1,07,68,000$$\n    Is $107,68,000 < 0.104$? No.\n\n*   **If $D = 31$ (Thirty-one days ago):**\n    $$2^{31} = 2,14,74,800$$\n    Is $214,74,800 < 0.104$? No.\n\n*   **If $D = ",
+ "generated_ids_sha256": "ab00d540b7d8a7248d8dbe834f9feb0a16fcb388ac9ecde3426b182bd81c3299",
+ "bank": 21,
+ "query_source": 20,
+ "state_source": 18,
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "projection": "split",
+ "arm": "split-20-18",
+ "depth": 24,
+ "site": "diamond"
+}

@@ -1,0 +1,23 @@
+{
+ "id": "transfer-5-3-sold",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 726,
+ "eos": true,
+ "text": "To find the number of cans sold, we need to determine the total number of cans originally ordered and subtract the number of cans used for the canceled job.\n\n**Step 1: Calculate the number of cans per job.**\nEach job uses 6 crates, and each crate holds 2 cans.\n$$ \\text{Cans per job} = 6 \\text{ crates/job} \\times 2 \\text{ cans/crate} = 12 \\text{ cans/job} $$\n\n**Step 2: Calculate the total number of cans ordered.**\nBen orders paint for 5 jobs.\n$$ \\text{Total cans ordered} = 5 \\text{ jobs} \\times 12 \\text{ cans/job} = 60 \\text{ cans} $$\n\n**Step 3: Calculate the number of cans used for the canceled job.**\nThe problem states that one job is canceled. This job still requires the same amount of paint as the other jobs.\n$$ \\text{Cans used for canceled job} = 12 \\text{ cans} $$\n\n**Step 4: Calculate the number of cans sold.**\nThe cans allocated to the canceled job are sold for $2 each.\n$$ \\text{Cans sold} = \\text{Total cans ordered} - \\text{Cans used for canceled job} $$\n$$ \\text{Cans sold} = 60 - 12 = 48 $$\n\nAlternatively, you can calculate the number of cans sold per job first:\n1.  Cans per job = 12.\n2.  Cans sold per job = $12 - 12 = 0$.\n3.  Total jobs = 5.\n4.  Total cans sold = $0 \\times 5 = 0$.\n\nWait, let me re-read the prompt carefully. \"One job is canceled and Ben sells the cans allocated to that job for $2 each.\"\nIf a job is canceled, the cans are no longer used for that job. Therefore, the cans allocated to that specific job are sold.\nTotal cans ordered = 60.\nCans used for the canceled job = 12.\nCans remaining to be sold = $60 - 12 = 48$.\n\nLet's re-verify the logic.\n- Total demand: 5 jobs * 12 cans/job = 60 cans.\n- Demand for canceled job: 12 cans.\n- Demand for remaining 4 jobs: 4 jobs * 12 cans/job = 48 cans.\n- The cans for the canceled job are sold.\n- Number of cans sold = 12.\n\nLet's re-read the phrasing: \"One job is canceled and Ben sells the cans allocated to that job for $2 each.\"\nThis implies the cans *specifically for that job* are sold.\nSo, the calculation is simply the number of cans in one job.\n\nCalculation:\n1.  **Cans per job**: $6 \\text{ crates} \\times 2 \\text{ cans/crate} = 12 \\text{ cans}$.\n2.  **Cans allocated to the canceled job**: 12 cans.\n3.  **Cans sold**: Since the job is canceled, these 12 cans are sold.\n\nTotal cans sold = 12.\n\n#### 12",
+ "generated_ids_sha256": "37a0cedbedcc6f6c9273e55877d020de48db00492deef00433016da1a3d5dd5f",
+ "arm": "new-matched-a",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "local",
+ "design_sha256": "8f2cf21c9aeafd167d5ca7566053871b81c9bb873b823e51c6b82ef52f7843b7",
+ "checkpoint_sha256": "8ee79f6a95baba178117876a32f1fe2f89f78d406845c02273682261d4a57fac",
+ "question": "Ben orders paint for 5 jobs. Each job uses 6 crates, each holding 2 cans. The supplier charges $15 per can. One job is canceled and Ben sells the cans allocated to that job for $2 each. How many cans were sold in the later sale?",
+ "predicted_counts": null
+}

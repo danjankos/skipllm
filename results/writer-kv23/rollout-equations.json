@@ -1,0 +1,105 @@
+{
+ "protocol": "Exploratory coverage scan on all W8 generations in the two 512-question GSM8K panels. Independently evaluate fully delimited or standalone signed integer A op B = C. Exact integer division only. A false literal identity may be hypothetical or subsequently corrected; missing identities carry no label for reasoning correctness.",
+ "panels": {
+  "retention-long/False": {
+   "questions": 117,
+   "with_equation": 63,
+   "with_false_equation": 2,
+   "equations": 307,
+   "false_equations": 3
+  },
+  "retention-long/True": {
+   "questions": 395,
+   "with_equation": 197,
+   "with_false_equation": 1,
+   "equations": 620,
+   "false_equations": 1
+  },
+  "coverage-dev/False": {
+   "questions": 108,
+   "with_equation": 45,
+   "with_false_equation": 1,
+   "equations": 158,
+   "false_equations": 1
+  },
+  "coverage-dev/True": {
+   "questions": 404,
+   "with_equation": 219,
+   "with_false_equation": 0,
+   "equations": 569,
+   "false_equations": 0
+  }
+ },
+ "pooled": {
+  "True": {
+   "questions": 799,
+   "with_equation": 416,
+   "with_false_equation": 1,
+   "equations": 1189,
+   "false_equations": 1
+  },
+  "False": {
+   "questions": 225,
+   "with_equation": 108,
+   "with_false_equation": 3,
+   "equations": 465,
+   "false_equations": 4
+  }
+ },
+ "flagged": {
+  "6521": {
+   "split": "retention-long",
+   "w8_final_correct": true,
+   "equations": [
+    {
+     "offset": 3965,
+     "equation": "4000 - 3080 = 2160",
+     "stated": 2160,
+     "computed": 920
+    }
+   ]
+  },
+  "2640": {
+   "split": "retention-long",
+   "w8_final_correct": false,
+   "equations": [
+    {
+     "offset": 438,
+     "equation": "1638 \\div 42 = 390",
+     "stated": 390,
+     "computed": 39
+    }
+   ]
+  },
+  "7085": {
+   "split": "retention-long",
+   "w8_final_correct": false,
+   "equations": [
+    {
+     "offset": 408,
+     "equation": "10 \\times 8 = 800",
+     "stated": 800,
+     "computed": 80
+    },
+    {
+     "offset": 553,
+     "equation": "5 \\times 10 = 500",
+     "stated": 500,
+     "computed": 50
+    }
+   ]
+  },
+  "3750": {
+   "split": "coverage-dev",
+   "w8_final_correct": false,
+   "equations": [
+    {
+     "offset": 335,
+     "equation": "12,000 \\times 40 = 48,000",
+     "stated": 48000,
+     "computed": 480000
+    }
+   ]
+  }
+ }
+}

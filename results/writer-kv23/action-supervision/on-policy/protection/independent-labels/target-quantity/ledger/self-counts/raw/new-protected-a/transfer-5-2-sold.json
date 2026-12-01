@@ -1,0 +1,23 @@
+{
+ "id": "transfer-5-2-sold",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 516,
+ "eos": true,
+ "text": "To find the number of cans sold in the later sale, we need to determine the total number of cans originally ordered and subtract the number of cans used for the canceled job.\n\n**Step 1: Calculate the number of cans per job.**\nEach job uses 3 crates, and each crate holds 2 cans.\n$$ \\text{Cans per job} = 3 \\text{ crates/job} \\times 2 \\text{ cans/crate} = 6 \\text{ cans/job} $$\n\n**Step 2: Calculate the total number of cans ordered.**\nBen orders paint for 7 jobs.\n$$ \\text{Total cans ordered} = 7 \\text{ jobs} \\times 6 \\text{ cans/job} = 42 \\text{ cans} $$\n\n**Step 3: Calculate the number of cans used for the canceled job.**\nThe problem states that one job is canceled. This job still requires the same amount of paint as any other job.\n$$ \\text{Cans used for canceled job} = 6 \\text{ cans/job} $$\n\n**Step 4: Calculate the number of cans sold.**\nThe cans allocated to the canceled job are sold for $2 each.\n$$ \\text{Cans sold} = \\text{Total cans ordered} - \\text{Cans used for canceled job} $$\n$$ \\text{Cans sold} = 42 - 6 = 36 $$\n\nAlternatively, you can calculate the number of cans sold per job first:\n$$ \\text{Cans sold per job} = 6 \\text{ (total per job)} - 6 \\text{ (used per job)} = 0 $$\nSince 1 job was canceled, the total sold is $0 \\times 1 = 0$? No, wait. The question asks \"How many cans were sold in the later sale?\".\nLet's re-read carefully: \"One job is canceled and Ben sells the cans allocated to that job for $2 each.\"\nThis implies the *entire* allocation for that specific job is sold.\nTotal cans = 42.\nCans used for the canceled job = 6.\nCans remaining to be sold = $42 - 6 = 36$.\nThese 36 cans are sold at $2 each.\n\nCalculation:\n$$ 42 - 6 = 36 $$\n\n#### 36",
+ "generated_ids_sha256": "490c334c4a4de2b9ba672e827fb98af376bf3e0a7be149b5f6e9cb4810e51f9c",
+ "arm": "new-protected-a",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "design_sha256": "8f2cf21c9aeafd167d5ca7566053871b81c9bb873b823e51c6b82ef52f7843b7",
+ "checkpoint_sha256": "c31c4508872fc600a3160d697b502601b8c6d792f057da3f297090a528bebc49",
+ "question": "Ben orders paint for 7 jobs. Each job uses 3 crates, each holding 2 cans. The supplier charges $13 per can. One job is canceled and Ben sells the cans allocated to that job for $2 each. How many cans were sold in the later sale?",
+ "predicted_counts": null
+}

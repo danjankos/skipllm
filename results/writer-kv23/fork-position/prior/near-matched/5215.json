@@ -1,0 +1,20 @@
+{
+ "id": 5215,
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 489,
+ "eos": true,
+ "text": "To solve this problem, we need to track the number of hairs at each stage of the process and determine the net change in the total number of hairs.\n\n**Step 1: Analyze the initial state**\nLet $N$ be the initial number of hairs Anya has.\n*   Initial Hairs: $N$\n\n**Step 2: Analyze the first action (Washing)**\nAnya washes 32 hairs down the drain.\n*   Hairs remaining: $N - 32$\n\n**Step 3: Analyze the second action (Brushing)**\nShe brushes out half of the amount she just washed (which is 32).\n*   Hairs washed out: 32\n*   Hairs remaining: $(N - 32) - 32 = N - 64$\n\n**Step 4: Analyze the third action (Growing back)**\nShe grows back a certain number of hairs, let's call this amount $G$.\n*   New Total Hairs: $(N - 64) + G$\n\n**Step 5: Apply the final condition**\nThe problem states that after these actions, she must have **one more hair than she started with**.\n*   Final Total Hairs = $N + 1$\n\n**Step 6: Solve for $G$**\nSet the equation from Step 4 equal to the condition in Step 5:\n$$N - 64 + G = N + 1$$\n\nSubtract $N$ from both sides:\n$$-64 + G = 1$$\n\nAdd 64 to both sides:\n$$G = 1 + 64$$\n$$G = 65$$\n\n**Verification:**\n*   Start with 100 hairs.\n*   Wash 32: $100 - 32 = 68$.\n*   Brush out half of 32 (16): $68 - 16 = 52$.\n*   Grow back 65: $52 + 65 = 117$.\n*   Is 117 one more than the start (100)? Yes.\n\nAnya has to grow back 65 hairs.\n\n65",
+ "generated_ids_sha256": "d2cf855c15789b3ac34c48334260e7865b591547e205f8b687c073e396c94ef7",
+ "arm": "near-matched",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "local",
+ "checkpoint_sha256": "7e6d6bc2cdd66a62f2525f15cf5fb0fba8b229fe277ddca0fbf10785b8d9f325"
+}

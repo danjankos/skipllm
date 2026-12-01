@@ -1,0 +1,19 @@
+{
+ "id": 4384,
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 620,
+ "eos": true,
+ "text": "To find the speed of the spaceship with 400 people on board, we can follow these logical steps:\n\n### Step 1: Determine the speed of the spaceship with 200 people\nThe problem states that for every 100 additional people, the speed is halved.\n*   **Base Case**: 0 additional people (200 people total).\n*   **Change**: 100 additional people.\n*   **Resulting Speed**: The speed is halved.\n\nWe are given the speed for the 200-person configuration:\n$$V_{200} = 500 \\text{ km/h}$$\n\nSince this is the speed with 0 additional people, this is the starting point for our calculation.\n\n### Step 2: Calculate the speed with 300 people\nAdd 100 more people to the 200-person group.\n*   **New Total People**: $200 + 100 = 300$ people.\n*   **Change**: 100 additional people.\n*   **Resulting Speed**: The speed is halved again.\n*   **Calculation**:\n    $$V_{300} = \\frac{V_{200}}{2} = \\frac{500}{2} = 250 \\text{ km/h}$$\n\n### Step 3: Calculate the speed with 400 people\nAdd another 100 more people to the 300-person group.\n*   **New Total People**: $300 + 100 = 400$ people.\n*   **Change**: 100 additional people.\n*   **Resulting Speed**: The speed is halved again.\n*   **Calculation**:\n    $$V_{400} = \\frac{V_{300}}{2} = \\frac{250}{2} = 125 \\text{ km/h}$$\n\n### Alternative Method (General Formula)\nLet $P$ be the number of people and $V$ be the speed.\nThe rule is: $V = \\frac{V_{\\text{base}}}{2^{(P - P_{\\text{base}})/100}}$\nWhere $V_{\\text{base}} = 500$ and $P_{\\text{base}} = 200$.\n\nFor $P = 400$:\n1.  Number of increments: $\\frac{400 - 200}{100} = 2$\n2.  Number of halvings: $2$\n3.  Final Speed: $500 \\div 2^2 = 500 \\div 4 = 125$\n\n### Final Answer\n125",
+ "generated_ids_sha256": "b27a53dbc04347ba64a6a0caced75598356c0a9dd88b702cda5da5c68f22f1df",
+ "arm": "W8",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "local"
+}

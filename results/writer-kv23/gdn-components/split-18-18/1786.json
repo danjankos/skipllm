@@ -1,0 +1,22 @@
+{
+ "id": 1786,
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 744,
+ "eos": true,
+ "text": "To find the percentage chance Jerry gets 5 pieces of candy, we need to determine the total number of eggs, calculate the number of eggs with 5 pieces of candy, and then compute the probability.\n\n### Step 1: Determine the Total Number of Eggs\nLet $T$ be the total number of eggs.\nWe are given:\n- $\\frac{4}{5}$ of the eggs are blue.\n- $\\frac{1}{5}$ of the eggs are purple.\n\nThe sum of these fractions is:\n$$ \\frac{4}{5} + \\frac{1}{5} = \\frac{5}{5} = 1 $$\nThis confirms that all eggs are accounted for in the blue and purple groups.\n\nLet $n$ be the total number of eggs. Then:\n$$ n = 5k $$\nwhere $k$ is an integer representing the number of groups of 5 eggs.\n\nThe number of blue eggs is $\\frac{4}{5}n = 4k$.\nThe number of purple eggs is $\\frac{1}{5}n = k$.\n\n### Step 2: Calculate the Number of Eggs with 5 Pieces of Candy\nThe problem states:\n- Half of the **purple** eggs have 5 pieces of candy.\n- $\\frac{1}{4}$ of the **blue** eggs have 5 pieces of candy.\n- The rest (only 1 piece) have 1 piece of candy.\n\nLet's calculate the number of eggs with 5 pieces of candy ($N_{5}$):\n1.  **From Purple Eggs:**\n    Number of purple eggs = $k$.\n    Half of them have 5 pieces: $\\frac{1}{2} \\times k = \\frac{k}{2}$.\n    For this to be an integer, $k$ must be even. Let $k = 2m$.\n    So, number of 5-piece purple eggs = $m$.\n\n2.  **From Blue Eggs:**\n    Number of blue eggs = $4k = 4(2m) = 8m$.\n    $\\frac{1}{4}$ of them have 5 pieces: $\\frac{1}{4} \\times 8m = 2m$.\n\nTotal number of eggs with 5 pieces of candy:\n$$ N_{5} = m + 2m = 3m $$\n\n### Step 3: Calculate the Total Number of Eggs\nSince $n = 5k$ and $k = 2m$, then:\n$$ n = 5(2m) = 10m $$\nSo, the total number of eggs is $10m$.\n\n### Step 4: Calculate the Probability\nThe probability $P$ of picking an egg with 5 pieces of candy is the ratio of eggs with 5 pieces to the total number of eggs:\n$$ P = \\frac{N_{5}}{n} = \\frac{3m}{10m} = \\frac{3}{10} $$\n\nThe question asks for the **percentage** chance.\n$$ \\text{Percentage} = \\frac{3}{10} \\times 100\\% = 30\\% $$\n\nThe specific value of $m$ (which determines the total number of eggs) does not affect the probability, as long as $m$ is a positive integer.\n\n### Final Answer\nThe percentage chance Jerry gets 5 pieces of candy is 30%.\n\n30",
+ "generated_ids_sha256": "678926e64824b30f767bf8b490b69ea4ca3ee184da39574101143d714f995d7f",
+ "bank": 21,
+ "query_source": 18,
+ "state_source": 18,
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "projection": "split",
+ "arm": "split-18-18",
+ "depth": 24,
+ "site": "diamond"
+}

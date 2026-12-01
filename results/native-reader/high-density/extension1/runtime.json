@@ -1,0 +1,24 @@
+{
+  "verified_data_shards": 80,
+  "sha256_of_ordered_shard_digests": "750a9c997618985cc244a321f290e1865a0ef859b205208ff473f8187ac944e4",
+  "learning_rate": 0.0002,
+  "warmup_steps": 64,
+  "schedule": "final 15% cosine decay to 10%; AdamW reset at new phase; unchanged Reader masks",
+  "eligibility": "Primary Dense arithmetic and three retrieval counts >=82/96 triggers its registered oracle at 503M. If Elastic full below same task threshold, evaluate a matched continuation. Select first matched +640/+1280/+2560-update development checkpoint with both models >=82/96 on all four tasks. Confirmation set independently registered.",
+  "c4": "replayed windows from the primary C4 bank",
+  "row_types_per_global_batch": [
+    12,
+    6,
+    9,
+    9,
+    9,
+    3
+  ],
+  "expected_new_input_tokens_per_milestone": [
+    31457280,
+    62914560,
+    125829120
+  ],
+  "data_sha256": "7934596520e005e2f614b719cbc6a40ef6dcaf44ba57d2aa77f2d245a1058f72",
+  "secondary_design_sha256": "f10b8920ff01886de3a5ccf046cff44e977d4fea72888e490194467be4bd09df"
+}

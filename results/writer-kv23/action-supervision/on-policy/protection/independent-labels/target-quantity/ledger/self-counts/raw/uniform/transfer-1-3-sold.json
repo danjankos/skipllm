@@ -1,0 +1,23 @@
+{
+ "id": "transfer-1-3-sold",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 409,
+ "eos": true,
+ "text": "To find the number of books sold in the later sale, we need to determine the total number of books available in the system and subtract the number of books that were sold in the first sale (when the first booth closed).\n\n**Step 1: Calculate the total number of books in the initial stock.**\n*   There are 6 booths.\n*   Each booth has 7 boxes.\n*   Each box contains 5 books.\n*   Books per booth = $7 \\times 5 = 35$ books.\n*   Total books in the system = $6 \\text{ booths} \\times 35 \\text{ books/booth} = 210$ books.\n\n**Step 2: Calculate the number of books sold in the first sale.**\n*   The problem states that \"One booth closes.\"\n*   This implies that all books from that specific booth are sold to the new merchant.\n*   Books sold in the first sale = 35 books.\n\n**Step 3: Calculate the number of books sold in the later sale.**\n*   The later sale involves the remaining booths.\n*   Number of remaining booths = Total booths - Booths closed = $6 - 1 = 5$.\n*   The merchant buys every book from the remaining booths.\n*   Books sold in the later sale = (Books per booth) $\\times$ (Remaining booths)\n*   Books sold in the later sale = $35 \\times 5 = 175$.\n\n**Alternative Calculation Method (Subtraction):**\n*   Total books = 210.\n*   Books sold in first sale = 35.\n*   Books sold in later sale = Total books - Books sold in first sale\n*   Books sold in later sale = $210 - 35 = 175$.\n\nBoth methods yield the same result.\n\n#### 175",
+ "generated_ids_sha256": "bfb1c7d4c9db652cdc0c3ab430e0f8b6531902bc70c32bc6e49502e4661dc4cf",
+ "arm": "uniform",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "local",
+ "design_sha256": "8f2cf21c9aeafd167d5ca7566053871b81c9bb873b823e51c6b82ef52f7843b7",
+ "checkpoint_sha256": "2b3be8e2f091312f5d95ce627afcde4846e9e63dfcfd73e8cebe263973367374",
+ "question": "A bookseller stocks 6 booths with 7 boxes of 5 books apiece for each booth. Each book costs the bookseller $14. One booth closes. Another merchant buys every book from that booth for $8 each. How many books were sold in the later sale?",
+ "predicted_counts": null
+}

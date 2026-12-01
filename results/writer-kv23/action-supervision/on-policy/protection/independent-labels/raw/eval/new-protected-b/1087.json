@@ -1,0 +1,22 @@
+{
+ "id": 1087,
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 692,
+ "eos": true,
+ "text": "To find the number of books borrowed by lunchtime, we can break down the problem step-by-step using an algebraic approach or a step-by-step logical deduction.\n\n**Step 1: Define the variables**\nLet $B_{lunch}$ be the number of books borrowed by lunchtime.\nLet $B_{evening}$ be the number of books borrowed by evening.\n\n**Step 2: Analyze the changes in the number of books**\n*   **Initial state:** 100 books.\n*   **After lunch:** 40 books were added.\n    *   Current count = $100 + 40 = 140$.\n    *   At this point, $B_{lunch}$ books have been borrowed.\n    *   Remaining books = $140 - B_{lunch}$.\n*   **After evening:** 30 more books were added.\n    *   Current count = $(140) + 30 = 170$.\n    *   At this point, $B_{lunch} + B_{evening}$ books have been borrowed.\n    *   Remaining books = $170 - (B_{lunch} + B_{evening})$.\n\n**Step 3: Set up the equation based on the final count**\nWe are given that the shelf had 60 books remaining by the evening.\n$$170 - (B_{lunch} + B_{evening}) = 60$$\n\n**Step 4: Solve for the total borrowed by evening**\n$$B_{lunch} + B_{evening} = 170 - 60$$\n$$B_{lunch} + B_{evening} = 110$$\n\n**Step 5: Solve for the number of books borrowed by lunchtime**\nWe know that $B_{evening} = 30$ (given in the problem).\nSubstitute this value into the equation from Step 4:\n$$B_{lunch} + 30 = 110$$\n$$B_{lunch} = 110 - 30$$\n$$B_{lunch} = 80$$\n\n**Alternative Verification (Step-by-Step Logic):**\n1.  Start with 100 books.\n2.  Add 40 books: Total is 140.\n3.  Let $x$ be the number borrowed by lunch. Remaining = $140 - x$.\n4.  Add 30 books: Total is $140 + 30 = 170$.\n5.  Let $y$ be the number borrowed by evening. Remaining = $170 - (x + y)$.\n6.  We know remaining is 60. So, $170 - (x + y) = 60$.\n7.  This means $x + y = 110$.\n8.  Since $y = 30$, then $x + 30 = 110$.\n9.  $x = 80$.\n\nThe number of books borrowed by lunchtime is 80.\n\n80",
+ "generated_ids_sha256": "2ee559bc031a208a4905e8fd33543659669f3074b6726cf294fe66b28a3b3666",
+ "arm": "new-protected-b",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "eval",
+ "checkpoint_sha256": "5fe2ab37ef50a5f3b33e8762c90a22c8c67f41d0d9de1b25a795d6c83a3ace3b",
+ "design_sha256": "d711da482d84d5d22d22ebab559e03933d7a41d99c329cea80037ce27bd0ecee"
+}

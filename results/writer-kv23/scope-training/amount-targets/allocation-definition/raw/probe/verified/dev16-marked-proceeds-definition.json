@@ -1,0 +1,22 @@
+{
+ "id": "dev16-marked-proceeds-definition",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 912,
+ "eos": true,
+ "text": "To find out how many dollars came in from the second customer, we need to determine the total value of the items sold to the first customer and the second customer, then subtract the cost of the items to find the profit.\n\n**Step 1: Calculate the total number of medals.**\nThe order set aside 3 cases for each of the 7 clubs.\n$$ \\text{Total cases} = 7 \\text{ clubs} \\times 3 \\text{ cases/club} = 21 \\text{ cases} $$\nEach case contains 6 medals.\n$$ \\text{Total medals} = 21 \\text{ cases} \\times 6 \\text{ medals/case} = 126 \\text{ medals} $$\n\n**Step 2: Calculate the total value of the items sold to the first customer.**\nThe problem states that \"Everything with a star changed hands; the seller retained everything else.\"\nThis implies that the first customer received all the items that did *not* have a star.\nTotal items = 126.\nItems with a star = 1 (since the problem says \"one of the allocations had a star\" and implies only one specific allocation had a star, or perhaps one specific item. Let's re-read carefully: \"On the delivery list, one of the allocations had a star.\" This usually means exactly one allocation (one set of 18 items) contained a star.\nSo, items with a star = 18 medals.\nItems without a star (sold to the first customer) = Total items - Items with a star\n$$ \\text{Items sold to Customer 1} = 126 - 18 = 108 \\text{ medals} $$\n\nThe cost of each item is $5.\n$$ \\text{Cost of items sold to Customer 1} = 108 \\times \\$5 = \\$540 $$\n\nThe revenue from the first customer is the cost plus the profit.\nProfit per item = $2.\n$$ \\text{Profit} = 108 \\times \\$2 = \\$216 $$\n$$ \\text{Revenue from Customer 1} = \\$540 + \\$216 = \\$756 $$\n\n**Step 3: Calculate the total value of the items sold to the second customer.**\nThe seller retained everything else.\nItems retained = Items with a star = 18 medals.\n$$ \\text{Value of items retained} = 18 \\times \\$5 = \\$90 $$\n$$ \\text{Profit from retained items} = 18 \\times \\$2 = \\$36 $$\n$$ \\text{Revenue from Customer 2} = \\$90 + \\$36 = \\$126 $$\n\n**Alternative Calculation Method (Direct Profit Calculation):**\nTotal Revenue = (Revenue from Customer 1) + (Revenue from Customer 2)\nTotal Revenue = (Total Cost + Total Profit)\nTotal Revenue = $(126 \\times 5) + (126 \\times 2)$\nTotal Revenue = $630 + 252 = 882$\n\nWe know the profit from the second customer is $36.\n$$ \\text{Revenue from Customer 2} = \\text{Total Revenue} - \\text{Profit from Customer 2} $$\n$$ \\text{Revenue from Customer 2} = 882 - 36 = 846 $$\n\nLet's double check the logic.\nTotal items = 126.\nStar items = 18.\nNon-star items = 108.\nCustomer 1 gets 108 items.\nCustomer 2 gets 18 items.\nCost of 108 items = $540.\nCost of 18 items = $90.\nTotal Cost = $630.\nTotal Profit = $126 \\times 2 = 252$.\nTotal Revenue = $630 + 252 = 882$.\nProfit from Customer 2 = 36.\nRevenue from Customer 2 = $882 - 36 = 846$.\n\nThe calculation holds up.\n\n#### 846",
+ "generated_ids_sha256": "417d0eae7fc7618077e4d2b5f4f891936df99e94dd124a99f5e1eb38dd4dd135",
+ "arm": "verified",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "probe",
+ "checkpoint_sha256": "67eb7fcc6fcbf4d39246c744ee80755c66be91fdf3e2163a94d492fd98e45e14",
+ "design_sha256": "57cf807f55996ba2b3c8c2cae115d54439d8e71e6ef8e7a8215377d73eec9615"
+}

@@ -1,0 +1,79 @@
+{
+  "seed": 147,
+  "device": "NVIDIA GeForce RTX 4090",
+  "torch": "2.11.0+cu130",
+  "backend": "_BlasBackend.Cublas",
+  "cut": {
+    "name": "template_rate",
+    "threshold": 10.670159339904785,
+    "dev_exact": 134,
+    "dev_short": 0.8183431952662722,
+    "min_short": 0.78,
+    "meets_floor": true
+  },
+  "results": {
+    "fixed26": {
+      "exact": 13,
+      "all_recalled": 55,
+      "recalled": 1001,
+      "copied": 256,
+      "eos": 256,
+      "count": 256,
+      "deep_steps": 0,
+      "steps": 8448,
+      "closed_total": 1536,
+      "copied_total": 512,
+      "deep_fraction": 0.0
+    },
+    "fixed36": {
+      "exact": 0,
+      "all_recalled": 182,
+      "recalled": 1431,
+      "copied": 0,
+      "eos": 256,
+      "count": 256,
+      "deep_steps": 8448,
+      "steps": 8448,
+      "closed_total": 1536,
+      "copied_total": 512,
+      "deep_fraction": 1.0
+    },
+    "template": {
+      "exact": 122,
+      "all_recalled": 126,
+      "recalled": 1335,
+      "copied": 502,
+      "eos": 256,
+      "count": 256,
+      "deep_steps": 1536,
+      "steps": 8449,
+      "closed_total": 1536,
+      "copied_total": 512,
+      "deep_fraction": 0.18179666232690259
+    },
+    "dynamic": {
+      "exact": 122,
+      "all_recalled": 126,
+      "recalled": 1336,
+      "copied": 502,
+      "eos": 256,
+      "count": 256,
+      "deep_steps": 1536,
+      "steps": 8449,
+      "closed_total": 1536,
+      "copied_total": 512,
+      "deep_fraction": 0.18179666232690259,
+      "first_error_routes": {
+        "closed_deep": 126,
+        "copy_short": 3,
+        "format_short": 4,
+        "copy_deep": 1
+      }
+    }
+  },
+  "runs": {
+    "fixed26": "results/native-reader/capacity/d192-n40000-s147/report-dynamic-fmt-multicopy/fixed26-from-e1040-lr0.0003-s24000-keyed-sample-trigger2.5-decay4096-graph",
+    "fixed36": "results/native-reader/capacity/d192-n40000-s147/report-dynamic-fmt-multicopy/fixed36-from-e1040-lr0.0003-s12000-keyed-sample-graph",
+    "dynamic": "results/native-reader/capacity/d192-n40000-s147/report-dynamic-fmt-multicopy/dynamic-from-e1040-lr0.0003-s12000-keyed-sample-graph"
+  }
+}

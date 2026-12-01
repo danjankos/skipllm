@@ -1,0 +1,86 @@
+{
+  "step": 2048,
+  "elapsed": 164.105,
+  "loss": 0.04114792123436928,
+  "drill_targets": 2097152,
+  "report_recall_targets": 1179648,
+  "report_copy_targets": 393216,
+  "dev": {
+    "single": {
+      "correct": 8148,
+      "value_only_correct": 8148,
+      "count": 8192,
+      "nll": 0.032157675246708095,
+      "value_nll_bits": 0.04609303360225936,
+      "recovered_bits": 318525.0229247277,
+      "recovered_bits_per_parameter": 0.01983079114000769
+    },
+    "report": {
+      "exact": 0,
+      "all_recalled": 252,
+      "recalled": 1532,
+      "copied": 14,
+      "eos": 256,
+      "count": 256,
+      "closed_total": 1536,
+      "copied_total": 512
+    }
+  },
+  "mode": "mixed",
+  "checkpoint": "results/native-reader/capacity/d192-n1000-s147/full36/e0100.safetensors",
+  "trainable_parameters": 16062144,
+  "batch": 128,
+  "lr": 0.0005,
+  "host": "dd",
+  "device": "NVIDIA GeForce RTX 4090",
+  "test": {
+    "single": {
+      "correct": 8146,
+      "value_only_correct": 8146,
+      "count": 8192,
+      "nll": 0.031050140416482463,
+      "value_nll_bits": 0.04445505080718893,
+      "recovered_bits": 318577.43837417,
+      "recovered_bits_per_parameter": 0.019834054430975714
+    },
+    "report": {
+      "exact": 0,
+      "all_recalled": 248,
+      "recalled": 1527,
+      "copied": 11,
+      "eos": 256,
+      "count": 256,
+      "closed_total": 1536,
+      "copied_total": 512
+    }
+  },
+  "interventions": {
+    "syntax": {
+      "closed": 1532,
+      "closed_total": 1536,
+      "copy": 9,
+      "copy_total": 512,
+      "all_closed": 252,
+      "exact": 0,
+      "reports": 256
+    },
+    "syntax-and-copy": {
+      "closed": 1533,
+      "closed_total": 1536,
+      "copy": 512,
+      "copy_total": 512,
+      "all_closed": 253,
+      "exact": 253,
+      "reports": 256
+    },
+    "per-key": {
+      "closed": 1531,
+      "closed_total": 1536,
+      "copy": 512,
+      "copy_total": 512,
+      "all_closed": 251,
+      "exact": 251,
+      "reports": 256
+    }
+  }
+}

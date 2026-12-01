@@ -1,0 +1,20 @@
+{
+ "id": 5145,
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 892,
+ "eos": true,
+ "text": "To find the class average, we need to determine the average score for the entire class based on the number of boys and girls.\n\n**Step 1: Define the variables**\nLet $B$ be the number of boys.\nLet $G$ be the number of girls.\n\nWe are given that the class is 40% boys. This means:\n$$B = 0.40 \\times (B + G)$$\n$$G = 0.60 \\times (B + G)$$\n\n**Step 2: Calculate the average score for each group**\n*   **Average score for boys ($A_B$):** Every boy gets an 80%.\n    $$A_B = 80$$\n*   **Average score for girls ($A_G$):** Every girl gets a 90%.\n    $$A_G = 90$$\n\n**Step 3: Calculate the total score for the class**\nThe total score is the sum of the scores of all students.\n$$\\text{Total Score} = (B \\times A_B) + (G \\times A_G)$$\n$$\\text{Total Score} = (B \\times 80) + (G \\times 90)$$\n\n**Step 4: Calculate the class average**\nThe class average is the total score divided by the total number of students ($B + G$).\n$$\\text{Class Average} = \\frac{\\text{Total Score}}{B + G}$$\n$$\\text{Class Average} = \\frac{80B + 90G}{B + G}$$\n\n**Step 5: Substitute the percentage relationship**\nSince $G = 0.60(B + G)$, we can substitute this expression for $G$ into the equation:\n$$\\text{Class Average} = \\frac{80B + 90(0.60(B + G))}{B + G}$$\n$$\\text{Class Average} = \\frac{80B + 54(B + G)}{B + G}$$\n$$\\text{Class Average} = \\frac{80B + 54B + 54G}{B + G}$$\n$$\\text{Class Average} = \\frac{134B + 54G}{B + G}$$\n\nNow, substitute $G = 0.60(B + G)$ again into the numerator:\n$$\\text{Class Average} = \\frac{134B + 54(0.60(B + G))}{B + G}$$\n$$\\text{Class Average} = \\frac{134B + 32.4(B + G)}{B + G}$$\n$$\\text{Class Average} = \\frac{134B + 32.4B + 32.4G}{B + G}$$\n$$\\text{Class Average} = \\frac{166.4B + 32.4G}{B + G}$$\n\nAlternatively, we can use the weighted average formula directly using the percentages:\n$$\\text{Class Average} = (\\text{Percentage of Boys} \\times \\text{Boy Score}) + (\\text{Percentage of Girls} \\times \\text{Girl Score})$$\n$$\\text{Class Average} = (0.40 \\times 80) + (0.60 \\times 90)$$\n$$\\text{Class Average} = 32 + 54$$\n$$\\text{Class Average} = 86$$\n\n**Verification:**\nIf there are 100 students:\n*   40 boys score 80. Total = 320.\n*   60 girls score 90. Total = 540.\n*   Grand Total = $320 + 540 = 860$.\n*   Total Students = 100.\n*   Average = $860 / 100 = 86$.\n\nThe calculation holds.\n\n86",
+ "generated_ids_sha256": "710c154662914d145bcf95b31b2c821c898e01c394d0cc945e8d0b6048eb8780",
+ "arm": "verified",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "checkpoint_sha256": "67eb7fcc6fcbf4d39246c744ee80755c66be91fdf3e2163a94d492fd98e45e14"
+}

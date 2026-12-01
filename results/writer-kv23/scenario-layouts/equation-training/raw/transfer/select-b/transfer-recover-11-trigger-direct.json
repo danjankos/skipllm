@@ -1,0 +1,22 @@
+{
+ "id": "transfer-recover-11-trigger-direct",
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 440,
+ "eos": true,
+ "text": "To find the number of drills in the room before the changes, we can break down the problem into two steps: determining the number of drills that were used and determining the number of drills that were returned.\n\n**Step 1: Calculate the number of drills used.**\nThe problem states that 45 drills were sent out for service.\n$$ \\text{Drills Used} = 45 $$\n\n**Step 2: Calculate the number of drills returned.**\nThe problem states that 29 drills came back from service.\n$$ \\text{Drills Returned} = 29 $$\n\n**Step 3: Calculate the total number of drills in the room before the changes.**\nThe final count (67) is the result of starting with the original number, subtracting the used drills, and adding the returned drills.\n$$ \\text{Final Count} = \\text{Original Count} - \\text{Drills Used} + \\text{Drills Returned} $$\n\nRearranging the formula to solve for the **Original Count**:\n$$ \\text{Original Count} = \\text{Final Count} + \\text{Drills Used} - \\text{Drills Returned} $$\n\nSubstituting the known values:\n$$ \\text{Original Count} = 67 + 45 - 29 $$\n\nFirst, add the drills sent out:\n$$ 67 + 45 = 112 $$\n\nNext, subtract the drills returned:\n$$ 112 - 29 = 83 $$\n\nAlternatively, you can think of it as:\n1. Start with the final count (67).\n2. Add the drills that were sent out (45) to get the total if they hadn't been used: $67 + 45 = 112$.\n3. Subtract the drills that came back (29) to get the original count: $112 - 29 = 83$.\n\nThe number of drills in the room before either change was 83.\n\n83",
+ "generated_ids_sha256": "521cde199a0efdbed93213f3d9c370ed2ad300689832fb8447e0114959894270",
+ "arm": "select-b",
+ "depth": 24,
+ "mode": "own",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "site": "diamond",
+ "panel": "transfer",
+ "checkpoint_sha256": "cfe6198a35121f0aec6343b897fd558c6d6593d959128320e8928304d4aa31b8",
+ "design_sha256": "a7d9e90c1ea2f5592593491485f61384e04186c691aa2c9da560aa49ac7d77fb"
+}

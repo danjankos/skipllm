@@ -1,0 +1,106 @@
+{
+  "format": "worked solution, last number after final #### or in response, EOS required",
+  "instruction": "Show your calculation briefly. End with #### followed by the final number.",
+  "max_new_tokens": 1024,
+  "questions": 6,
+  "prefill": "native",
+  "correct": {
+    "fixed": 3
+  },
+  "records": [
+    {
+      "id": "156",
+      "gold": "1400",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Calculate the total bananas the monkeys need for 2 months:**\n   $200 \\text{ bananas/month} \\times 2 \\text{ months} = 400 \\text{ bananas}$\n\n2. **Calculate the total bananas the gorillas need for 2 months:**\n   $400 \\text{ bananas/month} \\times 2 \\text{ months} = 800 \\text{ bananas}$\n\n3. **Calculate the total bananas the baboons need for 2 months:**\n   $100 \\text{ bananas/month} \\times 2 \\text{ months} = 200 \\text{ bananas}$\n\n4. **Calculate the total bananas needed for 2 months:**\n   $400 \\text{ (for monkeys)} + 800 \\text{ (for gorillas)} + 200 \\text{ (for baboons)} = 1200 \\text{ bananas}$\n\n####1200",
+          "steps": 220,
+          "short_steps": 220,
+          "eos": true,
+          "parsed": "1200",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "398",
+      "gold": "168",
+      "modes": {
+        "fixed": {
+          "text": "Here is the step-by-step calculation:\n\n1. **Calculate the number of millipedes:**\n   Nancy saw 1/3rd as many millipedes as spiders.\n   Millipedes = $\\frac{1}{3} \\times 90 = 30$\n\n2. **Calculate the number of stink bugs:**\n   The number of stink bugs was twice the number of millipedes minus 12.\n   Stink bugs = $(2 \\times 30) - 12 = 60 - 12 = 48$\n\n3. **Calculate the total number of bugs:**\n   Total bugs = (Number of spiders) + (Number of millipedes) + (Number of stink bugs)\n   Total bugs = $90 + 30 + 48$\n   Total bugs = $108 + 48$\n   Total bugs = $162$\n\n####162",
+          "steps": 207,
+          "short_steps": 207,
+          "eos": true,
+          "parsed": "162",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "9",
+      "gold": "460",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation for Eliza's earnings:\n\n1.  **Calculate earnings for the first 40 hours:**\n    Rate per hour for the first 40 hours = $\\$10$\n    Earnings for 40 hours = $40 \\text{ hours} \\times \\$10/\\text{hour} = \\$400$\n\n2.  **Calculate the overtime hours:**\n    Total hours worked = $45$ hours\n    Overtime hours = $45 \\text{ hours} - 40 \\text{ hours} = 5 \\text{ hours}$\n\n3.  **Calculate the overtime rate:**\n    Overtime rate = $1.2 \\times \\text{Regular rate} = 1.2 \\times \\$10/\\text{hour} = \\$12/\\text{hour}$\n\n4.  **Calculate earnings for the overtime hours:**\n    Earnings for overtime hours = $5 \\text{ hours} \\times \\$12/\\text{hour} = \\$60$\n\n5.  **Calculate total earnings:**\n    Total earnings = Earnings for 40 hours + Earnings for overtime hours\n    Total earnings = $\\$400 + \\$60 = \\$460$\n\n####460",
+          "steps": 270,
+          "short_steps": 270,
+          "eos": true,
+          "parsed": "460",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "908",
+      "gold": "14",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Calculate the number of marbles given to Jamie:**\n   Dean gives 1/5 of the 30 marbles to Jamie.\n   $30 \\times \\frac{1}{5} = 6$ marbles.\n\n2. **Calculate the total number of marbles given away:**\n   Dean gives away 6 (to Jamie) + 10 (to Donald) = 16 marbles.\n\n3. **Calculate the remaining marbles:**\n   Dean starts with 30 marbles.\n   $30 - 16 = 14$ marbles.\n\n####14",
+          "steps": 133,
+          "short_steps": 133,
+          "eos": true,
+          "parsed": "14",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "1152",
+      "gold": "12",
+      "modes": {
+        "fixed": {
+          "text": "The probability of the first ticket winning is 20% or 0.20.\nThe second ticket is three times more likely to win than the first ticket.\nThe probability of the second ticket winning is 3 times the probability of the first ticket, or 3 * 0.20 = 0.60.\nThe probability that both tickets are winners is the sum of the probabilities of the two tickets winning, which is 0.20 + 0.60 = 0.80.\n#### 80",
+          "steps": 116,
+          "short_steps": 116,
+          "eos": true,
+          "parsed": "80",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "254",
+      "gold": "84",
+      "modes": {
+        "fixed": {
+          "text": "Here is the step-by-step calculation:\n\n1. **Mitchel's slide count:** 30 times\n2. **Anne's slide count:** Mitchel went down 30% less than Mitchel.\n   * 30% of 30 is $0.30 \\times 30 = 9$\n   * Anne went down 30 times - 9 times = 21 times.\n   *Alternatively, Anne went down 30% of Mitchel's count: $30 \\times (1 - 0.30) = 30 \\times 0.70 = 21$ times.\n3. **Robert's slide count:** Robert went down 4 times as much as Anne.\n   * Robert went down $4 \\times 21 = 84$ times.\n\n####84",
+          "steps": 191,
+          "short_steps": 191,
+          "eos": true,
+          "parsed": "84",
+          "correct": true
+        }
+      }
+    }
+  ],
+  "execution": {
+    "device": "cuda:0",
+    "workers": 1,
+    "torch": "2.12.0a0+git78258b9",
+    "gpu": "AMD Instinct MI250X / MI250",
+    "hip": "7.14.60850"
+  },
+  "strict_final_correct": {
+    "fixed": 3
+  }
+}

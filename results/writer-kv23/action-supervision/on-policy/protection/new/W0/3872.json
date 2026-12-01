@@ -1,0 +1,14 @@
+{
+ "id": 3872,
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "steps": 712,
+ "eos": true,
+ "text": "To find the number of points Lola's team needs to score in their next game, we need to determine the total cumulative points of the team up to the last home game and then calculate the target total.\n\n**Step 1: Determine the points scored at each away game.**\nLet $A_1$ be the points at the first away game.\nLet $A_2$ be the points at the second away game.\nLet $A_3$ be the points at the third away game.\n\nFrom the problem description:\n1.  \"At the second away game, they scored eighteen points more than the previous away game.\"\n    $$A_2 = A_1 + 18$$\n2.  \"At the third away game, they scored two more points than at their second.\"\n    $$A_3 = A_2 + 2$$\n\n**Step 2: Determine the points scored at the last home game.**\nThe problem states: \"Lola’s team scored 62 points at their last home game.\"\n$$H_{last} = 62$$\n\n**Step 3: Calculate the total cumulative points up to the last home game.**\nThe total points ($T$) is the sum of the points from the first away game, the second away game, the third away game, and the last home game.\n$$T = A_1 + A_2 + A_3 + H_{last}$$\n\nSubstitute the expressions for $A_2$ and $A_3$ in terms of $A_1$:\n$$A_2 = A_1 + 18$$\n$$A_3 = (A_1 + 18) + 2 = A_1 + 20$$\n\nNow, substitute these back into the total sum equation:\n$$T = A_1 + (A_1 + 18) + (A_1 + 20) + 62$$\n$$T = 3A_1 + 18 + 20 + 62$$\n$$T = 3A_1 + 100$$\n\n**Step 4: Solve for the first away game score ($A_1$).**\nWe are given that the team scored twice at many points at their last home game than their first away game.\n$$H_{last} = 2 \\times A_1$$\n$$62 = 2 \\times A_1$$\n$$A_1 = 31$$\n\nNow we can calculate the total cumulative points ($T$):\n$$T = 3(31) + 100$$\n$$T = 93 + 100$$\n$$T = 193$$\n\n**Step 5: Calculate the target total for the next game.**\nThe problem asks for the points needed to bring the cumulative points up to **four times** the score from their last home game.\nTarget Total = $4 \\times H_{last}$\nTarget Total = $4 \\times 62$\nTarget Total = $248$\n\n**Step 6: Calculate the points needed for the next game.**\nPoints Needed = Target Total - Current Cumulative Total\nPoints Needed = $248 - 193$\nPoints Needed = $55$\n\n#### 55",
+ "generated_ids_sha256": "e21ade10a4096eada44c3bf8aa6092513df0dfe6320c298fe3cca0ad94337806",
+ "arm": "W0",
+ "depth": 24,
+ "mode": "own",
+ "sources": [],
+ "site": "local",
+ "checkpoint_sha256": null
+}

@@ -1,0 +1,106 @@
+{
+  "format": "worked solution, last number after final #### or in response, EOS required",
+  "instruction": "Show your calculation briefly. End with #### followed by the final number.",
+  "max_new_tokens": 1024,
+  "questions": 6,
+  "prefill": "native",
+  "correct": {
+    "fixed": 3
+  },
+  "records": [
+    {
+      "id": "460",
+      "gold": "84",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Calculate the weekly earnings from aluminum cans:**\n   3 cans * 2 cents/can = 6 cents\n\n2. **Calculate the weekly earnings from plastic bottles:**\n   5 bottles * 3 cents/bottle = 15 cents\n\n3. **Calculate the total weekly earnings:**\n   6 cents + 15 cents = 21 cents\n\n4. **Calculate the total earnings in a four-week month:**\n   21 cents/week * 4 weeks = 84 cents\n\n####84",
+          "steps": 118,
+          "short_steps": 118,
+          "eos": true,
+          "parsed": "84",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "1155",
+      "gold": "13",
+      "modes": {
+        "fixed": {
+          "text": "The second song is 60/100 * 5 minutes = 3 minutes longer than the first song.\nThe second song is 5 minutes + 3 minutes = 8 minutes long.\nThe total time of the cassette is 5 minutes + 8 minutes = 13 minutes.\n#### 13",
+          "steps": 70,
+          "short_steps": 70,
+          "eos": true,
+          "parsed": "13",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "984",
+      "gold": "342",
+      "modes": {
+        "fixed": {
+          "text": "Here is the step-by-step calculation:\n\n1.  **Convert the length of the bed to inches:**\n    Pat's bed is 111 feet long.\n    $111 \\text{ feet} \\times 12 \\text{ inches/foot} = 1452 \\text{ inches}$\n\n2.  **Calculate the width of each plant and the space between them in inches:**\n    *   Width of each plant: $12 \\text{ inches}$\n    *   Space between plants: $1.5 \\text{ feet} \\times 12 \\text{ inches/foot} = 18 \\text{ inches}$\n\n3.  **Calculate the total number of plants that can fit:**\n    The plants and the space between them form a repeating unit of $12 \\text{ inches} + 18 \\text{ inches} = 20 \\text{ inches}$.\n    Since the last plant will not have a space between it and the end of the bed, we can use the following formula to determine the number of plants:\n    Number of plants = (Total length in inches / (Plant width + Space between plants)) + 1\n    Number of plants = $(1452 \\text{ inches} / 20 \\text{ inches/plant}) + 1$\n    Number of plants = $72.6 \\text{ plants} + 1}$\n    Since you cannot have half a plant, we must use the number of full units:\n    Number of plants = $72 \\text{ units} + 1 \\text{ (for the first plant)} = 73$ plants.\n    (Alternatively, $1452 \\text{ inches} / 20 \\text{ inches/unit} = 73$ units. Since each unit represents a plant and a space, this means 73 plants can fit.)\n\n4.  **Calculate the number of plants needed:**\n    Pat needs to fill the bed with 73 plants.\n    Plants needed = Total plants - Plants already owned\n    Plants needed = $73 \\text{ plants} - 17 \\text{ plants} = 56 \\text{ plants}$\n\n5.  **Calculate the total cost:**\n    Pat needs to buy 56 plants at $\\$6$ each.\n    Total cost = $56 \\text{ plants} \\times \\$6/\\text{plant} = \\$328$\n\n####328",
+          "steps": 540,
+          "short_steps": 540,
+          "eos": true,
+          "parsed": "328",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "516",
+      "gold": "375",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Calculate the total time in minutes:**\n   5 rounds * 3 minutes/round = 15 minutes\n\n2. **Calculate the total number of punches thrown:**\n   15 minutes * 25 punches/minute = 375 punches\n\n####375",
+          "steps": 67,
+          "short_steps": 67,
+          "eos": true,
+          "parsed": "375",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "357",
+      "gold": "2",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation:\n\n1. **Calculate the total cost of the activities per friend:**\n   * Mini-golf: $\\$5$\n   * Arcade tokens: $\\$5$ (5 tokens / 1 token per friend)\n   * Go-kart rides: $2 \\times \\$10 = \\$20$\n   * Total cost per friend: $\\$5 + \\$5 + \\$20 = \\$20$\n\n2. **Determine the number of friends Morgan can invite:**\n   * Total budget: $\\$90$\n   * Number of friends = Total budget / Cost per friend\n   * Number of friends = $\\$90 / \\$20 = 4$\n\n####4",
+          "steps": 148,
+          "short_steps": 148,
+          "eos": true,
+          "parsed": "4",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "78",
+      "gold": "6",
+      "modes": {
+        "fixed": {
+          "text": "Here is the calculation to determine the best price for 18 flowers:\n\n**Option 1: Buying in packages of 3**\nTo buy 18 flowers, Vincent needs 18 / 3 = 6 packages.\nCost: $2.50/package * 6 packages = $15.\nSavings: $15 - $1 = $14.\n\n**Option 2: Buying in packages of 2**\nTo buy 18 flowers, Vincent needs 18 / 2 = 9 packages.\nCost: $1/package * 9 packages = $9.\nSavings: $15 - $9 = $6.\n\n**Conclusion:**\nVincent saves $14 by buying 18 flowers in packages of 3.\n\n####14",
+          "steps": 171,
+          "short_steps": 171,
+          "eos": true,
+          "parsed": "14",
+          "correct": false
+        }
+      }
+    }
+  ],
+  "execution": {
+    "device": "cuda:0",
+    "workers": 1,
+    "torch": "2.12.0a0+git78258b9",
+    "gpu": "AMD Instinct MI250X / MI250",
+    "hip": "7.14.60850"
+  },
+  "strict_final_correct": {
+    "fixed": 3
+  }
+}

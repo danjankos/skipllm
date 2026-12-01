@@ -1,0 +1,101 @@
+{
+ "arm": "v23",
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "depth": 24,
+ "steps": 768,
+ "positions": 108100,
+ "data_sha256": "4df2c8169993274bc9fd1f125afa218cb22912d09be732133f81bbd1af9e9b0a",
+ "parameters": 1048576,
+ "scope": {
+  "23_v_proj": 1048576
+ },
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "gpu_seconds": 230.96155062969774,
+ "time_scope": "One exclusive GPU; synchronized wall time from first teacher step through last optimizer step including source audits; excludes loading, checkpoint IO and evaluation.",
+ "peak_allocated_bytes": 5610858496,
+ "source_audit": [
+  {
+   "step": 1,
+   "actual_w8_source_matches_k_and_v_inputs": true,
+   "same_entry_as_native_on_this_example": true
+  },
+  {
+   "step": 768,
+   "actual_w8_source_matches_k_and_v_inputs": true,
+   "same_entry_as_native_on_this_example": true
+  }
+ ],
+ "history": [
+  {
+   "step": 1,
+   "kl": 0.2730853259563446,
+   "grad_norm": 2.453404426574707
+  },
+  {
+   "step": 64,
+   "kl": 0.06920541077852249,
+   "grad_norm": 0.5469896793365479
+  },
+  {
+   "step": 128,
+   "kl": 0.04281248897314072,
+   "grad_norm": 0.2726111114025116
+  },
+  {
+   "step": 192,
+   "kl": 0.02762828953564167,
+   "grad_norm": 0.1897619068622589
+  },
+  {
+   "step": 256,
+   "kl": 0.025048987939953804,
+   "grad_norm": 0.17332322895526886
+  },
+  {
+   "step": 320,
+   "kl": 0.015879793092608452,
+   "grad_norm": 0.1544026881456375
+  },
+  {
+   "step": 384,
+   "kl": 0.017514972016215324,
+   "grad_norm": 0.20501898229122162
+  },
+  {
+   "step": 448,
+   "kl": 0.015342406928539276,
+   "grad_norm": 0.12079060822725296
+  },
+  {
+   "step": 512,
+   "kl": 0.022971423342823982,
+   "grad_norm": 0.21398243308067322
+  },
+  {
+   "step": 576,
+   "kl": 0.01231815293431282,
+   "grad_norm": 0.10657424479722977
+  },
+  {
+   "step": 640,
+   "kl": 0.0198333952575922,
+   "grad_norm": 0.15271952748298645
+  },
+  {
+   "step": 704,
+   "kl": 0.03549135848879814,
+   "grad_norm": 0.242391437292099
+  },
+  {
+   "step": 768,
+   "kl": 0.02555299550294876,
+   "grad_norm": 0.2740386724472046
+  }
+ ]
+}

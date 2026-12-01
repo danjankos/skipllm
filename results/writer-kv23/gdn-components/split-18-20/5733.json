@@ -1,0 +1,22 @@
+{
+ "id": 5733,
+ "gpu": "AMD Instinct MI250X / MI250",
+ "steps": 441,
+ "eos": true,
+ "text": "Let $C$ be the total number of years in a century.\nLet $M$ be the number of marbles Gideon has.\nLet $g$ be Gideon's current age.\n\nFrom the problem statement, we have the following relationships:\n1.  The total number of years in a century is the same as the number of marbles:\n    $$C = 100$$\n2.  Gideon gives $\\frac{3}{4}$ of his marbles to his sister. The number of remaining marbles is:\n    $$M_{\\text{remaining}} = M - \\frac{3}{4}M = \\frac{1}{4}M$$\n3.  He multiplies the number of remaining marbles by 2:\n    $$M_{\\text{new}} = 2 \\times M_{\\text{remaining}} = 2 \\times \\frac{1}{4}M = \\frac{1}{2}M$$\n4.  After this operation, he gets his age five years from now. This means his current age is 5 years less than his future age:\n    $$g = M_{\\text{new}} - 5$$\n\nNow, let's substitute the known value of $C$ (which is 100) into the first equation to find $M$:\n$$100 = M$$\nSo, Gideon has 100 marbles.\n\nNext, we calculate the number of remaining marbles:\n$$M_{\\text{remaining}} = \\frac{100}{4} = 25$$\n\nThen, we calculate the number of marbles after multiplying by 2:\n$$M_{\\text{new}} = 2 \\times 25 = 50$$\n\nFinally, we determine Gideon's current age ($g$) using the relationship $g = M_{\\text{new}} - 5$:\n$$g = 50 - 5 = 45$$\n\nGideon is 45 years old.\n\n45",
+ "generated_ids_sha256": "bffa68e505d7f34da734f8c4a0ca41d01fe4134771db01a17f9b19b61c9be298",
+ "bank": 21,
+ "query_source": 18,
+ "state_source": 20,
+ "sources": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "projection": "split",
+ "arm": "split-18-20",
+ "depth": 24,
+ "site": "diamond"
+}

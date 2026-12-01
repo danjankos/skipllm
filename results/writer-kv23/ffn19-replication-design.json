@@ -1,0 +1,9 @@
+{
+ "arm": "ffn19-full",
+ "questions": 512,
+ "selection_data": "Previously used, disjoint 96-question sublayer pilot",
+ "fixed_panel": "retention-design.json",
+ "primary": "Frozen FFN-first architecture vs W8 on paired final GSM8K answers at 1024 tokens, identical device per question. No training; no model or threshold selection on these FFN-first generations.",
+ "secondary": "W0 and trained W8 K/V references, per-native-correct retention, termination. Extend truncations under the same 2048 sensitivity protocol.",
+ "scope": "Extension onto an existing 512-question W0/W8 panel, whose baseline scores have been observed. Reserved test questions remain sealed."
+}
